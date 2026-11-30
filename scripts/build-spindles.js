@@ -688,6 +688,7 @@ ${NAV('../')}
 <main style="max-width:1100px;margin:20px auto;padding:0 16px;">
     <nav class="breadcrumbs" aria-label="Навигация"><a href="../index.html">Главная</a> › <a href="../marketplace.html">Товары</a> › ${opt.catName ? `<a href="${esc(opt.catHref)}">${esc(opt.catName)}</a> › ` : ''}${esc(m.title)}</nav>
     <h1>${esc(m.title)}</h1>
+    ${m.model ? `<h2 style="font-size:1.15rem;font-weight:500;color:#475569;margin:-6px 0 16px;">Фрезерно-гравировальный станок с ЧПУ ${esc(m.model)}</h2>` : ''}
     <div class="machine-top">
         <div class="machine-photo">${photoHtml}</div>
         <div class="machine-buy">
