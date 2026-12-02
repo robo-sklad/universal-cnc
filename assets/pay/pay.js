@@ -102,6 +102,17 @@
     if (t.length > room) t = t.slice(0, Math.max(0, room - 1)).replace(/\s+$/, '') + '…';
     return head + t + tail;
   }
+  function newCartNumber(now) {
+    var a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r = '';
+    for (var i = 0; i < 4; i++) r += a.charAt(Math.floor(Math.random() * a.length));
+    return String(now.getFullYear()).slice(2) + ('0' + (now.getMonth() + 1)).slice(-2) + ('0' + now.getDate()).slice(-2) + 'K' + r;
+  }
+  function purposeCart(num, date, qty, vat) {
+    var t = 'Оплата по счёту № ' + num + ' от ' + fmtDate(date) + ', товаров ' + qty + ' шт., ' + vat;
+    if (t.length > 120) t = t.slice(0, 119).replace(/\s+$/, '') + '…';
+    return t;
+  }
+  function lineKop(it) { return { title: it.title, sku: it.sku || '', qty: it.qty, unitKop: Math.round(it.price * 100), sumKop: Math.round(it.price * 100) * it.qty }; }
 
   // Строка QR по ГОСТ Р 56042-2014: ST0001 + 2 (UTF-8), разделитель «|»
   function bankQrString(req, kop, purpose) {
@@ -190,21 +201,39 @@
       party('Покупатель:', buyer);
       y += 2;
 
-      // таблица
+      // таблица (одна или несколько позиций)
+      var lines = (ctx.lines && ctx.lines.length) ? ctx.lines : [{
+        title: ctx.item.title, sku: ctx.item.sku, qty: ctx.qty, unitKop: ctx.unitKop, sumKop: ctx.sumKop
+      }];
       var cols = [L, L + 10, L + 96, L + 114, L + 128, L + 150, R]; // №, наименование, кол-во, ед., цена, сумма
-      var rowText = wrap(ctx.item.title + ' (арт. ' + ctx.item.sku + ')', cols[2] - cols[1] - 3);
-      var rh = Math.max(8, rowText.length * 4.6 + 3.5);
-      doc.setLineWidth(0.2); doc.setFillColor(238, 240, 243);
-      doc.rect(L, y, W, 8, 'FD'); font(true, 8);
-      ['№', 'Наименование', 'Кол-во', 'Ед.', 'Цена, руб.', 'Сумма, руб.'].forEach(function (h, i) { doc.text(h, cols[i] + 2, y + 5.3); });
-      y += 8; doc.rect(L, y, W, rh);
-      font(false, 9);
-      doc.text('1', cols[0] + 2, y + 5.3); doc.text(rowText, cols[1] + 2, y + 5.3);
-      doc.text(String(ctx.qty), cols[2] + 2, y + 5.3); doc.text('шт.', cols[3] + 2, y + 5.3);
-      doc.text(money(ctx.unitKop), cols[5] - 2, y + 5.3, { align: 'right' }); doc.text(money(ctx.sumKop), R - 2, y + 5.3, { align: 'right' });
-      for (var i = 1; i < 6; i++) doc.line(cols[i], y - 8, cols[i], y + rh);
-      y += rh + 7;
-
+      function need(h) {
+        if (y + h < 280) return;
+        doc.addPage(); y = 15;
+      }
+      function drawHead() {
+        doc.setLineWidth(0.2); doc.setFillColor(238, 240, 243); doc.setDrawColor(0); doc.setTextColor(0);
+        doc.rect(L, y, W, 8, 'FD'); font(true, 8);
+        ['№', 'Наименование', 'Кол-во', 'Ед.', 'Цена, руб.', 'Сумма, руб.'].forEach(function (h, i) { doc.text(h, cols[i] + 2, y + 5.3); });
+        y += 8;
+      }
+      drawHead();
+      lines.forEach(function (ln, idx) {
+        var label = ln.title + (ln.sku ? ' (арт. ' + ln.sku + ')' : '');
+        var rowText = wrap(label, cols[2] - cols[1] - 3);
+        var rh = Math.max(8, rowText.length * 4.6 + 3.5);
+        need(rh + 2);
+        if (y < 20) drawHead(); // новая страница — шапка таблицы снова
+        var y0 = y;
+        doc.setDrawColor(0); doc.rect(L, y, W, rh);
+        font(false, 9);
+        doc.text(String(idx + 1), cols[0] + 2, y + 5.3); doc.text(rowText, cols[1] + 2, y + 5.3);
+        doc.text(String(ln.qty), cols[2] + 2, y + 5.3); doc.text('шт.', cols[3] + 2, y + 5.3);
+        doc.text(money(ln.unitKop), cols[5] - 2, y + 5.3, { align: 'right' }); doc.text(money(ln.sumKop), R - 2, y + 5.3, { align: 'right' });
+        for (var i = 1; i < 6; i++) doc.line(cols[i], y0, cols[i], y0 + rh);
+        y += rh;
+      });
+      y += 7;
+      need(42);
       font(true, 10);
       doc.text('Итого:', R - 45, y, { align: 'right' }); doc.text(money(ctx.sumKop), R, y, { align: 'right' }); y += 5.5;
       font(false, 9.5);
@@ -212,12 +241,15 @@
       font(true, 10);
       doc.text('Всего к оплате:', R - 45, y, { align: 'right' }); doc.text(money(ctx.sumKop), R, y, { align: 'right' }); y += 8;
       font(false, 9.5);
-      doc.text('Всего наименований 1, на сумму ' + money(ctx.sumKop) + ' руб.', L, y); y += 5;
-      font(true, 9.5); doc.text(sumInWords(ctx.sumKop) + '. ' + req.vatNote + '.', L, y); y += 4;
+      doc.text('Всего наименований ' + lines.length + ', на сумму ' + money(ctx.sumKop) + ' руб.', L, y); y += 5;
+      font(true, 9.5);
+      var words = wrap(sumInWords(ctx.sumKop) + '. ' + req.vatNote + '.', W);
+      doc.text(words, L, y); y += words.length * 4.6 + 2;
       doc.setLineWidth(0.6); doc.line(L, y, R, y); y += 8;
 
       // QR
       var qr = qrModel(ctx.qrText), n = qr.getModuleCount(), q = 2, size = 52, cell = size / (n + q * 2);
+      need(size + 22);
       doc.setFillColor(0, 0, 0);
       for (var r = 0; r < n; r++) for (var c = 0; c < n; c++) if (qr.isDark(r, c)) doc.rect(L + (c + q) * cell, y + (r + q) * cell, cell + 0.02, cell + 0.02, 'F');
       var tx = L + size + 8, tw = W - size - 8, ty = y + 5;
@@ -251,13 +283,17 @@
     '.pay-sbp{margin-top:16px;padding-top:12px;border-top:1px solid #eee}.pay-sbp img{max-width:220px;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px}' +
     '@media(max-width:600px){.pay-sum{font-size:1.7rem}.pay-qr{width:100%}.pay-btn{width:100%}}';
 
+  function ensureCss() {
+    if (document.getElementById('cnc-pay-css')) return;
+    var st = document.createElement('style'); st.id = 'cnc-pay-css'; st.textContent = CSS; document.head.appendChild(st);
+  }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   function init(block, req) {
     var item = { sku: block.getAttribute('data-sku'), title: block.getAttribute('data-title'), price: parseFloat(block.getAttribute('data-price')) };
     if (!item.sku || !item.title || !(item.price > 0)) return;
     var unitKop = Math.round(item.price * 100), qty = 1, date = new Date(), number = newNumber(item.sku, date);
-    var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
+    ensureCss();
     block.innerHTML =
       '<h2>Оплатить</h2><div class="pay-grid"><div class="pay-qr" data-qr></div><div class="pay-info">' +
       '<div class="pay-row"><label for="pay-qty">Количество, шт.</label><input id="pay-qty" type="number" min="1" max="999" step="1" value="1" inputmode="numeric"></div>' +
@@ -320,15 +356,91 @@
     }
   }
 
+
+  var pendingCart = null, cartSetter = null;
+  function initCart(block, req) {
+    ensureCss();
+    block.innerHTML =
+      '<h2>Оплатить</h2><div class="pay-grid"><div class="pay-qr" data-qr></div><div class="pay-info">' +
+      '<div>К оплате:</div><div class="pay-sum" data-sum></div>' +
+      '<div class="pay-row"><button type="button" class="pay-btn pay-btn-sec" data-copy>Скопировать сумму</button></div>' +
+      '<p class="pay-hint">Отсканируйте в приложении банка (Оплата по QR / по квитанции). Реквизиты и сумма подставятся автоматически. Счёт выписывается на все товары корзины с указанной ценой.</p>' +
+      '<details class="pay-buyer-box"><summary>Данные покупателя для счёта (необязательно)</summary>' +
+      '<div class="pay-row"><input type="text" data-bname placeholder="Организация или ФИО" maxlength="160" autocomplete="organization">' +
+      '<input type="text" data-binn placeholder="ИНН" maxlength="12" inputmode="numeric"></div></details>' +
+      '<div class="pay-row"><button type="button" class="pay-btn pay-btn-primary" data-pdf>Скачать счёт (PDF)</button></div>' +
+      '<div class="pay-err" data-err hidden></div><div class="pay-num" data-num></div></div></div>' +
+      '<div class="pay-sbp" data-sbp hidden><strong>Оплата по СБП</strong><p class="pay-hint">Отсканируйте QR в приложении банка и введите сумму вручную: <b data-sbpsum></b></p><img alt="QR СБП" data-sbpimg></div>';
+    var $ = function (s) { return block.querySelector(s); };
+    var state = {}, lines = [], number = '', date = new Date(), sig = '';
+    function render() {
+      var qty = 0, sumKop = 0;
+      lines.forEach(function (ln) { qty += ln.qty; sumKop += ln.sumKop; });
+      state.lines = lines; state.sumKop = sumKop; state.purpose = purposeCart(number, date, qty, req.vatNote);
+      state.qrText = bankQrString(req, sumKop, state.purpose);
+      $('[data-qr]').innerHTML = qrSvg(state.qrText, 280);
+      $('[data-sum]').textContent = rubText(sumKop);
+      $('[data-num]').textContent = 'Счёт № ' + number + ' от ' + fmtDate(date);
+      $('[data-sbpsum]').textContent = rubText(sumKop);
+      block.setAttribute('data-sum-kop', sumKop); block.setAttribute('data-qr-text', state.qrText);
+    }
+    function setItems(items) {
+      var next = [];
+      (items || []).forEach(function (it) {
+        var qty = parseInt(it.qty, 10), price = parseFloat(it.price);
+        if (!(qty >= 1) || !(price > 0)) return;
+        if (qty > 999) qty = 999;
+        next.push(lineKop({ title: clean(it.title) || 'Товар', sku: clean(it.sku), qty: qty, price: price }));
+      });
+      if (!next.length) { block.hidden = true; lines = []; return; }
+      var s = next.map(function (ln) { return ln.sku + ':' + ln.qty + ':' + ln.unitKop; }).join('|');
+      if (s !== sig) { sig = s; date = new Date(); number = newCartNumber(date); }
+      lines = next; render(); block.hidden = false;
+    }
+    $('[data-copy]').addEventListener('click', function () {
+      var btn = this, t = copyText(state.sumKop), old = btn.textContent;
+      function done() { btn.textContent = 'Скопировано'; setTimeout(function () { btn.textContent = old; }, 1500); }
+      function fb() { var a = document.createElement('textarea'); a.value = t; a.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(a); done(); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, fb); else fb();
+    });
+    $('[data-pdf]').addEventListener('click', function () {
+      var btn = this, err = $('[data-err]'), inn = digits($('[data-binn]').value);
+      err.hidden = true;
+      if (!lines.length) return;
+      if (inn && !/^(\d{10}|\d{12})$/.test(inn)) { err.textContent = 'ИНН покупателя: 10 цифр для организации или 12 для ИП и физлица. Или оставьте поле пустым.'; err.hidden = false; return; }
+      var old = btn.textContent; btn.disabled = true; btn.textContent = 'Готовим счёт…';
+      (window.jspdf ? Promise.resolve() : loadScript(BASE + 'vendor/jspdf.umd.min.js')).then(function () {
+        return buildPdf({ req: req, lines: state.lines, sumKop: state.sumKop, number: number, date: date, purpose: state.purpose,
+          qrText: state.qrText, buyerName: clean($('[data-bname]').value), buyerInn: inn });
+      }).then(function (doc) { doc.save('Schet-' + number + '.pdf'); }).catch(function (e) {
+        err.textContent = 'Не удалось сформировать счёт. Попробуйте ещё раз или напишите нам: ' + (req.email || 'stepmotoren@yandex.ru'); err.hidden = false;
+        if (window.console) console.error(e);
+      }).then(function () { btn.disabled = false; btn.textContent = old; });
+    });
+    if (req.sbpQr && !/^[a-z]+:|^\/\//i.test(req.sbpQr)) {
+      var img = $('[data-sbpimg]');
+      img.onload = function () { $('[data-sbp]').hidden = false; };
+      img.onerror = function () { $('[data-sbp]').hidden = true; };
+      img.src = ROOT + req.sbpQr.replace(/^\/+/, '');
+    }
+    cartSetter = setItems;
+    var initial = pendingCart || window.__cncCartLines;
+    pendingCart = null;
+    if (initial) setItems(initial);
+  }
+
   function start() {
     var blocks = document.querySelectorAll('[data-pay]');
     if (!blocks.length) return;
     fetch(ROOT + 'data/requisites.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('нет реквизитов'); return r.json(); }).then(function (json) {
       var res = checkRequisites(json);
       if (!res.ok) return; // реквизиты не заполнены — блок остаётся скрытым
-      return loadScript(BASE + 'vendor/qrcode.js').then(function () { blocks.forEach(function (b) { init(b, res.req); }); });
+      return loadScript(BASE + 'vendor/qrcode.js').then(function () { blocks.forEach(function (b) { if (b.getAttribute('data-pay') === 'cart') initCart(b, res.req); else init(b, res.req); }); });
     }).catch(function () {});
   }
-  window.CncPay = { checkRequisites: checkRequisites, bankQrString: bankQrString, sumInWords: sumInWords, purposeText: purposeText };
+  function takeCart(items) { if (cartSetter) cartSetter(items); else pendingCart = items; }
+  window.CncPay = { checkRequisites: checkRequisites, bankQrString: bankQrString, sumInWords: sumInWords, purposeText: purposeText, updateCart: takeCart };
+  window.addEventListener('cnc-cart-updated', function (e) { takeCart((e && e.detail) || window.__cncCartLines || []); });
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
