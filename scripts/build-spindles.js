@@ -113,6 +113,12 @@ for (const r of SPINDLES_RETIRED) {
 }
 
 // Строка «Артикул: 20001 [Копировать]»
+// Блок «Оплата и счёт» (assets/pay/pay.js): в разметке только скрытая заглушка с данными товара.
+// Показывается в браузере, когда в data/requisites.json заполнены обязательные реквизиты продавца.
+const payBlock = (sku, title, price) => price > 0
+  ? `    <section class="section pay-block" id="oplata" data-pay data-sku="${esc(sku)}" data-title="${esc(title)}" data-price="${esc(price)}" hidden></section>\n`
+  : '';
+const PAY_SCRIPT = '<script src="../assets/pay/pay.js" defer></script>\n';
 const skuLine = sku => `<div class="sku-line">Артикул: <span class="sku-code">${esc(sku)}</span> <button type="button" class="sku-copy" onclick="copySku('${esc(sku)}', this)" title="Скопировать артикул">Копировать</button></div>`;
 
 const METRIKA = `<!-- Yandex.Metrika counter -->
@@ -472,7 +478,7 @@ ${NAV('../')}
         </div>
     </div>
 
-    <section class="section">
+${payBlock(s.sku, spindleTitle(s), s.price)}    <section class="section">
         <h2>Характеристики</h2>
         <table class="specs">
             ${specsRows(s, true)}
@@ -518,7 +524,7 @@ ${notes ? `
     <p><a href="../payment-nonresident.html">Оплата и доставка для нерезидентов</a></p>
     <p><a href="../obuchenie/">Обучение операторов ЧПУ</a></p>
 </footer>
-${hasGallery ? lightboxHtml(s) + '\n' : ''}<script>
+${hasGallery ? lightboxHtml(s) + '\n' : ''}${s.price > 0 ? PAY_SCRIPT : ''}<script>
 ${CART_JS}${hasGallery ? '\n' + GALLERY_JS : ''}
 </script>
 </body>
@@ -718,7 +724,7 @@ ${NAV('../')}
             </table>
         </div>
     </div>
-    <div class="section">
+${payBlock(m.sku, m.title, m.price)}    <div class="section">
         ${description}
     </div>
     ${tech}${m.id === 'cnc-6090fx' ? `
@@ -734,7 +740,7 @@ ${NAV('../')}
     <p><a href="../payment-nonresident.html">Оплата и доставка для нерезидентов</a></p>
     <p><a href="../obuchenie/">Обучение операторов ЧПУ</a></p>
 </footer>
-${lightbox}<script>
+${lightbox}${m.price > 0 ? PAY_SCRIPT : ''}<script>
 ${CART_JS}${hasGallery ? '\n' + GALLERY_JS : ''}
 </script>
 </body>
@@ -808,7 +814,7 @@ require('./build-i18n.js');
 //    браузер не брал старую копию из кэша (GitHub Pages отдаёт их с max-age=600).
 //    Хэш = первые 8 символов sha256 содержимого файла; меняется только когда меняется сам файл.
 const crypto = require('crypto');
-const VERSIONED = ['data/spindles.js', 'data/catalog.js', 'data/products.js', 'style.css'];
+const VERSIONED = ['data/spindles.js', 'data/catalog.js', 'data/products.js', 'style.css', 'assets/pay/pay.js'];
 const versions = Object.fromEntries(VERSIONED.map(f =>
   [f, crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, f))).digest('hex').slice(0, 8)]));
 const SKIP_DIRS = new Set(['.git', 'node_modules', 'docs', 'api', 'scripts', 'mistral-advanced-bot', '_site', 'tools', 'content']);
