@@ -1,0 +1,8 @@
+{
+  "id": "controller-grbl",
+  "sku": "30012",
+  "title": "Контроллер GRBL на Arduino",
+  "price": 3200,
+  "cat": "electronics",
+  "desc": "Контроллер на Arduino с прошивкой GRBL"
+}

@@ -7,3 +7,4 @@ exclude:
   - scripts
   - .env.example
   - mistral-advanced-bot
+  - content

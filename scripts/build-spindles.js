@@ -10,7 +10,8 @@
  *   3) записи spindle-changsheng.html и spindles/*.html в sitemap.xml (между маркерами spindles:start/end);
  *   4) docs/articles.csv — таблица артикулов всех товаров (data/spindles.js + data/catalog.js).
  *   5) метки ?v=<хэш> у подключений data/spindles.js, data/catalog.js и style.css во всех страницах сайта.
- * Шпинделю без поля sku сам вписывает следующий свободный артикул 2xxxx в data/spindles.js.
+ * Перед сборкой scripts/sync-content.js переносит карточки из content/ (админка Pages CMS) в data/*.js
+ * и новым карточкам сам ставит артикул (2xxxx — шпиндели, 3xxxx — товары).
  * Удаляет из spindles/ страницы моделей, которых больше нет в данных; для выбывших (SPINDLES_RETIRED)
  * пишет страницы-переадресации на модель-замену.
  */
@@ -20,20 +21,8 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://чпу-склад.рф';
-// --- артикулы: шпинделю без sku автоматически вписывается следующий свободный номер 2xxxx ---
-(function assignSpindleSkus() {
-  const file = path.join(ROOT, 'data', 'spindles.js');
-  let text = fs.readFileSync(file, 'utf8');
-  const used = [...text.matchAll(/sku:\s*'(2\d{4})'/g)].map(m => Number(m[1]));
-  let next = Math.max(20000, ...used) + 1;
-  let added = 0;
-  text = text.replace(/^(\s*id:\s*'[^']+',)(?!\s*sku:)/gm, (m, head) => {
-    if (next > 29999) throw new Error('Закончились артикулы группы 2xxxx');
-    added++;
-    return `${head} sku: '${next++}',`;
-  });
-  if (added) { fs.writeFileSync(file, text); console.log(`Артикулы: присвоено новых — ${added}`); }
-})();
+// --- карточки из админки: content/*/*.json → data/spindles.js, data/products.js, data/catalog.js (артикулы новым карточкам ставит сам) ---
+require('./sync-content.js');
 
 const { SPINDLES, SPINDLES_RETIRED = [], SPINDLE_SPEC_LABELS, spindleTitle, spindlePhotos, spindleMainPhoto } = require(path.join(ROOT, 'data', 'spindles.js'));
 const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
@@ -113,6 +102,7 @@ for (const p of PRODUCTS) checkSku(p.sku, p.id, '3');
     if (HAN.test(json)) throw new Error('Иероглифы в данных товара: ' + p.id);
     if (/крипт|crypto|usdt|биткоин|bitcoin|redotpay/i.test(json)) throw new Error('Упоминание криптовалюты в товаре: ' + p.id);
     if (p.img && !/^https?:/.test(p.img) && !fs.existsSync(path.join(ROOT, p.img))) throw new Error('Нет файла фото товара: ' + p.img + ' (' + p.id + ')');
+    for (const ph of (p.photos || [])) if (!/^https?:/.test(ph) && !fs.existsSync(path.join(ROOT, ph))) throw new Error('Нет файла фото товара: ' + ph + ' (' + p.id + ')');
   }
 }
 // выбывшие артикулы занимают номер навсегда; переадресация должна вести на существующую модель
@@ -253,7 +243,7 @@ const GALLERY_JS = `function initSpindleGallery() {
   var lbOpen = false;
 
   function alt(k) {
-    return 'Шпиндель ' + model + ' — фото ' + (k + 1) + ' из ' + srcs.length;
+    return (root.hasAttribute('data-plain-alt') ? model : 'Шпиндель ' + model) + ' — фото ' + (k + 1) + ' из ' + srcs.length;
   }
   function show(n) {
     i = (n + srcs.length) % srcs.length;
@@ -611,16 +601,42 @@ function productDetailPage(p) {
   });
 }
 
+const gPhotosFirst = m => (Array.isArray(m.photos) && m.photos[0]) || '';
 function cardPage(m, opt) {
   const url = `${SITE}/${opt.dir}/${m.slug}.html`;
   const title = `${m.title} — характеристики и цена | ЧПУ-склад`;
   const desc = `${m.title} (арт. ${m.sku}): ${m.short}. Цена ${m.price.toLocaleString('ru-RU').replace(/\u00a0/g, ' ')} ₽. Характеристики, фото — ЧПУ-склад.`;
-  const imgRel = m.img || '';
+  const imgRel = m.img || gPhotosFirst(m) || '';
   const imgAbs = imgRel ? photoAbs(imgRel) : '';
   const imgSrc = imgRel ? photoSrc(imgRel, '../') : '';
-  const photoHtml = imgSrc
+  // галерея: если у товара больше одного фото (поле photos) — стрелки, миниатюры, просмотр во весь экран, как у шпинделей
+  const gPhotos = [];
+  for (const p of (Array.isArray(m.photos) ? m.photos : [])) if (p && !gPhotos.includes(p)) gPhotos.push(p);
+  const hasGallery = gPhotos.length > 1;
+  const gSrcs = gPhotos.map(p => photoSrc(p, '../'));
+  const gAlt = i => `${m.title} — фото ${i + 1} из ${gPhotos.length}`;
+  const photoHtml = hasGallery
+    ? `<div class="spindle-photo gallery" data-spindle-gallery data-plain-alt data-model="${esc(m.title)}" data-photos="${esc(JSON.stringify(gSrcs))}">
+        <div class="gallery-main">
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+            <img class="gallery-main-img" src="${esc(gSrcs[0])}" alt="${esc(gAlt(0))}">
+            <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter" aria-live="polite">1 / ${gPhotos.length}</span>
+        </div>
+        <div class="gallery-thumbs">${gSrcs.map((src, i) => `<button type="button" class="gallery-thumb${i === 0 ? ' is-active' : ''}" data-i="${i}" aria-label="${esc(gAlt(i))}" aria-current="${i === 0 ? 'true' : 'false'}"><img src="${esc(src)}" alt=""></button>`).join('\n        ')}</div>
+    </div>`
+    : imgSrc
     ? `<img src="${esc(imgSrc)}" alt="${esc(m.title)}">`
     : '<div class="no-photo">Фото уточняется</div>';
+  const lightbox = hasGallery
+    ? `<div class="gallery-lightbox" hidden data-gallery-lightbox>
+    <button type="button" class="gallery-lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+    <img class="gallery-lightbox-img" src="${esc(gSrcs[0])}" alt="${esc(gAlt(0))}">
+    <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+    <span class="gallery-counter" aria-live="polite">1 / ${gPhotos.length}</span>
+</div>\n`
+    : '';
   const specRows = opt.specRows;
   const description = (m.description && m.description.length ? m.description : [m.short])
     .map(p => `<p>${esc(p)}</p>`).join('\n        ');
@@ -678,7 +694,7 @@ function cardPage(m, opt) {
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
         .no-photo { padding: 40px 16px; color: #888; }
-    </style>
+${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}    </style>
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
     <script type="application/ld+json">${JSON.stringify(crumbs)}</script>
 ${METRIKA}
@@ -718,8 +734,8 @@ ${NAV('../')}
     <p><a href="../payment-nonresident.html">Оплата и доставка для нерезидентов</a></p>
     <p><a href="../obuchenie/">Обучение операторов ЧПУ</a></p>
 </footer>
-<script>
-${CART_JS}
+${lightbox}<script>
+${CART_JS}${hasGallery ? '\n' + GALLERY_JS : ''}
 </script>
 </body>
 </html>
@@ -804,7 +820,10 @@ function htmlFiles(dir) {
   });
 }
 let versionedFiles = 0;
+// технический раздел 3040 (equipment/cnc-3040.html) сборка не трогает — как и build-i18n.js
+const STAMP_SKIP_FILES = new Set(['equipment/cnc-3040.html']);
 for (const file of htmlFiles(ROOT)) {
+  if (STAMP_SKIP_FILES.has(path.relative(ROOT, file).split(path.sep).join('/'))) continue;
   const text = fs.readFileSync(file, 'utf8');
   const out = text.replace(/(\b(?:src|href)=")([^"?#]+\.(?:js|css))(?:\?v=[0-9a-f]*)?"/g, (m, attr, ref) => {
     if (/^[a-z]+:|^\/\//i.test(ref)) return m; // внешние адреса не трогаем
@@ -832,5 +851,8 @@ for (const file of htmlFiles(ROOT)) {
   if (out !== text) { fs.writeFileSync(file, out); cleanFiles++; }
 }
 console.log(`Чистые адреса главных (без index.html): обновлено страниц ${cleanFiles}`);
+
+// 7) в sitemap.xml у неизменённых страниц остаётся прежняя дата lastmod
+require('./keep-lastmod.js');
 
 console.log(`OK: ${SPINDLES.length} страниц в spindles/, ${MACHINES.length} карточек станков в machines/, ${PRODUCTS.length} карточек товаров в products/, список и sitemap обновлены`);

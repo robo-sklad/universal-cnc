@@ -1,0 +1,79 @@
+# Пересборка сайта после правок из админки (Pages CMS) и загрузки фото.
+# Админка сохраняет карточки в content/*.json и фото в images/ прямо в main. Этот файл:
+#   1) уменьшает новые фото (длинная сторона до 1600 px, поворот по EXIF);
+#   2) запускает `node scripts/build-spindles.js` (страницы товаров, списки, sitemap, языковые версии);
+#   3) коммитит результат в main, GitHub Pages публикует сайт.
+# Ничего секретного не использует. Права — только запись в содержимое этого репозитория.
+name: Сборка сайта после правок в админке
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/**'
+      - 'images/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # новые тексты без перевода не останавливают сборку: на иностранных страницах остаётся русская фраза
+      I18N_LENIENT: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Уменьшить новые фото
+        if: github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -e
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "Нет предыдущего коммита — пропуск"; exit 0
+          fi
+          git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- images/ > /tmp/new-images.txt || true
+          if [ -s /tmp/new-images.txt ]; then
+            npm install --no-save --no-audit --no-fund sharp@0.33
+            xargs -d '\n' node scripts/optimize-images.js < /tmp/new-images.txt
+          else
+            echo "Новых фото нет"
+          fi
+
+      - name: Собрать сайт
+        run: node scripts/build-spindles.js
+
+      - name: Закоммитить результат
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git add -A
+            if git diff --cached --quiet; then
+              echo "Изменений нет — сайт уже собран"; exit 0
+            fi
+            git commit -q -m "Сборка сайта после правок в админке"
+            if git push -q origin HEAD:main; then echo "Сайт пересобран и отправлен в main"; exit 0; fi
+            # за время сборки в main пришли новые правки: берём свежий main и собираем заново
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            node scripts/build-spindles.js
+          done
+          echo "Не удалось отправить результат в main после трёх попыток"
+          exit 1

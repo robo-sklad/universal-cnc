@@ -1,0 +1,38 @@
+{
+  "id": "cs-125-5.5",
+  "sku": "20013",
+  "slug": "changsheng-gdz-125-5-5",
+  "brand": "Changsheng (Чаншэн)",
+  "model": "Changsheng GDZ-125-5.5",
+  "name": "Чаншэн GDZ-125-5.5 125×298 / 5.5 кВт / ER25 / 380В / 4 подшипника P4",
+  "short": "380 В, 8 А, 400 Гц, 24 000 об/мин, ER25, Ø125×298 мм, водяное охлаждение, 22 кг",
+  "price": 52710,
+  "specs": {
+    "power": "5.5 кВт",
+    "voltage": "380В",
+    "current": "8А",
+    "frequency": "400 Гц",
+    "rpm": "24000",
+    "collet": "ER25",
+    "cooling": "Водяное",
+    "bearings": "4 шт., класс P4",
+    "size": "125×298 мм",
+    "weight": "22 кг"
+  },
+  "photos": [
+    "/images/changsheng-gdz125-5.5kw-ru.jpg",
+    "/equipment-data/changsheng-gdz-125-5-5/2.jpg",
+    "/equipment-data/changsheng-gdz-125-5-5/3.jpg",
+    "/equipment-data/changsheng-gdz-125-5-5/4.jpg"
+  ],
+  "description": [
+    "Шпиндель Changsheng GDZ-125-5.5 для фрезерно-гравировальных станков с ЧПУ: мощность 5,5 кВт, напряжение 380 В, до 24 000 об/мин, цанга ER25, водяное охлаждение, размер 125×298 мм."
+  ],
+  "applications": [],
+  "notes": [],
+  "clarify": [
+    "ток (8 А для 5,5 кВт при 380 В — проверить)",
+    "модель подшипников",
+    "гарантия"
+  ]
+}
