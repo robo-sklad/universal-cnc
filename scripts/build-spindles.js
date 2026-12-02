@@ -10,7 +10,7 @@
  *   3) записи spindle-changsheng.html и spindles/*.html в sitemap.xml (между маркерами spindles:start/end);
  *   4) docs/articles.csv — таблица артикулов всех товаров (data/spindles.js + data/catalog.js).
  *   5) метки ?v=<хэш> у подключений data/spindles.js, data/catalog.js и style.css во всех страницах сайта.
- * Перед сборкой scripts/sync-content.js переносит карточки из content/ (админка Pages CMS) в data/*.js
+ * Перед сборкой scripts/sync-content.js переносит карточки из content/ (админка tools/admin/cnc-admin.html) в data/*.js
  * и новым карточкам сам ставит артикул (2xxxx — шпиндели, 3xxxx — товары).
  * Удаляет из spindles/ страницы моделей, которых больше нет в данных; для выбывших (SPINDLES_RETIRED)
  * пишет страницы-переадресации на модель-замену.
@@ -811,7 +811,7 @@ const crypto = require('crypto');
 const VERSIONED = ['data/spindles.js', 'data/catalog.js', 'data/products.js', 'style.css'];
 const versions = Object.fromEntries(VERSIONED.map(f =>
   [f, crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, f))).digest('hex').slice(0, 8)]));
-const SKIP_DIRS = new Set(['.git', 'node_modules', 'docs', 'api', 'scripts', 'mistral-advanced-bot', '_site']);
+const SKIP_DIRS = new Set(['.git', 'node_modules', 'docs', 'api', 'scripts', 'mistral-advanced-bot', '_site', 'tools', 'content']);
 function htmlFiles(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap(d => {
     const full = path.join(dir, d.name);

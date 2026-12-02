@@ -613,7 +613,7 @@ if (untranslated.length) {
 }
 
 // 3) русские страницы: hreflang и переключатель
-const SKIP_DIRS = new Set(['.git', 'node_modules', 'docs', 'api', 'scripts', 'mistral-advanced-bot', '_site', 'knowledge', 'equipment-data', 'i18n', ...LANGS]);
+const SKIP_DIRS = new Set(['.git', 'node_modules', 'docs', 'api', 'scripts', 'mistral-advanced-bot', '_site', 'tools', 'content', 'knowledge', 'equipment-data', 'i18n', ...LANGS]);
 const SKIP_FILES = new Set(['program/Mach3.html', 'equipment/cnc-3040.html']); // пустая Mach3 и технический раздел 3040 не трогаем
 function htmlFiles(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap(d => {
