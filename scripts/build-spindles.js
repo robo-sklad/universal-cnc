@@ -119,9 +119,6 @@ const payBlock = (sku, title, price) => price > 0
   ? `    <section class="section pay-block" id="oplata" data-pay data-sku="${esc(sku)}" data-title="${esc(title)}" data-price="${esc(price)}" hidden></section>\n`
   : '';
 const PAY_SCRIPT = '<script src="../assets/pay/pay.js" defer></script>\n';
-// карточка станка 3040 (цена/раздел под отдельным контролем) блок оплаты не получает
-const PAY_SKIP_IDS = new Set(['cnc-3040']);
-
 const skuLine = sku => `<div class="sku-line">Артикул: <span class="sku-code">${esc(sku)}</span> <button type="button" class="sku-copy" onclick="copySku('${esc(sku)}', this)" title="Скопировать артикул">Копировать</button></div>`;
 
 const METRIKA = `<!-- Yandex.Metrika counter -->
@@ -727,7 +724,7 @@ ${NAV('../')}
             </table>
         </div>
     </div>
-${PAY_SKIP_IDS.has(m.id) ? '' : payBlock(m.sku, m.title, m.price)}    <div class="section">
+${payBlock(m.sku, m.title, m.price)}    <div class="section">
         ${description}
     </div>
     ${tech}${m.id === 'cnc-6090fx' ? `
@@ -743,7 +740,7 @@ ${PAY_SKIP_IDS.has(m.id) ? '' : payBlock(m.sku, m.title, m.price)}    <div class
     <p><a href="../payment-nonresident.html">Оплата и доставка для нерезидентов</a></p>
     <p><a href="../obuchenie/">Обучение операторов ЧПУ</a></p>
 </footer>
-${lightbox}${PAY_SKIP_IDS.has(m.id) ? '' : PAY_SCRIPT}<script>
+${lightbox}${m.price > 0 ? PAY_SCRIPT : ''}<script>
 ${CART_JS}${hasGallery ? '\n' + GALLERY_JS : ''}
 </script>
 </body>
