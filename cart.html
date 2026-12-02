@@ -71,6 +71,7 @@
         <p class="nonresident-note" style="margin: 16px 0; font-size: 0.95rem;">Покупаете из-за пределов РФ? <a href="payment-nonresident.html">Оплата и доставка для нерезидентов</a></p>
         <div id="cartFooter" style="display:none;">
             <div class="total">Итого: <span id="totalSum">0</span> ₽</div>
+            <section class="section pay-block" id="oplata" data-pay="cart" hidden></section>
 
             <div class="checkout-form">
                 <h2>Оформление заказа</h2>
@@ -109,6 +110,7 @@
 <script src="data/spindles.js?v=f57e5788"></script>
 <script src="data/catalog.js?v=74b3de47"></script>
 <script src="data/products.js?v=023c80c1"></script>
+<script src="assets/pay/pay.js?v=52e625ff" defer></script>
 <script>
 const products = [
     { id: 'frezy-set', title: 'Комплект фрез для ЧПУ (10 шт)', price: 4200 },
@@ -175,6 +177,18 @@ if (typeof SPINDLES_RETIRED !== 'undefined') {
 
 function getProduct(id) { return products.find(p => p.id === id); }
 
+
+function payableCartLines() {
+    const cart = JSON.parse(localStorage.getItem('cncCart') || '{}');
+    const lines = [];
+    for (const [id, qty] of Object.entries(cart)) {
+        if (qty <= 0) continue;
+        const p = getProduct(id);
+        if (p && p.price > 0) lines.push({ sku: p.sku || '', title: p.title, qty: qty, price: p.price });
+    }
+    return lines;
+}
+
 function renderCart() {
     const cart = JSON.parse(localStorage.getItem('cncCart') || '{}');
     const itemsEl = document.getElementById('cartItems');
@@ -220,6 +234,10 @@ function renderCart() {
         emptyEl.style.display = 'none';
         footerEl.style.display = 'block';
     }
+    var lines = payableCartLines();
+    window.__cncCartLines = lines;
+    try { window.dispatchEvent(new CustomEvent('cnc-cart-updated', { detail: lines })); } catch (e) {}
+    if (window.CncPay && CncPay.updateCart) CncPay.updateCart(lines);
 }
 
 function changeQty(id, delta) {
