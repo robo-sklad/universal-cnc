@@ -103,6 +103,16 @@ for (const p of PRODUCTS) checkSku(p.sku, p.id, '3');
     if (/крипт|crypto|usdt|биткоин|bitcoin|redotpay/i.test(json)) throw new Error('Упоминание криптовалюты в товаре: ' + p.id);
     if (p.img && !/^https?:/.test(p.img) && !fs.existsSync(path.join(ROOT, p.img))) throw new Error('Нет файла фото товара: ' + p.img + ' (' + p.id + ')');
     for (const ph of (p.photos || [])) if (!/^https?:/.test(ph) && !fs.existsSync(path.join(ROOT, ph))) throw new Error('Нет файла фото товара: ' + ph + ' (' + p.id + ')');
+    if (Array.isArray(p.variants) && p.variants.length) {
+      const seenV = new Set();
+      for (const v of p.variants) {
+        if (!v || !v.id || !/^[a-z0-9-]+$/.test(v.id) || !v.title || !(v.price > 0)) {
+          throw new Error('Плохой вариант у товара ' + p.id + ': ' + JSON.stringify(v));
+        }
+        if (pIds.has(v.id) || seenV.has(v.id)) throw new Error('Дубль id варианта: ' + v.id);
+        seenV.add(v.id); pIds.add(v.id);
+      }
+    }
   }
 }
 // выбывшие артикулы занимают номер навсегда; переадресация должна вести на существующую модель
@@ -212,6 +222,66 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }`;
+
+const fmtRub = n => Number(n).toLocaleString('ru-RU').replace(/\u00a0/g, ' ') + ' ₽';
+const defaultVariant = variants => {
+  if (!Array.isArray(variants) || !variants.length) return null;
+  const score = v => (v.wh === 'none' ? 0 : 2) + (v.tf === 'none' ? 0 : 2) + (v.len === 'long' ? 1 : 0);
+  return [...variants].sort((a, b) => score(a) - score(b) || a.price - b.price)[0];
+};
+const VARIANT_CSS = `
+        .variant-picker { margin: 12px 0; padding: 12px; background: #f8f9fa; border-radius: 10px; }
+        .variant-picker label { display: block; font-size: 0.85rem; color: #555; margin: 8px 0 4px; }
+        .variant-picker select { width: 100%; max-width: 420px; padding: 8px 10px; border: 1px solid #ced4da; border-radius: 8px; font: inherit; background: #fff; }
+        .price-range { font-size: 0.9rem; color: #555; margin: 0 0 8px; }
+        .related-products { margin: 16px 0 8px; }
+        .related-products ul { margin: 8px 0 0; padding-left: 20px; }
+        .related-products a { color: #0d6efd; }
+`;
+const VARIANT_JS = `function cncInitVariants() {
+  var root = document.querySelector('[data-variant-picker]');
+  if (!root) return;
+  var variants = JSON.parse(root.getAttribute('data-variants') || '[]');
+  var parentTitle = root.getAttribute('data-parent-title') || '';
+  var sku = root.getAttribute('data-sku') || '';
+  function val(name) {
+    var el = root.querySelector('[name="' + name + '"]');
+    return el ? el.value : '';
+  }
+  function find() {
+    var wh = val('v-wh'), tf = val('v-tf'), len = val('v-len');
+    var hit = variants.filter(function (v) {
+      if (v.wh && v.wh !== wh) return false;
+      if (v.tf && v.tf !== tf) return false;
+      if (v.len && v.len !== len) return false;
+      return true;
+    })[0];
+    return hit || variants[0];
+  }
+  function fmt(n) { return Number(n).toLocaleString('ru-RU').replace(/\u00a0/g, ' ') + ' ₽'; }
+  function apply() {
+    var v = find();
+    if (!v) return;
+    var priceEl = document.querySelector('[data-variant-price]');
+    if (priceEl) priceEl.textContent = fmt(v.price);
+    var btn = document.querySelector('[data-add-variant]');
+    if (btn) btn.setAttribute('data-id', v.id);
+    var pay = document.querySelector('section[data-pay]:not([data-pay="cart"])');
+    if (pay) {
+      pay.setAttribute('data-title', parentTitle + ': ' + v.title);
+      pay.setAttribute('data-price', String(v.price));
+      pay.setAttribute('data-sku', sku);
+      if (window.CncPay && typeof CncPay.refresh === 'function') CncPay.refresh(pay);
+    }
+  }
+  root.addEventListener('change', apply);
+  apply();
+  var addBtn = document.querySelector('[data-add-variant]');
+  if (addBtn) addBtn.addEventListener('click', function () { addToCart(addBtn.getAttribute('data-id')); });
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', cncInitVariants);
+else cncInitVariants();
+`;
 
 const GALLERY_CSS = `
         .spindle-photo.gallery { flex-direction: column; background: transparent; min-height: 0; align-items: stretch; }
@@ -608,10 +678,56 @@ function productDetailPage(p) {
 }
 
 const gPhotosFirst = m => (Array.isArray(m.photos) && m.photos[0]) || '';
+
+function variantPickerHtml(m, variants, defVar) {
+  const hasLen = variants.some(v => v.len);
+  const WH = [['wired', 'Проводной маховик'], ['wireless', 'Беспроводной маховик'], ['none', 'Без маховика']];
+  const TF = [['tf32', 'Карта памяти TF 32 ГБ'], ['none', 'Без карты TF']];
+  const LEN = [['short', 'Короткий контроллер'], ['long', 'Длинный контроллер']];
+  const used = (key, options) => options.filter(([val]) => variants.some(v => v[key] === val));
+  const sel = (name, label, options, current) => {
+    const opts = options.map(([val, lab]) => `<option value="${esc(val)}"${val === current ? ' selected' : ''}>${esc(lab)}</option>`).join('');
+    return `<label for="${esc(name)}">${esc(label)}</label><select id="${esc(name)}" name="${esc(name)}">${opts}</select>`;
+  };
+  const cur = defVar || variants[0];
+  const parts = [
+    sel('v-wh', 'Маховик', used('wh', WH), cur.wh),
+    sel('v-tf', 'Карта памяти', used('tf', TF), cur.tf)
+  ];
+  if (hasLen) {
+    parts.push(sel('v-len', 'Длина контроллера', used('len', LEN), cur.len));
+    parts.push('<p class="price-range">Длинный контроллер нужен, если требуются раздельные сигналы «дом» по осям, управление магазином инструментов без IO-модуля или подключение пульта одним кабелем.</p>');
+  }
+  return `<div class="variant-picker" data-variant-picker data-sku="${esc(m.sku)}" data-parent-title="${esc(m.title)}" data-parent-id="${esc(m.id)}" data-variants="${esc(JSON.stringify(variants))}">${parts.join('')}</div>`;
+}
+
+function relatedProductsHtml(m) {
+  if (!/ps070z301/i.test(m.id) && !/ps070z301/i.test(m.slug || '')) return '';
+  const others = PRODUCTS.filter(p => p.id !== m.id && (/ps070z301/i.test(p.id) || /ps070z301/i.test(p.slug || '')));
+  if (!others.length) return '';
+  const items = others.map(p => {
+    const prices = Array.isArray(p.variants) && p.variants.length ? p.variants.map(v => v.price) : [p.price];
+    const min = Math.min(...prices), max = Math.max(...prices);
+    const price = min !== max ? `от ${fmtRub(min).replace(' ₽', '')} до ${fmtRub(max)}` : fmtRub(p.price);
+    return `<li><a href="${esc(p.slug)}.html">${esc(p.title)}</a>, ${price}</li>`;
+  }).join('');
+  return `<div class="section related-products"><h2>${/rtcp|aktivacii-rtcp/i.test(m.id) ? "Контроллеры PS070Z301" : "Другие экраны этой модели и активация RTCP"}</h2><ul>${items}</ul></div>\n    `;
+}
+
 function cardPage(m, opt) {
   const url = `${SITE}/${opt.dir}/${m.slug}.html`;
+  const variants = Array.isArray(m.variants) && m.variants.length ? m.variants : null;
+  const defVar = defaultVariant(variants);
+  const minPrice = variants ? Math.min(...variants.map(v => v.price)) : m.price;
+  const maxPrice = variants ? Math.max(...variants.map(v => v.price)) : m.price;
+  const payTitle = defVar ? `${m.title}: ${defVar.title}` : m.title;
+  const payPrice = defVar ? defVar.price : m.price;
+  const addId = defVar ? defVar.id : m.id;
   const title = `${m.title} — характеристики и цена | ЧПУ-склад`;
-  const desc = `${m.title} (арт. ${m.sku}): ${m.short}. Цена ${m.price.toLocaleString('ru-RU').replace(/\u00a0/g, ' ')} ₽. Характеристики, фото — ЧПУ-склад.`;
+  const pricePhrase = variants && minPrice !== maxPrice
+    ? `Цена от ${fmtRub(minPrice).replace(' ₽', '')} до ${fmtRub(maxPrice)}`
+    : `Цена ${fmtRub(m.price)}`;
+  const desc = `${m.title} (арт. ${m.sku}): ${m.short}. ${pricePhrase}. Характеристики, фото — ЧПУ-склад.`;
   const imgRel = m.img || gPhotosFirst(m) || '';
   const imgAbs = imgRel ? photoAbs(imgRel) : '';
   const imgSrc = imgRel ? photoSrc(imgRel, '../') : '';
@@ -653,7 +769,9 @@ function cardPage(m, opt) {
   const ld = {
     '@context': 'https://schema.org', '@type': 'Product', name: m.title, description: m.short,
     image: imgAbs || undefined, sku: m.sku, productID: m.id, url,
-    offers: { '@type': 'Offer', price: m.price, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
+    offers: variants && minPrice !== maxPrice
+      ? { '@type': 'AggregateOffer', lowPrice: minPrice, highPrice: maxPrice, offerCount: variants.length, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
+      : { '@type': 'Offer', price: payPrice, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
   };
   const crumbs = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -700,7 +818,7 @@ function cardPage(m, opt) {
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
         .no-photo { padding: 40px 16px; color: #888; }
-${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}    </style>
+${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}    </style>
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
     <script type="application/ld+json">${JSON.stringify(crumbs)}</script>
 ${METRIKA}
@@ -715,19 +833,19 @@ ${NAV('../')}
         <div class="machine-photo">${photoHtml}</div>
         <div class="machine-buy">
             ${skuLine(m.sku)}
-            <div class="machine-price">${m.price.toLocaleString('ru-RU').replace(/\u00a0/g, ' ')} ₽</div>
-            <div class="machine-actions">
-                <button type="button" class="btn btn-primary" onclick="addToCart('${esc(m.id)}')">В корзину</button>
+            <div class="machine-price"${variants ? ' data-variant-price' : ''}>${fmtRub(payPrice)}</div>
+            ${variants && minPrice !== maxPrice ? `<div class="price-range">В зависимости от комплектации: от ${fmtRub(minPrice).replace(' ₽', '')} до ${fmtRub(maxPrice)}</div>\n            ` : ''}${variants ? variantPickerHtml(m, variants, defVar) + '\n            ' : ''}<div class="machine-actions">
+                <button type="button" class="btn btn-primary"${variants ? ` data-add-variant data-id="${esc(addId)}"` : ` onclick="addToCart('${esc(m.id)}')"`}>В корзину</button>
             </div>
             <table class="specs">
             ${specRows}
             </table>
         </div>
     </div>
-${payBlock(m.sku, m.title, m.price)}    <div class="section">
+${payBlock(m.sku, payTitle, payPrice)}    <div class="section">
         ${description}
     </div>
-    ${tech}${m.id === 'cnc-6090fx' ? `
+    ${relatedProductsHtml(m)}${tech}${m.id === 'cnc-6090fx' ? `
     <div class="section" style="text-align:center;">
         <p style="font-size:1.1em; margin-bottom:14px;"><strong>📄 Официальный паспорт станка (PDF, технические характеристики и комплектация)</strong></p>
         <a href="../equipment-data/cnc-6090fx/passport.pdf" download class="btn btn-primary" style="display:inline-block; background:#1e40af; color:#fff; text-decoration:none; padding:14px 28px; border-radius:8px; font-weight:600;">Скачать паспорт (PDF)</a>
@@ -741,7 +859,7 @@ ${payBlock(m.sku, m.title, m.price)}    <div class="section">
     <p><a href="../obuchenie/">Обучение операторов ЧПУ</a></p>
 </footer>
 ${lightbox}${m.price > 0 ? PAY_SCRIPT : ''}<script>
-${CART_JS}${hasGallery ? '\n' + GALLERY_JS : ''}
+${CART_JS}${hasGallery ? '\n' + GALLERY_JS : ''}${variants ? '\n' + VARIANT_JS : ''}
 </script>
 </body>
 </html>

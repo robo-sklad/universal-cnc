@@ -429,17 +429,23 @@
     if (initial) setItems(initial);
   }
 
+  var lastReq = null;
   function start() {
     var blocks = document.querySelectorAll('[data-pay]');
     if (!blocks.length) return;
     fetch(ROOT + 'data/requisites.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('нет реквизитов'); return r.json(); }).then(function (json) {
       var res = checkRequisites(json);
       if (!res.ok) return; // реквизиты не заполнены — блок остаётся скрытым
+      lastReq = res.req;
       return loadScript(BASE + 'vendor/qrcode.js').then(function () { blocks.forEach(function (b) { if (b.getAttribute('data-pay') === 'cart') initCart(b, res.req); else init(b, res.req); }); });
     }).catch(function () {});
   }
+  function refresh(block) {
+    if (!lastReq || !block || block.getAttribute('data-pay') === 'cart') return;
+    init(block, lastReq);
+  }
   function takeCart(items) { if (cartSetter) cartSetter(items); else pendingCart = items; }
-  window.CncPay = { checkRequisites: checkRequisites, bankQrString: bankQrString, sumInWords: sumInWords, purposeText: purposeText, updateCart: takeCart };
+  window.CncPay = { checkRequisites: checkRequisites, bankQrString: bankQrString, sumInWords: sumInWords, purposeText: purposeText, updateCart: takeCart, refresh: refresh };
   window.addEventListener('cnc-cart-updated', function (e) { takeCart((e && e.detail) || window.__cncCartLines || []); });
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
