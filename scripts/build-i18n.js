@@ -605,7 +605,12 @@ for (const l of LANGS) {
   write(`${l}/payment.html`, paymentPage(l));
   for (const it of ITEMS) if (it.kind) write(`${l}/${it.kind}/${it.slug}.html`, itemPage(l, it));
 }
-if (untranslated.length) throw new Error('Нет перевода (добавьте фразы в glossary/specLabels всех i18n/*.json):\n  ' + [...new Set(untranslated)].join('\n  '));
+if (untranslated.length) {
+  const msg = 'Нет перевода (добавьте фразы в glossary/specLabels всех i18n/*.json):\n  ' + [...new Set(untranslated)].join('\n  ');
+  // I18N_LENIENT=1 (сборка после правок в админке): не останавливать сборку, на иностранной странице останется русская фраза
+  if (process.env.I18N_LENIENT === '1') console.warn('ВНИМАНИЕ. ' + msg);
+  else throw new Error(msg);
+}
 
 // 3) русские страницы: hreflang и переключатель
 const SKIP_DIRS = new Set(['.git', 'node_modules', 'docs', 'api', 'scripts', 'mistral-advanced-bot', '_site', 'knowledge', 'equipment-data', 'i18n', ...LANGS]);

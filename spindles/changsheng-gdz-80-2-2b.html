@@ -250,7 +250,7 @@ function initSpindleGallery() {
   var lbOpen = false;
 
   function alt(k) {
-    return 'Шпиндель ' + model + ' — фото ' + (k + 1) + ' из ' + srcs.length;
+    return (root.hasAttribute('data-plain-alt') ? model : 'Шпиндель ' + model) + ' — фото ' + (k + 1) + ' из ' + srcs.length;
   }
   function show(n) {
     i = (n + srcs.length) % srcs.length;

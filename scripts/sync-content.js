@@ -1,0 +1,205 @@
+#!/usr/bin/env node
+/*
+ * Синхронизация карточек из админки (content/*) в файлы данных сайта.
+ *
+ *   content/spindles/*.json  → data/spindles.js  (SPINDLES)
+ *   content/products/*.json  → data/products.js  (PRODUCTS)
+ *   content/catalog/*.json   → data/catalog.js   (CATALOG, простые позиции без своей страницы)
+ *
+ * JSON-файлы правит админка (Pages CMS, настройки — .pages.yml) или человек/бот в pull request.
+ * Скрипт вызывается из `node scripts/build-spindles.js`, отдельно запускать не нужно.
+ *
+ * Что делает:
+ *   - собирает карточки, сортирует по артикулу (порядок на сайте = порядок артикулов);
+ *   - у новой карточки сам ставит артикул (следующий свободный номер своей группы: 2xxxx — шпиндели,
+ *     3xxxx — товары и простые позиции), id и slug (латиницей из названия);
+ *   - цену в долларах у шпинделей считает сам: рубли ÷ 95, округление до целого;
+ *   - главное фото = первое в списке photos; пути приводятся к виду images/файл.jpg (без «/» в начале);
+ *   - карточки с отметкой archived: true на сайт не попадают (страница удаляется), но артикул остаётся занятым;
+ *   - ведёт content/sku-registry.json: все когда-либо выданные артикулы, чтобы номер удалённой карточки
+ *     не выдали повторно.
+ */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.resolve(__dirname, '..');
+const CONTENT = path.join(ROOT, 'content');
+const USD_RATE = 95; // рублей за доллар для цены «/ N $» у шпинделей
+const SPEC_KEYS = ['power', 'voltage', 'current', 'frequency', 'rpm', 'collet', 'cooling', 'bearings', 'size', 'weight', 'warranty'];
+const OPTIONAL_SPECS = new Set(['warranty']);
+
+const fail = msg => { throw new Error('Админка/content: ' + msg); };
+const str = v => (v == null ? '' : String(v).trim());
+const list = v => (Array.isArray(v) ? v : v == null || v === '' ? [] : [v]).map(str).filter(Boolean);
+
+const TR = { а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'e', ж: 'zh', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ф: 'f', х: 'kh', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'shch', ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya' };
+const slugify = s => str(s).toLowerCase().replace(/[а-яё]/g, c => TR[c]).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80).replace(/-+$/, '');
+
+const normPhoto = p => str(p).replace(/^\/+/, '');
+const normPhotos = v => {
+  const seen = new Set();
+  return list(v).map(normPhoto).filter(p => p && !seen.has(p) && seen.add(p));
+};
+
+function readCollection(name) {
+  const dir = path.join(CONTENT, name);
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(file => {
+    const full = path.join(dir, file);
+    let data;
+    try { data = JSON.parse(fs.readFileSync(full, 'utf8')); } catch (e) { fail(`${name}/${file}: не читается JSON (${e.message})`); }
+    if (!data || typeof data !== 'object' || Array.isArray(data)) fail(`${name}/${file}: ожидался объект`);
+    return { file, full, data };
+  });
+}
+
+// --- занятые артикулы: все карточки, выбывшие шпиндели и реестр ---
+const spindlesJs = fs.readFileSync(path.join(ROOT, 'data', 'spindles.js'), 'utf8');
+const retiredBlock = (spindlesJs.match(/var SPINDLES_RETIRED = \[([\s\S]*?)\n\];/) || [])[1] || '';
+const catalogJs = fs.readFileSync(path.join(ROOT, 'data', 'catalog.js'), 'utf8');
+const machineBlock = (catalogJs.match(/var MACHINES = \[([\s\S]*?)\nvar CATALOG|var MACHINES = \[([\s\S]*?)\n\];/) || [])[0] || '';
+const registryFile = path.join(CONTENT, 'sku-registry.json');
+const used = new Set();
+for (const m of retiredBlock.matchAll(/sku:\s*'(\d{5})'/g)) used.add(m[1]);
+for (const m of machineBlock.matchAll(/sku:\s*'(\d{5})'/g)) used.add(m[1]);
+if (fs.existsSync(registryFile)) for (const s of JSON.parse(fs.readFileSync(registryFile, 'utf8'))) used.add(String(s));
+
+const collections = {
+  spindles: readCollection('spindles'),
+  products: readCollection('products'),
+  catalog: readCollection('catalog')
+};
+for (const c of Object.values(collections)) for (const e of c) if (str(e.data.sku)) used.add(str(e.data.sku));
+
+function nextSku(group) {
+  const nums = [...used].filter(s => s[0] === group).map(Number);
+  const n = Math.max(group * 10000, ...nums) + 1;
+  if (n > group * 10000 + 9999) fail('закончились артикулы группы ' + group + 'xxxx');
+  used.add(String(n));
+  return String(n);
+}
+
+const takenIds = new Set(), takenSlugs = new Set();
+for (const c of Object.values(collections)) for (const e of c) {
+  if (str(e.data.id)) takenIds.add(str(e.data.id));
+  if (str(e.data.slug)) takenSlugs.add(str(e.data.slug));
+}
+function uniq(base, taken) {
+  let v = base || 'item', i = 2;
+  while (taken.has(v)) v = (base || 'item') + '-' + i++;
+  taken.add(v);
+  return v;
+}
+
+const writes = []; // карточки, в которые надо дописать артикул/id/slug
+function ensureIds(e, group, titleOf, noSlug) {
+  const d = e.data;
+  let changed = false;
+  if (!str(d.sku)) { d.sku = nextSku(group); changed = true; }
+  d.sku = str(d.sku);
+  if (!/^\d{5}$/.test(d.sku) || d.sku[0] !== group) fail(`${e.file}: артикул ${d.sku} должен состоять из 5 цифр и начинаться с ${group}`);
+  if (!noSlug) {
+    if (!str(d.slug)) { d.slug = uniq(slugify(titleOf(d)) || ('item-' + d.sku), takenSlugs); changed = true; }
+    d.slug = str(d.slug);
+  }
+  if (!str(d.id)) { d.id = uniq(noSlug ? (slugify(titleOf(d)) || ('item-' + d.sku)) : d.slug, takenIds); changed = true; }
+  d.id = str(d.id);
+  if (changed) writes.push(e);
+}
+
+function price(e, allowZero) {
+  const p = Number(String(e.data.price).replace(/\s/g, '').replace(',', '.'));
+  if (!Number.isFinite(p) || p < 0 || (!allowZero && p <= 0)) fail(`${e.file}: не указана цена (число больше 0)`);
+  return Math.round(p);
+}
+const bySku = (a, b) => a.sku.localeCompare(b.sku);
+
+// --- шпиндели ---
+const spindles = collections.spindles.map(e => {
+  const d = e.data;
+  if (!str(d.model)) fail(`${e.file}: не указана модель`);
+  ensureIds(e, '2', x => x.model);
+  const p = price(e);
+  const specsIn = d.specs || {};
+  const specs = {};
+  for (const k of SPEC_KEYS) {
+    const v = str(specsIn[k]);
+    if (v) specs[k] = v;
+    else if (!OPTIONAL_SPECS.has(k)) specs[k] = 'уточнить';
+  }
+  const photos = normPhotos(d.photos);
+  return {
+    archived: d.archived === true,
+    item: {
+      id: d.id, sku: d.sku, slug: d.slug, brand: str(d.brand) || 'Другие модели (производитель уточняется)',
+      model: str(d.model), name: str(d.name) || str(d.model), short: str(d.short) || str(d.name) || str(d.model),
+      price: p, priceUsd: Math.round(p / USD_RATE),
+      specs, img: photos[0] || '', photos,
+      description: list(d.description), applications: list(d.applications),
+      notes: (Array.isArray(d.notes) ? d.notes : []).map(n => ({ date: str(n && n.date), text: str(n && n.text) })).filter(n => n.text),
+      clarify: list(d.clarify)
+    }
+  };
+});
+
+// --- товары с карточками ---
+const products = collections.products.map(e => {
+  const d = e.data;
+  if (!str(d.title)) fail(`${e.file}: не указано название`);
+  ensureIds(e, '3', x => x.title);
+  const photos = normPhotos(d.photos);
+  const out = {
+    id: d.id, sku: d.sku, slug: d.slug, cat: str(d.cat), title: str(d.title), short: str(d.short) || str(d.title),
+    price: price(e), img: photos[0] || '',
+    specs: (Array.isArray(d.specs) ? d.specs : []).map(s => [str(s && s.name), str(s && s.value)]).filter(s => s[0] && s[1]),
+    description: list(d.description)
+  };
+  if (photos.length > 1) out.photos = photos;
+  return { archived: d.archived === true, item: out };
+});
+
+// --- простые позиции ---
+const catalog = collections.catalog.map(e => {
+  const d = e.data;
+  if (!str(d.title)) fail(`${e.file}: не указано название`);
+  ensureIds(e, '3', x => x.title, true);
+  const out = { id: d.id, sku: d.sku, title: str(d.title), price: price(e, true), cat: str(d.cat), desc: str(d.desc) };
+  if (str(d.link)) out.link = str(d.link);
+  const photo = normPhoto(Array.isArray(d.photos) ? d.photos[0] : d.img);
+  if (photo) out.img = photo;
+  return { archived: d.archived === true, item: out };
+});
+
+// --- запись JSON с новыми артикулами (формат как у Pages CMS: 2 пробела) ---
+for (const e of writes) fs.writeFileSync(e.full, JSON.stringify(e.data, null, 2) + '\n');
+if (writes.length) console.log('Админка: новым карточкам присвоены артикулы/адреса: ' + writes.map(e => `${e.file} → ${e.data.sku} (${e.data.slug})`).join('; '));
+
+// реестр артикулов
+const registry = [...used].sort();
+const regText = JSON.stringify(registry, null, 2) + '\n';
+if (!fs.existsSync(registryFile) || fs.readFileSync(registryFile, 'utf8') !== regText) fs.writeFileSync(registryFile, regText);
+
+// --- запись в data/*.js между маркерами ---
+function writeRegion(file, varName, items, source) {
+  const full = path.join(ROOT, 'data', file);
+  const text = fs.readFileSync(full, 'utf8');
+  const body = `/* CMS:START — сгенерировано scripts/sync-content.js из ${source}; правьте карточки в админке или в content/, а не здесь */\n` +
+    `var ${varName} = [\n${items.map(i => '  ' + JSON.stringify(i)).join(',\n')}\n];\n/* CMS:END */`;
+  let out;
+  if (/\/\* CMS:START/.test(text)) {
+    out = text.replace(/\/\* CMS:START[\s\S]*?\/\* CMS:END \*\//, () => body);
+  } else {
+    const start = text.indexOf(`var ${varName} = [`);
+    if (start < 0) fail(`в data/${file} нет «var ${varName} = [»`);
+    const end = text.indexOf('\n];', start);
+    if (end < 0) fail(`в data/${file} не найден конец массива ${varName}`);
+    out = text.slice(0, start) + body + text.slice(end + 3);
+  }
+  if (out !== text) fs.writeFileSync(full, out);
+}
+const visible = arr => arr.filter(x => !x.archived).map(x => x.item).sort(bySku);
+writeRegion('spindles.js', 'SPINDLES', visible(spindles), 'content/spindles/*.json');
+writeRegion('products.js', 'PRODUCTS', visible(products), 'content/products/*.json');
+writeRegion('catalog.js', 'CATALOG', visible(catalog), 'content/catalog/*.json');
+console.log(`Админка → данные сайта: шпинделей ${visible(spindles).length}, товаров ${visible(products).length}, простых позиций ${visible(catalog).length}`);

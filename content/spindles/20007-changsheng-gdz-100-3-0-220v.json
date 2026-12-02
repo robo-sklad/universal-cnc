@@ -1,0 +1,38 @@
+{
+  "id": "cs-100-3kw-220",
+  "sku": "20007",
+  "slug": "changsheng-gdz-100-3-0-220v",
+  "brand": "Changsheng (Чаншэн)",
+  "model": "Changsheng GDZ-100-3.0 (220 В)",
+  "name": "Чаншэн GDZ-100-3.0 100×220 / 3 кВт / ER20 / 220В / 3 подшипника P4",
+  "short": "220 В, 12 А, 400 Гц, 24 000 об/мин, ER20, Ø100×220 мм, водяное охлаждение, 8,9 кг",
+  "price": 19270,
+  "specs": {
+    "power": "3.0 кВт",
+    "voltage": "220В",
+    "current": "12А",
+    "frequency": "400 Гц",
+    "rpm": "24000",
+    "collet": "ER20",
+    "cooling": "Водяное",
+    "bearings": "3 шт., класс P4",
+    "size": "100×220 мм",
+    "weight": "8.9 кг",
+    "warranty": "1 год (включая подшипники и обмотку)"
+  },
+  "photos": [
+    "/images/changsheng-gdz100-3kw-ru.jpg",
+    "/equipment-data/changsheng-gdz-100-3-0-220v/2.jpg",
+    "/equipment-data/changsheng-gdz-100-3-0-220v/3.jpg",
+    "/equipment-data/changsheng-gdz-100-3-0-220v/4.jpg"
+  ],
+  "description": [
+    "Шпиндель Changsheng GDZ-100-3.0 (220 В) для фрезерно-гравировальных станков с ЧПУ: мощность 3,0 кВт, напряжение 220 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер 100×220 мм."
+  ],
+  "applications": [],
+  "notes": [],
+  "clarify": [
+    "модель подшипников",
+    "вес (8,9 или 9,1 кг)"
+  ]
+}

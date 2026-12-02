@@ -1,0 +1,235 @@
+# Админка сайта чпу-склад.рф — Pages CMS (https://app.pagescms.org).
+# Вход — через GitHub, правки может вносить только тот, у кого есть права на запись в этот репозиторий.
+# Что правит админка: файлы в content/. После сохранения GitHub Actions (.github/workflows/build-site.yml)
+# сам пересобирает страницы сайта (scripts/build-spindles.js) и публикует.
+# Порядок карточек на сайте определяется артикулом, новые товары добавляются в конец.
+
+media:
+  - name: images
+    label: Фото
+    input: images
+    output: /images
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    commit:
+      templates:
+        create: 'Админка: фото {filename}'
+        update: 'Админка: замена фото {filename}'
+        delete: 'Админка: удалено фото {filename}'
+
+settings:
+  content:
+    merge: true
+  commit:
+    templates:
+      create: 'Админка: новая карточка {filename}'
+      update: 'Админка: правка {filename}'
+      delete: 'Админка: удалена карточка {filename}'
+
+components:
+  sku:
+    type: string
+    label: Артикул (присваивается сам, не меняется)
+    readonly: true
+  archived:
+    type: boolean
+    label: Снять с продажи (скрыть с сайта)
+    description: Включите, если товар больше не продаётся. Страница пропадёт с сайта, артикул останется занят. Выключите — товар вернётся.
+    default: false
+  photos:
+    type: image
+    label: Фото (первое — главное; стрелками меняйте порядок)
+    list: true
+    options:
+      multiple: { max: 12 }
+      unique: true
+    description: Нажмите «Добавить», выберите фото в телефоне или из уже загруженных. Первое фото показывается в списке товаров.
+  description:
+    type: text
+    label: Описание (каждый абзац — отдельным полем)
+    list: true
+
+content:
+  - name: spindles
+    label: Шпиндели
+    type: collection
+    path: content/spindles
+    icon: Settings02
+    filename: 'new-{year}{month}{day}-{hour}{minute}{second}.json'
+    create: { label: Добавить шпиндель }
+    operations: { rename: false, delete: false }
+    view:
+      primary: model
+      fields: [model, price, sku]
+      search: [model, sku]
+      sort: [model, price, sku]
+      default: { sort: sku, order: asc }
+    fields:
+      - { name: sku, component: sku }
+      - { name: id, type: string, hidden: true }
+      - { name: slug, type: string, hidden: true }
+      - { name: archived, component: archived }
+      - name: price
+        type: number
+        label: Цена, ₽
+        required: true
+        options: { min: 1 }
+        description: Цена в долларах на сайте пересчитывается сама (рубли ÷ 95).
+      - name: model
+        type: string
+        label: Название (заголовок карточки)
+        required: true
+        description: Например «Changsheng GDZ-80-2.2B 2,2 кВт». Из него строится адрес страницы нового шпинделя.
+      - name: brand
+        type: select
+        label: Производитель (группа в списке шпинделей)
+        options:
+          values:
+            - 'Changsheng (Чаншэн)'
+            - 'Tongsheng'
+            - 'Jingyi'
+            - 'Другие модели (производитель уточняется)'
+      - { name: photos, component: photos }
+      - name: short
+        type: text
+        label: Короткое описание (в списке товаров и в поиске Яндекса)
+      - name: name
+        type: string
+        label: Полное название (для подписей)
+      - { name: description, component: description }
+      - name: specs
+        type: object
+        label: Характеристики
+        description: Пустое поле показывается на сайте как «уточняется».
+        fields:
+          - { name: power, type: string, label: Мощность }
+          - { name: voltage, type: string, label: Напряжение }
+          - { name: current, type: string, label: Ток }
+          - { name: frequency, type: string, label: Частота }
+          - { name: rpm, type: string, label: Обороты (число, об/мин) }
+          - { name: collet, type: string, label: Цанга }
+          - { name: cooling, type: string, label: Охлаждение }
+          - { name: bearings, type: string, label: Подшипники }
+          - { name: size, type: string, label: Размер }
+          - { name: weight, type: string, label: Вес }
+          - { name: warranty, type: string, label: Гарантия }
+      - name: applications
+        type: string
+        label: Применение
+        list: true
+      - name: notes
+        type: object
+        label: Дополнительные сведения (с датой)
+        list:
+          collapsible: { collapsed: true, summary: '{date}: {text}' }
+        fields:
+          - { name: date, type: date, label: Дата, options: { format: 'yyyy-MM-dd' } }
+          - { name: text, type: text, label: Текст }
+      - name: clarify
+        type: string
+        label: Что ещё уточняется (показывается блоком «Уточняется»)
+        list: true
+
+  - name: products
+    label: Товары с карточкой
+    type: collection
+    path: content/products
+    icon: ShoppingBag01
+    filename: 'new-{year}{month}{day}-{hour}{minute}{second}.json'
+    create: { label: Добавить товар }
+    operations: { rename: false, delete: false }
+    view:
+      primary: title
+      fields: [title, price, cat, sku]
+      search: [title, sku]
+      sort: [title, price, sku]
+      default: { sort: sku, order: asc }
+    fields:
+      - { name: sku, component: sku }
+      - { name: id, type: string, hidden: true }
+      - { name: slug, type: string, hidden: true }
+      - { name: archived, component: archived }
+      - name: price
+        type: number
+        label: Цена, ₽
+        required: true
+        options: { min: 1 }
+      - name: title
+        type: string
+        label: Название (заголовок карточки)
+        required: true
+        description: Из названия строится адрес страницы нового товара.
+      - name: cat
+        type: select
+        label: Раздел
+        required: true
+        options:
+          values:
+            - { value: lasers, label: Лазерные граверы и маркеры }
+            - { value: vfd, label: Частотные преобразователи }
+            - { value: kits, label: Комплекты «шпиндель + частотник» }
+            - { value: drives, label: Сервоприводы и шаговые с обратной связью }
+            - { value: controllers, label: Контроллеры ЧПУ }
+            - { value: rotary, label: Поворотные оси (4-я ось) }
+            - { value: co2, label: Запчасти для CO2-лазеров }
+            - { value: mechanics, label: Механика и направляющие }
+            - { value: tools, label: Фрезы и инструмент }
+            - { value: consumables, label: Расходники }
+      - { name: photos, component: photos }
+      - name: short
+        type: text
+        label: Короткое описание (в списке товаров и в поиске Яндекса)
+      - { name: description, component: description }
+      - name: specs
+        type: object
+        label: Характеристики (название — значение)
+        list:
+          collapsible: { collapsed: true, summary: '{name}: {value}' }
+        fields:
+          - { name: name, type: string, label: Название }
+          - { name: value, type: string, label: Значение }
+
+  - name: catalog
+    label: Простые позиции (без своей страницы)
+    type: collection
+    path: content/catalog
+    icon: Package
+    filename: 'new-{year}{month}{day}-{hour}{minute}{second}.json'
+    create: { label: Добавить позицию }
+    operations: { rename: false, delete: false }
+    view:
+      primary: title
+      fields: [title, price, sku]
+      search: [title, sku]
+      sort: [title, price, sku]
+      default: { sort: sku, order: asc }
+    fields:
+      - { name: sku, component: sku }
+      - { name: id, type: string, hidden: true }
+      - { name: archived, component: archived }
+      - name: price
+        type: number
+        label: Цена, ₽
+        required: true
+        options: { min: 0 }
+      - name: title
+        type: string
+        label: Название
+        required: true
+      - name: cat
+        type: select
+        label: Раздел
+        required: true
+        options:
+          values:
+            - { value: tools, label: Фрезы и инструмент }
+            - { value: mechanics, label: Механика и направляющие }
+            - { value: electronics, label: Электроника }
+            - { value: consumables, label: Расходники }
+            - { value: software, label: ПО и аксессуары }
+      - name: desc
+        type: text
+        label: Короткое описание
+      - name: link
+        type: string
+        label: Ссылка на страницу (если есть, например program/CNCV4.html)
