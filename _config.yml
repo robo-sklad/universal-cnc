@@ -8,3 +8,4 @@ exclude:
   - .env.example
   - mistral-advanced-bot
   - content
+  - tools

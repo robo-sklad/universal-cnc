@@ -6,7 +6,7 @@
  *   content/products/*.json  → data/products.js  (PRODUCTS)
  *   content/catalog/*.json   → data/catalog.js   (CATALOG, простые позиции без своей страницы)
  *
- * JSON-файлы правит админка (Pages CMS, настройки — .pages.yml) или человек/бот в pull request.
+ * JSON-файлы правит админка (tools/admin/cnc-admin.html) или человек/бот в pull request.
  * Скрипт вызывается из `node scripts/build-spindles.js`, отдельно запускать не нужно.
  *
  * Что делает:
@@ -171,7 +171,7 @@ const catalog = collections.catalog.map(e => {
   return { archived: d.archived === true, item: out };
 });
 
-// --- запись JSON с новыми артикулами (формат как у Pages CMS: 2 пробела) ---
+// --- запись JSON с новыми артикулами (формат: 2 пробела: 2 пробела) ---
 for (const e of writes) fs.writeFileSync(e.full, JSON.stringify(e.data, null, 2) + '\n');
 if (writes.length) console.log('Админка: новым карточкам присвоены артикулы/адреса: ' + writes.map(e => `${e.file} → ${e.data.sku} (${e.data.slug})`).join('; '));
 
