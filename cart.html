@@ -11,7 +11,9 @@
     <style>
         .cart-container { max-width: 900px; margin: 0 auto; }
         .cart-item { display: flex; gap: 16px; background: white; padding: 16px; border-radius: 12px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); align-items: center; }
-        .item-placeholder { width: 80px; height: 80px; background: #f0f2f5; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 0.8rem; }
+        .item-placeholder { width: 80px; height: 80px; background: #f0f2f5; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 0.8rem; flex-shrink: 0; }
+        .item-photo-wrap { width: 80px; height: 80px; flex-shrink: 0; border-radius: 8px; overflow: hidden; background: #f0f2f5; position: relative; }
+        .item-photo { width: 80px; height: 80px; object-fit: cover; display: block; border-radius: 8px; }
         .item-details { flex: 1; }
         .item-title { font-weight: 600; margin: 0 0 4px; }
         .item-price { color: #0d6efd; font-weight: bold; }
@@ -130,9 +132,9 @@ const products = [
 // Шпиндели из data/spindles.js (единый источник данных)
 if (typeof SPINDLES !== 'undefined') {
     SPINDLES.forEach(s => {
-        const item = { id: s.id, sku: s.sku, title: spindleTitle(s), price: s.price, priceOnRequest: !!s.priceOnRequest };
+        const item = { id: s.id, sku: s.sku, title: spindleTitle(s), price: s.price, priceOnRequest: !!s.priceOnRequest, img: typeof spindleMainPhoto === 'function' ? spindleMainPhoto(s) : (s.img || '') };
         const i = products.findIndex(p => p.id === s.id);
-        if (i >= 0) products[i] = Object.assign({}, products[i], { priceOnRequest: item.priceOnRequest, sku: s.sku });
+        if (i >= 0) products[i] = Object.assign({}, products[i], { priceOnRequest: item.priceOnRequest, sku: s.sku, img: item.img || products[i].img || '' });
         else products.push(item);
     });
 }
@@ -141,24 +143,30 @@ if (typeof SPINDLES !== 'undefined') {
 if (typeof CATALOG !== 'undefined') {
     products.forEach(p => {
         const c = CATALOG.find(x => x.id === (CATALOG_ALIASES[p.id] || p.id));
-        if (c) p.sku = c.sku;
+        if (c) {
+            p.sku = c.sku;
+            if (c.img && !p.img) p.img = c.img;
+        }
     });
     CATALOG.forEach(c => {
-        if (!products.some(p => p.id === c.id)) products.push({ id: c.id, sku: c.sku, title: c.title, price: c.price });
+        if (!products.some(p => p.id === c.id)) products.push({ id: c.id, sku: c.sku, title: c.title, price: c.price, img: c.img || '' });
     });
 }
 
 // Товары из data/products.js (карточки products/<slug>.html): артикул, название и цена в заказе
 if (typeof PRODUCTS !== 'undefined') {
     PRODUCTS.forEach(p => {
-        if (!products.some(x => x.id === p.id)) products.push({ id: p.id, sku: p.sku, title: p.title, price: p.price });
+        const img = p.img || (p.photos && p.photos[0]) || '';
+        const existing = products.find(x => x.id === p.id);
+        if (!existing) products.push({ id: p.id, sku: p.sku, title: p.title, price: p.price, img: img });
+        else if (img && !existing.img) existing.img = img;
     });
 }
 
 // Станки из data/catalog.js → MACHINES (артикул, название и цена в заказе)
 if (typeof MACHINES !== 'undefined') {
     MACHINES.forEach(m => {
-        const item = { id: m.id, sku: m.sku, title: m.title, price: m.price };
+        const item = { id: m.id, sku: m.sku, title: m.title, price: m.price, img: m.img || '' };
         const i = products.findIndex(p => p.id === m.id);
         if (i >= 0) products[i] = Object.assign({}, products[i], item);
         else products.push(item);
@@ -176,6 +184,27 @@ if (typeof SPINDLES_RETIRED !== 'undefined') {
 }
 
 function getProduct(id) { return products.find(p => p.id === id); }
+
+// Путь к фото: корзина на корне сайта, в localStorage только id, путь берём из каталога.
+// Нормализуем и старые относительные пути (../images/..., /images/...), если они когда-нибудь попадут в данные.
+function normalizeCartImg(path) {
+    if (!path || typeof path !== 'string') return '';
+    var p = path.trim();
+    if (!p) return '';
+    if (/^https?:\/\//i.test(p) || /^data:/i.test(p)) return p;
+    p = p.replace(/^(\.\.\/)+/, '');
+    p = p.replace(/^\.\//, '');
+    p = p.replace(/^\/+/, '');
+    return p;
+}
+function escAttr(s) {
+    return String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+}
+function cartPhotoHtml(p) {
+    var src = normalizeCartImg(p && p.img);
+    if (!src) return '<div class="item-placeholder">Фото</div>';
+    return '<div class="item-photo-wrap"><img class="item-photo" src="' + escAttr(src) + '" alt="' + escAttr(p.title || '') + '" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'"><div class="item-placeholder" style="display:none">Фото</div></div>';
+}
 
 
 function payableCartLines() {
@@ -208,7 +237,7 @@ function renderCart() {
         const item = document.createElement('div');
         item.className = 'cart-item';
         item.innerHTML = `
-            <div class="item-placeholder">Фото</div>
+            ${cartPhotoHtml(p)}
             <div class="item-details">
                 <div class="item-title">${p.title}</div>
                 ${p.sku ? `<div class="item-sku" style="font-size:0.85rem;color:#555;margin:0 0 4px;">Артикул: <b style="font-family:monospace;user-select:all;">${p.sku}</b></div>` : ''}
