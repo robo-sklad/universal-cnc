@@ -10,7 +10,7 @@
  *   3) записи spindle-changsheng.html и spindles/*.html в sitemap.xml (между маркерами spindles:start/end);
  *   4) docs/articles.csv — таблица артикулов всех товаров (data/spindles.js + data/catalog.js).
  *   5) метки ?v=<хэш> у подключений data/spindles.js, data/catalog.js и style.css во всех страницах сайта.
- * Перед сборкой scripts/sync-content.js переносит карточки из content/ (админка tools/admin/cnc-admin.html) в data/*.js
+ * Перед сборкой scripts/sync-content.js переносит карточки из content/ (админка robo-sklad/sklad-admin) в data/*.js
  * и новым карточкам сам ставит артикул (2xxxx — шпиндели, 3xxxx — товары).
  * Удаляет из spindles/ страницы моделей, которых больше нет в данных; для выбывших (SPINDLES_RETIRED)
  * пишет страницы-переадресации на модель-замену.

@@ -6,7 +6,7 @@
  *   content/products/*.json  → data/products.js  (PRODUCTS)
  *   content/catalog/*.json   → data/catalog.js   (CATALOG, простые позиции без своей страницы)
  *
- * JSON-файлы правит админка (tools/admin/cnc-admin.html) или человек/бот в pull request.
+ * JSON-файлы правит админка (robo-sklad/sklad-admin) или человек/бот в pull request.
  * Скрипт вызывается из `node scripts/build-spindles.js`, отдельно запускать не нужно.
  *
  * Что делает:
