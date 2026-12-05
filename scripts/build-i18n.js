@@ -233,6 +233,7 @@ function footer(l, file) {
     <p>© 2026 ${esc(ui.brand)} • ${esc(ui.rights)}</p>
     <p>${esc(ui.support)}: <a href="https://wa.me/79619910176">+7 961 991 01 76</a> (WhatsApp) | <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a></p>
     <p><a href="${esc(relFrom(file, `${l}/payment.html`))}">${esc(ui.payH1)}</a></p>
+    <p><a href="${esc(relFrom(file, 'vozvrat.html'))}">${esc(ui.navReturns)}</a></p>
 </footer>`;
 }
 
