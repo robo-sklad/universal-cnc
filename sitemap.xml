@@ -146,6 +146,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://чпу-склад.рф/vozvrat.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <!-- machines:start -->
   <url>
     <loc>https://чпу-склад.рф/machines/cnc-3040.html</loc>
