@@ -111,8 +111,8 @@
 
 <script src="data/spindles.js?v=f57e5788"></script>
 <script src="data/catalog.js?v=74b3de47"></script>
-<script src="data/products.js?v=023c80c1"></script>
-<script src="assets/pay/pay.js?v=52e625ff" defer></script>
+<script src="data/products.js?v=9eac9428"></script>
+<script src="assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 const products = [
     { id: 'frezy-set', title: 'Комплект фрез для ЧПУ (10 шт)', price: 4200 },
@@ -160,6 +160,19 @@ if (typeof PRODUCTS !== 'undefined') {
         const existing = products.find(x => x.id === p.id);
         if (!existing) products.push({ id: p.id, sku: p.sku, title: p.title, price: p.price, img: img });
         else if (img && !existing.img) existing.img = img;
+        if (Array.isArray(p.variants)) {
+            p.variants.forEach(v => {
+                if (!v || !v.id) return;
+                const vTitle = v.title ? (p.title + ': ' + v.title) : p.title;
+                const found = products.find(x => x.id === v.id);
+                if (!found) products.push({ id: v.id, sku: p.sku, title: vTitle, price: v.price, img: img });
+                else {
+                    if (v.price) found.price = v.price;
+                    if (img && !found.img) found.img = img;
+                    if (vTitle) found.title = vTitle;
+                }
+            });
+        }
     });
 }
 

@@ -156,6 +156,27 @@ const products = collections.products.map(e => {
     description: list(d.description)
   };
   if (photos.length > 1) out.photos = photos;
+  // комплектации с разными ценами (маховик, карта TF, длина контроллера): админка их не редактирует, но при сохранении карточки поле сохраняет
+  if (Array.isArray(d.variants) && d.variants.length) {
+    const seen = new Set();
+    out.variants = d.variants.map((v, i) => {
+      if (!v || typeof v !== 'object') fail(`${e.file}: вариант ${i + 1} должен быть объектом`);
+      const id = str(v.id), title = str(v.title);
+      const vp = Math.round(Number(String(v.price).replace(/\s/g, '').replace(',', '.')));
+      if (!id || !/^[a-z0-9-]+$/.test(id)) fail(`${e.file}: у варианта ${i + 1} нет корректного id (латиница, цифры, дефис)`);
+      if (seen.has(id)) fail(`${e.file}: повтор id варианта ${id}`);
+      seen.add(id);
+      if (!title) fail(`${e.file}: у варианта ${id} нет названия`);
+      if (!Number.isFinite(vp) || vp <= 0) fail(`${e.file}: у варианта ${id} нет цены`);
+      const item = { id, title, price: vp };
+      const wh = str(v.wh), tf = str(v.tf), len = str(v.len);
+      if (wh) item.wh = wh;
+      if (tf) item.tf = tf;
+      if (len) item.len = len;
+      return item;
+    });
+    out.price = Math.min(...out.variants.map(v => v.price));
+  }
   return { archived: d.archived === true, item: out };
 });
 
