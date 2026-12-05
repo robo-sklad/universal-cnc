@@ -861,4 +861,7 @@ console.log(`Чистые адреса главных (без index.html): об�
 // 7) в sitemap.xml у неизменённых страниц остаётся прежняя дата lastmod
 require('./keep-lastmod.js');
 
+// 8) фид Google Merchant Center из того же каталога (только карточки с ценой и фото)
+require('./build-google-merchant-feed.js');
+
 console.log(`OK: ${SPINDLES.length} страниц в spindles/, ${MACHINES.length} карточек станков в machines/, ${PRODUCTS.length} карточек товаров в products/, список и sitemap обновлены`);
