@@ -934,7 +934,7 @@ require('./build-i18n.js');
 //    браузер не брал старую копию из кэша (GitHub Pages отдаёт их с max-age=600).
 //    Хэш = первые 8 символов sha256 содержимого файла; меняется только когда меняется сам файл.
 const crypto = require('crypto');
-const VERSIONED = ['data/spindles.js', 'data/catalog.js', 'data/products.js', 'style.css', 'assets/pay/pay.js'];
+const VERSIONED = ['data/spindles.js', 'data/catalog.js', 'data/products.js', 'data/product-search.js', 'style.css', 'assets/pay/pay.js'];
 const versions = Object.fromEntries(VERSIONED.map(f =>
   [f, crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, f))).digest('hex').slice(0, 8)]));
 const SKIP_DIRS = new Set(['.git', 'node_modules', 'docs', 'api', 'scripts', 'mistral-advanced-bot', '_site', 'tools', 'content']);
