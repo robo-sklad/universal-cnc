@@ -3,6 +3,7 @@
  * Языковые версии сайта: /en/, /kk/, /uz/, /hy/, /ka/, /ky/ (русский — основной, на прежних адресах).
  * Запускается из scripts/build-spindles.js (до простановки меток ?v=), можно и отдельно:
  *   node scripts/build-i18n.js
+ *   I18N_ONLY=marketplace node scripts/build-i18n.js — только языковые витрины
  * Делает:
  *   1) /<lang>/index.html, marketplace.html, payment.html; equipment.html — заглушка-переадресация на marketplace.html;
  *   2) /<lang>/spindles|machines|products/<slug>.html — карточки всех товаров с отдельной страницей;
@@ -81,13 +82,16 @@ const specVal = (l, key, v) => {
 const MACHINE_LABELS = [['workArea', 'Рабочее поле (XYZ)'], ['spindlePower', 'Мощность шпинделя'], ['rpm', 'Максимальные обороты'], ['cooling', 'Охлаждение шпинделя'], ['drive', 'Привод осей'], ['rails', 'Направляющие'], ['control', 'Управление'], ['materials', 'Обрабатываемые материалы'], ['weightPacked', 'Вес с упаковкой']];
 const ITEMS = [
   ...MACHINES.map(m => ({ kind: 'machines', id: m.id, sku: m.sku, slug: m.slug, cat: 'machines', title: m.title, price: m.price, img: m.img || '', techLink: m.techLink,
+    short: m.short || m.desc || '',
     specs: MACHINE_LABELS.filter(([k]) => m.specs && m.specs[k]).map(([k, lbl]) => [lbl, k, m.specs[k]]) })),
   ...SPINDLES.map(s => ({ kind: 'spindles', id: s.id, sku: s.sku, slug: s.slug, cat: 'spindle', title: spindleTitle(s), price: s.price, priceUsd: s.priceUsd, img: spindleMainPhoto(s) || '',
+    short: s.short || '', extraSearch: [s.brand, s.model, s.name, s.slug, (s.description || []).join(' ')].filter(Boolean).join(' '),
     specs: [['Производитель', null, s.brand.replace(/\s*\(.*\)$/, '')], ['Модель', null, s.model.replace(/^Шпиндель\s+/i, '')],
       ...SPINDLE_SPEC_LABELS.filter(([k]) => s.specs[k] != null && s.specs[k] !== '').map(([k, lbl]) => [lbl, k, s.specs[k]])] })),
   ...PRODUCTS.map(p => ({ kind: 'products', id: p.id, sku: p.sku, slug: p.slug, cat: p.cat, title: p.title, price: p.price, img: p.img || '',
+    short: p.short || p.desc || '', extraSearch: [p.slug, p.brand, p.model, p.name].filter(Boolean).join(' '),
     specs: (p.specs || []).map(([lbl, v]) => [lbl, null, v]) })),
-  ...CATALOG.map(c => ({ kind: null, id: c.id, sku: c.sku, cat: c.cat, title: c.title, price: c.price, img: c.img || '', specs: [] }))
+  ...CATALOG.map(c => ({ kind: null, id: c.id, sku: c.sku, cat: c.cat, title: c.title, price: c.price, img: c.img || '', short: c.short || c.desc || '', specs: [] }))
 ];
 for (const it of ITEMS) if (it.price == null || (it.kind && !(it.price > 0))) throw new Error('Нет цены: ' + it.id);
 
@@ -309,7 +313,13 @@ function marketplacePage(l) {
     const link = it.kind ? `${it.kind}/${it.slug}.html` : '';
     const img = it.img ? `<img src="${esc(/^https?:/.test(it.img) ? it.img : relFrom(file, it.img))}" alt="${esc(title)}" loading="lazy">` : `<div class="placeholder">${esc(ui.photoTbd)}</div>`;
     const action = link ? `<a href="${esc(link)}" class="btn btn-primary">${esc(ui.details)}</a>` : `<button type="button" class="btn btn-primary" onclick="addToCart('${esc(it.id)}')">${esc(ui.addToCart)}</button>`;
-    return `<div class="product-card" data-cat="${esc(it.cat)}" data-search="${esc((title + ' ' + it.sku).toLowerCase())}">
+    // Для поиска берём подписи и значения как есть, без tr()/label(): иначе сборка
+    // витрины останавливается на непереведённых характеристиках новых карточек.
+    // Цену в поисковую строку не кладём.
+    const specText = (it.specs || []).filter(([lbl, k, v]) => !/^(цена|price)$/i.test(String(lbl || '')) && !/^\s*\d[\d\s]*\s*₽/.test(String(v || '')))
+      .map(([lbl, k, v]) => [lbl, v].filter(Boolean).join(' ')).join(' ');
+    const search = [title, it.title, it.sku, it.id, it.cat, DICT[l].cats[it.cat] || '', specText, it.short || '', it.extraSearch || ''].filter(Boolean).join(' ');
+    return `<div class="product-card" data-cat="${esc(it.cat)}" data-search="${esc(search)}">
                 <div class="product-image">${link ? `<a href="${esc(link)}">${img}</a>` : img}</div>
                 <div class="product-info">
                     <h3 class="product-title">${link ? `<a href="${esc(link)}">${esc(title)}</a>` : esc(title)}</h3>
@@ -366,7 +376,7 @@ ${header(l, file, pg, 'marketplace')}
             </div>
         </aside>
         <div class="main-content">
-            <div class="search-bar"><input type="text" id="searchInput" placeholder="${esc(ui.search)}"></div>
+            <form class="search-bar" role="search" onsubmit="applySearch(); return false;"><input type="text" id="searchInput" placeholder="${esc(ui.search)}" enterkeyhint="search"></form>
             <div class="products-grid" id="productsGrid">
             ${cards}
             </div>
@@ -375,6 +385,7 @@ ${header(l, file, pg, 'marketplace')}
     </div>
 </main>
 ${footer(l, file)}
+<script src="${relFrom(file, 'data/product-search.js')}"></script>
 <script>
 ${cartJs(l)}
 (function () {
@@ -383,16 +394,18 @@ ${cartJs(l)}
   var cards = document.querySelectorAll('.product-card');
   var btns = document.querySelectorAll('.categories button');
   function apply() {
-    var q = input.value.trim().toLowerCase(), n = 0;
+    var q = input.value, n = 0;
     cards.forEach(function (c) {
-      var ok = (cur === 'all' || c.getAttribute('data-cat') === cur) && (!q || c.getAttribute('data-search').indexOf(q) >= 0);
+      var ok = (cur === 'all' || c.getAttribute('data-cat') === cur) && (!String(q).trim() || productSearchMatch(q, c.getAttribute('data-search') || ''));
       c.style.display = ok ? '' : 'none'; if (ok) n++;
     });
     document.getElementById('emptyState').style.display = n ? 'none' : 'block';
   }
+  window.applySearch = apply;
   function setCat(c) { cur = c; btns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-cat') === c); }); apply(); }
   btns.forEach(function (b) { b.addEventListener('click', function () { setCat(b.getAttribute('data-cat')); }); });
   input.addEventListener('input', apply);
+  input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); apply(); } });
   var p = new URLSearchParams(location.search), want = p.get('cat') || location.hash.replace('#', '');
   if (p.get('q')) input.value = p.get('q');
   if (want && document.querySelector('.categories button[data-cat="' + want + '"]')) setCat(want); else apply();
@@ -592,6 +605,16 @@ ${cartJs(l)}
 }
 
 // 1–2) языковые страницы
+if (process.env.I18N_ONLY === 'marketplace') {
+  for (const l of LANGS) write(`${l}/marketplace.html`, marketplacePage(l));
+  if (untranslated.length) {
+    const msg = 'Нет перевода (добавьте фразы в glossary/specLabels всех i18n/*.json):\n  ' + [...new Set(untranslated)].join('\n  ');
+    if (process.env.I18N_LENIENT === '1') console.warn('ВНИМАНИЕ. ' + msg);
+    else throw new Error(msg);
+  }
+  console.log('Собраны только языковые marketplace.html');
+  process.exit(0);
+}
 for (const l of LANGS) {
   const dir = path.join(ROOT, l);
   for (const k of ['spindles', 'machines', 'products']) {
