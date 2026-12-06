@@ -126,10 +126,10 @@
 
         <div class="main-content">
             <div class="top-bar">
-                <div class="search-bar">
-                    <input type="text" placeholder="Поиск по названию или артикулу..." id="searchInput">
-                    <button onclick="filterProducts()">Найти</button>
-                </div>
+                <form class="search-bar" role="search" onsubmit="filterProducts(); return false;">
+                    <input type="text" placeholder="Поиск по названию или артикулу..." id="searchInput" enterkeyhint="search">
+                    <button type="submit">Найти</button>
+                </form>
             </div>
 
             <div class="products-grid" id="productsGrid"></div>
@@ -153,6 +153,7 @@
 <script src="data/spindles.js?v=74db1028"></script>
 <script src="data/catalog.js?v=74b3de47"></script>
 <script src="data/products.js?v=671614a8"></script>
+<script src="data/product-search.js?v=72ea9404"></script>
 <script>
 const products = [
     // Отдельные шпиндели подставляются из data/spindles.js (единый источник), у каждого своя страница spindles/<slug>.html
@@ -163,13 +164,17 @@ const products = [
         const prices = [p.price].concat((p.variants || []).map(v => v.price)).filter(x => x > 0);
         const min = prices.length ? Math.min.apply(null, prices) : p.price;
         const hasRange = (p.variants || []).length > 1 && Math.min.apply(null, prices) !== Math.max.apply(null, prices);
+        const specText = (p.specs || []).map(function (row) { return Array.isArray(row) ? row.join(' ') : row; }).join(' ');
         return {
             id: p.id, sku: p.sku, title: p.title, price: min, priceFrom: hasRange,
             cat: p.cat, desc: p.short || '',
+            searchText: [p.title, p.sku, p.id, p.slug, p.brand, p.model, p.name, p.short, p.desc, specText].filter(Boolean).join(' '),
             img: img, photoTbd: !img, link: 'products/' + p.slug + '.html'
         };
     }) : []),
-    ...(typeof CATALOG !== 'undefined' ? CATALOG : [])
+    ...(typeof CATALOG !== 'undefined' ? CATALOG.map(c => Object.assign({}, c, {
+        searchText: [c.title, c.sku, c.id, c.short, c.desc, c.cat].filter(Boolean).join(' ')
+    })) : [])
 ];
 // Шпиндели из data/spindles.js — вставляем в начало каталога (категория «Шпиндели» показывает все модели сразу,
 // без отдельной обзорной карточки; полный список по брендам — spindle-changsheng.html)
@@ -177,7 +182,11 @@ const products = [
     if (typeof SPINDLES === 'undefined') return;
     const items = SPINDLES.map(s => ({
         id: s.id, sku: s.sku, title: spindleTitle(s), price: s.price, priceOnRequest: !!s.priceOnRequest,
-        cat: 'spindle', desc: s.short, img: spindleMainPhoto(s), link: 'spindles/' + s.slug + '.html'
+        cat: 'spindle', desc: s.short, img: spindleMainPhoto(s), link: 'spindles/' + s.slug + '.html',
+        searchText: [spindleTitle(s), s.sku, s.id, s.slug, s.brand, s.model, s.name, s.short,
+            (s.description || []).join(' '),
+            s.specs && Object.keys(s.specs).map(function (k) { return s.specs[k]; }).join(' ')
+        ].filter(Boolean).join(' ')
     }));
     products.unshift(...items);
 })();
@@ -186,7 +195,10 @@ const products = [
     if (typeof MACHINES === 'undefined') return;
     const items = MACHINES.map(m => ({
         id: m.id, sku: m.sku, title: m.title, price: m.price,
-        cat: 'machines', desc: m.short || m.desc || '', img: m.img || '', link: m.link
+        cat: 'machines', desc: m.short || m.desc || '', img: m.img || '', link: m.link,
+        searchText: [m.title, m.sku, m.id, m.slug, m.short, m.desc,
+            m.specs && Object.keys(m.specs).map(function (k) { return m.specs[k]; }).join(' ')
+        ].filter(Boolean).join(' ')
     }));
     products.unshift(...items);
 })();
@@ -201,14 +213,14 @@ function updateCartBadge() {
 }
 
 function renderProducts() {
-    const q = document.getElementById('searchInput').value.trim().toLowerCase().replace(/^арт(икул)?\.?\s*/, '');
+    const q = document.getElementById('searchInput').value;
     const grid = document.getElementById('productsGrid');
     grid.innerHTML = '';
     let visible = 0;
 
     products.forEach(p => {
         if (currentCat !== 'all' && p.cat !== currentCat) return;
-        if (q && !(p.sku && p.sku.includes(q)) && !p.title.toLowerCase().includes(q) && !p.desc.toLowerCase().includes(q)) return;
+        if (q && q.trim() && !productSearchMatch(q, productHaystack(p))) return;
 
         visible++;
         const isFav = favs.includes(p.id);
@@ -257,6 +269,14 @@ function toggleFav(id, btn) {
     btn.textContent = favs.includes(id) ? '★' : '☆';
 }
 
+function categoryLabel(cat) {
+    const btn = document.querySelector('.categories button[data-cat="' + cat + '"]');
+    return btn ? btn.textContent : (cat || '');
+}
+function productHaystack(p) {
+    return [p.searchText, p.title, p.sku, p.id, p.desc, p.cat, categoryLabel(p.cat)].filter(Boolean).join(' ');
+}
+
 function filterProducts() { renderProducts(); }
 
 document.querySelectorAll('.categories button').forEach(btn => {
@@ -269,6 +289,9 @@ document.querySelectorAll('.categories button').forEach(btn => {
 });
 
 document.getElementById('searchInput').addEventListener('input', filterProducts);
+document.getElementById('searchInput').addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); filterProducts(); }
+});
 
 // Прямая ссылка на категорию: marketplace.html?cat=spindle или marketplace.html#spindle
 // Поиск по ссылке: marketplace.html?q=20001 (артикул или часть названия)

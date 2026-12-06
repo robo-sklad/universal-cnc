@@ -26,6 +26,7 @@ require('./sync-content.js');
 
 const { SPINDLES, SPINDLES_RETIRED = [], SPINDLE_SPEC_LABELS, spindleTitle, spindlePhotos, spindleMainPhoto } = require(path.join(ROOT, 'data', 'spindles.js'));
 const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
+const FK = require('./feed-keywords.js');
 const { PRODUCTS, PRODUCT_CATS } = require(path.join(ROOT, 'data', 'products.js'));
 const today = new Date().toISOString().slice(0, 10);
 
@@ -183,7 +184,10 @@ function specsRows(s, withBrand) {
 }
 
 function metaDescription(s) {
-  return `${s.model} (арт. ${s.sku}): ${s.short}. ${s.price ? 'Цена ' + priceText(s) + '.' : 'Цена по запросу.'} Характеристики, фото, применение — ЧПУ-склад.`;
+  // ключевые слова (электрошпиндель, мощность, охлаждение) берутся из данных карточки, см. scripts/feed-keywords.js
+  const pr = FK.spindleParts(s);
+  const lead = `${/квадрат/i.test(s.model) ? 'Квадратный электрошпиндель' : 'Электрошпиндель'} для ЧПУ${pr.kw ? ' ' + pr.kw : ''} ${s.model.replace(/^Шпиндель\s+/i, '')}`.replace(/\s+/g, ' ').trim();
+  return `${lead} (арт. ${s.sku}): ${s.short}. ${s.price ? 'Цена ' + priceText(s) + '.' : 'Цена по запросу.'} Характеристики, фото, применение — ЧПУ-склад.`;
 }
 
 const NAV = p => `<header>
@@ -442,7 +446,7 @@ function lightboxHtml(s) {
 
 function detailPage(s) {
   const url = `${SITE}/spindles/${s.slug}.html`;
-  const title = `${spindleTitle(s)} для ЧПУ — характеристики и цена | ЧПУ-склад`;
+  const title = `${FK.spindleTitle(s)} — цена и характеристики | ЧПУ-склад`;
   const desc = metaDescription(s);
   const photos = spindlePhotos(s);
   const imgAbsList = photos.map(photoAbs);
@@ -934,7 +938,7 @@ require('./build-i18n.js');
 //    браузер не брал старую копию из кэша (GitHub Pages отдаёт их с max-age=600).
 //    Хэш = первые 8 символов sha256 содержимого файла; меняется только когда меняется сам файл.
 const crypto = require('crypto');
-const VERSIONED = ['data/spindles.js', 'data/catalog.js', 'data/products.js', 'style.css', 'assets/pay/pay.js'];
+const VERSIONED = ['data/spindles.js', 'data/catalog.js', 'data/products.js', 'data/product-search.js', 'style.css', 'assets/pay/pay.js'];
 const versions = Object.fromEntries(VERSIONED.map(f =>
   [f, crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, f))).digest('hex').slice(0, 8)]));
 const SKIP_DIRS = new Set(['.git', 'node_modules', 'docs', 'api', 'scripts', 'mistral-advanced-bot', '_site', 'tools', 'content']);
