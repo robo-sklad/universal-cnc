@@ -18,111 +18,516 @@
     </item>
     <item>
       <g:id>cnc-4060</g:id>
-      <title>Станок ЧПУ 4060, 1500 Вт</title>
+      <title>Станок ЧПУ фрезерный 4060 1,5 кВт, водяное охлаждение, рабочее поле 400×600×120 мм</title>
       <description>Настольный фрезерно-гравировальный станок с ЧПУ. Рабочее поле 400×600×120 мм, шпиндель 1500 Вт с водяным охлаждением. Управление программой CNCV4 или OpenBuilds CONTROL. Та же линейка, что и станок ЧПУ 3040, с увеличенным рабочим полем.</description>
       <link>https://чпу-склад.рф/machines/cnc-4060.html</link>
       <g:image_link>https://чпу-склад.рф/equipment-data/cnc-4060/main.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>239000 RUB</g:price>
-      <g:product_type>Станки ЧПУ</g:product_type>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Станки ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>400 × 600 × 120 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>1500 Вт (водяное охлаждение)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>до 24 000 об/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод осей</g:attribute_name>
+        <g:attribute_value>ШВП (шарико-винтовая передача)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Направляющие</g:attribute_name>
+        <g:attribute_value>профильные рельсы</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>программа CNCV4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материалы</g:attribute_name>
+        <g:attribute_value>дерево, фанера, акрил, ПВХ, алюминий, цветные металлы</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес в упаковке</g:attribute_name>
+        <g:attribute_value>≈ 62 кг</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>cnc-6090fx</g:id>
-      <title>Станок ЧПУ 6090FX, 2200 Вт</title>
+      <title>Станок ЧПУ фрезерный 6090FX 2,2 кВт, водяное охлаждение, рабочее поле 600×900×130 мм</title>
       <description>Настольный высокоточный фрезерно-гравировальный станок с ЧПУ. Рабочее поле 600×900×130 мм, шпиндель 2200 Вт с водяным охлаждением, цанга ER20 под хвостовик до 12,7 мм. Привод осей — гибридные серводвигатели (60 мм, 3,0 Н·м) с обратной связью и прецизионные ШВП 2010, по всем осям квадратные линейные направляющие 20 мм с удлинёнными каретками. Корпус из авиационного алюминиевого сплава Т6. Управление — автономный контроллер Weihong / DSP, MACH3 или управляющий промышленный ПК с предустановленной системой ЧПУ (для Weihong входит в комплект). Полное техническое описание — в паспорте (PDF) ниже.</description>
       <link>https://чпу-склад.рф/machines/cnc-6090fx.html</link>
       <g:image_link>https://чпу-склад.рф/equipment-data/cnc-6090fx/main.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>559000 RUB</g:price>
-      <g:product_type>Станки ЧПУ</g:product_type>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Станки ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>600 × 900 × 130 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>2200 Вт (водяное охлаждение), цанга ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>от 2 000 до 24 000 об/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>водяное, две погружные помпы</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод осей</g:attribute_name>
+        <g:attribute_value>гибридные серводвигатели 3,0 Н·м с обратной связью + ШВП 2010</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Направляющие</g:attribute_name>
+        <g:attribute_value>квадратные линейные рельсы 20 мм, усиленные каретки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>Weihong / DSP, MACH3 или промышленный ПК</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материалы</g:attribute_name>
+        <g:attribute_value>дерево, фанера, МДФ, акрил, ПВХ, алюминий, цветные металлы</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес в упаковке</g:attribute_name>
+        <g:attribute_value>≈ 210 кг (с упаковкой)</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>20001</g:id>
-      <title>Шпиндель Changsheng GDZ-80-1.5 80×213 1,5 кВт</title>
-      <description>Шпиндель 1,5 кВт с водяным охлаждением для фрезерно-гравировальных станков по дереву. Корпус Ø80 мм, длина корпуса 210 мм, вылет вала 32 мм, цанга ER16.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-80-1.5 1,5 кВт, водяное охлаждение, 80 мм, длина 213 мм, 220 В, ER16</title>
+      <description>Электрошпиндель для ЧПУ 1,5 кВт (водяное охлаждение, корпус Ø80 мм, 220 В, цанга ER16, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель 1,5 кВт с водяным охлаждением для фрезерно-гравировальных станков по дереву. Корпус Ø80 мм, длина корпуса 210 мм, вылет вала 32 мм, цанга ER16.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-80-1-5kw-skf.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz-80-1.5-80x213-er16-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>12230 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-80-1.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>1.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>SKF, класс P4, серия 7</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×213 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>5.10кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20002</g:id>
-      <title>Шпиндель Changsheng GDZ-80-2.2B 2.2 кВт</title>
-      <description>Комплект поставки по таблице продавца: шпиндель, авиационный разъём, цанга ER20 с гайкой. Смазка подшипников консистентная, штуцеры под шланг 5×8 мм (внутренний × наружный диаметр).</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-80-2.2B 2,2 кВт, водяное охлаждение, 80 мм, длина 213 мм, 220 В, ER20</title>
+      <description>Электрошпиндель для ЧПУ 2,2 кВт (водяное охлаждение, корпус Ø80 мм, 220 В, цанга ER20, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Комплект поставки по таблице продавца: шпиндель, авиационный разъём, цанга ER20 с гайкой. Смазка подшипников консистентная, штуцеры под шланг 5×8 мм (внутренний × наружный диаметр).</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz80-2.2kw-ru.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/changsheng-gdz80-2.2kw-ru-2.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>13990 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-80-2.2B</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2.2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8А (версия 380 В — 5 А)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>класс P4, серия 7</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×213 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>5.1 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20003</g:id>
-      <title>Шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение) 2.2 кВт</title>
-      <description>Экспортное исполнение шпинделя GDZ-80-2.2B с подшипниками SKF серии 6. Водяное охлаждение, корпус Ø80 мм, длина корпуса 216 мм, вылет вала 40 мм. Отличие от варианта с подшипниками P4 серии 7: другие подшипники и гарантия 1 год без учёта подшипников.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-80-2.2B SKF 2,2 кВт, водяное охлаждение, 80 мм, длина 213 мм, 220 В, ER20, подшипники SKF</title>
+      <description>Электрошпиндель для ЧПУ 2,2 кВт (водяное охлаждение, корпус Ø80 мм, 220 В, цанга ER20, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Экспортное исполнение шпинделя GDZ-80-2.2B с подшипниками SKF серии 6. Водяное охлаждение, корпус Ø80 мм, длина корпуса 216 мм, вылет вала 40 мм. Отличие от варианта с подшипниками P4 серии 7: другие подшипники и гарантия 1 год без учёта подшипников.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b-skf.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-80-2.2kw-skf-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>15400 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-80-2.2B</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2.2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>SKF, серия 6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×213 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>5.1 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (без учёта подшипников)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20004</g:id>
-      <title>Шпиндель Changsheng GDZ-80F-1.5 80×195 ER11 (воздушное) 1.5 кВт</title>
-      <description>Шпиндель 1,5 кВт с воздушным охлаждением и цангой ER11: не нужны помпа и шланги. Корпус Ø80 мм, длина корпуса 193 мм, вылет вала 26 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-80F-1.5 1,5 кВт, воздушное охлаждение, 80 мм, длина 195 мм, 220 В, ER11</title>
+      <description>Электрошпиндель для ЧПУ 1,5 кВт (воздушное охлаждение, корпус Ø80 мм, 220 В, цанга ER11, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель 1,5 кВт с воздушным охлаждением и цангой ER11: не нужны помпа и шланги. Корпус Ø80 мм, длина корпуса 193 мм, вылет вала 26 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-80f-1-5-er11-skf.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-80-1.5kw-air-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>10120 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-80F-1.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с воздушным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>1.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., SKF</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×195 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>3.9 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20005</g:id>
-      <title>Шпиндель Changsheng GDZ-80-2.2B(4) 80×238 2.2 кВт</title>
-      <description>Удлинённая (238 мм) версия шпинделя 2,2 кВт Ø80 мм с четырьмя подшипниками.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-80-2.2B 2,2 кВт, 80 мм, длина 238 мм, 220 В, ER20</title>
+      <description>Электрошпиндель для ЧПУ 2,2 кВт (корпус Ø80 мм, 220 В, цанга ER20, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Удлинённая (238 мм) версия шпинделя 2,2 кВт Ø80 мм с четырьмя подшипниками.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b4-80x238.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz80-2.2b4-80x238-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>22440 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-80-2.2B</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2.2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В (по запросу 380В)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8А (380В — 5А)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт.</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×238 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>5.45 кг</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20006</g:id>
-      <title>Шпиндель Changsheng Ø85 2,2 кВт (380 В)</title>
-      <description>Шпиндель Changsheng Ø85 2,2 кВт (380 В) для фрезерно-гравировальных станков с ЧПУ: мощность 2,2 кВт, напряжение 380 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер Ø85 мм, корпус 184,5 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng 2,2 кВт, водяное охлаждение, 85 мм, 380 В, ER20</title>
+      <description>Электрошпиндель для ЧПУ 2,2 кВт (водяное охлаждение, корпус Ø85 мм, 380 В, цанга ER20, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель Changsheng Ø85 2,2 кВт (380 В) для фрезерно-гравировальных станков с ЧПУ: мощность 2,2 кВт, напряжение 380 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер Ø85 мм, корпус 184,5 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-85-2-2kw-380v.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-85-2.2kw-380v-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>25430 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
+      <g:brand>Changsheng</g:brand>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2.2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., класс P4 (серия 7)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>Ø85 мм, корпус 184,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>5.1 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>20007</g:id>
-      <title>Шпиндель Changsheng GDZ-100-3.0 (220 В) 3.0 кВт</title>
-      <description>Шпиндель Changsheng GDZ-100-3.0 (220 В) для фрезерно-гравировальных станков с ЧПУ: мощность 3,0 кВт, напряжение 220 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер 100×220 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-100-3.0 3,0 кВт, водяное охлаждение, 100 мм, длина 220 мм, 220 В, ER20</title>
+      <description>Электрошпиндель для ЧПУ 3,0 кВт (водяное охлаждение, корпус Ø100 мм, 220 В, цанга ER20, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель Changsheng GDZ-100-3.0 (220 В) для фрезерно-гравировальных станков с ЧПУ: мощность 3,0 кВт, напряжение 220 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер 100×220 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-100-3-0-220v.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz100-3kw-ru.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/equipment-data/changsheng-gdz-100-3-0-220v/2.jpg</g:additional_image_link>
@@ -131,79 +536,409 @@
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>19270 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-100-3.0</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>3.0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>12А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>класс P4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>100×220 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>8.9 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20008</g:id>
-      <title>Шпиндель Changsheng GDZ-100-3.0 (380 В) 3.0 кВт</title>
-      <description>Шпиндель Changsheng GDZ-100-3.0 (380 В) для фрезерно-гравировальных станков с ЧПУ: мощность 3,0 кВт, напряжение 380 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер 100×220 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-100-3.0 3,0 кВт, водяное охлаждение, 100 мм, длина 220 мм, 380 В, ER20</title>
+      <description>Электрошпиндель для ЧПУ 3,0 кВт (водяное охлаждение, корпус Ø100 мм, 380 В, цанга ER20, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель Changsheng GDZ-100-3.0 (380 В) для фрезерно-гравировальных станков с ЧПУ: мощность 3,0 кВт, напряжение 380 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер 100×220 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-100-3kw-380v.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz100-3kw-380v-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>25080 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-100-3.0</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>3.0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>7А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>класс P4 (серия 7)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>100×220 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>8.9 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20009</g:id>
-      <title>Шпиндель Changsheng GDZ-100-4.5 (220 В) 4.5 кВт</title>
-      <description>Шпиндель Changsheng GDZ-100-4.5 (220 В) для фрезерно-гравировальных станков с ЧПУ: мощность 4,5 кВт, напряжение 220 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер 100×260 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-100-4.5 4,5 кВт, водяное охлаждение, 100 мм, длина 260 мм, 220 В, ER20</title>
+      <description>Электрошпиндель для ЧПУ 4,5 кВт (водяное охлаждение, корпус Ø100 мм, 220 В, цанга ER20, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель Changsheng GDZ-100-4.5 (220 В) для фрезерно-гравировальных станков с ЧПУ: мощность 4,5 кВт, напряжение 220 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер 100×260 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-100-4-5kw-220v.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz100-4.5kw-220v-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>23670 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-100-4.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>4.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>13.8А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., класс P4 (серия 7)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>100×260 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>11 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20010</g:id>
-      <title>Шпиндель Changsheng GDZ-100-4.5 (380 В) 4.5 кВт</title>
-      <description>Шпиндель Changsheng GDZ-100-4.5 (380 В) для фрезерно-гравировальных станков с ЧПУ: мощность 4,5 кВт, напряжение 380 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер 100×260 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-100-4.5 4,5 кВт, водяное охлаждение, 100 мм, длина 260 мм, 380 В, ER20</title>
+      <description>Электрошпиндель для ЧПУ 4,5 кВт (водяное охлаждение, корпус Ø100 мм, 380 В, цанга ER20, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель Changsheng GDZ-100-4.5 (380 В) для фрезерно-гравировальных станков с ЧПУ: мощность 4,5 кВт, напряжение 380 В, до 24 000 об/мин, цанга ER20, водяное охлаждение, размер 100×260 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-100-4-5kw-380v.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz100-4.5kw-380v-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>23670 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-100-4.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>4.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., класс P4 (серия 7)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>100×260 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>11 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20011</g:id>
-      <title>Шпиндель Changsheng GDZ-65F-800 (воздушное) 0.8 кВт</title>
-      <description>Компактный шпиндель 800 Вт с воздушным охлаждением (вентилятор на заднем торце): не нужны помпа и шланги. Корпус Ø65 мм, длина корпуса 182 мм, вылет вала 28 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-65F-800 0,8 кВт, воздушное охлаждение, 65 мм, длина 188 мм, 220 В, ER11</title>
+      <description>Электрошпиндель для ЧПУ 0,8 кВт (воздушное охлаждение, корпус Ø65 мм, 220 В, цанга ER11, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Компактный шпиндель 800 Вт с воздушным охлаждением (вентилятор на заднем торце): не нужны помпа и шланги. Корпус Ø65 мм, длина корпуса 182 мм, вылет вала 28 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-65-0-8kw-air.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz65f-800-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>9590 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-65F-800</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с воздушным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>0.8 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>4А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., класс P4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>65×188 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>2.8 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20012</g:id>
-      <title>Шпиндель Changsheng GDZ-80F-2.2 (воздушное) 2.2 кВт</title>
-      <description>Шпиндель Changsheng GDZ-80F-2.2 (воздушное) для фрезерно-гравировальных станков с ЧПУ: мощность 2,2 кВт, напряжение 220 В, до 24 000 об/мин, цанга ER20, воздушное охлаждение, размер 80×195 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-80F-2.2 2,2 кВт, воздушное охлаждение, 80 мм, длина 195 мм, 220 В, ER20</title>
+      <description>Электрошпиндель для ЧПУ 2,2 кВт (воздушное охлаждение, корпус Ø80 мм, 220 В, цанга ER20, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель Changsheng GDZ-80F-2.2 (воздушное) для фрезерно-гравировальных станков с ЧПУ: мощность 2,2 кВт, напряжение 220 В, до 24 000 об/мин, цанга ER20, воздушное охлаждение, размер 80×195 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-80-2-2kw-air.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz80f-2.2-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>16280 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-80F-2.2</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с воздушным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2.2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., класс P4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×195 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>4.5 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20013</g:id>
-      <title>Шпиндель Changsheng GDZ-125-5.5 5.5 кВт</title>
-      <description>Шпиндель Changsheng GDZ-125-5.5 для фрезерно-гравировальных станков с ЧПУ: мощность 5,5 кВт, напряжение 380 В, до 24 000 об/мин, цанга ER25, водяное охлаждение, размер 125×298 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-125-5.5 5,5 кВт, водяное охлаждение, 125 мм, длина 298 мм, 380 В, ER25</title>
+      <description>Электрошпиндель для ЧПУ 5,5 кВт (водяное охлаждение, корпус Ø125 мм, 380 В, цанга ER25, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель Changsheng GDZ-125-5.5 для фрезерно-гравировальных станков с ЧПУ: мощность 5,5 кВт, напряжение 380 В, до 24 000 об/мин, цанга ER25, водяное охлаждение, размер 125×298 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz125-5.5kw-ru.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/equipment-data/changsheng-gdz-125-5-5/2.jpg</g:additional_image_link>
@@ -212,40 +947,200 @@
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>52710 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-125-5.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>5.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER25</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., класс P4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>125×298 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>22 кг</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20014</g:id>
-      <title>Шпиндель Changsheng GDZ-65-800A 65×158 0.8 кВт</title>
-      <description>Компактный шпиндель 800 Вт с водяным охлаждением и укороченным корпусом Ø65×158 мм на двух подшипниках. Работает от частотного преобразователя (220 В, 400 Гц), цанга ER11 — для фрез с хвостовиком до 7 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-65-800A 0,8 кВт, водяное охлаждение, 65 мм, длина 158 мм, 220 В, ER11</title>
+      <description>Электрошпиндель для ЧПУ 0,8 кВт (водяное охлаждение, корпус Ø65 мм, 220 В, цанга ER11, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Компактный шпиндель 800 Вт с водяным охлаждением и укороченным корпусом Ø65×158 мм на двух подшипниках. Работает от частотного преобразователя (220 В, 400 Гц), цанга ER11 — для фрез с хвостовиком до 7 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-65-800a-65x158.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz65-800a-65x158-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>11000 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-65-800A</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>0.8 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>2 шт., класс P4, серия 7 (SKF — по описанию продавца)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>65×158 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>2.5 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20015</g:id>
-      <title>Шпиндель Changsheng GDZ-65-800A 65×195 0.8 кВт</title>
-      <description>Шпиндель 800 Вт с водяным охлаждением в корпусе Ø65×195 мм на четырёх подшипниках: жёстче и стабильнее короткой двухподшипниковой версии. Питание от частотного преобразователя 220 В, 400 Гц, цанга ER11.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-65-800A 0,8 кВт, водяное охлаждение, 65 мм, длина 195 мм, 220 В, ER11</title>
+      <description>Электрошпиндель для ЧПУ 0,8 кВт (водяное охлаждение, корпус Ø65 мм, 220 В, цанга ER11, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель 800 Вт с водяным охлаждением в корпусе Ø65×195 мм на четырёх подшипниках: жёстче и стабильнее короткой двухподшипниковой версии. Питание от частотного преобразователя 220 В, 400 Гц, цанга ER11.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-65-800a-65x195.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz65-800a-65x195-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>13990 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-65-800A</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>0.8 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., TPI (2×7002C + 2×7000C)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>65×195 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>3 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20016</g:id>
-      <title>Шпиндель Changsheng GDZ-80-1.5 80×188 1.5 кВт</title>
-      <description>Популярный шпиндель 1,5 кВт с водяным охлаждением для станков 3040/6040: корпус Ø80×188 мм, консистентная смазка. Питание от частотного преобразователя 220 В, 400 Гц, цанга ER11 (хвостовик до 7 мм).</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-80-1.5 1,5 кВт, водяное охлаждение, 80 мм, длина 188 мм, 220 В, ER11</title>
+      <description>Электрошпиндель для ЧПУ 1,5 кВт (водяное охлаждение, корпус Ø80 мм, 220 В, цанга ER11, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Популярный шпиндель 1,5 кВт с водяным охлаждением для станков 3040/6040: корпус Ø80×188 мм, консистентная смазка. Питание от частотного преобразователя 220 В, 400 Гц, цанга ER11 (хвостовик до 7 мм).</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-80-1-5-80x188.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz80-1.5-80x188-ru.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/equipment-data/changsheng-gdz-80-1-5-80x188/2.jpg</g:additional_image_link>
@@ -254,184 +1149,804 @@
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>11000 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-80-1.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>1.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>TPI (7002C P4)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×188 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>4 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20017</g:id>
-      <title>Шпиндель Changsheng GDZ-80-1.5 80×206 (4 подшипника) 1.5 кВт</title>
-      <description>Удлинённая версия шпинделя 1,5 кВт с водяным охлаждением: корпус Ø80×206 мм, четыре подшипника. В комплекте авиационный разъём и цанга ER11 с гайкой.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-80-1.5 1,5 кВт, водяное охлаждение, 80 мм, длина 206 мм, 220 В, ER11</title>
+      <description>Электрошпиндель для ЧПУ 1,5 кВт (водяное охлаждение, корпус Ø80 мм, 220 В, цанга ER11, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Удлинённая версия шпинделя 1,5 кВт с водяным охлаждением: корпус Ø80×206 мм, четыре подшипника. В комплекте авиационный разъём и цанга ER11 с гайкой.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-80-1-5-80x206.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz80-1.5-80x206-ru.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/changsheng-gdz80-1.5-80x206-ru-2.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>13110 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-80-1.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>1.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное (трубка 5/8 мм)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., TPI</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×206 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>4.4 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20018</g:id>
-      <title>Шпиндель Changsheng GDZ-65-800A (42 000 об/мин) 0.8 кВт</title>
-      <description>Сверхвысокооборотная версия шпинделя GDZ-65-800A: 42 000 об/мин при частоте 700 Гц. Нужен преобразователь частоты, выдающий 700 Гц.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-65-800A 0,8 кВт, водяное охлаждение, 65 мм, длина 195 мм, 220 В, ER11, 42 000 об/мин</title>
+      <description>Электрошпиндель для ЧПУ 0,8 кВт (водяное охлаждение, корпус Ø65 мм, 220 В, цанга ER11, 42 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 700 Гц, сам преобразователь не входит. Сверхвысокооборотная версия шпинделя GDZ-65-800A: 42 000 об/мин при частоте 700 Гц. Нужен преобразователь частоты, выдающий 700 Гц.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-65-800a-42000.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz65-800a-42k-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>20150 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-65-800A</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>0.8 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>700 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>42000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., класс P4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>65×195 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>3.0 кг</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20019</g:id>
-      <title>Шпиндель Changsheng GDZ-65-800A 0,8 кВт — комплект из 5 предметов</title>
-      <description>Готовый комплект для небольшого фрезерно-гравировального станка: шпиндель GDZ-65-800A с водяным охлаждением, преобразователь частоты HJ200 на 1,5 кВт, погружная помпа (напор 2,5 м), кронштейн с внутренним диаметром 65 мм и трёхжильный кабель 3 м.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-65-800A 0,8 кВт, водяное охлаждение, 65 мм, длина 195 мм, 220 В, ER11, комплект с частотником HJ200 и помпой</title>
+      <description>Комплект: электрошпиндель для ЧПУ 0,8 кВт (водяное охлаждение) с частотным преобразователем (частотником) HJ200 1,5 кВт, погружной помпой, кронштейном и кабелем 3 м. Готовый комплект для небольшого фрезерно-гравировального станка: шпиндель GDZ-65-800A с водяным охлаждением, преобразователь частоты HJ200 на 1,5 кВт, погружная помпа (напор 2,5 м), кронштейн с внутренним диаметром 65 мм и трёхжильный кабель 3 м.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-65-800a-komplekt.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz65-800a-kit-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>19270 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-65-800A</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>0.8 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>65×195 мм</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20020</g:id>
-      <title>Шпиндель Changsheng 80×188 1,5 кВт — комплект из 5 предметов</title>
-      <description>Комплект для станков 3040/4060: шпиндель 1,5 кВт Ø80 мм с водяным охлаждением, преобразователь частоты HJ200 на 1,5 кВт, погружная помпа (напор 2,5 м), кронштейн с внутренним диаметром 80 мм и кабель 3 м.</description>
+      <title>Шпиндель для ЧПУ Changsheng 1,5 кВт, водяное охлаждение, 80 мм, длина 188 мм, 220 В, ER11, комплект с частотником HJ200 и помпой</title>
+      <description>Комплект: электрошпиндель для ЧПУ 1,5 кВт (водяное охлаждение) с частотным преобразователем (частотником) HJ200 1,5 кВт, погружной помпой, кронштейном и кабелем 3 м. Комплект для станков 3040/4060: шпиндель 1,5 кВт Ø80 мм с водяным охлаждением, преобразователь частоты HJ200 на 1,5 кВт, погружная помпа (напор 2,5 м), кронштейн с внутренним диаметром 80 мм и кабель 3 м.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-80-1-5kw-komplekt.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-80x188-1.5kw-kit-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>21030 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
+      <g:brand>Changsheng</g:brand>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>1.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×188 мм</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>20021</g:id>
-      <title>Шпиндель Changsheng GDZ-80F-1.5 (воздушное) 1.5 кВт</title>
-      <description>Шпиндель с воздушным охлаждением (вентилятор на заднем торце) — не нужна помпа и система охлаждения. Передняя часть Ø59 мм, вылет вала 34 мм.</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-80F-1.5 1,5 кВт, воздушное охлаждение, 80 мм, длина 195 мм, 220 В, ER16</title>
+      <description>Электрошпиндель для ЧПУ 1,5 кВт (воздушное охлаждение, корпус Ø80 мм, 220 В, цанга ER16, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель с воздушным охлаждением (вентилятор на заднем торце) — не нужна помпа и система охлаждения. Передняя часть Ø59 мм, вылет вала 34 мм.</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-80f-1-5.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz80f-1.5-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>14520 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-80F-1.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с воздушным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>1.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., класс P4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×195 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>4.3 кг</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20022</g:id>
-      <title>Шпиндель Changsheng GDZ-125-5.5 125×320 («пуля») 5.5 кВт</title>
-      <description>Вариант шпинделя 5,5 кВт Ø125 мм с удлинённой конусной передней частью («пуля»).</description>
+      <title>Шпиндель для ЧПУ Changsheng GDZ-125-5.5 5,5 кВт, водяное охлаждение, 125 мм, длина 320 мм, 380 В, ER25</title>
+      <description>Электрошпиндель для ЧПУ 5,5 кВт (водяное охлаждение, корпус Ø125 мм, 380 В, цанга ER25, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Вариант шпинделя 5,5 кВт Ø125 мм с удлинённой конусной передней частью («пуля»).</description>
       <link>https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5-125x320.html</link>
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz125-5.5-320-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>52710 RUB</g:price>
-      <g:brand>Changsheng (Чаншэн)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:brand>Changsheng</g:brand>
+      <g:mpn>GDZ-125-5.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>5.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>10А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER25</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., керамические шариковые, класс P4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>125×320 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>25 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гарантия</g:attribute_name>
+        <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20023</g:id>
-      <title>Шпиндель Tongsheng THD-65-800C 0.8 кВт</title>
-      <description>Шпиндель Tongsheng THD-65-800C для фрезерно-гравировальных станков с ЧПУ: мощность 0,8 кВт, напряжение 220 В, до 24 000 об/мин, цанга ER11, водяное охлаждение, размер 65×195 мм.</description>
+      <title>Шпиндель для ЧПУ Tongsheng THD-65-800C 0,8 кВт, водяное охлаждение, 65 мм, длина 195 мм, 220 В, ER11</title>
+      <description>Электрошпиндель для ЧПУ 0,8 кВт (водяное охлаждение, корпус Ø65 мм, 220 В, цанга ER11, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель Tongsheng THD-65-800C для фрезерно-гравировальных станков с ЧПУ: мощность 0,8 кВт, напряжение 220 В, до 24 000 об/мин, цанга ER11, водяное охлаждение, размер 65×195 мм.</description>
       <link>https://чпу-склад.рф/spindles/tongsheng-thd-65-800c.html</link>
       <g:image_link>https://чпу-склад.рф/images/tongsheng-thd65-800c-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>13990 RUB</g:price>
       <g:brand>Tongsheng</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:mpn>THD-65-800C</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>0.8 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт.</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>65×195 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>3.0 кг</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20024</g:id>
-      <title>Шпиндель Tongsheng THD-80-2.2C 2.2 кВт</title>
-      <description>Низкооборотный шпиндель (12 000 об/мин) с повышенным крутящим моментом — подходит для фрезерования металла и твёрдых пород дерева.</description>
+      <title>Шпиндель для ЧПУ Tongsheng THD-80-2.2C 2,2 кВт, 80 мм, длина 213 мм, 220 В, ER20, 12 000 об/мин</title>
+      <description>Электрошпиндель для ЧПУ 2,2 кВт (корпус Ø80 мм, 220 В, цанга ER20, 12 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Низкооборотный шпиндель (12 000 об/мин) с повышенным крутящим моментом — подходит для фрезерования металла и твёрдых пород дерева.</description>
       <link>https://чпу-склад.рф/spindles/tongsheng-thd-80-2-2c.html</link>
       <g:image_link>https://чпу-склад.рф/images/tongsheng-thd80-2.2c-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>27190 RUB</g:price>
       <g:brand>Tongsheng</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:mpn>THD-80-2.2C</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2.2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>12000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×213 мм</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20025</g:id>
-      <title>Шпиндель Tongsheng THD-80-1.5 1.5 кВт</title>
-      <description>Шпиндель 1,5 кВт с водяным охлаждением в корпусе Ø80×190 мм. Продавец позиционирует модель для многошпиндельных станков; корпус не влагозащищённый. Питание от частотного преобразователя 220 В, 400 Гц, цанга ER11.</description>
+      <title>Шпиндель для ЧПУ Tongsheng THD-80-1.5 1,5 кВт, водяное охлаждение, 80 мм, длина 190 мм, 220 В, ER11</title>
+      <description>Электрошпиндель для ЧПУ 1,5 кВт (водяное охлаждение, корпус Ø80 мм, 220 В, цанга ER11, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель 1,5 кВт с водяным охлаждением в корпусе Ø80×190 мм. Продавец позиционирует модель для многошпиндельных станков; корпус не влагозащищённый. Питание от частотного преобразователя 220 В, 400 Гц, цанга ER11.</description>
       <link>https://чпу-склад.рф/spindles/tongsheng-thd-80-1-5.html</link>
       <g:image_link>https://чпу-склад.рф/images/tongsheng-thd80-1.5-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>11000 RUB</g:price>
       <g:brand>Tongsheng</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:mpn>THD-80-1.5</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>1.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>6А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER11</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>80×190 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>4.1 кг</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>20026</g:id>
-      <title>Шпиндель Jingyi серии 6, 2,2 кВт ER20 (квадратный, воздушное)</title>
-      <description>Компактный квадратный шпиндель с воздушным охлаждением и пылезащитой; монтажная плита 165×110 мм, 8 сквозных отверстий Ø7 мм (шаг 35 мм). У продавца обозначен как шпиндель для станков сверления боковых отверстий («серия 6»).</description>
+      <title>Шпиндель для ЧПУ Jingyi серии 6 2,2 кВт, воздушное охлаждение, квадратный, 220 В, ER20</title>
+      <description>Квадратный электрошпиндель для ЧПУ 2,2 кВт (воздушное охлаждение, корпус Ø165 мм, 220 В, цанга ER20): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Компактный квадратный шпиндель с воздушным охлаждением и пылезащитой; монтажная плита 165×110 мм, 8 сквозных отверстий Ø7 мм (шаг 35 мм). У продавца обозначен как шпиндель для станков сверления боковых отверстий («серия 6»).</description>
       <link>https://чпу-склад.рф/spindles/jingyi-2-2kw-er20-air.html</link>
       <g:image_link>https://чпу-склад.рф/images/jingyi-2.2kw-er20-air-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>18040 RUB</g:price>
       <g:brand>Jingyi</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с воздушным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2.2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>165×80×73 мм, передняя часть Ø60 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>4.66 кг</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>20027</g:id>
-      <title>Шпиндель 6,0 кВт ER32 380 В (квадратный, воздушное)</title>
-      <description>Мощный квадратный шпиндель с воздушным охлаждением и цангой ER32 (инструмент до 20 мм) для раскроя и фрезерования массива, фанеры, МДФ на станках с трёхфазным питанием 380 В.</description>
+      <title>Шпиндель для ЧПУ 6,0 кВт, воздушное охлаждение, квадратный, 380 В, ER32, 18 000 об/мин</title>
+      <description>Квадратный электрошпиндель для ЧПУ 6,0 кВт (воздушное охлаждение, 380 В, цанга ER32, 18 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника). Мощный квадратный шпиндель с воздушным охлаждением и цангой ER32 (инструмент до 20 мм) для раскроя и фрезерования массива, фанеры, МДФ на станках с трёхфазным питанием 380 В.</description>
       <link>https://чпу-склад.рф/spindles/shpindel-6kw-er32-air-380v.html</link>
       <g:image_link>https://чпу-склад.рф/images/spindle-6kw-er32-air-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>39510 RUB</g:price>
-      <g:brand>Другие модели (производитель уточняется)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с воздушным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>6.0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>18000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER32</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Воздушное</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>20028</g:id>
-      <title>Шпиндель THD-3.5K 3,5 кВт ER20 380 В (квадратный, воздушное)</title>
-      <description>Квадратный шпиндель с воздушным охлаждением и монтажной плитой (фланцем) 186×134 мм: 10 сквозных отверстий Ø7 мм с шагом 35 мм.</description>
+      <title>Шпиндель для ЧПУ THD-3.5K 3,5 кВт, воздушное охлаждение, квадратный, 380 В, ER20, 18 000 об/мин</title>
+      <description>Квадратный электрошпиндель для ЧПУ 3,5 кВт (воздушное охлаждение, 380 В, цанга ER20, 18 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 300 Гц, сам преобразователь не входит. Квадратный шпиндель с воздушным охлаждением и монтажной плитой (фланцем) 186×134 мм: 10 сквозных отверстий Ø7 мм с шагом 35 мм.</description>
       <link>https://чпу-склад.рф/spindles/thd-3-5k-er20-380v.html</link>
       <g:image_link>https://чпу-склад.рф/images/thd-3.5k-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>31590 RUB</g:price>
-      <g:brand>Другие модели (производитель уточняется)</g:brand>
-      <g:product_type>Шпиндели</g:product_type>
+      <g:mpn>THD-3.5K</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с воздушным охлаждением</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>3.5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8.8А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>300 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>18000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>корпус 105×102 мм, плита 186×134 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>7.8 кг</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>controller-ps070z301-10-1</g:id>
       <title>Автономный контроллер ЧПУ PS070Z301, экран 10,1″ усиленный</title>
-      <description>Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Усиленный сенсорный экран 10,1″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика), карту памяти TF 32 ГБ или без неё и длину контроллера. Длинный контроллер нужен, если требуются раздельные сигналы «дом» по осям, управление магазином инструментов без IO-модуля или подключение пульта одним кабелем.</description>
+      <description>Контроллер ЧПУ (блок управления станком). Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Усиленный сенсорный экран 10,1″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика), карту памяти TF 32 ГБ или без неё и длину контроллера. Длинный контроллер нужен, если требуются раздельные сигналы «дом» по осям, управление магазином инструментов без IO-модуля или подключение пульта одним кабелем.</description>
       <link>https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-10-1-usilennyj.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/ps070z301-10-1.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/ps070z301-controller.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>93920 RUB</g:price>
-      <g:product_type>Контроллеры ЧПУ</g:product_type>
+      <g:mpn>PS070Z301</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>PS070Z301</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>3, 4 или 5 осей, контроллер на 6 осей</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>RTCP и 3+2</g:attribute_name>
+        <g:attribute_value>активация через продавца (отдельная услуга)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание контроллера</g:attribute_name>
+        <g:attribute_value>24 В, 1 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сигналы управления приводами</g:attribute_name>
+        <g:attribute_value>STEP/DIR, 5 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контроллер (короткий)</g:attribute_name>
+        <g:attribute_value>145×90×40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран 10,1″ усиленный</g:attribute_name>
+        <g:attribute_value>275,4×178×24 мм, вырез 266,4×169 мм, область экрана 222,7×125,3 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сертификат</g:attribute_name>
+        <g:attribute_value>РОСС RU.НВ78.Н05047</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>controller-ps070z301-7-usilennyj</g:id>
       <title>Автономный контроллер ЧПУ PS070Z301, экран 7″ усиленный</title>
-      <description>Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Усиленный сенсорный экран 7″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика), карту памяти TF 32 ГБ или без неё и длину контроллера. Длинный контроллер нужен, если требуются раздельные сигналы «дом» по осям, управление магазином инструментов без IO-модуля или подключение пульта одним кабелем.</description>
+      <description>Контроллер ЧПУ (блок управления станком). Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Усиленный сенсорный экран 7″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика), карту памяти TF 32 ГБ или без неё и длину контроллера. Длинный контроллер нужен, если требуются раздельные сигналы «дом» по осям, управление магазином инструментов без IO-модуля или подключение пульта одним кабелем.</description>
       <link>https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-7-usilennyj.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/ps070z301-7-usilennyj.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/ps070z301-controller.jpg</g:additional_image_link>
@@ -439,13 +1954,54 @@
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>75500 RUB</g:price>
-      <g:product_type>Контроллеры ЧПУ</g:product_type>
+      <g:mpn>PS070Z301</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>PS070Z301</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>3, 4 или 5 осей, контроллер на 6 осей</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>RTCP и 3+2</g:attribute_name>
+        <g:attribute_value>активация через продавца (отдельная услуга)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание контроллера</g:attribute_name>
+        <g:attribute_value>24 В, 1 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сигналы управления приводами</g:attribute_name>
+        <g:attribute_value>STEP/DIR, 5 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контроллер (короткий)</g:attribute_name>
+        <g:attribute_value>145×90×40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран 7″ усиленный</g:attribute_name>
+        <g:attribute_value>210×149,5×28,4 мм, вырез 198×137 мм, область экрана 154,1×85,9 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сертификат</g:attribute_name>
+        <g:attribute_value>РОСС RU.НВ78.Н05047</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>controller-ps070z301-7-montazhnyj</g:id>
       <title>Автономный контроллер ЧПУ PS070Z301, экран 7″ монтажный</title>
-      <description>Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Монтажный сенсорный экран 7″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика) и карту памяти TF 32 ГБ или без неё.</description>
+      <description>Контроллер ЧПУ (блок управления станком). Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Монтажный сенсорный экран 7″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика) и карту памяти TF 32 ГБ или без неё.</description>
       <link>https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-7-montazhnyj.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/ps070z301-7-montazhnyj.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/ps070z301-controller.jpg</g:additional_image_link>
@@ -453,33 +2009,156 @@
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>64450 RUB</g:price>
-      <g:product_type>Контроллеры ЧПУ</g:product_type>
+      <g:mpn>PS070Z301</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>PS070Z301</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>3, 4 или 5 осей, контроллер на 6 осей</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>RTCP и 3+2</g:attribute_name>
+        <g:attribute_value>активация через продавца (отдельная услуга)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание контроллера</g:attribute_name>
+        <g:attribute_value>24 В, 1 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сигналы управления приводами</g:attribute_name>
+        <g:attribute_value>STEP/DIR, 5 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контроллер (короткий)</g:attribute_name>
+        <g:attribute_value>145×90×40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран 7″ монтажный</g:attribute_name>
+        <g:attribute_value>218,1×150×22,5 мм, вырез 200,08×133,92 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сертификат</g:attribute_name>
+        <g:attribute_value>РОСС RU.НВ78.Н05047</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>controller-ps070z301-4-3-montazhnyj</g:id>
       <title>Автономный контроллер ЧПУ PS070Z301, экран 4,3″ монтажный</title>
-      <description>Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Монтажный сенсорный экран 4,3″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика) и карту памяти TF 32 ГБ или без неё.</description>
+      <description>Контроллер ЧПУ (блок управления станком). Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Монтажный сенсорный экран 4,3″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика) и карту памяти TF 32 ГБ или без неё.</description>
       <link>https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-4-3-montazhnyj.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/ps070z301-4-3-montazhnyj.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/ps070z301-controller.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>55250 RUB</g:price>
-      <g:product_type>Контроллеры ЧПУ</g:product_type>
+      <g:mpn>PS070Z301</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>PS070Z301</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>3, 4 или 5 осей, контроллер на 6 осей</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>RTCP и 3+2</g:attribute_name>
+        <g:attribute_value>активация через продавца (отдельная услуга)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание контроллера</g:attribute_name>
+        <g:attribute_value>24 В, 1 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сигналы управления приводами</g:attribute_name>
+        <g:attribute_value>STEP/DIR, 5 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контроллер (короткий)</g:attribute_name>
+        <g:attribute_value>145×90×40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран 4,3″ монтажный</g:attribute_name>
+        <g:attribute_value>139,5×97,5×21 мм, экран 97×56 мм, вырез 128,09×86,1 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сертификат</g:attribute_name>
+        <g:attribute_value>РОСС RU.НВ78.Н05047</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>controller-ps070z301-4-3-ruchnoj</g:id>
       <title>Автономный контроллер ЧПУ PS070Z301, экран 4,3″ ручной</title>
-      <description>Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Ручной сенсорный экран 4,3″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика) и карту памяти TF 32 ГБ или без неё.</description>
+      <description>Контроллер ЧПУ (блок управления станком). Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Ручной сенсорный экран 4,3″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика) и карту памяти TF 32 ГБ или без неё.</description>
       <link>https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-4-3-ruchnoj.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/ps070z301-4-3-ruchnoj.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/ps070z301-controller.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>52180 RUB</g:price>
-      <g:product_type>Контроллеры ЧПУ</g:product_type>
+      <g:mpn>PS070Z301</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>PS070Z301</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>3, 4 или 5 осей, контроллер на 6 осей</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>RTCP и 3+2</g:attribute_name>
+        <g:attribute_value>активация через продавца (отдельная услуга)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание контроллера</g:attribute_name>
+        <g:attribute_value>24 В, 1 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сигналы управления приводами</g:attribute_name>
+        <g:attribute_value>STEP/DIR, 5 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контроллер (короткий)</g:attribute_name>
+        <g:attribute_value>145×90×40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран 4,3″ ручной</g:attribute_name>
+        <g:attribute_value>125×80×32 мм, экран 97×56 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сертификат</g:attribute_name>
+        <g:attribute_value>РОСС RU.НВ78.Н05047</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -491,7 +2170,22 @@
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>12280 RUB</g:price>
-      <g:product_type>Контроллеры ЧПУ</g:product_type>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Назначение</g:attribute_name>
+        <g:attribute_value>активация RTCP и 3+2 для контроллера PS070Z301</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Как оформляется</g:attribute_name>
+        <g:attribute_value>через продавца после покупки контроллера</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цена</g:attribute_name>
+        <g:attribute_value>12 280 ₽</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
   </channel>

@@ -26,6 +26,7 @@ require('./sync-content.js');
 
 const { SPINDLES, SPINDLES_RETIRED = [], SPINDLE_SPEC_LABELS, spindleTitle, spindlePhotos, spindleMainPhoto } = require(path.join(ROOT, 'data', 'spindles.js'));
 const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
+const FK = require('./feed-keywords.js');
 const { PRODUCTS, PRODUCT_CATS } = require(path.join(ROOT, 'data', 'products.js'));
 const today = new Date().toISOString().slice(0, 10);
 
@@ -183,7 +184,10 @@ function specsRows(s, withBrand) {
 }
 
 function metaDescription(s) {
-  return `${s.model} (арт. ${s.sku}): ${s.short}. ${s.price ? 'Цена ' + priceText(s) + '.' : 'Цена по запросу.'} Характеристики, фото, применение — ЧПУ-склад.`;
+  // ключевые слова (электрошпиндель, мощность, охлаждение) берутся из данных карточки, см. scripts/feed-keywords.js
+  const pr = FK.spindleParts(s);
+  const lead = `${/квадрат/i.test(s.model) ? 'Квадратный электрошпиндель' : 'Электрошпиндель'} для ЧПУ${pr.kw ? ' ' + pr.kw : ''} ${s.model.replace(/^Шпиндель\s+/i, '')}`.replace(/\s+/g, ' ').trim();
+  return `${lead} (арт. ${s.sku}): ${s.short}. ${s.price ? 'Цена ' + priceText(s) + '.' : 'Цена по запросу.'} Характеристики, фото, применение — ЧПУ-склад.`;
 }
 
 const NAV = p => `<header>
@@ -442,7 +446,7 @@ function lightboxHtml(s) {
 
 function detailPage(s) {
   const url = `${SITE}/spindles/${s.slug}.html`;
-  const title = `${spindleTitle(s)} для ЧПУ — характеристики и цена | ЧПУ-склад`;
+  const title = `${FK.spindleTitle(s)} — цена и характеристики | ЧПУ-склад`;
   const desc = metaDescription(s);
   const photos = spindlePhotos(s);
   const imgAbsList = photos.map(photoAbs);
