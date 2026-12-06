@@ -25,7 +25,8 @@
  * в фид не попадают — печатается отчёт, почему исключены.
  *
  * availability=in stock: товар выложен на сайте с ценой; отдельного склада в данных нет.
- * identifier_exists=no: GTIN/MPN производителя в каталоге нет, артикул магазина в MPN не ставим.
+ * identifier_exists=no ставится, когда нет пары бренд + MPN. MPN = модель производителя из названия (GDZ-80-2.2B, HY01D523B…),
+ * артикул магазина (20001…) в MPN не ставится. Заголовки и описания с ключевыми словами собирает scripts/feed-keywords.js.
  */
 'use strict';
 const fs = require('fs');
@@ -38,6 +39,7 @@ const OUT = path.join(ROOT, 'feeds', 'google-merchant.xml');
 const { SPINDLES, spindleTitle, spindlePhotos, spindleMainPhoto } = require(path.join(ROOT, 'data', 'spindles.js'));
 const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
 const { PRODUCTS, PRODUCT_CATS } = require(path.join(ROOT, 'data', 'products.js'));
+const K = require('./feed-keywords.js');
 
 const esc = s => String(s == null ? '' : s)
   .replace(/&/g, '&amp;')
@@ -84,6 +86,12 @@ const descText = (item, fallback) => {
   return text;
 };
 
+// Ключевая фраза с синонимами в начале описания, затем текст карточки (лимит Google: 5000 знаков)
+const leadJoin = (lead, text) => {
+  const r = [lead, text].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+  return r.length > 5000 ? r.slice(0, 4999).trim() : r;
+};
+
 const skipped = [];
 const items = [];
 
@@ -107,12 +115,14 @@ for (const p of PRODUCTS) {
   consider({
     gid: p.id,
     sku: p.sku,
-    title: p.title,
-    description: descText(p),
+    title: K.productTitle(p),
+    description: leadJoin((K.CAT_LEAD[p.cat] || (() => ''))(p), descText(p)),
     pageRel: p.slug ? 'products/' + p.slug + '.html' : '',
     photos: firstPhoto(p.img, p.photos),
-    brand: p.brand || '',
-    productType: (PRODUCT_CATS && p.cat && PRODUCT_CATS[p.cat]) || p.cat || 'Товары',
+    brand: p.brand || K.productBrand(p),
+    mpn: K.productMpn(p),
+    details: K.productDetails(p),
+    productType: 'Станки и комплектующие ЧПУ > ' + ((PRODUCT_CATS && p.cat && PRODUCT_CATS[p.cat]) || p.cat || 'Товары'),
     price: p.price,
     source: 'PRODUCTS'
   });
@@ -125,27 +135,31 @@ for (const s of SPINDLES) {
   consider({
     gid: String(s.sku),
     sku: s.sku,
-    title,
-    description: descText(s, s.short),
+    title: K.spindleTitle(s),
+    description: leadJoin(K.spindleLead(s), descText(s, s.short)),
     pageRel: s.slug ? 'spindles/' + s.slug + '.html' : '',
     photos: firstPhoto(main, extra),
-    brand: s.brand || '',
-    productType: 'Шпиндели',
+    brand: K.spindleParts(s).brand,
+    mpn: K.spindleMpn(s.model),
+    details: K.spindleDetails(s),
+    productType: K.spindleType(s),
     price: s.price,
     source: 'SPINDLES'
   });
 }
 
 for (const m of MACHINES) {
+  const keep = m.id === 'cnc-3040'; // 3040 не трогаем: заголовок, описание и поля как были
   consider({
     gid: m.id,
     sku: m.sku,
-    title: m.title,
-    description: descText(m, m.short),
+    title: keep ? m.title : K.machineTitle(m),
+    description: keep ? descText(m, m.short) : leadJoin(K.machineLead(), descText(m, m.short)),
+    details: keep ? [] : K.machineDetails(m),
     pageRel: m.link || (m.slug ? 'machines/' + m.slug + '.html' : ''),
     photos: firstPhoto(m.img, m.photos),
     brand: m.brand || '',
-    productType: 'Станки ЧПУ',
+    productType: keep ? 'Станки ЧПУ' : 'Станки и комплектующие ЧПУ > Станки ЧПУ',
     price: m.price,
     source: 'MACHINES'
   });
@@ -183,8 +197,17 @@ const body = items.map(it => {
   lines.push('      <g:condition>new</g:condition>');
   lines.push(`      <g:price>${Number(it.price)} RUB</g:price>`);
   if (it.brand) lines.push(`      <g:brand>${esc(it.brand)}</g:brand>`);
+  if (it.mpn) lines.push(`      <g:mpn>${esc(it.mpn)}</g:mpn>`);
   if (it.productType) lines.push(`      <g:product_type>${esc(it.productType)}</g:product_type>`);
-  lines.push('      <g:identifier_exists>no</g:identifier_exists>');
+  for (const [sec, name, val] of (it.details || []).slice(0, 40)) {
+    lines.push('      <g:product_detail>');
+    lines.push(`        <g:section_name>${esc(sec)}</g:section_name>`);
+    lines.push(`        <g:attribute_name>${esc(name)}</g:attribute_name>`);
+    lines.push(`        <g:attribute_value>${esc(val)}</g:attribute_value>`);
+    lines.push('      </g:product_detail>');
+  }
+  // GTIN у товаров нет; при наличии бренда и MPN Google признаёт идентификатор, иначе ставим no
+  if (!(it.brand && it.mpn)) lines.push('      <g:identifier_exists>no</g:identifier_exists>');
   lines.push('    </item>');
   return lines.join('\n');
 }).join('\n');
