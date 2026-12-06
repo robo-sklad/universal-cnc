@@ -95,7 +95,6 @@ var CATALOG = [
   {"id":"ballscrew-1605","sku":"30004","title":"ШВП 1605 (500 мм) с гайкой","price":6800,"cat":"mechanics","desc":"Шарико-винтовая передача"},
   {"id":"driver-tb6600","sku":"30005","title":"Драйвер шагового двигателя TB6600","price":2900,"cat":"electronics","desc":"4 А, надёжный"},
   {"id":"stepper-nema23","sku":"30006","title":"Шаговый двигатель NEMA 23 (2.8 Нм)","price":4500,"cat":"electronics","desc":"Для станков ЧПУ"},
-  {"id":"collet-er20","sku":"30007","title":"Набор цанг ER20 (13 шт)","price":2100,"cat":"consumables","desc":"Для шпинделей с ER20"},
   {"id":"coolant-5l","sku":"30008","title":"СОЖ для ЧПУ (5 л)","price":1200,"cat":"consumables","desc":"Смазочно-охлаждающая жидкость"},
   {"id":"cncv4","sku":"30009","title":"Программа CNCV4 (расширенная)","price":0,"cat":"software","desc":"Управление станками ЧПУ","link":"program/CNCV4.html"},
   {"id":"freza-3mm","sku":"30010","title":"Фреза концевая 3 мм","price":450,"cat":"tools","desc":"Концевая фреза, диаметр 3 мм"},

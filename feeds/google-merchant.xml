@@ -1890,6 +1890,38 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>collet-er20</g:id>
+      <title>Набор цанг ER20 (13 шт, от 1 до 13 мм)</title>
+      <description>Цанги ER16 для цангового патрона шпинделя ЧПУ. Набор цанг ER20, 13 шт, для шпинделей с цанговым патроном ER20. В наборе цанги диаметром от 1 до 13 мм: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 и 13 мм.</description>
+      <link>https://чпу-склад.рф/products/nabor-cang-er20-13-sht.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/nabor-cang-er20-13.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2100 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Расходники</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Стандарт</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Количество</g:attribute_name>
+        <g:attribute_value>13 шт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диапазон</g:attribute_name>
+        <g:attribute_value>от 1 до 13 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплектация</g:attribute_name>
+        <g:attribute_value>1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 и 13 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>controller-ps070z301-10-1</g:id>
       <title>Автономный контроллер ЧПУ PS070Z301, экран 10,1″ усиленный</title>
       <description>Контроллер ЧПУ (блок управления станком). Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Усиленный сенсорный экран 10,1″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика), карту памяти TF 32 ГБ или без неё и длину контроллера. Длинный контроллер нужен, если требуются раздельные сигналы «дом» по осям, управление магазином инструментов без IO-модуля или подключение пульта одним кабелем.</description>
