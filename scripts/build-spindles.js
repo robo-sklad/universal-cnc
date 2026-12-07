@@ -848,7 +848,8 @@ ${NAV('../')}
         </div>
     </div>
 ${payBlock(m.sku, payTitle, payPrice)}    <div class="section">
-        ${description}
+        ${description}${m.id === 'cnc-4060' ? `
+        <p>Школам, колледжам, техникумам и вузам: поставка по прямому договору, коммерческое предложение и порядок по ПП 1875 на <a href="../equipment/goszakupki.html">странице для госзаказчиков</a>.</p>` : ''}
     </div>
     ${relatedProductsHtml(m)}${tech}${m.id === 'cnc-6090fx' ? `
     <div class="section" style="text-align:center;">
