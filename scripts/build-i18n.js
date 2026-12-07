@@ -71,7 +71,8 @@ const label = (l, ru) => {
   return v || ru;
 };
 const fmtPrice = p => p.toLocaleString('ru-RU').replace(/\u00a0/g, ' ') + ' ₽';
-const priceOf = (l, it) => it.price ? fmtPrice(it.price) + (it.priceUsd ? ` <span class="price-usd">/ ${it.priceUsd} $</span>` : '') : DICT[l].ui.free;
+const onRequest = l => l === 'ru' ? 'Цена по запросу' : DICT[l].ui.onRequest;
+const priceOf = (l, it) => it.price ? fmtPrice(it.price) + (it.priceUsd ? ` <span class="price-usd">/ ${it.priceUsd} $</span>` : '') : (it.priceOnRequest ? onRequest(l) : DICT[l].ui.free);
 const specVal = (l, key, v) => {
   if (String(v).trim().toLowerCase() === 'уточнить') return DICT[l].ui.tbd;
   if (key === 'rpm' && /^\d+$/.test(String(v))) return Number(v).toLocaleString('ru-RU').replace(/\u00a0/g, ' ') + ' ' + tr(l, 'об/мин');
@@ -81,19 +82,19 @@ const specVal = (l, key, v) => {
 // --- единый список товаров для языковых страниц ---
 const MACHINE_LABELS = [['workArea', 'Рабочее поле (XYZ)'], ['spindlePower', 'Мощность шпинделя'], ['rpm', 'Максимальные обороты'], ['cooling', 'Охлаждение шпинделя'], ['drive', 'Привод осей'], ['rails', 'Направляющие'], ['control', 'Управление'], ['materials', 'Обрабатываемые материалы'], ['weightPacked', 'Вес с упаковкой']];
 const ITEMS = [
-  ...MACHINES.map(m => ({ kind: 'machines', id: m.id, sku: m.sku, slug: m.slug, cat: 'machines', title: m.title, price: m.price, img: m.img || '', techLink: m.techLink,
+  ...MACHINES.map(m => ({ kind: 'machines', id: m.id, sku: m.sku, slug: m.slug, cat: 'machines', title: m.title, price: m.price, priceOnRequest: !!m.priceOnRequest, img: m.img || '', techLink: m.techLink,
     short: m.short || m.desc || '',
     specs: MACHINE_LABELS.filter(([k]) => m.specs && m.specs[k]).map(([k, lbl]) => [lbl, k, m.specs[k]]) })),
   ...SPINDLES.map(s => ({ kind: 'spindles', id: s.id, sku: s.sku, slug: s.slug, cat: 'spindle', title: spindleTitle(s), price: s.price, priceUsd: s.priceUsd, img: spindleMainPhoto(s) || '',
     short: s.short || '', extraSearch: [s.brand, s.model, s.name, s.slug, (s.description || []).join(' ')].filter(Boolean).join(' '),
     specs: [['Производитель', null, s.brand.replace(/\s*\(.*\)$/, '')], ['Модель', null, s.model.replace(/^Шпиндель\s+/i, '')],
       ...SPINDLE_SPEC_LABELS.filter(([k]) => s.specs[k] != null && s.specs[k] !== '').map(([k, lbl]) => [lbl, k, s.specs[k]])] })),
-  ...PRODUCTS.filter(p => !p.ruOnly).map(p => ({ kind: 'products', id: p.id, sku: p.sku, slug: p.slug, cat: p.cat, title: p.title, price: p.price, img: p.img || '',
+  ...PRODUCTS.filter(p => !p.ruOnly).map(p => ({ kind: 'products', id: p.id, sku: p.sku, slug: p.slug, cat: p.cat, title: p.title, price: p.price, priceOnRequest: !!p.priceOnRequest, img: p.img || '',
     short: p.short || p.desc || '', extraSearch: [p.slug, p.brand, p.model, p.name].filter(Boolean).join(' '),
     specs: (p.specs || []).map(([lbl, v]) => [lbl, null, v]) })),
   ...CATALOG.map(c => ({ kind: null, id: c.id, sku: c.sku, cat: c.cat, title: c.title, price: c.price, img: c.img || '', short: c.short || c.desc || '', specs: [] }))
 ];
-for (const it of ITEMS) if (it.price == null || (it.kind && !(it.price > 0))) throw new Error('Нет цены: ' + it.id);
+for (const it of ITEMS) if (!it.priceOnRequest && (it.price == null || (it.kind && !(it.price > 0)))) throw new Error('Нет цены: ' + it.id);
 
 // --- адреса страниц и альтернативы ---
 const PAGES = []; // { key, ru: путь от корня, lang: l => путь от корня }
@@ -247,7 +248,7 @@ const contactsBlock = l => `<p>${esc(DICT[l].ui.askDelivery)}</p>
 // --- карточка товара ---
 function itemPage(l, it) {
   const ui = DICT[l].ui, file = `${l}/${it.kind}/${it.slug}.html`, pg = PAGES.find(p => p.key === 'item:' + it.id);
-  const title = tr(l, it.title), price = fmtPrice(it.price), cat = DICT[l].cats[it.cat];
+  const title = tr(l, it.title), price = it.price ? fmtPrice(it.price) : onRequest(l), cat = DICT[l].cats[it.cat];
   const imgAbs = it.img ? (/^https?:/.test(it.img) ? it.img : `${SITE}/${it.img}`) : '';
   const photo = it.img ? `<img src="${esc(/^https?:/.test(it.img) ? it.img : relFrom(file, it.img))}" alt="${esc(title)}">` : `<div class="no-photo">${esc(ui.photoTbd)}</div>`;
   const rows = [[label(l, 'Артикул'), it.sku], ...it.specs.map(([lbl, key, v]) => [label(l, lbl), specVal(l, key, v)])]
@@ -256,7 +257,7 @@ function itemPage(l, it) {
   const url = absUrl(file);
   const ld = [
     { '@context': 'https://schema.org', '@type': 'Product', name: title, description: `${cat}. ${DICT[l].catDesc[it.cat]}`, image: imgAbs || undefined, sku: it.sku, productID: it.id, url,
-      offers: { '@type': 'Offer', price: it.price, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' } },
+      ...(it.price ? { offers: { '@type': 'Offer', price: it.price, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' } } : {}) },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: ui.navHome, item: `${SITE}/${l}/` },
       { '@type': 'ListItem', position: 2, name: ui.navCatalog, item: `${SITE}/${l}/marketplace.html` },
