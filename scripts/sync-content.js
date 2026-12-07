@@ -109,6 +109,7 @@ function ensureIds(e, group, titleOf, noSlug) {
 }
 
 function price(e, allowZero) {
+  if (allowZero && (e.data.price == null || str(e.data.price) === '')) return 0;
   const p = Number(String(e.data.price).replace(/\s/g, '').replace(',', '.'));
   if (!Number.isFinite(p) || p < 0 || (!allowZero && p <= 0)) fail(`${e.file}: не указана цена (число больше 0)`);
   return Math.round(p);
@@ -149,12 +150,48 @@ const products = collections.products.map(e => {
   if (!str(d.title)) fail(`${e.file}: не указано название`);
   ensureIds(e, '3', x => x.title);
   const photos = normPhotos(d.photos);
+  // «Цена по запросу» (priceOnRequest: true): цена не указывается, на карточке вместо оплаты — запрос КП и счёта
+  const onRequest = d.priceOnRequest === true;
+  if (onRequest && Array.isArray(d.variants) && d.variants.length) fail(`${e.file}: priceOnRequest нельзя сочетать с вариантами (variants)`);
   const out = {
     id: d.id, sku: d.sku, slug: d.slug, cat: str(d.cat), title: str(d.title), short: str(d.short) || str(d.title),
-    price: price(e), img: photos[0] || '',
+    price: price(e, onRequest), img: photos[0] || '',
     specs: (Array.isArray(d.specs) ? d.specs : []).map(s => [str(s && s.name), str(s && s.value)]).filter(s => s[0] && s[1]),
     description: list(d.description)
   };
+  if (onRequest) out.priceOnRequest = true;
+  // карточка без языковых версий (на /en/, /kk/ и т.д. не попадает)
+  if (d.ruOnly === true) out.ruOnly = true;
+  if (str(d.brand)) out.brand = str(d.brand);
+  if (str(d.family)) { out.family = str(d.family); if (str(d.familyTitle)) out.familyTitle = str(d.familyTitle); }
+  // разделы карточки: [{ id, title, paragraphs: [...], items: [строка | {lead, text}], table: [{name, value}] }]
+  if (Array.isArray(d.sections) && d.sections.length) {
+    out.sections = d.sections.map((sec, i) => {
+      if (!sec || typeof sec !== 'object' || !str(sec.title)) fail(`${e.file}: у раздела ${i + 1} нет названия (title)`);
+      const o = { title: str(sec.title) };
+      if (str(sec.id)) { if (!/^[a-z0-9-]+$/.test(str(sec.id))) fail(`${e.file}: у раздела ${i + 1} плохой id (латиница, цифры, дефис)`); o.id = str(sec.id); }
+      const paragraphs = list(sec.paragraphs);
+      if (paragraphs.length) o.paragraphs = paragraphs;
+      const items = (Array.isArray(sec.items) ? sec.items : []).map(it => (it && typeof it === 'object') ? { lead: str(it.lead), text: str(it.text) } : { lead: '', text: str(it) }).filter(it => it.text);
+      if (items.length) o.items = items;
+      const table = (Array.isArray(sec.table) ? sec.table : []).map(r => [str(r && r.name), str(r && r.value)]).filter(r => r[0] && r[1]);
+      if (table.length) o.table = table;
+      if (!o.paragraphs && !o.items && !o.table) fail(`${e.file}: раздел «${o.title}» пустой`);
+      return o;
+    });
+  }
+  if (Array.isArray(d.faq) && d.faq.length) {
+    out.faq = d.faq.map((f, i) => {
+      if (!f || !str(f.q) || !str(f.a)) fail(`${e.file}: вопрос ${i + 1} без текста вопроса (q) или ответа (a)`);
+      return [str(f.q), str(f.a)];
+    });
+  }
+  if (Array.isArray(d.seeAlso) && d.seeAlso.length) {
+    out.seeAlso = d.seeAlso.map((l, i) => {
+      if (!l || !str(l.title) || !str(l.href)) fail(`${e.file}: ссылка ${i + 1} (seeAlso) без title или href`);
+      return { title: str(l.title), href: str(l.href).replace(/^\/+/, '') };
+    });
+  }
   if (photos.length > 1) out.photos = photos;
   // комплектации с разными ценами (маховик, карта TF, длина контроллера): админка их не редактирует, но при сохранении карточки поле сохраняет
   if (Array.isArray(d.variants) && d.variants.length) {
