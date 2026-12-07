@@ -131,55 +131,6 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
-      <g:id>cnc-3018-pro</g:id>
-      <title>Станок ЧПУ фрезерный 3018-PRO 0,1 кВт, рабочее поле 300×180×40 мм</title>
-      <description>Настольный фрезерно-гравировальный станок с ЧПУ начального уровня. Рабочее поле 300×180×40 мм, шпиндель 100 Вт, корпус из алюминиевого профиля, вес станка 6,6 кг — помещается на верстак или стол в классе. Управление — плата GRBL по USB, работа из Candle, LaserGRBL или LightBurn. Подходит для обучения основам ЧПУ, гравировки и раскроя дерева, фанеры, МДФ, акрила, ПВХ, кожи и мягких металлов. Дополнительно ставится лазерный модуль.</description>
-      <link>https://чпу-склад.рф/machines/cnc-3018-pro.html</link>
-      <g:image_link>https://чпу-склад.рф/equipment-data/cnc-3018-pro/photo-1.jpg</g:image_link>
-      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3018-pro/photo-2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3018-pro/photo-3.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:price>29990 RUB</g:price>
-      <g:product_type>Станки и комплектующие ЧПУ &gt; Станки ЧПУ</g:product_type>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Рабочее поле</g:attribute_name>
-        <g:attribute_value>300 × 180 × 40 мм</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Шпиндель</g:attribute_name>
-        <g:attribute_value>100 Вт</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Обороты</g:attribute_name>
-        <g:attribute_value>до 8 000 об/мин</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Привод осей</g:attribute_name>
-        <g:attribute_value>ШВП по осям X/Y/Z</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Направляющие</g:attribute_name>
-        <g:attribute_value>круглые направляющие</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Управление</g:attribute_name>
-        <g:attribute_value>GRBL (USB)</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Материалы</g:attribute_name>
-        <g:attribute_value>дерево, фанера, МДФ, акрил, ПВХ, кожа, ПП, мягкие металлы</g:attribute_value>
-      </g:product_detail>
-      <g:identifier_exists>no</g:identifier_exists>
-    </item>
-    <item>
       <g:id>cnc-4040</g:id>
       <title>Станок ЧПУ фрезерный 4040 2,2 кВт, водяное охлаждение, рабочее поле 400×400 мм</title>
       <description>Настольный фрезерно-гравировальный станок с ЧПУ на чугунной станине. Рабочее поле 400×400 мм, шпиндель 2200 Вт с водяным охлаждением (0–24 000 об/мин), цанга ER20. Оси X/Y/Z на квадратных рельсах 20 мм и ШВП: точность позиционирования 0,02 мм, точность гравировки 0,03 мм. Управление — контроллер Weihong (DSP), команды G-code, совместимость с ArtCAM, Type3, MasterCAM и UG. Мастерским и рекламным производствам: акрил, ПВХ, МДФ, дерево, композит, алюминий и цветные металлы, гравировка по камню. Чугунная станина держит вибрацию на тяжёлых проходах.</description>
