@@ -14,6 +14,7 @@
 10015;Станок;Вертикальный обрабатывающий центр Jingyan 540;jingyan-540;https://чпу-склад.рф/machines/jingyan-540.html
 10016;Станок;Пятиосевой фрезер Yunjia P53;yunjia-p53;https://чпу-склад.рф/machines/yunjia-p53.html
 10017;Станок;Четырёхосевой станок 6060;cnc-6060-4ax;https://чпу-склад.рф/machines/cnc-6060-4ax.html
+10018;Станок;Станок ЧПУ 6012 для камня и надгробий;cnc-6012;https://чпу-склад.рф/machines/cnc-6012.html
 20001;Шпиндель;"Шпиндель Changsheng GDZ-80-1.5 80×213 1,5 кВт";cs-80-1.5-skf;https://чпу-склад.рф/spindles/changsheng-80-1-5kw-skf.html
 20002;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B 2.2 кВт;cs-80-2.2-7;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b.html
 20003;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение) 2.2 кВт;cs-80-2.2-skf;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b-skf.html
@@ -146,3 +147,27 @@
 30099;Товары;Робот для сбора томатов AUBO Farm200 для теплиц;robot-aubo-robot-sborshchik-tomatov-aubo-farm200;https://чпу-склад.рф/products/robot-sborshchik-tomatov-aubo-farm200.html
 30100;Товары;Кофейный робот AUBO CF-S / CF-F с двумя коллаборативными руками (латте-арт);robot-aubo-kofe-robot-aubo-cf;https://чпу-склад.рф/products/kofe-robot-aubo-cf.html
 30101;Товары;Робот-мороженщик AUBO IC100 с коллаборативным роботом AUBO C3;robot-aubo-robot-morozhenshchik-aubo-ic100;https://чпу-склад.рф/products/robot-morozhenshchik-aubo-ic100.html
+30102;Товары;"Блок питания 600 Вт, 5 / 24 / 46 В";blok-pitaniya-600w;https://чпу-склад.рф/products/blok-pitaniya-600-vt-5-24-46-v.html
+30103;Товары;"Частотный преобразователь Best, 0.75–7.5 кВт";chastotnik-best;https://чпу-склад.рф/products/chastotnyy-preobrazovatel-best-0-75-7-5-kvt.html
+30104;Товары;"Датчик концевой индуктивный PNP/NPN, 5–36 В";datchik-koncevoj;https://чпу-склад.рф/products/datchik-kontsevoy-induktivnyy-pnp-npn-5-36-v.html
+30105;Товары;Зажимные кулачки для смены инструмента ISO20/ISO30/BT30/BT40;derzhatel-iso;https://чпу-склад.рф/products/zazhimnye-kulachki-dlya-smeny-instrumenta-iso20-iso30-bt30-bt40.html
+30106;Товары;Держатель инструмента ISO30/NBT30;derzhatel-iso30-nbt30;https://чпу-склад.рф/products/derzhatel-instrumenta-iso30-nbt30.html
+30107;Товары;Драйвер шагового двигателя Leadshine DMA860H;driver-dma860h;https://чпу-склад.рф/products/drayver-shagovogo-dvigatelya-leadshine-dma860h.html
+30108;Товары;"Пульт DSP 0501, 3 оси";dsp-0501;https://чпу-склад.рф/products/pult-dsp-0501-3-osi.html
+30110;Товары;"Контроллер RichAuto DSP A18C/A18E, 4 оси";dsp-a18c-a18e;https://чпу-склад.рф/products/kontroller-richauto-dsp-a18c-a18e-4-osi.html
+30111;Товары;Хомут шпинделя 62–125 мм;homut-shpindelya;https://чпу-склад.рф/products/khomut-shpindelya-62-125-mm.html
+30112;Товары;Каретка линейная HGH20CA / HGH25CC;karetka-hgh;https://чпу-склад.рф/products/karetka-lineynaya-hgh20ca-hgh25cc.html
+30113;Товары;Лазерный указатель Kezibao для каменных работ;kezibao;https://чпу-склад.рф/products/lazernyy-ukazatel-kezibao-dlya-kamennykh-rabot.html
+30114;Товары;Ключ для цанг ER11–ER32;klyuch-gajka-er;https://чпу-склад.рф/products/klyuch-dlya-tsang-er11-er32.html
+30115;Товары;Контроллер MACH3 Ethernet MK3/MK4-ET-T4S;mach3-ethernet-t4s;https://чпу-склад.рф/products/kontroller-mach3-ethernet-mk3-mk4-et-t4s.html
+30116;Товары;Маховик ручной (MPG) проводной;mahovik-provodnoj;https://чпу-склад.рф/products/makhovik-ruchnoy-mpg-provodnoy.html
+30117;Товары;Беспроводной маховик WGP;mahovik-wgp;https://чпу-склад.рф/products/besprovodnoy-makhovik-wgp.html
+30118;Товары;"Насос охлаждения шпинделя, 80 Вт";nasos-ohlazhdeniya;https://чпу-склад.рф/products/nasos-okhlazhdeniya-shpindelya-80-vt.html
+30119;Товары;Плата управления 3 оси (Hongwei 5.4.49);plata-3osi-hongwei;https://чпу-склад.рф/products/plata-upravleniya-3-osi-hongwei-5-4-49.html
+30120;Товары;Плата MACH3 Ethernet MK3-ET / MK4 / MK6;plata-mach3-ethernet;https://чпу-склад.рф/products/plata-mach3-ethernet-mk3-et-mk4-mk6.html
+30121;Товары;Плата управления MACH3 USB MK4-IV / MK4-V;plata-mach3-usb;https://чпу-склад.рф/products/plata-upravleniya-mach3-usb-mk4-iv-mk4-v.html
+30122;Товары;Прижим роликовый автоматический 65–125 мм;prizhim-rolikovyj;https://чпу-склад.рф/products/prizhim-rolikovyy-avtomaticheskiy-65-125-mm.html
+30123;Товары;Рама станка ЧПУ (только каркас);rama-stanka-cnc;https://чпу-склад.рф/products/rama-stanka-chpu-tolko-karkas.html
+30124;Товары;Сервопривод Leadshine H2-758 и двигатель 86HSM85-E1;servo-leadshine-h2-758;https://чпу-склад.рф/products/servoprivod-leadshine-h2-758-i-dvigatel-86hsm85-e1.html
+30125;Товары;Упор концевой (жёсткий);upor-koncevoj;https://чпу-склад.рф/products/upor-kontsevoy-zhestkiy.html
+30126;Товары;"Защита направляющих (гармошка), 1.5 м";zashchita-napravlyayushchih;https://чпу-склад.рф/products/zashchita-napravlyayushchikh-garmoshka-1-5-m.html

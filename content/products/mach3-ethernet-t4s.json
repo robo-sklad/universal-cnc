@@ -1,0 +1,29 @@
+{
+  "id": "mach3-ethernet-t4s",
+  "cat": "controllers",
+  "title": "Контроллер MACH3 Ethernet MK3/MK4-ET-T4S",
+  "short": "Многозадачная система управления: два и три технологических процесса",
+  "priceOnRequest": true,
+  "photos": [
+    "images/products/mach3-ethernet-t4s.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Интерфейс",
+      "value": "Ethernet"
+    },
+    {
+      "name": "Оси",
+      "value": "3 и 4"
+    },
+    {
+      "name": "Тип",
+      "value": "2–3 независимых процесса"
+    }
+  ],
+  "description": [
+    "Контроллер для станков с несколькими инструментами или дополнительной осью: два-три процесса идут независимо."
+  ],
+  "sku": "30115",
+  "slug": "kontroller-mach3-ethernet-mk3-mk4-et-t4s"
+}

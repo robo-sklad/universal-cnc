@@ -6,7 +6,9 @@
   "title": "Автономный DSP-контроллер RichAuto A11E (3 оси, полный комплект)",
   "short": "Пульт управления станком без компьютера: 3 оси, G-код и PLT с USB-флешки",
   "price": 35900,
-  "photos": [],
+  "photos": [
+    "images/products/kontroller-dsp-richauto-a11e.jpg"
+  ],
   "specs": [
     {
       "name": "Количество осей",

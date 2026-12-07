@@ -1,0 +1,25 @@
+{
+  "id": "plata-3osi-hongwei",
+  "cat": "controllers",
+  "title": "Плата управления 3 оси (Hongwei 5.4.49)",
+  "short": "Плата движения для 3-осевого станка, комплект с кабелями",
+  "priceOnRequest": true,
+  "photos": [
+    "images/products/plata-3osi-hongwei.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Оси",
+      "value": "3"
+    },
+    {
+      "name": "Программа",
+      "value": "Hongwei 5.4.49"
+    }
+  ],
+  "description": [
+    "Плата движения в помехозащищённом исполнении. В комплекте кабели подключения."
+  ],
+  "sku": "30119",
+  "slug": "plata-upravleniya-3-osi-hongwei-5-4-49"
+}

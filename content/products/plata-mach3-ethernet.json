@@ -1,0 +1,29 @@
+{
+  "id": "plata-mach3-ethernet",
+  "cat": "controllers",
+  "title": "Плата MACH3 Ethernet MK3-ET / MK4 / MK6",
+  "short": "Сетевая плата движения для MACH3 на 3–6 осей",
+  "priceOnRequest": true,
+  "photos": [
+    "images/products/plata-mach3-ethernet.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Оси",
+      "value": "3–6"
+    },
+    {
+      "name": "Интерфейс",
+      "value": "Ethernet"
+    },
+    {
+      "name": "Программа",
+      "value": "MACH3"
+    }
+  ],
+  "description": [
+    "Ethernet-плата устойчивее USB к помехам от шпинделя и частотного преобразователя."
+  ],
+  "sku": "30120",
+  "slug": "plata-mach3-ethernet-mk3-et-mk4-mk6"
+}

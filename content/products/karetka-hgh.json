@@ -1,0 +1,26 @@
+{
+  "id": "karetka-hgh",
+  "cat": "mechanics",
+  "title": "Каретка линейная HGH20CA / HGH25CC",
+  "short": "Каретки для профильных рельсов HGR: типоразмеры 15, 20, 25, 30, 35, 45",
+  "priceOnRequest": true,
+  "photos": [
+    "images/products/karetka-hgh.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Типоразмер",
+      "value": "HGH15, HGH20, HGH25, HGH30, HGH35, HGH45"
+    },
+    {
+      "name": "Тип",
+      "value": "CA — стандартный, CC — усиленный"
+    }
+  ],
+  "description": [
+    "Сменные каретки для профильных рельсов серии HGR. Ставятся при сборке осей X, Y, Z и при замене изношенных кареток.",
+    "Перед заказом уточните типоразмер рельса и исполнение каретки."
+  ],
+  "sku": "30112",
+  "slug": "karetka-lineynaya-hgh20ca-hgh25cc"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "mahovik-provodnoj",
+  "cat": "controllers",
+  "title": "Маховик ручной (MPG) проводной",
+  "short": "Пульт импульсного управления для станков с системой Syntec",
+  "priceOnRequest": true,
+  "photos": [
+    "images/products/mahovik-provodnoj.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Тип",
+      "value": "проводной"
+    },
+    {
+      "name": "Программа",
+      "value": "Syntec"
+    }
+  ],
+  "description": [
+    "Проводной маховик для точного подвода осей и работы в ручном режиме."
+  ],
+  "sku": "30116",
+  "slug": "makhovik-ruchnoy-mpg-provodnoy"
+}

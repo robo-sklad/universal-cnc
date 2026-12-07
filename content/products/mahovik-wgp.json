@@ -1,0 +1,25 @@
+{
+  "id": "mahovik-wgp",
+  "cat": "controllers",
+  "title": "Беспроводной маховик WGP",
+  "short": "Радиопульт ручного управления станком, совместим с системами Syntec и Baoyuan",
+  "priceOnRequest": true,
+  "photos": [
+    "images/products/mahovik-wgp.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Интерфейс",
+      "value": "беспроводной"
+    },
+    {
+      "name": "Программа",
+      "value": "Syntec, Baoyuan"
+    }
+  ],
+  "description": [
+    "Маховик позволяет подводить инструмент и задавать координаты вручную, без клавиатуры стойки. Работает в радиусе нескольких метров от станка."
+  ],
+  "sku": "30117",
+  "slug": "besprovodnoy-makhovik-wgp"
+}

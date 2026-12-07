@@ -1,0 +1,25 @@
+{
+  "id": "driver-dma860h",
+  "cat": "drives",
+  "title": "Драйвер шагового двигателя Leadshine DMA860H",
+  "short": "Драйвер для двигателей серий 57 и 86, питание до 80 В",
+  "priceOnRequest": true,
+  "photos": [
+    "images/products/driver-dma860h.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Напряжение",
+      "value": "до 80 В"
+    },
+    {
+      "name": "Двигатели",
+      "value": "NEMA23 / NEMA34 (57 и 86 серия)"
+    }
+  ],
+  "description": [
+    "Цифровой драйвер с настройкой тока и дробления шага. Заменяет M542 и подобные драйверы в станках средней мощности."
+  ],
+  "sku": "30107",
+  "slug": "drayver-shagovogo-dvigatelya-leadshine-dma860h"
+}

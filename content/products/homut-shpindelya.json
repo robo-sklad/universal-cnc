@@ -1,0 +1,25 @@
+{
+  "id": "homut-shpindelya",
+  "cat": "mechanics",
+  "title": "Хомут шпинделя 62–125 мм",
+  "short": "Литые алюминиевые хомуты с песочной окраской для крепления шпинделя",
+  "priceOnRequest": true,
+  "photos": [
+    "images/products/homut-shpindelya.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Диаметр",
+      "value": "62, 65, 80, 85, 100, 125 мм"
+    },
+    {
+      "name": "Материал",
+      "value": "литой алюминий"
+    }
+  ],
+  "description": [
+    "Хомут фиксирует шпиндель на оси Z. Посадочный диаметр выбирается по корпусу шпинделя."
+  ],
+  "sku": "30111",
+  "slug": "khomut-shpindelya-62-125-mm"
+}

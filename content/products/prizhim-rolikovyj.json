@@ -1,0 +1,21 @@
+{
+  "id": "prizhim-rolikovyj",
+  "cat": "mechanics",
+  "title": "Прижим роликовый автоматический 65–125 мм",
+  "short": "Прижим заготовки для фрезерных станков, диаметры 65, 80, 100, 125 мм",
+  "priceOnRequest": true,
+  "photos": [
+    "images/products/prizhim-rolikovyj.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Диаметр",
+      "value": "65, 80, 100, 125 мм"
+    }
+  ],
+  "description": [
+    "Роликовый прижим удерживает заготовку у фрезы, чтобы её не поднимало при обработке."
+  ],
+  "sku": "30122",
+  "slug": "prizhim-rolikovyy-avtomaticheskiy-65-125-mm"
+}
