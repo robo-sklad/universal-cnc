@@ -256,7 +256,12 @@ var MACHINES = [
     title: 'Пятиосевой станок Pocket NC ZY120',
     short: 'Компактный пятиосевик формата Pocket NC — самый маленький способ получить пять осей на столе',
     priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
+    img: 'equipment-data/pocket-nc-zy120/photo-1.jpg',
+    photos: [
+      'equipment-data/pocket-nc-zy120/photo-1.jpg',
+      'equipment-data/pocket-nc-zy120/photo-2.jpg',
+      'equipment-data/pocket-nc-zy120/photo-3.jpg'
+    ],
     link: 'machines/pocket-nc-zy120.html',
     description: [
       'Настольный пятиосевой станок в формате Pocket NC: две поворотные оси в компактном корпусе, обработка мелких точных деталей.',
@@ -269,27 +274,16 @@ var MACHINES = [
     }
   }  ,
   {
-    id: 'mkd-d100-5ax', sku: '10012', slug: 'mkd-d100-5ax',
-    title: 'Пятиосевой станок MKD D100, RTCP 3+2',
-    short: 'Пятиосевая кинематика 3+2 на сервоприводах — самый доступный вход в пятиосевую обработку',
-    priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
-    link: 'machines/mkd-d100-5ax.html',
-    description: [
-      'Настольный пятиосевой станок с кинематикой 3+2 и RTCP на сервоприводах: поворотная и наклонная оси выставляют деталь под нужным углом, дальше работает обычная трёхосевая обработка.',
-      'Разумный вариант, чтобы освоить пятиосевые стратегии без промышленного центра. Цена и характеристики — по запросу.'
-    ],
-    specs: {
-      control: 'RTCP, 3+2, сервоприводы',
-      power: '220 В'
-    }
-  }  ,
-  {
     id: 'desktop-5ax-rtcp', sku: '10013', slug: 'desktop-5ax-rtcp',
     title: 'Пятиосевой станок RTCP 3+2, настольный',
     short: 'Настольный пятиосевик с RTCP и отслеживанием вершины инструмента — под сложные мелкие детали',
     priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
+    img: 'equipment-data/desktop-5ax-rtcp/photo-1.jpg',
+    photos: [
+      'equipment-data/desktop-5ax-rtcp/photo-1.jpg',
+      'equipment-data/desktop-5ax-rtcp/photo-2.jpg',
+      'equipment-data/desktop-5ax-rtcp/photo-3.jpg'
+    ],
     link: 'machines/desktop-5ax-rtcp.html',
     description: [
       'Пятиосевой настольный станок с RTCP и режимом 3+2: наклонно-поворотный модуль и коррекция вершины инструмента.',
@@ -305,7 +299,12 @@ var MACHINES = [
     title: 'Пятиосевой станок Zhuotian T20',
     short: 'Пять осей, сухая и мокрая обработка, магазин на 12 инструментов — зуботехника и мелкая ювелирка',
     priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
+    img: 'equipment-data/zhuotian-t20/photo-1.jpg',
+    photos: [
+      'equipment-data/zhuotian-t20/photo-1.jpg',
+      'equipment-data/zhuotian-t20/photo-2.jpg',
+      'equipment-data/zhuotian-t20/photo-3.jpg'
+    ],
     link: 'machines/zhuotian-t20.html',
     description: [
       'Пятиосевой станок с магазином на 12 инструментов и поддержкой сухой и мокрой обработки.',
@@ -322,7 +321,12 @@ var MACHINES = [
     title: 'Вертикальный обрабатывающий центр Jingyan 540',
     short: 'Настольный сверлильно-фрезерный центр с магазином на 8 инструментов — под металл и пресс-формы',
     priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
+    img: 'equipment-data/jingyan-540/photo-1.jpg',
+    photos: [
+      'equipment-data/jingyan-540/photo-1.jpg',
+      'equipment-data/jingyan-540/photo-2.jpg',
+      'equipment-data/jingyan-540/photo-3.jpg'
+    ],
     link: 'machines/jingyan-540.html',
     description: [
       'Компактный вертикальный обрабатывающий центр: сверление, фрезерование, резьба, магазин на 8 инструментов.',
@@ -339,7 +343,12 @@ var MACHINES = [
     title: 'Пятиосевой фрезер Yunjia P53',
     short: 'Пятиосевой фрезер для циркония с лицензионным ПО и пылесосом в комплекте',
     priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
+    img: 'equipment-data/yunjia-p53/photo-1.jpg',
+    photos: [
+      'equipment-data/yunjia-p53/photo-1.jpg',
+      'equipment-data/yunjia-p53/photo-2.jpg',
+      'equipment-data/yunjia-p53/photo-3.jpg'
+    ],
     link: 'machines/yunjia-p53.html',
     description: [
       'Пятиосевой фрезер под зуботехнику: цирконий, воск, ПММА, композиты. В комплекте лицензионное ПО и промышленный пылесос.',
@@ -356,7 +365,12 @@ var MACHINES = [
     title: 'Четырёхосевой станок 6060',
     short: 'Четвёртая поворотная ось для объёмной резки: вазы, печати, фигурки, балясины',
     priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
+    img: 'equipment-data/cnc-6060-4ax/photo-1.jpg',
+    photos: [
+      'equipment-data/cnc-6060-4ax/photo-1.jpg',
+      'equipment-data/cnc-6060-4ax/photo-2.jpg',
+      'equipment-data/cnc-6060-4ax/photo-3.jpg'
+    ],
     link: 'machines/cnc-6060-4ax.html',
     description: [
       'Станок 6060 с четвёртой поворотной осью: объёмная резка цилиндрических и сложных заготовок.',
