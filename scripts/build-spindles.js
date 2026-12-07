@@ -659,12 +659,18 @@ const MACHINE_SPEC_LABELS = [
   ['workArea', 'Рабочее поле (XYZ)'],
   ['spindlePower', 'Мощность шпинделя'],
   ['rpm', 'Максимальные обороты'],
+  ['precision', 'Точность'],
+  ['feedRate', 'Скорость перемещения'],
   ['cooling', 'Охлаждение шпинделя'],
   ['drive', 'Привод осей'],
   ['rails', 'Направляющие'],
   ['control', 'Управление'],
+  ['software', 'Программное обеспечение'],
   ['materials', 'Обрабатываемые материалы'],
-  ['weightPacked', 'Вес с упаковкой']
+  ['power', 'Питание'],
+  ['machineDims', 'Габариты станка (Д×Ш×В)'],
+  ['weightPacked', 'Вес с упаковкой'],
+  ['packageDims', 'Габариты упаковки (Д×Ш×В)']
 ];
 
 function machineDetailPage(m) {

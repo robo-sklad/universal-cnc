@@ -2,6 +2,10 @@
 10001;Станок;"Станок ЧПУ 3040, 1500 Вт";cnc-3040;https://чпу-склад.рф/machines/cnc-3040.html
 10002;Станок;"Станок ЧПУ 4060, 1500 Вт";cnc-4060;https://чпу-склад.рф/machines/cnc-4060.html
 10003;Станок;"Станок ЧПУ 6090FX, 2200 Вт";cnc-6090fx;https://чпу-склад.рф/machines/cnc-6090fx.html
+10004;Станок;"Станок ЧПУ 3018-PRO, 100 Вт";cnc-3018-pro;https://чпу-склад.рф/machines/cnc-3018-pro.html
+10005;Станок;"Станок ЧПУ 4040, 2200 Вт";cnc-4040;https://чпу-склад.рф/machines/cnc-4040.html
+10006;Станок;"Станок ЧПУ 6090, 2200 Вт";cnc-6090;https://чпу-склад.рф/machines/cnc-6090.html
+10007;Станок;"Станок ЧПУ TwoTrees ED1, 600 Вт, закрытый корпус";twotrees-ed1;https://чпу-склад.рф/machines/twotrees-ed1.html
 20001;Шпиндель;"Шпиндель Changsheng GDZ-80-1.5 80×213 1,5 кВт";cs-80-1.5-skf;https://чпу-склад.рф/spindles/changsheng-80-1-5kw-skf.html
 20002;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B 2.2 кВт;cs-80-2.2-7;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b.html
 20003;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение) 2.2 кВт;cs-80-2.2-skf;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b-skf.html
