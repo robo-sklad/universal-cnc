@@ -83,7 +83,7 @@ for (const m of MACHINES) {
   if (!/^[a-z0-9-]+$/.test(m.slug)) throw new Error('Плохой slug станка: ' + m.slug);
   if (HAN.test(JSON.stringify(m))) throw new Error('Иероглифы в данных станка: ' + m.id);
   if (m.img && !/^https?:/.test(m.img) && !fs.existsSync(path.join(ROOT, m.img))) throw new Error('Нет файла фото станка: ' + m.img + ' (' + m.id + ')');
-  if (!m.price) throw new Error('Нет цены у станка: ' + m.id);
+  if (!m.price && !m.priceOnRequest) throw new Error('Нет цены у станка: ' + m.id);
 }
 for (const s of SPINDLES) checkSku(s.sku, s.id, '2');
 for (const c of CATALOG) checkSku(c.sku, c.id, '3');

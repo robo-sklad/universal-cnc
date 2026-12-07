@@ -5,6 +5,16 @@
 10005;Станок;"Станок ЧПУ 4040, 2200 Вт";cnc-4040;https://чпу-склад.рф/machines/cnc-4040.html
 10006;Станок;"Станок ЧПУ 6090, 2200 Вт";cnc-6090;https://чпу-склад.рф/machines/cnc-6090.html
 10007;Станок;"Станок ЧПУ TwoTrees ED1, 600 Вт, закрытый корпус";twotrees-ed1;https://чпу-склад.рф/machines/twotrees-ed1.html
+10008;Станок;Пятиосевой станок Xhorse3D XM100;xhorse-xm100;https://чпу-склад.рф/machines/xhorse-xm100.html
+10009;Станок;"Пятиосевой станок Xhorse3D XM-100, водяное охлаждение";xhorse-xm100-wc;https://чпу-склад.рф/machines/xhorse-xm100-wc.html
+10010;Станок;Пятиосевой станок Xhorse3D WM100;xhorse-wm100;https://чпу-склад.рф/machines/xhorse-wm100.html
+10011;Станок;Пятиосевой станок Pocket NC ZY120;pocket-nc-zy120;https://чпу-склад.рф/machines/pocket-nc-zy120.html
+10012;Станок;"Пятиосевой станок MKD D100, RTCP 3+2";mkd-d100-5ax;https://чпу-склад.рф/machines/mkd-d100-5ax.html
+10013;Станок;"Пятиосевой станок RTCP 3+2, настольный";desktop-5ax-rtcp;https://чпу-склад.рф/machines/desktop-5ax-rtcp.html
+10014;Станок;Пятиосевой станок Zhuotian T20;zhuotian-t20;https://чпу-склад.рф/machines/zhuotian-t20.html
+10015;Станок;Вертикальный обрабатывающий центр Jingyan 540;jingyan-540;https://чпу-склад.рф/machines/jingyan-540.html
+10016;Станок;Пятиосевой фрезер Yunjia P53;yunjia-p53;https://чпу-склад.рф/machines/yunjia-p53.html
+10017;Станок;Четырёхосевой станок 6060;cnc-6060-4ax;https://чпу-склад.рф/machines/cnc-6060-4ax.html
 20001;Шпиндель;"Шпиндель Changsheng GDZ-80-1.5 80×213 1,5 кВт";cs-80-1.5-skf;https://чпу-склад.рф/spindles/changsheng-80-1-5kw-skf.html
 20002;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B 2.2 кВт;cs-80-2.2-7;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b.html
 20003;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение) 2.2 кВт;cs-80-2.2-skf;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b-skf.html
