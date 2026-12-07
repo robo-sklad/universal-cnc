@@ -194,7 +194,12 @@ var MACHINES = [
     title: 'Пятиосевой станок Xhorse3D XM100',
     short: 'Настольный пятиосевой центр с RTCP и автосменой инструмента — в настольном классе таких единицы',
     priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
+    img: 'equipment-data/xhorse-xm100/photo-1.jpg',
+    photos: [
+      'equipment-data/xhorse-xm100/photo-1.jpg',
+      'equipment-data/xhorse-xm100/photo-2.jpg',
+      'equipment-data/xhorse-xm100/photo-3.jpg'
+    ],
     link: 'machines/xhorse-xm100.html',
     description: [
       'Пятиосевой обрабатывающий центр в настольном исполнении: две поворотные оси, кинематика RTCP с коррекцией вершины инструмента и автоматическая смена инструмента.',
