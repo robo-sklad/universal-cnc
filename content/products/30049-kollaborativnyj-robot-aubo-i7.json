@@ -10,7 +10,9 @@
   "ruOnly": true,
   "family": "aubo-i",
   "familyTitle": "Все модели серии AUBO i",
-  "photos": [],
+  "photos": [
+    "images/aubo/aubo-i7.jpg"
+  ],
   "specs": [
     {
       "name": "Производитель",
