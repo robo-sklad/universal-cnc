@@ -10,7 +10,9 @@
   "ruOnly": true,
   "family": "aubo-e",
   "familyTitle": "Все модели AUBO E и ES (для образования)",
-  "photos": [],
+  "photos": [
+    "images/products/aubo-e5.jpg"
+  ],
   "specs": [
     {
       "name": "Производитель",
