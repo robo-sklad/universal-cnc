@@ -216,7 +216,12 @@ var MACHINES = [
     title: 'Пятиосевой станок Xhorse3D XM-100, водяное охлаждение',
     short: 'Та же пятиосевая база XM100, но со шпинделем на водяном охлаждении — для длинной непрерывной работы',
     priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
+    img: 'equipment-data/xhorse-xm100-wc/photo-1.jpg',
+    photos: [
+      'equipment-data/xhorse-xm100-wc/photo-1.jpg',
+      'equipment-data/xhorse-xm100-wc/photo-2.jpg',
+      'equipment-data/xhorse-xm100-wc/photo-3.jpg'
+    ],
     link: 'machines/xhorse-xm100-wc.html',
     description: [
       'Пятиосевой настольный центр с RTCP и автосменой инструмента, версия с водяным охлаждением шпинделя.',
