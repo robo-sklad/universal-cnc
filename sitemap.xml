@@ -38,6 +38,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://чпу-склад.рф/equipment/uchebnye-roboty-manipulyatory.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
   <!-- obuchenie:start -->
   <url>
     <loc>https://чпу-склад.рф/obuchenie/</loc>
