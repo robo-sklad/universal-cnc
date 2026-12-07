@@ -90,7 +90,7 @@ var MACHINES = [
     id: 'cnc-3018-pro', sku: '10004', slug: 'cnc-3018-pro',
     title: 'Станок ЧПУ 3018-PRO, 100 Вт',
     short: 'Настольный фрезерно-гравировальный станок для классов, кружков и небольших мастерских, рабочее поле 300×180×40 мм',
-    price: 74900, cat: 'machines',
+    price: 29990, cat: 'machines',
     img: 'equipment-data/cnc-3018-pro/photo-1.jpg',
     photos: [
       'equipment-data/cnc-3018-pro/photo-1.jpg',
@@ -121,7 +121,7 @@ var MACHINES = [
     id: 'cnc-4040', sku: '10005', slug: 'cnc-4040',
     title: 'Станок ЧПУ 4040, 2200 Вт',
     short: 'Настольный фрезерно-гравировальный станок с чугунной станиной, рабочее поле 400×400 мм, шпиндель 2,2 кВт с водяным охлаждением',
-    price: 289000, cat: 'machines',
+    price: 609900, cat: 'machines',
     img: 'equipment-data/cnc-4040/photo-1.jpg',
     photos: [
       'equipment-data/cnc-4040/photo-1.jpg',
@@ -155,7 +155,7 @@ var MACHINES = [
     id: 'cnc-6090', sku: '10006', slug: 'cnc-6090',
     title: 'Станок ЧПУ 6090, 2200 Вт',
     short: 'Фрезерно-гравировальный станок с чугунной станиной, рабочее поле 600×900 мм, шпиндель 2,2 кВт с водяным охлаждением',
-    price: 419000, cat: 'machines',
+    price: 553900, cat: 'machines',
     img: 'equipment-data/cnc-6090/photo-1.jpg',
     photos: [
       'equipment-data/cnc-6090/photo-1.jpg',
@@ -189,7 +189,7 @@ var MACHINES = [
     id: 'twotrees-ed1', sku: '10007', slug: 'twotrees-ed1',
     title: 'Станок ЧПУ TwoTrees ED1, 600 Вт, закрытый корпус',
     short: 'Настольный станок с ЧПУ в закрытом корпусе: рабочее поле 300×200×120 мм, автосмена 5 инструментов, шпиндель 600 Вт',
-    price: 379000, cat: 'machines',
+    price: 324900, cat: 'machines',
     img: 'equipment-data/twotrees-ed1/photo-1.jpg',
     photos: [
       'equipment-data/twotrees-ed1/photo-1.jpg',
