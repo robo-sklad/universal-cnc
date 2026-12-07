@@ -112,7 +112,7 @@
 
 <script src="data/spindles.js?v=74db1028"></script>
 <script src="data/catalog.js?v=cc494c8c"></script>
-<script src="data/products.js?v=b3036785"></script>
+<script src="data/products.js?v=fe562fa6"></script>
 <script src="assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 const products = [
@@ -159,7 +159,7 @@ if (typeof PRODUCTS !== 'undefined') {
     PRODUCTS.forEach(p => {
         const img = p.img || (p.photos && p.photos[0]) || '';
         const existing = products.find(x => x.id === p.id);
-        if (!existing) products.push({ id: p.id, sku: p.sku, title: p.title, price: p.price, img: img });
+        if (!existing) products.push({ id: p.id, sku: p.sku, title: p.title, price: p.price, priceOnRequest: !!p.priceOnRequest, img: img });
         else if (img && !existing.img) existing.img = img;
         if (Array.isArray(p.variants)) {
             p.variants.forEach(v => {

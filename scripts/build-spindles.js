@@ -88,7 +88,7 @@ for (const m of MACHINES) {
 for (const s of SPINDLES) checkSku(s.sku, s.id, '2');
 for (const c of CATALOG) checkSku(c.sku, c.id, '3');
 for (const p of PRODUCTS) checkSku(p.sku, p.id, '3');
-// товары data/products.js: уникальные id/slug, есть цена (без «по запросу»), категория, нет иероглифов и слов о криптовалюте
+// товары data/products.js: уникальные id/slug, есть цена (или priceOnRequest: true — «цена по запросу»), категория, нет иероглифов и слов о криптовалюте
 {
   const pIds = new Set([...CATALOG.map(c => c.id), ...MACHINES.map(m => m.id), ...SPINDLES.map(s => s.id)]), pSlugs = new Set();
   for (const p of PRODUCTS) {
@@ -98,7 +98,10 @@ for (const p of PRODUCTS) checkSku(p.sku, p.id, '3');
     if (pSlugs.has(p.slug)) throw new Error('Дубль slug товара: ' + p.slug);
     pIds.add(p.id); pSlugs.add(p.slug);
     if (!PRODUCT_CATS[p.cat]) throw new Error('Неизвестная категория товара ' + p.id + ': ' + p.cat);
-    if (!(p.price > 0)) throw new Error('Нет цены у товара: ' + p.id);
+    if (p.priceOnRequest) {
+      if (p.price) throw new Error('У товара «по запросу» не должно быть цены: ' + p.id);
+      if (Array.isArray(p.variants) && p.variants.length) throw new Error('Товар «по запросу» с вариантами: ' + p.id);
+    } else if (!(p.price > 0)) throw new Error('Нет цены у товара: ' + p.id);
     const json = JSON.stringify(p);
     if (HAN.test(json)) throw new Error('Иероглифы в данных товара: ' + p.id);
     if (/крипт|crypto|usdt|биткоин|bitcoin|redotpay/i.test(json)) throw new Error('Упоминание криптовалюты в товаре: ' + p.id);
@@ -719,6 +722,42 @@ function relatedProductsHtml(m) {
   return `<div class="section related-products"><h2>${/rtcp|aktivacii-rtcp/i.test(m.id) ? "Контроллеры PS070Z301" : "Другие экраны этой модели и активация RTCP"}</h2><ul>${items}</ul></div>\n    `;
 }
 
+// Дополнительные разделы карточки товара (поля sections, faq, family, seeAlso в content/products/*.json):
+// описание применения, комплектация, безопасность и т.п. Для обычных карточек (без этих полей) ничего не добавляется.
+const CARD_EXTRA_CSS = `        .req-note { font-size: 0.9rem; color: #475569; margin: 4px 0 10px; }
+        .section h2 { margin-top: 0; }
+        .section ul, .section ol { padding-left: 22px; }
+        .section li { margin: 6px 0; }
+        .faq details { border: 1px solid #dde; border-radius: 8px; margin: 8px 0; padding: 10px 14px; background: #fff; }
+        .faq summary { font-weight: 600; cursor: pointer; }
+        .faq details p { margin: 10px 0 4px; }
+`;
+function cardExtraHtml(m) {
+  const out = [];
+  for (const sec of (m.sections || [])) {
+    const parts = [`<h2>${esc(sec.title)}</h2>`];
+    for (const t of (sec.paragraphs || [])) parts.push(`<p>${esc(t)}</p>`);
+    if (sec.items && sec.items.length) {
+      parts.push('<ul>\n' + sec.items.map(it => `            <li>${it.lead ? `<strong>${esc(it.lead)}</strong> ` : ''}${esc(it.text)}</li>`).join('\n') + '\n        </ul>');
+    }
+    if (sec.table && sec.table.length) {
+      parts.push('<table class="specs">\n            ' + sec.table.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('\n            ') + '\n        </table>');
+    }
+    out.push(`<div class="section"${sec.id ? ` id="${esc(sec.id)}"` : ''}>\n        ${parts.join('\n        ')}\n    </div>`);
+  }
+  if (Array.isArray(m.faq) && m.faq.length) {
+    out.push(`<div class="section" id="voprosy">\n        <h2>Частые вопросы</h2>\n        <div class="faq">\n${m.faq.map(([q, a]) => `            <details>\n                <summary>${esc(q)}</summary>\n                <p>${esc(a)}</p>\n            </details>`).join('\n')}\n        </div>\n    </div>`);
+  }
+  if (m.family) {
+    const others = PRODUCTS.filter(p => p.id !== m.id && p.family === m.family);
+    if (others.length) out.push(`<div class="section" id="drugie-modeli">\n        <h2>${esc(m.familyTitle || 'Другие модели серии')}</h2>\n        <ul>\n${others.map(p => `            <li><a href="${esc(p.slug)}.html">${esc(p.title)}</a> — ${esc(p.short)}</li>`).join('\n')}\n        </ul>\n    </div>`);
+  }
+  if (Array.isArray(m.seeAlso) && m.seeAlso.length) {
+    out.push(`<div class="section" id="sm-takzhe">\n        <h2>Читайте также</h2>\n        <ul>\n${m.seeAlso.map(l => `            <li><a href="../${esc(l.href)}">${esc(l.title)}</a></li>`).join('\n')}\n        </ul>\n    </div>`);
+  }
+  return out.length ? out.join('\n    ') + '\n    ' : '';
+}
+
 function cardPage(m, opt) {
   const url = `${SITE}/${opt.dir}/${m.slug}.html`;
   const variants = Array.isArray(m.variants) && m.variants.length ? m.variants : null;
@@ -728,11 +767,16 @@ function cardPage(m, opt) {
   const payTitle = defVar ? `${m.title}: ${defVar.title}` : m.title;
   const payPrice = defVar ? defVar.price : m.price;
   const addId = defVar ? defVar.id : m.id;
-  const title = `${m.title} — характеристики и цена | ЧПУ-склад`;
-  const pricePhrase = variants && minPrice !== maxPrice
+  // «Цена по запросу» (priceOnRequest): без цены, без блока оплаты; вместо корзины с ценой — запрос КП и счёта
+  const onReq = !!m.priceOnRequest && !variants;
+  const title = onReq ? `${m.title} — характеристики, комплектация, КП | ЧПУ-склад` : `${m.title} — характеристики и цена | ЧПУ-склад`;
+  const pricePhrase = onReq ? 'Цена по запросу, коммерческое предложение и счёт в течение рабочего дня'
+    : variants && minPrice !== maxPrice
     ? `Цена от ${fmtRub(minPrice).replace(' ₽', '')} до ${fmtRub(maxPrice)}`
     : `Цена ${fmtRub(m.price)}`;
-  const desc = `${m.title} (арт. ${m.sku}): ${m.short}. ${pricePhrase}. Характеристики, фото — ЧПУ-склад.`;
+  const desc = onReq
+    ? `${m.title} (арт. ${m.sku}): ${m.short}. ${pricePhrase}. ЧПУ-склад.`
+    : `${m.title} (арт. ${m.sku}): ${m.short}. ${pricePhrase}. Характеристики, фото — ЧПУ-склад.`;
   const imgRel = m.img || gPhotosFirst(m) || '';
   const imgAbs = imgRel ? photoAbs(imgRel) : '';
   const imgSrc = imgRel ? photoSrc(imgRel, '../') : '';
@@ -767,6 +811,10 @@ function cardPage(m, opt) {
   const specRows = opt.specRows;
   const description = (m.description && m.description.length ? m.description : [m.short])
     .map(p => `<p>${esc(p)}</p>`).join('\n        ');
+  const extraSections = cardExtraHtml(m);
+  const reqMsg = `Здравствуйте. Прошу коммерческое предложение и счёт: ${m.title} (арт. ${m.sku}). Организация: ... Регион доставки: ... Количество: ...`;
+  const reqWa = 'https://wa.me/79619910176?text=' + encodeURIComponent(reqMsg);
+  const reqMail = 'mailto:stepmotoren@yandex.ru?subject=' + encodeURIComponent(`Запрос КП и счёта: ${m.title} (арт. ${m.sku})`) + '&body=' + encodeURIComponent(reqMsg.replace('. Организация', '.\n\nОрганизация').replace('. Регион', '\nРегион').replace('. Количество', '\nКоличество') + '\n');
   const tech = m.techLink
     ? `<p><a href="../${esc(m.techLink)}">Техническая информация, инструкции и файлы</a> · <a href="../marketplace.html">Товары</a></p>`
     : opt.catName ? `<p><a href="${esc(opt.catHref)}">← ${esc(opt.catName)}</a> · <a href="../marketplace.html">Все товары</a></p>`
@@ -774,10 +822,15 @@ function cardPage(m, opt) {
   const ld = {
     '@context': 'https://schema.org', '@type': 'Product', name: m.title, description: m.short,
     image: imgAbs || undefined, sku: m.sku, productID: m.id, url,
-    offers: variants && minPrice !== maxPrice
+    brand: m.brand ? { '@type': 'Brand', name: m.brand } : undefined,
+    offers: onReq ? undefined : variants && minPrice !== maxPrice
       ? { '@type': 'AggregateOffer', lowPrice: minPrice, highPrice: maxPrice, offerCount: variants.length, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
       : { '@type': 'Offer', price: payPrice, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
   };
+  const faqLd = Array.isArray(m.faq) && m.faq.length ? {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: m.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } }))
+  } : null;
   const crumbs = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Главная', item: `${SITE}/` },
@@ -823,9 +876,9 @@ function cardPage(m, opt) {
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
         .no-photo { padding: 40px 16px; color: #888; }
-${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}    </style>
+${extraSections ? CARD_EXTRA_CSS : ''}${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}    </style>
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
-    <script type="application/ld+json">${JSON.stringify(crumbs)}</script>
+    <script type="application/ld+json">${JSON.stringify(crumbs)}</script>${faqLd ? `\n    <script type="application/ld+json">${JSON.stringify(faqLd)}</script>` : ''}
 ${METRIKA}
 </head>
 <body>
@@ -838,9 +891,11 @@ ${NAV('../')}
         <div class="machine-photo">${photoHtml}</div>
         <div class="machine-buy">
             ${skuLine(m.sku)}
-            <div class="machine-price"${variants ? ' data-variant-price' : ''}>${fmtRub(payPrice)}</div>
+            <div class="machine-price"${variants ? ' data-variant-price' : ''}>${onReq ? 'Цена по запросу' : fmtRub(payPrice)}</div>${onReq ? '\n            <p class="req-note">Коммерческое предложение и счёт готовим в течение рабочего дня. Цена зависит от комплектации и количества.</p>' : ''}
             ${variants && minPrice !== maxPrice ? `<div class="price-range">В зависимости от комплектации: от ${fmtRub(minPrice).replace(' ₽', '')} до ${fmtRub(maxPrice)}</div>\n            ` : ''}${variants ? variantPickerHtml(m, variants, defVar) + '\n            ' : ''}<div class="machine-actions">
-                <button type="button" class="btn btn-primary"${variants ? ` data-add-variant data-id="${esc(addId)}"` : ` onclick="addToCart('${esc(m.id)}')"`}>В корзину</button>
+                <button type="button" class="btn btn-primary"${variants ? ` data-add-variant data-id="${esc(addId)}"` : ` onclick="addToCart('${esc(m.id)}')"`}>${onReq ? 'Запросить КП (в корзину)' : 'В корзину'}</button>${onReq ? `
+                <a class="btn btn-secondary" href="${esc(reqWa)}">Запросить КП в WhatsApp</a>
+                <a class="btn btn-secondary" href="${esc(reqMail)}">Запросить КП по почте</a>` : ''}
             </div>
             <table class="specs">
             ${specRows}
@@ -850,7 +905,7 @@ ${NAV('../')}
 ${payBlock(m.sku, payTitle, payPrice)}    <div class="section">
         ${description}
     </div>
-    ${relatedProductsHtml(m)}${tech}${m.id === 'cnc-6090fx' ? `
+    ${extraSections}${relatedProductsHtml(m)}${tech}${m.id === 'cnc-6090fx' ? `
     <div class="section" style="text-align:center;">
         <p style="font-size:1.1em; margin-bottom:14px;"><strong>📄 Официальный паспорт станка (PDF, технические характеристики и комплектация)</strong></p>
         <a href="../equipment-data/cnc-6090fx/passport.pdf" download class="btn btn-primary" style="display:inline-block; background:#1e40af; color:#fff; text-decoration:none; padding:14px 28px; border-radius:8px; font-weight:600;">Скачать паспорт (PDF)</a>
