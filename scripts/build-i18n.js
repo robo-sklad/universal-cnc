@@ -88,7 +88,7 @@ const ITEMS = [
     short: s.short || '', extraSearch: [s.brand, s.model, s.name, s.slug, (s.description || []).join(' ')].filter(Boolean).join(' '),
     specs: [['Производитель', null, s.brand.replace(/\s*\(.*\)$/, '')], ['Модель', null, s.model.replace(/^Шпиндель\s+/i, '')],
       ...SPINDLE_SPEC_LABELS.filter(([k]) => s.specs[k] != null && s.specs[k] !== '').map(([k, lbl]) => [lbl, k, s.specs[k]])] })),
-  ...PRODUCTS.map(p => ({ kind: 'products', id: p.id, sku: p.sku, slug: p.slug, cat: p.cat, title: p.title, price: p.price, img: p.img || '',
+  ...PRODUCTS.filter(p => !p.ruOnly).map(p => ({ kind: 'products', id: p.id, sku: p.sku, slug: p.slug, cat: p.cat, title: p.title, price: p.price, img: p.img || '',
     short: p.short || p.desc || '', extraSearch: [p.slug, p.brand, p.model, p.name].filter(Boolean).join(' '),
     specs: (p.specs || []).map(([lbl, v]) => [lbl, null, v]) })),
   ...CATALOG.map(c => ({ kind: null, id: c.id, sku: c.sku, cat: c.cat, title: c.title, price: c.price, img: c.img || '', short: c.short || c.desc || '', specs: [] }))
