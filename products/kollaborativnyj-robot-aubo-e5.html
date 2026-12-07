@@ -43,10 +43,30 @@
         .faq details { border: 1px solid #dde; border-radius: 8px; margin: 8px 0; padding: 10px 14px; background: #fff; }
         .faq summary { font-weight: 600; cursor: pointer; }
         .faq details p { margin: 10px 0 4px; }
+
+        .spindle-photo.gallery { flex-direction: column; background: transparent; min-height: 0; align-items: stretch; }
+        .gallery-main { position: relative; background: #f8f9fa; border-radius: 12px; width: 100%; display: flex; align-items: center; justify-content: center; }
+        .gallery-main-img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 12px; cursor: zoom-in; }
+        .gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 36px; height: 36px; font-size: 1.5rem; line-height: 1; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,0.15); z-index: 1; color: #222; }
+        .gallery-nav:hover { background: #fff; }
+        .gallery-prev { left: 8px; }
+        .gallery-next { right: 8px; }
+        .gallery-counter { position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,0.6); color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.85rem; }
+        .gallery-thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; width: 100%; }
+        .gallery-thumb { border: 2px solid transparent; border-radius: 8px; padding: 0; background: #f8f9fa; cursor: pointer; width: 72px; height: 72px; overflow: hidden; }
+        .gallery-thumb.is-active { border-color: #0d6efd; }
+        .gallery-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+        .gallery-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; display: flex; align-items: center; justify-content: center; }
+        .gallery-lightbox[hidden] { display: none; }
+        .gallery-lightbox-img { max-width: 92vw; max-height: 88vh; object-fit: contain; }
+        .gallery-lightbox-close { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 2; }
+        .gallery-lightbox .gallery-nav { background: rgba(255,255,255,0.92); }
+        .gallery-lightbox .gallery-counter { right: 16px; bottom: 16px; }
+        .machine-photo .gallery { width: 100%; }
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Коллаборативный робот AUBO E5 (5 кг, радиус 886,5 мм)","description":"Коллаборативный робот для образования, 6 осей, нагрузка 5 кг, радиус 886,5 мм, повторяемость ±0,02 мм","image":"https://чпу-склад.рф/images/products/aubo-e5.jpg","sku":"30055","productID":"robot-aubo-e5","url":"https://чпу-склад.рф/products/kollaborativnyj-robot-aubo-e5.html","brand":{"@type":"Brand","name":"AUBO"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://чпу-склад.рф/"},{"@type":"ListItem","position":2,"name":"Товары","item":"https://чпу-склад.рф/marketplace.html"},{"@type":"ListItem","position":3,"name":"Роботы-манипуляторы и коллаборативные роботы","item":"https://чпу-склад.рф/marketplace.html?cat=robots"},{"@type":"ListItem","position":4,"name":"Коллаборативный робот AUBO E5 (5 кг, радиус 886,5 мм)","item":"https://чпу-склад.рф/products/kollaborativnyj-robot-aubo-e5.html"}]}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Чем AUBO E5 отличается от AUBO i5?","acceptedAnswer":{"@type":"Answer","text":"AUBO E5 — модель серии E для образования, AUBO i5 — модель промышленной серии i. Нагрузка, радиус и повторяемость совпадают, а скорость инструмента (2,8 и 3,4 м/с), диапазоны и скорости суставов, степень защиты (IP43 и IP54) различаются. Сравнение — в разделе «AUBO E5 и AUBO i5» выше."}},{"@type":"Question","name":"На каком языке интерфейс пульта AUBO E5?","acceptedAnswer":{"@type":"Answer","text":"Интерфейс программы на пульте обучения доступен на английском языке. Русский язык интерфейса мы не обещаем. Язык документации подтверждаем в коммерческом предложении."}},{"@type":"Question","name":"Есть ли у AUBO E5 международное название «AUBO A5»?","acceptedAnswer":{"@type":"Answer","text":"На сайте производителя такого названия нет: робот значится как AUBO E5 в серии E. На сайте есть модель A3, но это платформа гуманоидного двурукого робота."}},{"@type":"Question","name":"Подойдёт ли AUBO E5 для колледжа или Профессионалитета?","acceptedAnswer":{"@type":"Answer","text":"Для лабораторий робототехники и мехатроники подойдёт: это настоящий коллаборативный робот. Требования технического задания сверьте с характеристиками на странице; о закупках по 44-ФЗ и ПП 1875 мы написали на отдельной странице."}},{"@type":"Question","name":"Сколько стоит AUBO E5 и как получить счёт?","acceptedAnswer":{"@type":"Answer","text":"Цена по запросу: она зависит от комплектации и количества. Нажмите «Запросить КП» или напишите на stepmotoren@yandex.ru или в WhatsApp +7 961 991 01 76. Коммерческое предложение и счёт готовим в течение рабочего дня."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Чем AUBO E5 отличается от AUBO i5?","acceptedAnswer":{"@type":"Answer","text":"AUBO E5 — модель серии E для образования, AUBO i5 — модель промышленной серии i. Нагрузка, радиус и повторяемость совпадают, а скорость инструмента (2,8 и 3,4 м/с), диапазоны и скорости суставов, степень защиты (IP43 и IP54) различаются. Сравнение — в разделе «AUBO E5 и AUBO i5» выше."}},{"@type":"Question","name":"На каком языке интерфейс пульта AUBO E5?","acceptedAnswer":{"@type":"Answer","text":"Интерфейс программы на пульте обучения доступен на английском языке. Русский язык интерфейса мы не обещаем. Язык документации подтверждаем в коммерческом предложении."}},{"@type":"Question","name":"Подойдёт ли AUBO E5 для колледжа или Профессионалитета?","acceptedAnswer":{"@type":"Answer","text":"Для лабораторий робототехники и мехатроники подойдёт: это настоящий коллаборативный робот. Требования технического задания сверьте с характеристиками на странице; о закупках по 44-ФЗ и ПП 1875 мы написали на отдельной странице."}},{"@type":"Question","name":"Сколько стоит AUBO E5 и как получить счёт?","acceptedAnswer":{"@type":"Answer","text":"Цена по запросу: она зависит от комплектации и количества. Нажмите «Запросить КП» или напишите на stepmotoren@yandex.ru или в WhatsApp +7 961 991 01 76. Коммерческое предложение и счёт готовим в течение рабочего дня."}}]}</script>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -84,7 +104,16 @@
     <h1>Коллаборативный робот AUBO E5 (5 кг, радиус 886,5 мм)</h1>
     
     <div class="machine-top">
-        <div class="machine-photo"><img src="../images/products/aubo-e5.jpg" alt="Коллаборативный робот AUBO E5 (5 кг, радиус 886,5 мм)"></div>
+        <div class="machine-photo"><div class="spindle-photo gallery" data-spindle-gallery data-plain-alt data-model="Коллаборативный робот AUBO E5 (5 кг, радиус 886,5 мм)" data-photos="[&quot;../images/products/aubo-e5.jpg&quot;,&quot;../images/aubo/aubo-e5-official.jpg&quot;]">
+        <div class="gallery-main">
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+            <img class="gallery-main-img" src="../images/products/aubo-e5.jpg" alt="Коллаборативный робот AUBO E5 (5 кг, радиус 886,5 мм) — фото 1 из 2">
+            <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter" aria-live="polite">1 / 2</span>
+        </div>
+        <div class="gallery-thumbs"><button type="button" class="gallery-thumb is-active" data-i="0" aria-label="Коллаборативный робот AUBO E5 (5 кг, радиус 886,5 мм) — фото 1 из 2" aria-current="true"><img src="../images/products/aubo-e5.jpg" alt=""></button>
+        <button type="button" class="gallery-thumb" data-i="1" aria-label="Коллаборативный робот AUBO E5 (5 кг, радиус 886,5 мм) — фото 2 из 2" aria-current="false"><img src="../images/aubo/aubo-e5-official.jpg" alt=""></button></div>
+    </div></div>
         <div class="machine-buy">
             <div class="sku-line">Артикул: <span class="sku-code">30055</span> <button type="button" class="sku-copy" onclick="copySku('30055', this)" title="Скопировать артикул">Копировать</button></div>
             <div class="machine-price">Цена по запросу</div>
@@ -146,11 +175,10 @@
             <li><strong>Руководство «AUBO i5 &amp; CB-M»</strong> описывает AUBO i5. Подходит ли оно к конкретной поставке AUBO E5, подтверждаем в коммерческом предложении.</li>
         </ul>
     </div>
-    <div class="section" id="nazvanie">
-        <h2>Название и другие модели серии</h2>
+    <div class="section" id="seriya">
+        <h2>Другие модели серии E</h2>
         <ul>
-            <li>На сайте производителя робот называется AUBO E5, серия E (E3, E5, ES3, ES5). Названия «AUBO A5» на сайте производителя нет.</li>
-            <li>На сайте есть модель A3, но это платформа гуманоидного двурукого робота, другой класс изделий.</li>
+            <li>На сайте производителя робот называется AUBO E5 и входит в серию E вместе с моделями E3, ES3 и ES5.</li>
             <li>AUBO ES5 — модель с интегрированным контроллером в основании, планшетом и пультом-джойстиком; у неё повторяемость ±0,05 мм и защита IP54 (см. карточку AUBO ES5).</li>
         </ul>
     </div>
@@ -174,10 +202,6 @@
                 <p>Интерфейс программы на пульте обучения доступен на английском языке. Русский язык интерфейса мы не обещаем. Язык документации подтверждаем в коммерческом предложении.</p>
             </details>
             <details>
-                <summary>Есть ли у AUBO E5 международное название «AUBO A5»?</summary>
-                <p>На сайте производителя такого названия нет: робот значится как AUBO E5 в серии E. На сайте есть модель A3, но это платформа гуманоидного двурукого робота.</p>
-            </details>
-            <details>
                 <summary>Подойдёт ли AUBO E5 для колледжа или Профессионалитета?</summary>
                 <p>Для лабораторий робототехники и мехатроники подойдёт: это настоящий коллаборативный робот. Требования технического задания сверьте с характеристиками на странице; о закупках по 44-ФЗ и ПП 1875 мы написали на отдельной странице.</p>
             </details>
@@ -199,6 +223,7 @@
         <h2>Читайте также</h2>
         <ul>
             <li><a href="../products/kollaborativnyj-robot-aubo-i5.html">AUBO i5: промышленный коллаборативный робот серии i (сравнение с E5)</a></li>
+            <li><a href="../equipment/roboty-aubo.html">Роботы AUBO: все серии, ячейки и решения — какую выбрать для обучения и производства</a></li>
             <li><a href="../equipment/uchebnye-roboty-manipulyatory.html">Учебные роботы-манипуляторы для колледжей, школ и вузов: Dobot, myCobot, AUBO</a></li>
             <li><a href="../equipment/goszakupki.html">Закупки для школ, колледжей и вузов: ПП 1875, КТРУ, коммерческое предложение</a></li>
             <li><a href="../https://www.aubo-robotics.cn/productlist/10/16.html">Страница серии E на сайте производителя (на китайском языке)</a></li>
@@ -213,6 +238,13 @@
     <p><a href="../vozvrat.html">Возврат</a></p>
     <p><a href="../obuchenie/">Обучение операторов ЧПУ</a></p>
 </footer>
+<div class="gallery-lightbox" hidden data-gallery-lightbox>
+    <button type="button" class="gallery-lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+    <img class="gallery-lightbox-img" src="../images/products/aubo-e5.jpg" alt="Коллаборативный робот AUBO E5 (5 кг, радиус 886,5 мм) — фото 1 из 2">
+    <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+    <span class="gallery-counter" aria-live="polite">1 / 2</span>
+</div>
 <script>
 function addToCart(id) {
   var cart = JSON.parse(localStorage.getItem('cncCart') || '{}');
@@ -233,6 +265,99 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
+function initSpindleGallery() {
+  var root = document.querySelector('[data-spindle-gallery]');
+  if (!root) return;
+  var srcs = JSON.parse(root.getAttribute('data-photos'));
+  var model = root.getAttribute('data-model') || '';
+  var i = 0;
+  var mainImg = root.querySelector('.gallery-main-img');
+  var mainCounter = root.querySelector('.gallery-counter');
+  var thumbs = root.querySelectorAll('.gallery-thumb');
+  var lb = document.querySelector('[data-gallery-lightbox]');
+  var lbImg = lb && lb.querySelector('.gallery-lightbox-img');
+  var lbCounter = lb && lb.querySelector('.gallery-counter');
+  var lbOpen = false;
+
+  function alt(k) {
+    return (root.hasAttribute('data-plain-alt') ? model : 'Шпиндель ' + model) + ' — фото ' + (k + 1) + ' из ' + srcs.length;
+  }
+  function show(n) {
+    i = (n + srcs.length) % srcs.length;
+    mainImg.src = srcs[i];
+    mainImg.alt = alt(i);
+    mainCounter.textContent = (i + 1) + ' / ' + srcs.length;
+    for (var t = 0; t < thumbs.length; t++) {
+      thumbs[t].classList.toggle('is-active', t === i);
+      thumbs[t].setAttribute('aria-current', t === i ? 'true' : 'false');
+    }
+    if (lbImg) {
+      lbImg.src = srcs[i];
+      lbImg.alt = alt(i);
+    }
+    if (lbCounter) lbCounter.textContent = (i + 1) + ' / ' + srcs.length;
+  }
+  function prev() { show(i - 1); }
+  function next() { show(i + 1); }
+  function openLb() {
+    if (!lb) return;
+    lb.hidden = false;
+    lbOpen = true;
+    show(i);
+    var closeBtn = lb.querySelector('.gallery-lightbox-close');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+    lbOpen = false;
+  }
+
+  root.querySelector('.gallery-prev').addEventListener('click', prev);
+  root.querySelector('.gallery-next').addEventListener('click', next);
+  mainImg.addEventListener('click', openLb);
+  for (var t = 0; t < thumbs.length; t++) {
+    (function (k) {
+      thumbs[k].addEventListener('click', function () { show(k); });
+    })(t);
+  }
+  if (lb) {
+    lb.querySelector('.gallery-prev').addEventListener('click', prev);
+    lb.querySelector('.gallery-next').addEventListener('click', next);
+    lb.querySelector('.gallery-lightbox-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLb();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft') prev();
+    else if (e.key === 'ArrowRight') next();
+    else if (e.key === 'Escape' && lbOpen) closeLb();
+  });
+
+  var startX = null;
+  function onStart(e) {
+    startX = (e.touches ? e.touches[0].clientX : e.clientX);
+  }
+  function onEnd(e) {
+    if (startX == null) return;
+    var x = (e.changedTouches ? e.changedTouches[0].clientX : e.clientX);
+    var dx = x - startX;
+    startX = null;
+    if (Math.abs(dx) < 40) return;
+    if (dx < 0) next(); else prev();
+  }
+  var swipeEl = root.querySelector('.gallery-main');
+  swipeEl.addEventListener('touchstart', onStart, { passive: true });
+  swipeEl.addEventListener('touchend', onEnd);
+  if (lb) {
+    lb.addEventListener('touchstart', onStart, { passive: true });
+    lb.addEventListener('touchend', onEnd);
+  }
+}
+initSpindleGallery();
 </script>
 </body>
 </html>
