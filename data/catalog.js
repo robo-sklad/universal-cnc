@@ -239,7 +239,12 @@ var MACHINES = [
     title: 'Пятиосевой станок Xhorse3D WM100',
     short: 'Пятиосевой настольный центр WM100 — водяное охлаждение и тот же формат «станок на верстак»',
     priceOnRequest: true, cat: 'machines',
-    img: '', photos: [],
+    img: 'equipment-data/xhorse-wm100/photo-1.jpg',
+    photos: [
+      'equipment-data/xhorse-wm100/photo-1.jpg',
+      'equipment-data/xhorse-wm100/photo-2.jpg',
+      'equipment-data/xhorse-wm100/photo-3.jpg'
+    ],
     link: 'machines/xhorse-wm100.html',
     description: [
       'Пятиосевая настольная платформа WM100: поворотные оси, RTCP, автоматическая смена инструмента, шпиндель на водяном охлаждении.',
