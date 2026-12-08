@@ -4,6 +4,7 @@
   "title": "Каретка линейная HGH20CA / HGH25CC",
   "short": "Каретки для профильных рельсов HGR: типоразмеры 15, 20, 25, 30, 35, 45",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/karetka-hgh.jpg"
   ],

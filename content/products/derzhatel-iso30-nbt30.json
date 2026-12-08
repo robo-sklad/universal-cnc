@@ -4,6 +4,7 @@
   "title": "Держатель инструмента ISO30/NBT30",
   "short": "Зажим с фиксатором для автоматической смены инструмента, около 1 кг",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/derzhatel-iso30-nbt30.jpg"
   ],

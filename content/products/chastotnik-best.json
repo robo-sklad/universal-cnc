@@ -4,6 +4,7 @@
   "title": "Частотный преобразователь Best, 0.75–7.5 кВт",
   "short": "Преобразователь частоты для шпинделя с водяным или воздушным охлаждением",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/chastotnik-best.jpg"
   ],

@@ -4,6 +4,7 @@
   "title": "Блок питания 600 Вт, 5 / 24 / 46 В",
   "short": "Трёхканальный импульсный блок питания GY600W-5-24-46-A",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/blok-pitaniya-600w.jpg"
   ],

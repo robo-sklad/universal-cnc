@@ -4,6 +4,7 @@
   "title": "Лазерный указатель Kezibao для каменных работ",
   "short": "Влагозащищённый указатель с автоматическим выравниванием для гравировки надгробий и плит",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/kezibao.jpg"
   ],

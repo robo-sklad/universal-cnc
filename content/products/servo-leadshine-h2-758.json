@@ -4,6 +4,7 @@
   "title": "Сервопривод Leadshine H2-758 и двигатель 86HSM85-E1",
   "short": "Гибридный замкнутый привод: драйвер H2-758 и шаговый двигатель NEMA34 с энкодером",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/servo-leadshine-h2-758.jpg"
   ],

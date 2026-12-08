@@ -4,6 +4,7 @@
   "title": "Зажимные кулачки для смены инструмента ISO20/ISO30/BT30/BT40",
   "short": "Кулачки держателя для автоматической смены инструмента на станках с АТС",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/derzhatel-iso.jpg"
   ],

@@ -4,6 +4,7 @@
   "title": "Пульт DSP 0501, 3 оси",
   "short": "Недорогой автономный контроллер с меню на китайском и английском языках",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/dsp-0501.jpg"
   ],

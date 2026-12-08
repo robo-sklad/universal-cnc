@@ -4,6 +4,7 @@
   "title": "Беспроводной маховик WGP",
   "short": "Радиопульт ручного управления станком, совместим с системами Syntec и Baoyuan",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/mahovik-wgp.jpg"
   ],

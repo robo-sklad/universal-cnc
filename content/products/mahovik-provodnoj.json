@@ -4,6 +4,7 @@
   "title": "Маховик ручной (MPG) проводной",
   "short": "Пульт импульсного управления для станков с системой Syntec",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/mahovik-provodnoj.jpg"
   ],

@@ -4,6 +4,7 @@
   "title": "Контроллер RichAuto DSP A18C/A18E, 4 оси",
   "short": "Автономный 4-осевой контроллер с пультом: программа загружается с USB-флешки, компьютер не нужен",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/dsp-a18c-a18e.jpg"
   ],

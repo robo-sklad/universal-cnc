@@ -4,6 +4,7 @@
   "title": "Прижим роликовый автоматический 65–125 мм",
   "short": "Прижим заготовки для фрезерных станков, диаметры 65, 80, 100, 125 мм",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/prizhim-rolikovyj.jpg"
   ],

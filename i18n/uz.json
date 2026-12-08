@@ -411,7 +411,11 @@
     "5 осей, ПО в комплекте": "5 oʻq, dasturiy taʼminot toʻplamda",
     "цирконий, воск, ПММА, композиты": "sirkoniy, mum, PMMA, kompozitlar",
     "4 оси, поворотная ось": "4 oʻq, aylanma oʻq",
-    "дерево, камень, акрил, мягкие металлы": "yogʻoch, tosh, akril, yumshoq metallar"
+    "дерево, камень, акрил, мягкие металлы": "yogʻoch, tosh, akril, yumshoq metallar",
+    "Станок ЧПУ 6012 для камня и надгробий": "6012 tosh va qabrtoshlar uchun CNC dastgohi",
+    "водяное охлаждение зоны резания": "kesish zonasini suv bilan sovutish",
+    "DSP-контроллер (уточняется)": "DSP kontroller (aniqlanadi)",
+    "гранит, мрамор, песчаник, дерево, МДФ, акрил": "granit, marmar, qumtosh, yogʻoch, MDF, akril"
   },
   "units": {
     "об/мин": "ayl/min",

@@ -4,6 +4,7 @@
   "title": "Упор концевой (жёсткий)",
   "short": "Металлические упоры-ограничители хода осей и флажки для датчиков",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/upor-koncevoj.jpg"
   ],

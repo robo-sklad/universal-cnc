@@ -4,6 +4,7 @@
   "title": "Плата управления 3 оси (Hongwei 5.4.49)",
   "short": "Плата движения для 3-осевого станка, комплект с кабелями",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/plata-3osi-hongwei.jpg"
   ],

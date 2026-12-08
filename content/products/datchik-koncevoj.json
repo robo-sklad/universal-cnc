@@ -4,6 +4,7 @@
   "title": "Датчик концевой индуктивный PNP/NPN, 5–36 В",
   "short": "Бесконтактный индуктивный датчик для концевых упоров и нулевой точки",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/datchik-koncevoj.jpg"
   ],

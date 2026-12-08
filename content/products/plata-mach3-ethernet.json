@@ -4,6 +4,7 @@
   "title": "Плата MACH3 Ethernet MK3-ET / MK4 / MK6",
   "short": "Сетевая плата движения для MACH3 на 3–6 осей",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/plata-mach3-ethernet.jpg"
   ],

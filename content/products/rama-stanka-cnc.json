@@ -4,6 +4,7 @@
   "title": "Рама станка ЧПУ (только каркас)",
   "short": "Готовая рама без шпинделя, направляющих и электроники: 3030, 3636, 4040, 6060, 6090, 8090, 1224",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/rama-stanka-cnc.jpg"
   ],

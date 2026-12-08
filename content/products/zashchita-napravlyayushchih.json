@@ -4,6 +4,7 @@
   "title": "Защита направляющих (гармошка), 1.5 м",
   "short": "Пылезащитная гармошка для направляющих и ШВП",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/zashchita-napravlyayushchih.jpg"
   ],

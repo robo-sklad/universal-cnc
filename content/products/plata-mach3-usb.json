@@ -4,6 +4,7 @@
   "title": "Плата управления MACH3 USB MK4-IV / MK4-V",
   "short": "Внешняя плата движения для MACH3 и MACH4 на 3–6 осей",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/plata-mach3-usb.jpg"
   ],

@@ -4,6 +4,7 @@
   "title": "Драйвер шагового двигателя Leadshine DMA860H",
   "short": "Драйвер для двигателей серий 57 и 86, питание до 80 В",
   "priceOnRequest": true,
+  "ruOnly": true,
   "photos": [
     "images/products/driver-dma860h.jpg"
   ],
