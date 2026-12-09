@@ -1517,8 +1517,7 @@
       <g:image_link>https://чпу-склад.рф/images/changsheng-gdz125-5.5-320-ru.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>52710 RUB</g:price>
-      <g:brand>Changsheng</g:brand>
+      <g:price>49990 RUB</g:price>
       <g:mpn>GDZ-125-5.5</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ &gt; Шпиндели с водяным охлаждением</g:product_type>
       <g:product_detail>
@@ -1576,6 +1575,7 @@
         <g:attribute_name>Гарантия</g:attribute_name>
         <g:attribute_value>1 год (включая подшипники и обмотку)</g:attribute_value>
       </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>20023</g:id>
