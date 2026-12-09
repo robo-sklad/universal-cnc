@@ -1,0 +1,27 @@
+{
+  "id": "hj-655297913286",
+  "sku": "30172",
+  "slug": "mikroskhemy-drayverov-toshiba-tb6600hg-tb6560ahq-thb6064ah-tb5128-tb67s109aftg",
+  "cat": "power",
+  "title": "Микросхемы драйверов Toshiba: TB6600HG, TB6560AHQ, THB6064AH, TB5128, TB67S109AFTG",
+  "short": "Драйверные микросхемы для шаговых двигателей, оригинальные Toshiba: TB6600HG, TB6560AHQ, THB6064AH, TB5128, TB67S109AFTG.",
+  "price": 690,
+  "photos": [
+    "images/products/mikroshemy-drayverov-toshiba-tb6600hg-tb6560ahq-thb6064ah-tb.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "TB6600HG, TB6560AHQ, THB6064AH, TB5128"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Драйверные микросхемы для шаговых двигателей, оригинальные Toshiba: TB6600HG, TB6560AHQ, THB6064AH, TB5128, TB67S109AFTG.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true
+}
