@@ -1,0 +1,24 @@
+{
+  "id": "hj-558255054173",
+  "sku": "30107",
+  "slug": "modul-cbn-shvp-shagovyy-dvigatel-krestovyy-stol-s-vertikalnoy-podachey",
+  "cat": "linear",
+  "title": "Модуль CBN: ШВП, шаговый двигатель, крестовый стол с вертикальной подачей",
+  "short": "Модуль CBN с ШВП и шаговым двигателем: горизонтальное перемещение и вертикальная подача, крестовый стол на линейных рельсах.",
+  "price": 5580,
+  "photos": [
+    "images/products/modul-cbn-shvp-shagovyy-dvigatel-krestovyy-stol-s-vertikalno.jpg",
+    "images/products/modul-cbn-shvp-shagovyy-dvigatel-krestovyy-stol-s-vertikalno-2.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Модуль CBN с ШВП и шаговым двигателем: горизонтальное перемещение и вертикальная подача, крестовый стол на линейных рельсах.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true
+}

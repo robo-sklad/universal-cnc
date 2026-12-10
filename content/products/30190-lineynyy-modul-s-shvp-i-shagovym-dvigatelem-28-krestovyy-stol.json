@@ -1,0 +1,25 @@
+{
+  "id": "hj-702039604459",
+  "sku": "30190",
+  "slug": "lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-stol",
+  "cat": "linear",
+  "title": "Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол",
+  "short": "Миниатюрный модуль с ШВП, шаговым двигателем 28 и T-образным крестовым столом: возвратно-поступательное движение и вертикальная подача.",
+  "price": 3420,
+  "photos": [
+    "images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto.jpg",
+    "images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto-2.jpg",
+    "images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto-3.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Миниатюрный модуль с ШВП, шаговым двигателем 28 и T-образным крестовым столом: возвратно-поступательное движение и вертикальная подача.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true
+}
