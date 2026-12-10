@@ -392,19 +392,19 @@ var MACHINES = [
 
 /* CMS:START — сгенерировано scripts/sync-content.js из content/catalog/*.json; правьте карточки в админке или в content/, а не здесь */
 var CATALOG = [
-  {"id":"frezy-set","sku":"30001","title":"Комплект фрез для ЧПУ (10 шт)","price":4200,"cat":"tools","desc":"По дереву, акрилу, пластику"},
-  {"id":"freza-6mm","sku":"30002","title":"Фреза спиральная 6 мм однозаходная","price":890,"cat":"tools","desc":"Для дерева и акрила"},
-  {"id":"guides-hgr15","sku":"30003","title":"Линейные направляющие HGR15 комплект","price":9200,"cat":"mechanics","desc":"Для осей X/Y, высокая точность"},
-  {"id":"ballscrew-1605","sku":"30004","title":"ШВП 1605 (500 мм) с гайкой","price":6800,"cat":"mechanics","desc":"Шарико-винтовая передача"},
-  {"id":"driver-tb6600","sku":"30005","title":"Драйвер шагового двигателя TB6600","price":2900,"cat":"electronics","desc":"4 А, надёжный"},
-  {"id":"stepper-nema23","sku":"30006","title":"Шаговый двигатель NEMA 23 (2.8 Нм)","price":4500,"cat":"electronics","desc":"Для станков ЧПУ"},
-  {"id":"coolant-5l","sku":"30008","title":"СОЖ для ЧПУ (5 л)","price":1200,"cat":"consumables","desc":"Смазочно-охлаждающая жидкость"},
-  {"id":"cncv4","sku":"30009","title":"Программа CNCV4 (расширенная)","price":0,"cat":"software","desc":"Управление станками ЧПУ","link":"program/CNCV4.html"},
-  {"id":"freza-3mm","sku":"30010","title":"Фреза концевая 3 мм","price":450,"cat":"tools","desc":"Концевая фреза, диаметр 3 мм"},
-  {"id":"coupler","sku":"30011","title":"Муфта соединительная 8x8","price":650,"cat":"mechanics","desc":"Соединительная муфта 8×8 мм"},
-  {"id":"controller-grbl","sku":"30012","title":"Контроллер GRBL на Arduino","price":3200,"cat":"electronics","desc":"Контроллер на Arduino с прошивкой GRBL"},
-  {"id":"collet-set","sku":"30013","title":"Набор цанг ER11 (13 шт)","price":1800,"cat":"consumables","desc":"Для шпинделей с ER11"},
-  {"id":"bit-set","sku":"30014","title":"Набор свёрел для ЧПУ","price":980,"cat":"tools","desc":"Набор свёрел для станков ЧПУ"}
+  {"id":"frezy-set","sku":"30001","slug":"komplekt-frez-dlya-chpu-10-sht","title":"Комплект фрез для ЧПУ (10 шт)","price":4200,"cat":"tools","desc":"По дереву, акрилу, пластику","link":"catalog/komplekt-frez-dlya-chpu-10-sht.html"},
+  {"id":"freza-6mm","sku":"30002","slug":"freza-spiralnaya-6-mm-odnozakhodnaya","title":"Фреза спиральная 6 мм однозаходная","price":890,"cat":"tools","desc":"Для дерева и акрила","link":"catalog/freza-spiralnaya-6-mm-odnozakhodnaya.html"},
+  {"id":"guides-hgr15","sku":"30003","slug":"lineynye-napravlyayushchie-hgr15-komplekt","title":"Линейные направляющие HGR15 комплект","price":9200,"cat":"mechanics","desc":"Для осей X/Y, высокая точность","link":"catalog/lineynye-napravlyayushchie-hgr15-komplekt.html"},
+  {"id":"ballscrew-1605","sku":"30004","slug":"shvp-1605-500-mm-s-gaykoy","title":"ШВП 1605 (500 мм) с гайкой","price":6800,"cat":"mechanics","desc":"Шарико-винтовая передача","link":"catalog/shvp-1605-500-mm-s-gaykoy.html"},
+  {"id":"driver-tb6600","sku":"30005","slug":"drayver-shagovogo-dvigatelya-tb6600","title":"Драйвер шагового двигателя TB6600","price":2900,"cat":"electronics","desc":"4 А, надёжный","link":"catalog/drayver-shagovogo-dvigatelya-tb6600.html"},
+  {"id":"stepper-nema23","sku":"30006","slug":"shagovyy-dvigatel-nema-23-2-8-nm","title":"Шаговый двигатель NEMA 23 (2.8 Нм)","price":4500,"cat":"electronics","desc":"Для станков ЧПУ","link":"catalog/shagovyy-dvigatel-nema-23-2-8-nm.html"},
+  {"id":"coolant-5l","sku":"30008","slug":"sozh-dlya-chpu-5-l","title":"СОЖ для ЧПУ (5 л)","price":1200,"cat":"consumables","desc":"Смазочно-охлаждающая жидкость","link":"catalog/sozh-dlya-chpu-5-l.html"},
+  {"id":"cncv4","sku":"30009","slug":"programma-cncv4-rasshirennaya","title":"Программа CNCV4 (расширенная)","price":0,"cat":"software","desc":"Управление станками ЧПУ","link":"program/CNCV4.html"},
+  {"id":"freza-3mm","sku":"30010","slug":"freza-kontsevaya-3-mm","title":"Фреза концевая 3 мм","price":450,"cat":"tools","desc":"Концевая фреза, диаметр 3 мм","link":"catalog/freza-kontsevaya-3-mm.html"},
+  {"id":"coupler","sku":"30011","slug":"mufta-soedinitelnaya-8x8","title":"Муфта соединительная 8x8","price":650,"cat":"mechanics","desc":"Соединительная муфта 8×8 мм","link":"catalog/mufta-soedinitelnaya-8x8.html"},
+  {"id":"controller-grbl","sku":"30012","slug":"kontroller-grbl-na-arduino","title":"Контроллер GRBL на Arduino","price":3200,"cat":"electronics","desc":"Контроллер на Arduino с прошивкой GRBL","link":"catalog/kontroller-grbl-na-arduino.html"},
+  {"id":"collet-set","sku":"30013","slug":"nabor-tsang-er11-13-sht","title":"Набор цанг ER11 (13 шт)","price":1800,"cat":"consumables","desc":"Для шпинделей с ER11","link":"catalog/nabor-tsang-er11-13-sht.html"},
+  {"id":"bit-set","sku":"30014","slug":"nabor-sverel-dlya-chpu","title":"Набор свёрел для ЧПУ","price":980,"cat":"tools","desc":"Набор свёрел для станков ЧПУ","link":"catalog/nabor-sverel-dlya-chpu.html"}
 ];
 /* CMS:END */
 
