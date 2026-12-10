@@ -36,6 +36,26 @@
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
         .no-photo { padding: 40px 16px; color: #888; }
+
+        .spindle-photo.gallery { flex-direction: column; background: transparent; min-height: 0; align-items: stretch; }
+        .gallery-main { position: relative; background: #f8f9fa; border-radius: 12px; width: 100%; display: flex; align-items: center; justify-content: center; }
+        .gallery-main-img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 12px; cursor: zoom-in; }
+        .gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 36px; height: 36px; font-size: 1.5rem; line-height: 1; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,0.15); z-index: 1; color: #222; }
+        .gallery-nav:hover { background: #fff; }
+        .gallery-prev { left: 8px; }
+        .gallery-next { right: 8px; }
+        .gallery-counter { position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,0.6); color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.85rem; }
+        .gallery-thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; width: 100%; }
+        .gallery-thumb { border: 2px solid transparent; border-radius: 8px; padding: 0; background: #f8f9fa; cursor: pointer; width: 72px; height: 72px; overflow: hidden; }
+        .gallery-thumb.is-active { border-color: #0d6efd; }
+        .gallery-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+        .gallery-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; display: flex; align-items: center; justify-content: center; }
+        .gallery-lightbox[hidden] { display: none; }
+        .gallery-lightbox-img { max-width: 92vw; max-height: 88vh; object-fit: contain; }
+        .gallery-lightbox-close { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 2; }
+        .gallery-lightbox .gallery-nav { background: rgba(255,255,255,0.92); }
+        .gallery-lightbox .gallery-counter { right: 16px; bottom: 16px; }
+        .machine-photo .gallery { width: 100%; }
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол","description":"Миниатюрный модуль с ШВП, шаговым двигателем 28 и T-образным крестовым столом: возвратно-поступательное движение и вертикальная подача.","image":"https://чпу-склад.рф/images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto.jpg","sku":"30190","productID":"hj-702039604459","url":"https://чпу-склад.рф/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-stol.html","offers":{"@type":"Offer","price":3420,"priceCurrency":"RUB","url":"https://чпу-склад.рф/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-stol.html","availability":"https://schema.org/InStock"}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://чпу-склад.рф/"},{"@type":"ListItem","position":2,"name":"Товары","item":"https://чпу-склад.рф/marketplace.html"},{"@type":"ListItem","position":3,"name":"Линейные модули и рабочие столы","item":"https://чпу-склад.рф/marketplace.html?cat=linear"},{"@type":"ListItem","position":4,"name":"Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол","item":"https://чпу-склад.рф/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-stol.html"}]}</script>
@@ -68,7 +88,7 @@
                 <li><a href="../obuchenie/">Обучение</a></li>
             </ul>
         </nav>
-        <!-- LANG:START (генерируется scripts/build-i18n.js) --><div class="lang-switch"><details><summary title="Язык / Language">🌐 Русский</summary><ul><li><a href="lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-stol.html" hreflang="ru" lang="ru" aria-current="true" onclick="try{localStorage.setItem('siteLang','ru')}catch(e){}">Русский</a></li><li><a href="../en/index.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('siteLang','en')}catch(e){}">English</a></li><li><a href="../kk/index.html" hreflang="kk" lang="kk" onclick="try{localStorage.setItem('siteLang','kk')}catch(e){}">Қазақша</a></li><li><a href="../uz/index.html" hreflang="uz" lang="uz" onclick="try{localStorage.setItem('siteLang','uz')}catch(e){}">O‘zbekcha</a></li><li><a href="../hy/index.html" hreflang="hy" lang="hy" onclick="try{localStorage.setItem('siteLang','hy')}catch(e){}">Հայերեն</a></li><li><a href="../ka/index.html" hreflang="ka" lang="ka" onclick="try{localStorage.setItem('siteLang','ka')}catch(e){}">ქართული</a></li><li><a href="../ky/index.html" hreflang="ky" lang="ky" onclick="try{localStorage.setItem('siteLang','ky')}catch(e){}">Кыргызча</a></li></ul></details></div><!-- LANG:END -->
+        <!-- LANG:START (генерируется scripts/build-i18n.js) --><div class="lang-switch"><details><summary title="Язык / Language">🌐 Русский</summary><ul><li><a href="lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-stol.html" hreflang="ru" lang="ru" aria-current="true" onclick="try{localStorage.setItem('siteLang','ru')}catch(e){}">Русский</a></li><li><a href="../en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('siteLang','en')}catch(e){}">English</a></li><li><a href="../kk/" hreflang="kk" lang="kk" onclick="try{localStorage.setItem('siteLang','kk')}catch(e){}">Қазақша</a></li><li><a href="../uz/" hreflang="uz" lang="uz" onclick="try{localStorage.setItem('siteLang','uz')}catch(e){}">O‘zbekcha</a></li><li><a href="../hy/" hreflang="hy" lang="hy" onclick="try{localStorage.setItem('siteLang','hy')}catch(e){}">Հայերեն</a></li><li><a href="../ka/" hreflang="ka" lang="ka" onclick="try{localStorage.setItem('siteLang','ka')}catch(e){}">ქართული</a></li><li><a href="../ky/" hreflang="ky" lang="ky" onclick="try{localStorage.setItem('siteLang','ky')}catch(e){}">Кыргызча</a></li></ul></details></div><!-- LANG:END -->
     </div>
 </header>
 <main style="max-width:1100px;margin:20px auto;padding:0 16px;">
@@ -76,7 +96,17 @@
     <h1>Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол</h1>
     
     <div class="machine-top">
-        <div class="machine-photo"><img src="../images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto.jpg" alt="Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол"></div>
+        <div class="machine-photo"><div class="spindle-photo gallery" data-spindle-gallery data-plain-alt data-model="Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол" data-photos="[&quot;../images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto.jpg&quot;,&quot;../images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto-2.jpg&quot;,&quot;../images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto-3.jpg&quot;]">
+        <div class="gallery-main">
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+            <img class="gallery-main-img" src="../images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto.jpg" alt="Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол — фото 1 из 3">
+            <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter" aria-live="polite">1 / 3</span>
+        </div>
+        <div class="gallery-thumbs"><button type="button" class="gallery-thumb is-active" data-i="0" aria-label="Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол — фото 1 из 3" aria-current="true"><img src="../images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto.jpg" alt=""></button>
+        <button type="button" class="gallery-thumb" data-i="1" aria-label="Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол — фото 2 из 3" aria-current="false"><img src="../images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto-2.jpg" alt=""></button>
+        <button type="button" class="gallery-thumb" data-i="2" aria-label="Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол — фото 3 из 3" aria-current="false"><img src="../images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto-3.jpg" alt=""></button></div>
+    </div></div>
         <div class="machine-buy">
             <div class="sku-line">Артикул: <span class="sku-code">30190</span> <button type="button" class="sku-copy" onclick="copySku('30190', this)" title="Скопировать артикул">Копировать</button></div>
             <div class="machine-price">3 420 ₽</div>
@@ -103,6 +133,13 @@
     <p><a href="../vozvrat.html">Возврат</a></p>
     <p><a href="../obuchenie/">Обучение операторов ЧПУ</a></p>
 </footer>
+<div class="gallery-lightbox" hidden data-gallery-lightbox>
+    <button type="button" class="gallery-lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+    <img class="gallery-lightbox-img" src="../images/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-sto.jpg" alt="Линейный модуль с ШВП и шаговым двигателем 28, крестовый стол — фото 1 из 3">
+    <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+    <span class="gallery-counter" aria-live="polite">1 / 3</span>
+</div>
 <script src="../assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 function addToCart(id) {
@@ -124,6 +161,99 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
+function initSpindleGallery() {
+  var root = document.querySelector('[data-spindle-gallery]');
+  if (!root) return;
+  var srcs = JSON.parse(root.getAttribute('data-photos'));
+  var model = root.getAttribute('data-model') || '';
+  var i = 0;
+  var mainImg = root.querySelector('.gallery-main-img');
+  var mainCounter = root.querySelector('.gallery-counter');
+  var thumbs = root.querySelectorAll('.gallery-thumb');
+  var lb = document.querySelector('[data-gallery-lightbox]');
+  var lbImg = lb && lb.querySelector('.gallery-lightbox-img');
+  var lbCounter = lb && lb.querySelector('.gallery-counter');
+  var lbOpen = false;
+
+  function alt(k) {
+    return (root.hasAttribute('data-plain-alt') ? model : 'Шпиндель ' + model) + ' — фото ' + (k + 1) + ' из ' + srcs.length;
+  }
+  function show(n) {
+    i = (n + srcs.length) % srcs.length;
+    mainImg.src = srcs[i];
+    mainImg.alt = alt(i);
+    mainCounter.textContent = (i + 1) + ' / ' + srcs.length;
+    for (var t = 0; t < thumbs.length; t++) {
+      thumbs[t].classList.toggle('is-active', t === i);
+      thumbs[t].setAttribute('aria-current', t === i ? 'true' : 'false');
+    }
+    if (lbImg) {
+      lbImg.src = srcs[i];
+      lbImg.alt = alt(i);
+    }
+    if (lbCounter) lbCounter.textContent = (i + 1) + ' / ' + srcs.length;
+  }
+  function prev() { show(i - 1); }
+  function next() { show(i + 1); }
+  function openLb() {
+    if (!lb) return;
+    lb.hidden = false;
+    lbOpen = true;
+    show(i);
+    var closeBtn = lb.querySelector('.gallery-lightbox-close');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+    lbOpen = false;
+  }
+
+  root.querySelector('.gallery-prev').addEventListener('click', prev);
+  root.querySelector('.gallery-next').addEventListener('click', next);
+  mainImg.addEventListener('click', openLb);
+  for (var t = 0; t < thumbs.length; t++) {
+    (function (k) {
+      thumbs[k].addEventListener('click', function () { show(k); });
+    })(t);
+  }
+  if (lb) {
+    lb.querySelector('.gallery-prev').addEventListener('click', prev);
+    lb.querySelector('.gallery-next').addEventListener('click', next);
+    lb.querySelector('.gallery-lightbox-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLb();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft') prev();
+    else if (e.key === 'ArrowRight') next();
+    else if (e.key === 'Escape' && lbOpen) closeLb();
+  });
+
+  var startX = null;
+  function onStart(e) {
+    startX = (e.touches ? e.touches[0].clientX : e.clientX);
+  }
+  function onEnd(e) {
+    if (startX == null) return;
+    var x = (e.changedTouches ? e.changedTouches[0].clientX : e.clientX);
+    var dx = x - startX;
+    startX = null;
+    if (Math.abs(dx) < 40) return;
+    if (dx < 0) next(); else prev();
+  }
+  var swipeEl = root.querySelector('.gallery-main');
+  swipeEl.addEventListener('touchstart', onStart, { passive: true });
+  swipeEl.addEventListener('touchend', onEnd);
+  if (lb) {
+    lb.addEventListener('touchstart', onStart, { passive: true });
+    lb.addEventListener('touchend', onEnd);
+  }
+}
+initSpindleGallery();
 </script>
 </body>
 </html>
