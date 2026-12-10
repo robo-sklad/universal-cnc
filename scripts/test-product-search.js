@@ -145,9 +145,9 @@ show('', 'spindle');
 
 console.log('\nTotals: products', products.length, 'spindles', products.filter(p=>p.cat==='spindle').length);
 
-// Служебные поля админки (ссылка на закупку supplierUrl, параметры груза package*) не должны попадать в данные сайта.
-const serviceLeak = [...PRODUCTS, ...CATALOG, ...SPINDLES].filter(x => Object.keys(x).some(k => /supplier|package/i.test(k)));
-assert(serviceLeak.length === 0, 'служебные поля закупки и груза не попадают в data/*.js: ' + serviceLeak.map(x => x.sku).join(', '));
+// Служебные поля админки (supplierUrl, package*, costPrice) не должны попадать в данные сайта.
+const serviceLeak = [...PRODUCTS, ...CATALOG, ...SPINDLES].filter(x => Object.keys(x).some(k => /supplier|package|cost/i.test(k)));
+assert(serviceLeak.length === 0, 'служебные поля закупки, груза и себестоимости не попадают в data/*.js: ' + serviceLeak.map(x => x.sku).join(', '));
 
 if (failed) {
   console.error('\nFailed:', failed);
