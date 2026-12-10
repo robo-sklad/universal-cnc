@@ -5,5 +5,6 @@
   "price": 0,
   "cat": "software",
   "desc": "Управление станками ЧПУ",
-  "link": "program/CNCV4.html"
+  "link": "program/CNCV4.html",
+  "slug": "programma-cncv4-rasshirennaya"
 }

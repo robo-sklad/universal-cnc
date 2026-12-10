@@ -2126,6 +2126,80 @@
     <priority>0.7</priority>
   </url>
   <!-- products:end -->
+  <!-- catalog:start -->
+  <url>
+    <loc>https://чпу-склад.рф/catalog/komplekt-frez-dlya-chpu-10-sht.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/freza-spiralnaya-6-mm-odnozakhodnaya.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/lineynye-napravlyayushchie-hgr15-komplekt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/shvp-1605-500-mm-s-gaykoy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/drayver-shagovogo-dvigatelya-tb6600.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/shagovyy-dvigatel-nema-23-2-8-nm.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/sozh-dlya-chpu-5-l.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/freza-kontsevaya-3-mm.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/mufta-soedinitelnaya-8x8.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/kontroller-grbl-na-arduino.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/nabor-tsang-er11-13-sht.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/catalog/nabor-sverel-dlya-chpu.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- catalog:end -->
   <!-- spindles:start -->
   <url>
     <loc>https://чпу-склад.рф/spindle-changsheng.html</loc>

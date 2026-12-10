@@ -4,5 +4,6 @@
   "title": "Контроллер GRBL на Arduino",
   "price": 3200,
   "cat": "electronics",
-  "desc": "Контроллер на Arduino с прошивкой GRBL"
+  "desc": "Контроллер на Arduino с прошивкой GRBL",
+  "slug": "kontroller-grbl-na-arduino"
 }
