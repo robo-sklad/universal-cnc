@@ -224,6 +224,7 @@ const catalog = collections.catalog.map(e => {
   ensureIds(e, '3', x => x.title, true);
   const out = { id: d.id, sku: d.sku, title: str(d.title), price: price(e, true), cat: str(d.cat), desc: str(d.desc) };
   if (str(d.link)) out.link = str(d.link);
+  if (d.ruOnly === true) out.ruOnly = true;
   const photo = normPhoto(Array.isArray(d.photos) ? d.photos[0] : d.img);
   if (photo) out.img = photo;
   return { archived: d.archived === true, item: out };

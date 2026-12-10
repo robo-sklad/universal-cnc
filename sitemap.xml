@@ -1184,146 +1184,944 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://чпу-склад.рф/products/motor-reduktor-bldc-s-regulirovkoy-skorosti-24-v-povyshennyy-moment.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-gth8-toyo-1-1-zakrytyy-shvp-relsa-pylezashchita.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h150bd-tyazhelyy-shvp-dve-relsy-pod-servo-ili-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-60-hbs60-3-4-5-n-m-enkoder-1000-liniy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/drayver-dm542-4-a-mikroshag-do-128-dlya-shagovykh-dvigateley-57-i-86.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-cbn-shvp-shagovyy-dvigatel-krestovyy-stol-s-vertikalnoy-podachey.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-eb-shvp-dve-tsilindricheskie-napravlyayushchie-shagovyy-dvigatel-57.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/impulsnyy-blok-pitaniya-24-v-120-500-vt-220-v-na-vkhode.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-57-hbs57-2-2-n-m-enkoder.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/remennoy-modul-lineynaya-relsa-vysokoskorostnoy-dlya-krestovykh-skhem.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/blok-pitaniya-mean-well-lrs-100-24-24-v-50-200-vt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h80b-shvp-dve-lineynye-relsy-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-s-shvp-i-shagovym-dvigatelem-57-rabochiy-stol-podemnik.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-cl-01a-odna-os-programmiruemyy-generator-impulsov.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/blok-pitaniya-mean-well-se-600-24-24-v-450-1500-vt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-shvp-s-shagovym-dvigatelem-57-na-pretsizionnykh-relsakh.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mini-modul-28-trapetseidalnyy-vint-shagovyy-dvigatel-vertikalnaya-podacha.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/komplekt-mini-modul-28-s-trapetseidalnym-vintom-i-drayverom.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-hj10g-10-seriya-g-odna-os-generator-impulsov.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/komplekt-datchikov-dlya-moduley-induktivnyy-kontsevoy-opticheskiy-nol-krepezh.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/portal-xyz-na-modulyakh-eb-shvp-tsilindricheskie-napravlyayushchie-3-shagovykh-d.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/shagovyy-dvigatel-57byg250-dvukhvalnyy-s-drayverom-komplekt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/planetarnyy-reduktor-90-uglovoy-dlya-dvigateley-57-130.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/ruchnoy-modul-shvp-s-makhovikom-i-shkaloy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mikroskhema-tb6600hg-toshiba-drayver-shagovogo-dvigatelya.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h150b-tyazhelyy-dve-relsy-shvp-shagovyy-dvigatel-86.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/servo-bldc-120-140-vt-24-36-v-s-drayverom-postoyannyy-moment.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/bldc-komplekt-60-150-vt-24-v-3000-ob-min-s-drayverom-i-potentsiometrom.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-86-hbs86h-bolshoy-moment-enkoder-1000-liniy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-hm90-shvp-pylezashchita-shagovyy-dvigatel-57.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-hj20k-1-6-osey-programmirovanie-regulirovka-skorosti.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/shagovyy-dvigatel-86-8-5-n-m-s-tormozom-drayver-dm860-i-kronshteyn.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/krestovyy-stol-xy-shvp-shagovyy-dvigatel-vertikalnaya-podacha.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mini-modul-cb-shvp-lineynaya-relsa-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/remennoy-modul-ld4575-s-shagovym-dvigatelem-57.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h80b-dve-relsy-shvp-shagovyy-dvigatel-57.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/drayver-dlya-dvigateley-42-57-2-a-mikroshag-1-32-kreplenie-na-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-cm40l-tc55v-hj40d-1-4-osi-programmiruemyy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-hj26h-1-4-osi-programmiruemyy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kronshteyn-kreplenie-dvigatelya-42-57-86-130.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/rele-24-v-2-kanala-radiopupravlenie-reversivnym-khodom.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/ruchnoy-modul-shvp-relsa-makhovik-krestovaya-skhema.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/krestovyy-stol-xy-na-shvp-s-shagovymi-dvigatelyami.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/shagovyy-dvigatel-86byg250-8-10-12-n-m-s-drayverom-dm860-i-kronshteynom.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/drayver-dm542m-4-2-a-mikroshag-128-dlya-57-i-86.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/drayver-dm430-dm442-2-a-mikroshag-128-dlya-20-42.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/remennoy-modul-45-mm-vysokoskorostnoy-pylezashchishchennyy-portalnyy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mufta-zhestkaya-obzhimnaya-alyuminiy-dlya-valov-shvp-i-dvigatelya.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/servodvigatel-60-80-110-130-s-drayverom-200-vt-2-3-kvt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-cbl-shvp-odna-lineynaya-relsa-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/remennoy-modul-krestovyy-xyz-portal-dlya-manipulyatora.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-odna-os-programmiruemyy-dlya-moduley-i-privodov.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/shkaf-upravleniya-1-4-osi-gotovyy-elektroshkaf-dlya-moduley.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovykh-i-servo-dvigateley.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-shvp-dve-relsy-vozvratnyy-khod-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-42-enkoder-1000-liniy-drayver.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/ruchnoy-modul-shvp-s-pravoy-i-levoy-rezboy-makhovik-krestovaya-skhema.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/povorotnyy-stol-y200ra60-s-shagovym-dvigatelem.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h150bdf-tyazhelyy-shvp-dve-relsy-zashchita-mekha.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-s-pylezashchitoy-shvp-relsa-shagovyy-dvigatel-57.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/planetarnyy-reduktor-90-dlya-dvigateley-57-86-110.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-shvp-dve-relsy-tyazhelyy-pylezashchita-rabochiy-stol.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-hj35d-tc55-shagovye-i-servo-1-4-osi-generator-impulsov.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-tyazhelyy-polnostyu-zakrytyy-shvp-dve-relsy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/reechnyy-modul-pod-servodvigatel-s-reduktorom.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/tyazhelyy-ruchnoy-stol-shvp-obratnaya-ustanovka-zamok-i-makhovik.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-podemnik-relsy-shvp-programmiruemyy-kontroller.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-tyazhelyy-shvp-pylezashchita-relsy-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/krestovyy-ruchnoy-stol-xy-na-shvp-s-makhovikami.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mini-modul-28-trapetseidalnyy-vint-shagovyy-dvigatel-i-drayver-komplekt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mikroskhemy-drayverov-toshiba-tb6600hg-tb6560ahq-thb6064ah-tb5128-tb67s109aftg.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-03a-shvp-dve-lineynye-relsy-shagovyy-dvigatel-i-kontroller.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/shagovyy-dvigatel-57-s-drayverom-tb6600-dm420-komplekt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/shkaf-upravleniya-1-4-osi-dlya-lineynykh-moduley-i-privodov.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/servodvigatel-panasonic-mhmf-200-750-vt-s-drayverom.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-ggp-shvp-dve-tsilindricheskie-napravlyayushchie-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/remennoy-modul-80-lineynye-relsy-pretsizionnyy-dlya-chpu.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h120b-tyazhelyy-shvp-lineynye-relsy-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/servodvigatel-60-80-110-130-s-drayverom-200-400-vt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/komplekt-kontroller-servo-shagovyy-i-remennoy-modul-lineynogo-peremeshcheniya.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-hj10t-sensornyy-ekran-1-8-osey-generator-impulsov.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/ruchnoy-krestovyy-stol-cb-na-shvp-makhovik-shkala-zamok.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-hj-03a-odna-os-programmiruemyy-regulirovka-skorosti.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-s-pravoy-i-levoy-rezboy-dvustoronniy-khod-raskrytie.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h300bd-tyazhelyy-shvp-relsy-shagovyy-dvigatel-rabochiy-stol.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/trekhfaznyy-shagovyy-dvigatel-110-130-50-n-m-s-tormozom-220-v.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/komplekt-shagovyy-dvigatel-20-28-35-42-57-i-drayver-dm442.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-28-trapetseidalnyy-vint-shagovyy-dvigatel-ruchnoy-rezhim.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/lineynyy-modul-s-shvp-i-shagovym-dvigatelem-28-krestovyy-stol.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/remennoy-modul-pretsizionnyy-pylezashchishchennyy-vysokoskorostnoy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-cbl-relsa-shvp-pod-servo-ili-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mini-modul-28-vint-s-pravoy-i-levoy-rezboy-vertikalnaya-podacha.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/opticheskiy-datchik-ee-sx672-wr-kontsevoy-npn-s-kabelem.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mini-modul-28-na-t-vinte-krestovyy-pretsizionnyy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/servodvigatel-130-850-vt-2-3-kvt-220-v-s-drayverom.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-lh60125-remennoy-tyazhelyy-alyuminievyy-profil-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-lha60125-remennoy-pod-servodvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/kontroller-hj45g-makhovik-programmirovanie-g-kodom-1-4-osi.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h150bd-s-shagovym-dvigatelem-86-tyazhelyy-dve-relsy-shvp.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h150bd-s-servodvigatelem-80-tyazhelyy-dve-relsy-shvp.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-90-zakrytyy-shvp-s-pravoy-i-levoy-rezboy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/servodvigatel-nizkovoltnyy-200-vt-1-kvt-24-48-72-v-rs485.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-40-zakrytyy-shvp-s-pravoy-i-levoy-rezboy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-eb-zakrytyy-shvp-s-pravoy-i-levoy-rezboy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h120b-tyazhelyy-shvp-relsy-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/komplekt-shagovyy-dvigatel-57-reduktor-drayver-dm542.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-cbz-vozvratnyy-zadniy-levyy-ili-pravyy-razvorot-shvp-1605.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-cbn-shvp-shagovyy-dvigatel-krestovyy-vertikalnyy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/servodvigatel-60-80-110-130-s-drayverom-200-400-vt-i-vyshe.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-shvp-dve-relsy-shagovyy-ili-servo-dvigatel-s-kontrollerom.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mini-modul-28-trapetseidalnyy-vint-relsa-vertikalnaya-podacha.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/komplekt-modul-eb-shvp-zamknutyy-dvigatel-57-kontroller.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/komplekt-modul-s-dvumya-relsami-shvp-zamknutyy-dvigatel-57-kontseviki.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-dve-relsy-shvp-pylezashchitnaya-kryshka-zamknutyy-dvigatel-57.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-h150bdh-shirina-150-mm-tyazhelyy-dve-relsy-shvp-ruchnoy-makhovik.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-shirina-80-mm-dve-relsy-shvp-zashchitnye-silfony-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/servodvigatel-60-80-s-drayverom-i-planetarnym-reduktorom.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/komplekt-modul-s-odnoy-relsoy-shvp-zamknutyy-dvigatel-57-kontseviki.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-hm90bn-shvp-pylezashchita-shagovyy-dvigatel-57.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/usilitel-impulsov-ra-24v-dlya-shagovykh-dvigateley.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/mini-modul-shvp-dve-relsy-vozvratnyy-khod-shagovyy-dvigatel.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/remennoy-modul-80-krestovaya-skhema-pretsizionnyy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/servodvigatel-60-80-nizkovoltnyy-400-750-vt-48-v-rs485-tormoz.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/planetarnyy-reduktor-90-s-kruglym-flantsem-dlya-57-130.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/planetarnyy-reduktor-90-ad-adr64-90-110-flantsevyy-vykhod.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/bldc-komplekt-60-80-86-110-550-2000-vt-3000-ob-min.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/t-obraznyy-planetarnyy-reduktor-dvustoronniy-vykhod-dlya-servo-110.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/bldc-57-60-210-vt-24-v-drayver-zm6505a.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/bldc-42-30-90-vt-24-v-4000-ob-min.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/bldc-57-60-180-vt-24-v-s-datchikami-kholla.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/motor-reduktor-bldc-60-60-vt-3000-ob-min-24-ili-220-v.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-gx80-trapetseidalnyy-vint-dve-relsy-ruchnoy-i-motornyy-rezhim.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/products/modul-gx80-motornyy-trapetseidalnyy-vint-dve-relsy-krestovyy-stol.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://чпу-склад.рф/products/blok-pitaniya-600-vt-5-24-46-v.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/chastotnyy-preobrazovatel-best-0-75-7-5-kvt.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/datchik-kontsevoy-induktivnyy-pnp-npn-5-36-v.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/zazhimnye-kulachki-dlya-smeny-instrumenta-iso20-iso30-bt30-bt40.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/derzhatel-instrumenta-iso30-nbt30.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/drayver-shagovogo-dvigatelya-leadshine-dma860h.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/pult-dsp-0501-3-osi.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/kontroller-richauto-dsp-a18c-a18e-4-osi.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/khomut-shpindelya-62-125-mm.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/karetka-lineynaya-hgh20ca-hgh25cc.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/lazernyy-ukazatel-kezibao-dlya-kamennykh-rabot.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/klyuch-dlya-tsang-er11-er32.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/kontroller-mach3-ethernet-mk3-mk4-et-t4s.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/makhovik-ruchnoy-mpg-provodnoy.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/besprovodnoy-makhovik-wgp.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/nasos-okhlazhdeniya-shpindelya-80-vt.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/plata-upravleniya-3-osi-hongwei-5-4-49.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/plata-mach3-ethernet-mk3-et-mk4-mk6.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/plata-upravleniya-mach3-usb-mk4-iv-mk4-v.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/prizhim-rolikovyy-avtomaticheskiy-65-125-mm.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/rama-stanka-chpu-tolko-karkas.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/servoprivod-leadshine-h2-758-i-dvigatel-86hsm85-e1.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/upor-kontsevoy-zhestkiy.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://чпу-склад.рф/products/zashchita-napravlyayushchikh-garmoshka-1-5-m.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1331,7 +2129,7 @@
   <!-- spindles:start -->
   <url>
     <loc>https://чпу-склад.рф/spindle-changsheng.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1345,7 +2143,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-80-1-5kw-skf.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-80-1-5kw-skf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-80-1-5kw-skf.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1359,7 +2157,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-80-2-2b.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-80-2-2b.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1373,7 +2171,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-80-2-2b-skf.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-80-2-2b-skf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b-skf.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1387,7 +2185,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-80f-1-5-er11-skf.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-80f-1-5-er11-skf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-80f-1-5-er11-skf.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1401,7 +2199,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-80-2-2b4-80x238.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-80-2-2b4-80x238.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b4-80x238.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1415,7 +2213,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-85-2-2kw-380v.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-85-2-2kw-380v.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-85-2-2kw-380v.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1429,7 +2227,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-100-3-0-220v.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-100-3-0-220v.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-100-3-0-220v.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1443,7 +2241,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-100-3kw-380v.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-100-3kw-380v.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-100-3kw-380v.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1457,7 +2255,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-100-4-5kw-220v.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-100-4-5kw-220v.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-100-4-5kw-220v.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1471,7 +2269,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-100-4-5kw-380v.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-100-4-5kw-380v.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-100-4-5kw-380v.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1485,7 +2283,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-65-0-8kw-air.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-65-0-8kw-air.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-65-0-8kw-air.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1499,7 +2297,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-80-2-2kw-air.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-80-2-2kw-air.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-80-2-2kw-air.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1513,7 +2311,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1527,7 +2325,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-65-800a-65x158.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-65-800a-65x158.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-65-800a-65x158.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1541,7 +2339,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-65-800a-65x195.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-65-800a-65x195.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-65-800a-65x195.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1555,7 +2353,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-80-1-5-80x188.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-80-1-5-80x188.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-80-1-5-80x188.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1569,7 +2367,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-80-1-5-80x206.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-80-1-5-80x206.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-80-1-5-80x206.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1583,7 +2381,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-65-800a-42000.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-65-800a-42000.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-65-800a-42000.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1597,7 +2395,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-65-800a-komplekt.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-65-800a-komplekt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-65-800a-komplekt.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1611,7 +2409,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-80-1-5kw-komplekt.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-80-1-5kw-komplekt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-80-1-5kw-komplekt.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1625,7 +2423,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-80f-1-5.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-80f-1-5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-80f-1-5.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1639,7 +2437,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5-125x320.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1709,7 +2507,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/shpindel-6kw-er32-air-380v.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/shpindel-6kw-er32-air-380v.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/shpindel-6kw-er32-air-380v.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1723,7 +2521,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/thd-3-5k-er20-380v.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/thd-3-5k-er20-380v.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/thd-3-5k-er20-380v.html"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1823,7 +2621,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/marketplace.html"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1837,7 +2635,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/marketplace.html"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1851,7 +2649,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/marketplace.html"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1865,7 +2663,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/marketplace.html"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1879,7 +2677,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/marketplace.html"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1893,7 +2691,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/marketplace.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/marketplace.html"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4343,7 +5141,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4357,7 +5155,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4371,7 +5169,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4385,7 +5183,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4399,7 +5197,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4413,7 +5211,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5099,7 +5897,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5-125x320.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5113,7 +5911,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5-125x320.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5127,7 +5925,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5-125x320.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5141,7 +5939,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5-125x320.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5155,7 +5953,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5-125x320.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5169,7 +5967,7 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://чпу-склад.рф/ka/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/spindles/changsheng-gdz-125-5-5-125x320.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/spindles/changsheng-gdz-125-5-5-125x320.html"/>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -1,0 +1,25 @@
+{
+  "id": "hj-561447894245",
+  "sku": "30121",
+  "slug": "komplekt-datchikov-dlya-moduley-induktivnyy-kontsevoy-opticheskiy-nol-krepezh",
+  "cat": "power",
+  "title": "Комплект датчиков для модулей: индуктивный концевой, оптический ноль, крепёж",
+  "short": "Датчики ограничения хода и поиска нуля для линейных модулей: индуктивный концевой, оптический, с креплением и кабелем.",
+  "price": 970,
+  "photos": [
+    "images/products/komplekt-datchikov-dlya-moduley-induktivnyy-koncevoy-optiche.jpg",
+    "images/products/komplekt-datchikov-dlya-moduley-induktivnyy-koncevoy-optiche-2.jpg",
+    "images/products/komplekt-datchikov-dlya-moduley-induktivnyy-koncevoy-optiche-3.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Датчики ограничения хода и поиска нуля для линейных модулей: индуктивный концевой, оптический, с креплением и кабелем.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true
+}
