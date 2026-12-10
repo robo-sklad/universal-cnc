@@ -221,9 +221,9 @@ const products = collections.products.map(e => {
 const catalog = collections.catalog.map(e => {
   const d = e.data;
   if (!str(d.title)) fail(`${e.file}: не указано название`);
-  ensureIds(e, '3', x => x.title, true);
-  const out = { id: d.id, sku: d.sku, title: str(d.title), price: price(e, true), cat: str(d.cat), desc: str(d.desc) };
-  if (str(d.link)) out.link = str(d.link);
+  ensureIds(e, '3', x => x.title);
+  const out = { id: d.id, sku: d.sku, slug: d.slug, title: str(d.title), price: price(e, true), cat: str(d.cat), desc: str(d.desc) };
+  out.link = str(d.link) || `catalog/${d.slug}.html`;
   if (d.ruOnly === true) out.ruOnly = true;
   const photo = normPhoto(Array.isArray(d.photos) ? d.photos[0] : d.img);
   if (photo) out.img = photo;

@@ -4,5 +4,6 @@
   "title": "Шаговый двигатель NEMA 23 (2.8 Нм)",
   "price": 4500,
   "cat": "electronics",
-  "desc": "Для станков ЧПУ"
+  "desc": "Для станков ЧПУ",
+  "slug": "shagovyy-dvigatel-nema-23-2-8-nm"
 }
