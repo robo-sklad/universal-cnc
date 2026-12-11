@@ -1,0 +1,34 @@
+{
+  "id": "hj-664030093371",
+  "sku": "30174",
+  "slug": "shagovyy-dvigatel-57-s-drayverom-tb6600-dm420-komplekt",
+  "cat": "steppers",
+  "title": "Шаговый двигатель 57 с драйвером TB6600/DM420, комплект",
+  "short": "Комплект: двухфазный шаговый двигатель 57 и драйвер TB6600 или DM420.",
+  "price": 2430,
+  "photos": [
+    "images/products/shagovyy-dvigatel-57-s-drayverom-tb6600-dm420-komplekt.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "TB6600, DM420"
+    },
+    {
+      "name": "Типоразмер",
+      "value": "57 мм"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Комплект: двухфазный шаговый двигатель 57 и драйвер TB6600 или DM420.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=664030093371",
+  "packageWeight": 2.5,
+  "costPrice": 1806
+}

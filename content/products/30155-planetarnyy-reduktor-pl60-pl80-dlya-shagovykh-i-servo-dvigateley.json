@@ -1,0 +1,30 @@
+{
+  "id": "hj-606759014940",
+  "sku": "30155",
+  "slug": "planetarnyy-reduktor-pl60-pl80-dlya-shagovykh-i-servo-dvigateley",
+  "cat": "gearbox",
+  "title": "Планетарный редуктор PL60 / PL80 для шаговых и серво двигателей",
+  "short": "Прецизионный планетарный редуктор PL60 или PL80: малый люфт, для шаговых и серводвигателей.",
+  "price": 3240,
+  "photos": [
+    "images/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovyh-i-servo-dvigate.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "PL60, PL80"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Прецизионный планетарный редуктор PL60 или PL80: малый люфт, для шаговых и серводвигателей.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=606759014940",
+  "packageWeight": 2.0,
+  "costPrice": 2433
+}

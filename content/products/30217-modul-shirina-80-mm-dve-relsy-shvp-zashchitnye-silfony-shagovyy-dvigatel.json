@@ -1,0 +1,30 @@
+{
+  "id": "hj-750770857014",
+  "sku": "30217",
+  "slug": "modul-shirina-80-mm-dve-relsy-shvp-zashchitnye-silfony-shagovyy-dvigatel",
+  "cat": "linear",
+  "title": "Модуль (ширина 80 мм): две рельсы, ШВП, защитные сильфоны, шаговый двигатель",
+  "short": "Модуль шириной 80 мм: две рельсы, ШВП, защита сильфонами, шаговый двигатель, под заказ.",
+  "price": 11700,
+  "photos": [
+    "images/products/modul-shirina-80-mm-dve-relsy-shvp-zaschitnye-silfony-shagov.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Размер",
+      "value": "80 мм"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Модуль шириной 80 мм: две рельсы, ШВП, защита сильфонами, шаговый двигатель, под заказ.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=750770857014",
+  "packageWeight": 10.0,
+  "costPrice": 8732
+}

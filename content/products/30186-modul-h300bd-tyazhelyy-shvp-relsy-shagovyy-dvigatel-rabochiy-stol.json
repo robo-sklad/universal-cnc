@@ -1,0 +1,30 @@
+{
+  "id": "hj-692584758881",
+  "sku": "30186",
+  "slug": "modul-h300bd-tyazhelyy-shvp-relsy-shagovyy-dvigatel-rabochiy-stol",
+  "cat": "linear",
+  "title": "Модуль H300BD: тяжёлый, ШВП, рельсы, шаговый двигатель, рабочий стол",
+  "short": "Тяжёлый модуль H300BD: ШВП, линейные рельсы, шаговый двигатель, стол для тяжёлых заготовок.",
+  "price": 50400,
+  "photos": [
+    "images/products/modul-h300bd-tyazhelyy-shvp-relsy-shagovyy-dvigatel-rabochiy.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "H300BD"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Тяжёлый модуль H300BD: ШВП, линейные рельсы, шаговый двигатель, стол для тяжёлых заготовок.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=692584758881",
+  "packageWeight": 40.0,
+  "costPrice": 37288
+}

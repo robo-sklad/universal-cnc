@@ -1,0 +1,30 @@
+{
+  "id": "hj-727483388592",
+  "sku": "30199",
+  "slug": "kontroller-hj45g-makhovik-programmirovanie-g-kodom-1-4-osi",
+  "cat": "controllers",
+  "title": "Контроллер HJ45G: маховик, программирование G-кодом, 1–4 оси",
+  "short": "Контроллер движения с маховиком: программирование G-кодом, 1–4 оси, для шаговых и серво.",
+  "price": 8190,
+  "photos": [
+    "images/products/kontroller-hj45g-mahovik-programmirovanie-g-kodom-14-osi.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "HJ45G"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Контроллер движения с маховиком: программирование G-кодом, 1–4 оси, для шаговых и серво.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=727483388592",
+  "packageWeight": 1.0,
+  "costPrice": 6049
+}

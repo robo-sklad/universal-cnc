@@ -1,0 +1,26 @@
+{
+  "id": "hj-670924164863",
+  "sku": "30175",
+  "slug": "shkaf-upravleniya-1-4-osi-dlya-lineynykh-moduley-i-privodov",
+  "cat": "controllers",
+  "title": "Шкаф управления: 1–4 оси, для линейных модулей и приводов",
+  "short": "Готовый электрошкаф с контроллером на 1–4 оси для модулей, приводов и осей станка.",
+  "price": 11700,
+  "photos": [
+    "images/products/shkaf-upravleniya-14-osi-dlya-lineynyh-moduley-i-privodov.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Готовый электрошкаф с контроллером на 1–4 оси для модулей, приводов и осей станка.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=670924164863",
+  "packageWeight": 9.0,
+  "costPrice": 8871
+}

@@ -1,0 +1,26 @@
+{
+  "id": "hj-605704877055",
+  "sku": "30153",
+  "slug": "kontroller-odna-os-programmiruemyy-dlya-moduley-i-privodov",
+  "cat": "controllers",
+  "title": "Контроллер: одна ось, программируемый, для модулей и приводов",
+  "short": "Одноосевой программируемый контроллер: генератор импульсов, регулировка скорости, комплект для модуля.",
+  "price": 2340,
+  "photos": [
+    "images/products/kontroller-odna-os-programmiruemyy-dlya-moduley-i-privodov.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Одноосевой программируемый контроллер: генератор импульсов, регулировка скорости, комплект для модуля.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=605704877055",
+  "packageWeight": 0.6,
+  "costPrice": 1762
+}

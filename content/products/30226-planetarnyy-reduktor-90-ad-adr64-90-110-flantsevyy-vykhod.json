@@ -1,0 +1,34 @@
+{
+  "id": "hj-873797859385",
+  "sku": "30226",
+  "slug": "planetarnyy-reduktor-90-ad-adr64-90-110-flantsevyy-vykhod",
+  "cat": "gearbox",
+  "title": "Планетарный редуктор 90° (AD/ADR64/90/110), фланцевый выход",
+  "short": "Угловой планетарный редуктор серий AD/ADR: типоразмеры 64, 90, 110, выходной фланец.",
+  "price": 10800,
+  "photos": [
+    "images/products/planetarnyy-reduktor-90-ad-adr64-90-110-flancevyy-vyhod.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "ADR64"
+    },
+    {
+      "name": "Типоразмер",
+      "value": "110 мм"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Угловой планетарный редуктор серий AD/ADR: типоразмеры 64, 90, 110, выходной фланец.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=873797859385",
+  "packageWeight": 3.0,
+  "costPrice": 8001
+}

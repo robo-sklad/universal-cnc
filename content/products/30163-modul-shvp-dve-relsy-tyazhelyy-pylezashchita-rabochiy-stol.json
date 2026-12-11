@@ -1,0 +1,26 @@
+{
+  "id": "hj-630184657675",
+  "sku": "30163",
+  "slug": "modul-shvp-dve-relsy-tyazhelyy-pylezashchita-rabochiy-stol",
+  "cat": "linear",
+  "title": "Модуль: ШВП, две рельсы, тяжёлый, пылезащита, рабочий стол",
+  "short": "Тяжёлый прецизионный модуль: ШВП, две линейные рельсы, пылезащита, рабочий стол для станка.",
+  "price": 28800,
+  "photos": [
+    "images/products/modul-shvp-dve-relsy-tyazhelyy-pylezaschita-rabochiy-stol.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Тяжёлый прецизионный модуль: ШВП, две линейные рельсы, пылезащита, рабочий стол для станка.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=630184657675",
+  "packageWeight": 20.0,
+  "costPrice": 21443
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hj-566413530470",
+  "sku": "30131",
+  "slug": "modul-hm90-shvp-pylezashchita-shagovyy-dvigatel-57",
+  "cat": "linear",
+  "title": "Модуль HM90: ШВП, пылезащита, шаговый двигатель 57",
+  "short": "Модуль HM90 с ШВП в закрытом профиле: защита от пыли, шаговый двигатель 57.",
+  "price": 4500,
+  "photos": [
+    "images/products/modul-hm90-shvp-pylezaschita-shagovyy-dvigatel-57.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "HM90"
+    },
+    {
+      "name": "Типоразмер",
+      "value": "57 мм"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Модуль HM90 с ШВП в закрытом профиле: защита от пыли, шаговый двигатель 57.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=566413530470",
+  "packageWeight": 6.0,
+  "costPrice": 3319
+}

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Где заказ — ЧПУ-склад</title>
+    <meta name="description" content="Статус груза ЧПУ-склад: Taobao, Гуанчжоу, карго до Новосибирска или Барнаула и доставка покупателю. Один номер на весь путь.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://чпу-склад.рф/track.html">
+    <link rel="stylesheet" href="style.css?v=track1">
+    <style>
+        .track-lead { max-width: 720px; }
+        .route { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 8px; padding: 0; list-style: none; }
+        .route li { background: #e7f0ff; color: #0b5ed7; border-radius: 999px; padding: 6px 12px; font-weight: 700; font-size: 0.92rem; }
+        .route li.cargo { background: #fff4e8; color: #9a3412; }
+        .route .arrow { background: none; color: #5c6b7e; padding: 0; font-weight: 500; }
+        .finder { display: flex; gap: 8px; flex-wrap: wrap; }
+        .finder input { flex: 1 1 220px; min-height: 48px; border: 1px solid #d5dee8; border-radius: 8px; padding: 0 14px; font: inherit; font-family: ui-monospace, monospace; }
+        .finder button, .desk button, .examples button { min-height: 48px; border: 0; border-radius: 8px; background: #0d6efd; color: #fff; font: inherit; font-weight: 700; padding: 0 16px; cursor: pointer; }
+        .examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+        .examples button { background: #fff; color: #142033; border: 1px solid #d5dee8; font-family: ui-monospace, monospace; }
+        .card { background: #fff; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,.08); margin-top: 18px; overflow: hidden; }
+        .card-head, .tracks, .cargo-note, .step { padding: 16px 18px; }
+        .card-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid #e6edf5; }
+        .code { font-family: ui-monospace, monospace; font-size: 1.45rem; font-weight: 700; color: #0b5ed7; margin: 0; }
+        .badge { align-self: flex-start; background: #e7f0ff; color: #0b5ed7; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
+        .badge.cargo { background: #fff4e8; color: #9a3412; }
+        .cargo-note { background: #fff4e8; color: #9a3412; }
+        .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; border-bottom: 1px solid #e6edf5; }
+        .muted { color: #5c6b7e; }
+        .mono { font-family: ui-monospace, monospace; font-weight: 700; }
+        .timeline { list-style: none; margin: 0; padding: 8px 18px 18px; }
+        .step { display: grid; grid-template-columns: 22px 1fr; gap: 12px; padding: 0 0 14px; }
+        .dotcol { display: flex; flex-direction: column; align-items: center; }
+        .dot { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #d5dee8; background: #fff; margin-top: 3px; }
+        .dot.now { border-color: #0b5ed7; background: #0b5ed7; }
+        .dot.now.cargo { border-color: #9a3412; background: #9a3412; }
+        .dot.done { border-color: #0b5ed7; background: #e7f0ff; }
+        .stem { width: 2px; flex: 1; background: #e6edf5; }
+        .desk { margin-top: 8px; }
+        .desk label { display: grid; gap: 4px; font-weight: 700; margin-bottom: 10px; }
+        .desk input, .desk select, .desk textarea { min-height: 44px; border: 1px solid #d5dee8; border-radius: 8px; padding: 8px 10px; font: inherit; font-weight: 500; }
+        .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .msg { min-height: 1.4em; }
+        @media (max-width: 700px) {
+            .tracks, .row { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="nav-container has-lang">
+        <div class="logo">
+            <a href="./" style="display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;"><img src="logo.jpg" alt="ЧПУ-склад"> ЧПУ-склад</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="./">Главная</a></li>
+                <li><a href="marketplace.html">Товары</a></li>
+                <li><a href="program.html">Программы</a></li>
+                <li><a href="cart.html">Корзина</a></li>
+                <li><a href="track.html">Где заказ</a></li>
+                <li><a href="obuchenie/">Обучение</a></li>
+            </ul>
+        </nav>
+        <!-- LANG:START (генерируется scripts/build-i18n.js) --><div class="lang-switch"><details><summary title="Язык / Language">🌐 Русский</summary><ul><li><a href="track.html" hreflang="ru" lang="ru" aria-current="true" onclick="try{localStorage.setItem('siteLang','ru')}catch(e){}">Русский</a></li><li><a href="en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('siteLang','en')}catch(e){}">English</a></li><li><a href="kk/" hreflang="kk" lang="kk" onclick="try{localStorage.setItem('siteLang','kk')}catch(e){}">Қазақша</a></li><li><a href="uz/" hreflang="uz" lang="uz" onclick="try{localStorage.setItem('siteLang','uz')}catch(e){}">O‘zbekcha</a></li><li><a href="hy/" hreflang="hy" lang="hy" onclick="try{localStorage.setItem('siteLang','hy')}catch(e){}">Հայերեն</a></li><li><a href="ka/" hreflang="ka" lang="ka" onclick="try{localStorage.setItem('siteLang','ka')}catch(e){}">ქართული</a></li><li><a href="ky/" hreflang="ky" lang="ky" onclick="try{localStorage.setItem('siteLang','ky')}catch(e){}">Кыргызча</a></li></ul></details></div><!-- LANG:END -->
+    </div>
+</header>
+<main>
+    <h1>Где заказ</h1>
+    <section class="track-lead">
+        <p>Один номер на весь путь. Продавец на Taobao отправляет в Гуанчжоу — там есть китайский трек. Дальше сборный карго до Новосибирска или Барнаула идёт без трека службы. От нашего склада до вас снова появляется трек СДЭК, Почты или другой службы.</p>
+        <ol class="route">
+            <li>Taobao</li><li class="arrow">→</li>
+            <li>Гуанчжоу</li><li class="arrow">→</li>
+            <li class="cargo">Карго без трека</li><li class="arrow">→</li>
+            <li>Новосибирск или Барнаул</li><li class="arrow">→</li>
+            <li>Покупатель</li>
+        </ol>
+        <form class="finder" id="finder">
+            <input id="q" name="q" placeholder="ЧПУ-104821 или трек Китая / СДЭК" autocomplete="off">
+            <button type="submit">Проверить</button>
+        </form>
+        <div class="examples" id="examples"></div>
+        <div id="out"></div>
+    </section>
+
+    <section class="desk">
+        <h2>Для склада</h2>
+        <p>Покупатель видит статус только после публикации. Имя, телефон и адрес сюда не пишите. Токен GitHub хранится только в этом браузере и нужен, чтобы записать файл <code>data/shipments.json</code>.</p>
+        <label>Токен GitHub
+            <input id="token" type="password" autocomplete="off" placeholder="github_pat_…">
+        </label>
+        <form id="create">
+            <label>Что везём
+                <input id="title" required minlength="2" maxlength="120" placeholder="Шпиндель 2.2 кВт">
+            </label>
+            <label>Склад в России
+                <select id="hub">
+                    <option value="nsk">Новосибирск</option>
+                    <option value="brn">Барнаул</option>
+                </select>
+            </label>
+            <button type="submit">Выдать номер</button>
+        </form>
+        <div id="desk-list"></div>
+        <p style="margin-top:14px"><button type="button" id="publish">Опубликовать на сайт</button></p>
+        <p class="msg" id="desk-msg"></p>
+    </section>
+</main>
+<footer>
+    <p>© 2026 ЧПУ-склад • Все права защищены</p>
+    <p>Поддержка: <a href="https://wa.me/79619910176">+7 961 991 01 76</a> (WhatsApp)</p>
+    <p><a href="./">На главную</a></p>
+</footer>
+<script>
+const FLOW = ["seller","cn","guangzhou","cargo","hub","lastmile","delivered"];
+const TITLE = {seller:"Продавец, Taobao", cn:"Едет в Гуанчжоу", guangzhou:"Склад Гуанчжоу", cargo:"Карго без трека", hub:"Склад в России", lastmile:"Едет к покупателю", delivered:"Вручено", cancelled:"Отменено"};
+const HUB = {nsk:{city:"Новосибирск", prep:"Новосибирске", to:"Новосибирска"}, brn:{city:"Барнаул", prep:"Барнауле", to:"Барнаула"}};
+const CARRIER = {cdek:"СДЭК", post:"Почта России", yandex:"Яндекс Доставка", courier:"Курьер склада", other:"Другая служба"};
+const EXAMPLES = ["ЧПУ-104821","ЧПУ-220194","ЧПУ-330557","ЧПУ-441008"];
+let db = {shipments:[]};
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) => {
+    if (c === "&") return "&" + "amp;";
+    if (c === "<") return "&" + "lt;";
+    if (c === ">") return "&" + "gt;";
+    if (c === '"') return "&" + "quot;";
+    return "&" + "#39;";
+  });
+}
+
+function norm(raw) {
+  const compact = raw.trim().replace(/\s+/g,"").toUpperCase();
+  const digits = compact.match(/(\d{6})$/);
+  if (!digits) return compact;
+  const prefix = compact.slice(0, compact.length - 6).replace(/[-–—]/g,"");
+  if (prefix === "" || prefix === "ЧПУ") return "ЧПУ-" + digits[1];
+  return compact;
+}
+function when(iso) {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso.slice(0, 16);
+  return new Intl.DateTimeFormat("ru-RU", {day:"numeric", month:"long", hour:"2-digit", minute:"2-digit"}).format(d);
+}
+function daysWord(n) {
+  const a = n % 10, b = n % 100;
+  if (a === 1 && b !== 11) return "день";
+  if (a >= 2 && a <= 4 && (b < 12 || b > 14)) return "дня";
+  return "дней";
+}
+function find(q) {
+  const query = norm(q);
+  return db.shipments.filter(s => s.code.toUpperCase() === query || (s.cnTrack||"").toUpperCase() === query || (s.ruTrack||"").toUpperCase() === query);
+}
+function renderHit(s) {
+  const hub = HUB[s.hub] || HUB.nsk;
+  const cargoEv = [...(s.events||[])].reverse().find(e => e.stage === "cargo");
+  let cargo = "";
+  if (s.stage === "cargo") {
+    let extra = " Обычно дорога занимает 14–25 дней.";
+    if (cargoEv) {
+      const days = Math.max(0, Math.floor((Date.now() - new Date(cargoEv.at).getTime()) / 86400000));
+      extra = " В пути уже " + days + " " + daysWord(days) + "." + (days > 25 ? " Это дольше обычного — напишите в WhatsApp." : " Обычно 14–25 дней.");
+    }
+    cargo = '<div class="cargo-note"><strong>Почему нет трек-номера.</strong> От Гуанчжоу до ' + esc(hub.to) + ' груз идёт сборным карго. У этого участка нет номера СДЭК или Почты. Смотрите номер ' + esc(s.code) + '.' + esc(extra) + '</div>';
+  }
+  const carrier = CARRIER[s.ruCarrier] || "";
+  const steps = FLOW.map((step, i) => {
+    const current = FLOW.indexOf(s.stage);
+    const state = s.stage === "cancelled" ? "wait" : i < current ? "done" : i === current ? "now" : "wait";
+    const event = [...(s.events||[])].reverse().find(e => e.stage === step);
+    const label = TITLE[step] + ((step === "hub" || step === "lastmile") ? " · " + hub.city : "");
+    const body = event ? '<div class="muted">' + esc(when(event.at)) + '</div><div>' + esc(event.note) + '</div>' : '<div class="muted">Ещё впереди</div>';
+    const stem = i < FLOW.length - 1 ? '<div class="stem"></div>' : '';
+    return '<li class="step"><div class="dotcol"><div class="dot ' + state + (step === "cargo" ? " cargo" : "") + '"></div>' + stem + '</div><div><strong>' + esc(label) + '</strong>' + body + '</div></li>';
+  }).join("");
+  return '<article class="card"><div class="card-head"><div><p class="code">' + esc(s.code) + '</p><h2>' + esc(s.title) + '</h2><p class="muted">Склад в России: ' + esc(hub.city) + '</p></div><div class="badge ' + (s.stage === "cargo" ? "cargo" : "") + '">' + esc(TITLE[s.stage] || s.stage) + '</div></div>' + cargo + '<div class="tracks"><div><div class="muted">Трек по Китаю до Гуанчжоу</div><div class="mono">' + esc(s.cnTrack || "Появится, когда продавец отправит") + '</div></div><div><div class="muted">' + esc(carrier ? "Трек по России · " + carrier : "Трек по России") + '</div><div class="mono">' + esc(s.ruTrack || (s.ruCarrier === "courier" ? "Везёт курьер склада" : "Появится после склада в России")) + '</div></div></div><ol class="timeline">' + steps + '</ol></article>';
+}
+function show(q) {
+  const hits = find(q);
+  const out = document.getElementById("out");
+  if (!q.trim()) { out.innerHTML = ""; return; }
+  out.innerHTML = hits.length ? hits.map(renderHit).join("") : '<div class="card"><div class="card-head"><div><strong>Такого номера нет</strong><p class="muted">Проверьте цифры. Можно ввести номер ЧПУ, китайский трек или трек СДЭК/Почты.</p></div></div></div>';
+}
+function defaultNote(stage, hub) {
+  const city = (HUB[hub] || HUB.nsk);
+  const map = {
+    seller: "Заказ принят у продавца на Taobao. Ждём отправку по Китаю.",
+    cn: "Продавец передал посылку. Есть трек по Китаю до Гуанчжоу.",
+    guangzhou: "Груз на складе в Гуанчжоу. Готовим к отправке карго.",
+    cargo: "Выехал сборным карго в " + city.city + ". На этом участке отдельного трек-номера нет — статус обновляем мы.",
+    hub: "Прибыло на склад в " + city.prep + ". Готовим отправку покупателю.",
+    lastmile: "Отправлено со склада в России покупателю.",
+    delivered: "Посылка вручена.",
+    cancelled: "Отправление отменено."
+  };
+  return map[stage] || "";
+}
+function renderDesk() {
+  const box = document.getElementById("desk-list");
+  box.innerHTML = db.shipments.map(s => {
+    const options = Object.keys(TITLE).map(id => '<option value="' + id + '"' + (id === s.stage ? " selected" : "") + '>' + TITLE[id] + '</option>').join("");
+    const carriers = '<option value="">Пока нет</option>' + Object.keys(CARRIER).map(id => '<option value="' + id + '"' + (id === s.ruCarrier ? " selected" : "") + '>' + CARRIER[id] + '</option>').join("");
+    return '<form class="card" data-code="' + esc(s.code) + '" style="padding:16px 18px"><p class="code">' + esc(s.code) + '</p><p>' + esc(s.title) + '</p><label>Этап<select name="stage">' + options + '</select></label><div class="row"><label>Трек по Китаю<input name="cnTrack" value="' + esc(s.cnTrack || "") + '"></label><label>Трек по России<input name="ruTrack" value="' + esc(s.ruTrack || "") + '"></label></div><label>Служба в России<select name="ruCarrier">' + carriers + '</select></label><label>Комментарий покупателю<textarea name="note" rows="2" placeholder="Пусто — подставится обычная фраза"></textarea></label><button type="submit">Записать в черновик</button></form>';
+  }).join("");
+}
+document.getElementById("examples").innerHTML = EXAMPLES.map(code => '<button type="button" data-code="' + code + '">' + code + '</button>').join("");
+document.getElementById("examples").onclick = (e) => {
+  const code = e.target.getAttribute("data-code");
+  if (!code) return;
+  document.getElementById("q").value = code;
+  show(code);
+};
+document.getElementById("finder").onsubmit = (e) => { e.preventDefault(); show(document.getElementById("q").value); };
+document.getElementById("token").value = localStorage.getItem("cncTrackToken") || "";
+document.getElementById("token").onchange = (e) => localStorage.setItem("cncTrackToken", e.target.value.trim());
+document.getElementById("create").onsubmit = (e) => {
+  e.preventDefault();
+  const title = document.getElementById("title").value.trim();
+  const hub = document.getElementById("hub").value;
+  let code = "";
+  for (let i = 0; i < 8; i++) {
+    const n = String(100000 + Math.floor(Math.random() * 900000));
+    code = "ЧПУ-" + n;
+    if (!db.shipments.some(s => s.code === code)) break;
+  }
+  db.shipments.unshift({code, title, hub, stage:"seller", cnTrack:"", ruTrack:"", ruCarrier:"", events:[{at:new Date().toISOString(), stage:"seller", place:"Taobao", note:defaultNote("seller", hub)}]});
+  document.getElementById("title").value = "";
+  document.getElementById("desk-msg").textContent = "Номер для покупателя: " + code + ". Он появится на сайте после публикации.";
+  renderDesk();
+};
+document.getElementById("desk-list").onsubmit = (e) => {
+  const form = e.target;
+  if (!form.dataset || !form.dataset.code) return;
+  e.preventDefault();
+  const s = db.shipments.find(item => item.code === form.dataset.code);
+  if (!s) return;
+  const data = new FormData(form);
+  const stage = String(data.get("stage") || s.stage);
+  const note = String(data.get("note") || "").trim();
+  s.cnTrack = String(data.get("cnTrack") || "").replace(/\s+/g,"").toUpperCase();
+  s.ruTrack = String(data.get("ruTrack") || "").replace(/\s+/g,"").toUpperCase();
+  s.ruCarrier = String(data.get("ruCarrier") || "");
+  if (stage !== s.stage || note) {
+    s.stage = stage;
+    s.events.push({at:new Date().toISOString(), stage, place:"", note: note || defaultNote(stage, s.hub)});
+  } else s.stage = stage;
+  document.getElementById("desk-msg").textContent = s.code + " записан в черновик. Опубликуйте, чтобы покупатель увидел.";
+  renderDesk();
+};
+document.getElementById("publish").onclick = async () => {
+  const token = (document.getElementById("token").value || "").trim();
+  const msg = document.getElementById("desk-msg");
+  if (!token) { msg.textContent = "Вставьте токен GitHub с правом записи в репозиторий universal-cnc."; return; }
+  msg.textContent = "Публикуем…";
+  try {
+    const headers = {"Authorization":"Bearer " + token, "Accept":"application/vnd.github+json", "Content-Type":"application/json", "X-GitHub-Api-Version":"2022-11-28"};
+    const url = "https://api.github.com/repos/robo-sklad/universal-cnc/contents/data/shipments.json";
+    const got = await fetch(url, {headers});
+    const meta = got.ok ? await got.json() : {};
+    const content = btoa(unescape(encodeURIComponent(JSON.stringify({shipments: db.shipments}, null, 2) + "\n")));
+    const body = {message:"Обновить статусы грузов", content, branch:"main"};
+    if (meta.sha) body.sha = meta.sha;
+    const put = await fetch(url, {method:"PUT", headers, body: JSON.stringify(body)});
+    if (!put.ok) {
+      const err = await put.json().catch(() => ({}));
+      throw new Error(err.message || ("GitHub " + put.status));
+    }
+    msg.textContent = "Опубликовано. Страница на сайте обновится обычно в течение минуты.";
+  } catch (err) {
+    msg.textContent = "Не опубликовалось: " + (err && err.message ? err.message : "ошибка") + ". Проверьте токен.";
+  }
+};
+fetch("data/shipments.json", {cache:"no-store"}).then(r => r.json()).then(data => {
+  db = data && Array.isArray(data.shipments) ? data : {shipments:[]};
+  renderDesk();
+  const params = new URLSearchParams(location.search);
+  const q = params.get("q");
+  if (q) { document.getElementById("q").value = q; show(q); }
+}).catch(() => {
+  document.getElementById("out").innerHTML = '<p>Не удалось загрузить список отправлений.</p>';
+});
+</script>
+</body>
+</html>

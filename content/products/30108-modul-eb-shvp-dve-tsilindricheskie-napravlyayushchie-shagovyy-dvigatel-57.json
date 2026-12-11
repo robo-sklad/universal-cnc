@@ -1,0 +1,32 @@
+{
+  "id": "hj-558294390321",
+  "sku": "30108",
+  "slug": "modul-eb-shvp-dve-tsilindricheskie-napravlyayushchie-shagovyy-dvigatel-57",
+  "cat": "linear",
+  "title": "Модуль EB: ШВП, две цилиндрические направляющие, шаговый двигатель 57",
+  "short": "Модуль серии EB с ШВП и двумя цилиндрическими направляющими, шаговый двигатель 57, комплект для сборки осей и вертикального подъёма.",
+  "price": 4140,
+  "photos": [
+    "images/products/modul-eb-shvp-dve-cilindricheskie-napravlyayuschie-shagovyy.jpg",
+    "images/products/modul-eb-shvp-dve-cilindricheskie-napravlyayuschie-shagovyy-2.jpg",
+    "images/products/modul-eb-shvp-dve-cilindricheskie-napravlyayuschie-shagovyy-3.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Типоразмер",
+      "value": "57 мм"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Модуль серии EB с ШВП и двумя цилиндрическими направляющими, шаговый двигатель 57, комплект для сборки осей и вертикального подъёма.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=558294390321",
+  "packageWeight": 5.0,
+  "costPrice": 3065
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hj-728970707490",
+  "sku": "30200",
+  "slug": "modul-h150bd-s-shagovym-dvigatelem-86-tyazhelyy-dve-relsy-shvp",
+  "cat": "linear",
+  "title": "Модуль H150BD с шаговым двигателем 86: тяжёлый, две рельсы, ШВП",
+  "short": "Тяжёлый модуль H150BD: две линейные рельсы, ШВП, шаговый двигатель 86, подъёмный стол.",
+  "price": 12600,
+  "photos": [
+    "images/products/modul-h150bd-s-shagovym-dvigatelem-86-tyazhelyy-dve-relsy-sh.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "H150BD"
+    },
+    {
+      "name": "Типоразмер",
+      "value": "86 мм"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Тяжёлый модуль H150BD: две линейные рельсы, ШВП, шаговый двигатель 86, подъёмный стол.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=728970707490",
+  "packageWeight": 16.0,
+  "costPrice": 9274
+}

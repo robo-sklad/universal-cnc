@@ -1,0 +1,28 @@
+{
+  "id": "hj-680454124290",
+  "sku": "30181",
+  "slug": "komplekt-kontroller-servo-shagovyy-i-remennoy-modul-lineynogo-peremeshcheniya",
+  "cat": "linear",
+  "title": "Комплект: контроллер серво/шаговый и ременной модуль линейного перемещения",
+  "short": "Готовый узел возвратно-поступательного движения: ременной модуль, двигатель и контроллер с регулировкой скорости.",
+  "price": 4050,
+  "photos": [
+    "images/products/komplekt-kontroller-servo-shagovyy-i-remennoy-modul-lineynog.jpg",
+    "images/products/komplekt-kontroller-servo-shagovyy-i-remennoy-modul-lineynog-2.jpg",
+    "images/products/komplekt-kontroller-servo-shagovyy-i-remennoy-modul-lineynog-3.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Готовый узел возвратно-поступательного движения: ременной модуль, двигатель и контроллер с регулировкой скорости.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=680454124290",
+  "packageWeight": 5.0,
+  "costPrice": 2999
+}

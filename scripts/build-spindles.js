@@ -682,6 +682,16 @@ function machineDetailPage(m) {
   });
 }
 
+function catalogDetailPage(c) {
+  const catName = PRODUCT_CATS[c.cat] || c.cat;
+  return cardPage(Object.assign({}, c, { short: c.desc || c.title }), {
+    dir: 'catalog', srcNote: 'data/catalog.js → CATALOG',
+    catName, catHref: `../marketplace.html?cat=${c.cat}`,
+    specRows: [['Артикул', c.sku], ['Категория', catName]]
+      .filter(r => r[1]).map(([l, v]) => `<tr><th>${esc(l)}</th><td>${esc(v)}</td></tr>`).join('\n            ')
+  });
+}
+
 function productDetailPage(p) {
   return cardPage(Object.assign({}, p, { link: `products/${p.slug}.html` }), {
     dir: 'products', srcNote: 'data/products.js → PRODUCTS',
@@ -958,6 +968,14 @@ const wantedProducts = new Set(PRODUCTS.map(p => p.slug + '.html'));
 for (const f of fs.readdirSync(prodDir)) if (f.endsWith('.html') && !wantedProducts.has(f)) fs.unlinkSync(path.join(prodDir, f));
 for (const p of PRODUCTS) fs.writeFileSync(path.join(prodDir, p.slug + '.html'), productDetailPage(p));
 
+// 1г) простые карточки простых позиций (data/catalog.js → CATALOG; у части есть внешняя ссылка — их не трогаем)
+const catDir = path.join(ROOT, 'catalog');
+fs.mkdirSync(catDir, { recursive: true });
+const catalogPaged = CATALOG.filter(c => c.slug && (!c.link || c.link === `catalog/${c.slug}.html`));
+const wantedCatalog = new Set(catalogPaged.map(c => c.slug + '.html'));
+for (const f of fs.readdirSync(catDir)) if (f.endsWith('.html') && !wantedCatalog.has(f)) fs.unlinkSync(path.join(catDir, f));
+for (const c of catalogPaged) fs.writeFileSync(path.join(catDir, c.slug + '.html'), catalogDetailPage(c));
+
 // 2) список
 const listFile = path.join(ROOT, 'spindle-changsheng.html');
 fs.writeFileSync(listFile, replaceBetween(fs.readFileSync(listFile, 'utf8'),
@@ -979,6 +997,8 @@ const smMachines = MACHINES.map(m => entry(`${SITE}/machines/${m.slug}.html`, '0
 fs.writeFileSync(smFile, replaceBetween(fs.readFileSync(smFile, 'utf8'), '  <!-- machines:start -->', '  <!-- machines:end -->', smMachines, smFile));
 const smProducts = PRODUCTS.map(p => entry(`${SITE}/products/${p.slug}.html`, '0.7')).join('\n');
 fs.writeFileSync(smFile, replaceBetween(fs.readFileSync(smFile, 'utf8'), '  <!-- products:start -->', '  <!-- products:end -->', smProducts, smFile));
+const smCatalog = catalogPaged.map(c => entry(`${SITE}/catalog/${c.slug}.html`, '0.6')).join('\n');
+fs.writeFileSync(smFile, replaceBetween(fs.readFileSync(smFile, 'utf8'), '  <!-- catalog:start -->', '  <!-- catalog:end -->', smCatalog, smFile));
 const sm = [entry(`${SITE}/spindle-changsheng.html`, '0.8'), ...SPINDLES.map(s => entry(`${SITE}/spindles/${s.slug}.html`, '0.7'))].join('\n');
 fs.writeFileSync(smFile, replaceBetween(fs.readFileSync(smFile, 'utf8'), '  <!-- spindles:start -->', '  <!-- spindles:end -->', sm, smFile));
 
@@ -1052,4 +1072,4 @@ require('./keep-lastmod.js');
 // 8) фид Google Merchant Center из того же каталога (только карточки с ценой и фото)
 require('./build-google-merchant-feed.js');
 
-console.log(`OK: ${SPINDLES.length} страниц в spindles/, ${MACHINES.length} карточек станков в machines/, ${PRODUCTS.length} карточек товаров в products/, список и sitemap обновлены`);
+console.log(`OK: ${SPINDLES.length} страниц в spindles/, ${MACHINES.length} карточек станков в machines/, ${PRODUCTS.length} карточек товаров в products/, ${catalogPaged.length} карточек простых позиций в catalog/, список и sitemap обновлены`);

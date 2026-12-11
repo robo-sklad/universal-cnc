@@ -1,0 +1,30 @@
+{
+  "id": "hj-938662201145",
+  "sku": "30234",
+  "slug": "modul-gx80-motornyy-trapetseidalnyy-vint-dve-relsy-krestovyy-stol",
+  "cat": "linear",
+  "title": "Модуль GX80 (моторный): трапецеидальный винт, две рельсы, крестовый стол",
+  "short": "Модуль GX80 с двигателем: трапецеидальный винт, две рельсы, крестовое перемещение.",
+  "price": 6210,
+  "photos": [
+    "images/products/modul-gx80-motornyy-trapeceidalnyy-vint-dve-relsy-krestovyy.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "GX80"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Модуль GX80 с двигателем: трапецеидальный винт, две рельсы, крестовое перемещение.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=938662201145",
+  "packageWeight": 6.0,
+  "costPrice": 4631
+}

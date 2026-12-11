@@ -1,0 +1,26 @@
+{
+  "id": "hj-764842094328",
+  "sku": "30223",
+  "slug": "remennoy-modul-80-krestovaya-skhema-pretsizionnyy",
+  "cat": "linear",
+  "title": "Ременной модуль 80: крестовая схема, прецизионный",
+  "short": "Ременной модуль шириной 80 мм: крестовая схема, точное позиционирование, для ЧПУ.",
+  "price": 3870,
+  "photos": [
+    "images/products/remennoy-modul-80-krestovaya-shema-precizionnyy.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Ременной модуль шириной 80 мм: крестовая схема, точное позиционирование, для ЧПУ.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=764842094328",
+  "packageWeight": 5.0,
+  "costPrice": 2868
+}

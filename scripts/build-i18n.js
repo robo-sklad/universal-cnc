@@ -92,7 +92,7 @@ const ITEMS = [
   ...PRODUCTS.filter(p => !p.ruOnly).map(p => ({ kind: 'products', id: p.id, sku: p.sku, slug: p.slug, cat: p.cat, title: p.title, price: p.price, priceOnRequest: !!p.priceOnRequest, img: p.img || '',
     short: p.short || p.desc || '', extraSearch: [p.slug, p.brand, p.model, p.name].filter(Boolean).join(' '),
     specs: (p.specs || []).map(([lbl, v]) => [lbl, null, v]) })),
-  ...CATALOG.map(c => ({ kind: null, id: c.id, sku: c.sku, cat: c.cat, title: c.title, price: c.price, img: c.img || '', short: c.short || c.desc || '', specs: [] }))
+  ...CATALOG.filter(c => !c.ruOnly).map(c => ({ kind: null, id: c.id, sku: c.sku, cat: c.cat, title: c.title, price: c.price, img: c.img || '', short: c.short || c.desc || '', specs: [] }))
 ];
 for (const it of ITEMS) if (!it.priceOnRequest && (it.price == null || (it.kind && !(it.price > 0)))) throw new Error('Нет цены: ' + it.id);
 

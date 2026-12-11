@@ -1,0 +1,26 @@
+{
+  "id": "hj-718334910661",
+  "sku": "30191",
+  "slug": "remennoy-modul-pretsizionnyy-pylezashchishchennyy-vysokoskorostnoy",
+  "cat": "linear",
+  "title": "Ременной модуль: прецизионный, пылезащищённый, высокоскоростной",
+  "short": "Модуль на зубчатом ремне в закрытом профиле: пылезащита, высокие скорости, низкий шум.",
+  "price": 18000,
+  "photos": [
+    "images/products/remennoy-modul-precizionnyy-pylezaschischennyy-vysokoskorost.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Модуль на зубчатом ремне в закрытом профиле: пылезащита, высокие скорости, низкий шум.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=718334910661",
+  "packageWeight": 8.0,
+  "costPrice": 13143
+}

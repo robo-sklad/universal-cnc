@@ -1,0 +1,34 @@
+{
+  "id": "hj-738276026429",
+  "sku": "30207",
+  "slug": "komplekt-shagovyy-dvigatel-57-reduktor-drayver-dm542",
+  "cat": "gearbox",
+  "title": "Комплект: шаговый двигатель 57, редуктор, драйвер DM542",
+  "short": "Комплект: шаговый двигатель 57 с планетарным редуктором и драйвер DM542.",
+  "price": 6120,
+  "photos": [
+    "images/products/komplekt-shagovyy-dvigatel-57-reduktor-drayver-dm542.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "DM542"
+    },
+    {
+      "name": "Типоразмер",
+      "value": "57 мм"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Комплект: шаговый двигатель 57 с планетарным редуктором и драйвер DM542.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=738276026429",
+  "packageWeight": 3.0,
+  "costPrice": 4524
+}

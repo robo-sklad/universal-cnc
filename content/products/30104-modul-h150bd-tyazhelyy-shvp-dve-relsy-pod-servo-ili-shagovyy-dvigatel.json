@@ -1,0 +1,30 @@
+{
+  "id": "hj-1086141413340",
+  "sku": "30104",
+  "slug": "modul-h150bd-tyazhelyy-shvp-dve-relsy-pod-servo-ili-shagovyy-dvigatel",
+  "cat": "linear",
+  "title": "Модуль H150BD: тяжёлый, ШВП, две рельсы, под серво- или шаговый двигатель",
+  "short": "Тяжёлый модуль H150BD: ШВП, две линейные рельсы, монтаж серво- или шагового двигателя, рабочий стол.",
+  "price": 14400,
+  "photos": [
+    "images/products/modul-h150bd-tyazhelyy-shvp-dve-relsy-pod-servo-ili-shagovyy.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модель",
+      "value": "H150BD"
+    },
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Тяжёлый модуль H150BD: ШВП, две линейные рельсы, монтаж серво- или шагового двигателя, рабочий стол.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=1086141413340",
+  "packageWeight": 20.0,
+  "costPrice": 10686
+}

@@ -1,0 +1,28 @@
+{
+  "id": "hj-562814943643",
+  "sku": "30125",
+  "slug": "ruchnoy-modul-shvp-s-makhovikom-i-shkaloy",
+  "cat": "linear",
+  "title": "Ручной модуль ШВП с маховиком и шкалой",
+  "short": "Ручной линейный модуль: ШВП, маховик со шкалой и замком, точное позиционирование без двигателя.",
+  "price": 2970,
+  "photos": [
+    "images/products/ruchnoy-modul-shvp-s-mahovikom-i-shkaloy.jpg",
+    "images/products/ruchnoy-modul-shvp-s-mahovikom-i-shkaloy-2.jpg",
+    "images/products/ruchnoy-modul-shvp-s-mahovikom-i-shkaloy-3.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "HaiJie-Tech (Китай)"
+    }
+  ],
+  "description": [
+    "Ручной линейный модуль: ШВП, маховик со шкалой и замком, точное позиционирование без двигателя.",
+    "Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=562814943643",
+  "packageWeight": 4.0,
+  "costPrice": 2220
+}
