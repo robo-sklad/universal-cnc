@@ -769,7 +769,9 @@ function cardExtraHtml(m) {
     if (others.length) out.push(`<div class="section" id="drugie-modeli">\n        <h2>${esc(m.familyTitle || 'Другие модели серии')}</h2>\n        <ul>\n${others.map(p => `            <li><a href="${esc(p.slug)}.html">${esc(p.title)}</a> — ${esc(p.short)}</li>`).join('\n')}\n        </ul>\n    </div>`);
   }
   if (Array.isArray(m.seeAlso) && m.seeAlso.length) {
-    out.push(`<div class="section" id="sm-takzhe">\n        <h2>Читайте также</h2>\n        <ul>\n${m.seeAlso.map(l => `            <li><a href="../${esc(l.href)}">${esc(l.title)}</a></li>`).join('\n')}\n        </ul>\n    </div>`);
+    // Ссылки из products/ на внутренние страницы идут через ../, внешние (https://…) — как есть.
+    const seeAlsoHref = h => /^(?:[a-z][a-z0-9+.-]*:|\/\/|\/|#)/i.test(h) ? h : `../${h}`;
+    out.push(`<div class="section" id="sm-takzhe">\n        <h2>Читайте также</h2>\n        <ul>\n${m.seeAlso.map(l => `            <li><a href="${esc(seeAlsoHref(l.href))}">${esc(l.title)}</a></li>`).join('\n')}\n        </ul>\n    </div>`);
   }
   return out.length ? out.join('\n    ') + '\n    ' : '';
 }
