@@ -1,0 +1,26 @@
+{
+  "id": "derzhatel-iso30-nbt30",
+  "cat": "mechanics",
+  "title": "Держатель инструмента ISO30/NBT30",
+  "short": "Зажим с фиксатором для автоматической смены инструмента, около 1 кг",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "photos": [
+    "images/products/derzhatel-iso30-nbt30.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Тип",
+      "value": "ISO30 / NBT30"
+    },
+    {
+      "name": "Вес",
+      "value": "около 1 кг"
+    }
+  ],
+  "description": [
+    "Держатель для автоматической смены инструмента на фрезерных станках с АТС."
+  ],
+  "sku": "30239",
+  "slug": "derzhatel-instrumenta-iso30-nbt30"
+}

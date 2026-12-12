@@ -1922,6 +1922,59 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>controller-richauto-a11e</g:id>
+      <title>Автономный DSP-контроллер ЧПУ RichAuto A11E (3 оси, полный комплект)</title>
+      <description>Контроллер ЧПУ (блок управления станком). Самый популярный автономный контроллер для фрезерных станков: станок работает без ПК, программа загружается с флешки. Управление шпинделем, восстановление работы после отключения питания.</description>
+      <link>https://чпу-склад.рф/products/kontroller-dsp-richauto-a11e.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontroller-dsp-richauto-a11e.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>35900 RUB</g:price>
+      <g:brand>RichAuto</g:brand>
+      <g:mpn>A11E</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Количество осей</g:attribute_name>
+        <g:attribute_value>3</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Встроенная память</g:attribute_name>
+        <g:attribute_value>512 МБ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран</g:attribute_name>
+        <g:attribute_value>LCD 128 × 64</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Форматы файлов</g:attribute_name>
+        <g:attribute_value>G-код, PLT</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Загрузка файлов</g:attribute_name>
+        <g:attribute_value>USB-накопитель</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Двигатели</g:attribute_name>
+        <g:attribute_value>шаговые и серво (STEP/DIR)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплектация</g:attribute_name>
+        <g:attribute_value>пульт, интерфейсная плата, кабель 50 pin, USB-кабель</g:attribute_value>
+      </g:product_detail>
+    </item>
+    <item>
       <g:id>controller-ps070z301-10-1</g:id>
       <title>Автономный контроллер ЧПУ PS070Z301, экран 10,1″ усиленный</title>
       <description>Контроллер ЧПУ (блок управления станком). Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Усиленный сенсорный экран 10,1″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика), карту памяти TF 32 ГБ или без неё и длину контроллера. Длинный контроллер нужен, если требуются раздельные сигналы «дом» по осям, управление магазином инструментов без IO-модуля или подключение пульта одним кабелем.</description>

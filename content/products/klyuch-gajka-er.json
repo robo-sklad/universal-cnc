@@ -1,0 +1,22 @@
+{
+  "id": "klyuch-gajka-er",
+  "cat": "tools",
+  "title": "Ключ для цанг ER11–ER32",
+  "short": "Рожковый ключ для затяжки гаек ER11A, ER16A, ER20A, ER25UM, ER32UM",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "photos": [
+    "images/products/klyuch-gajka-er.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Стандарт",
+      "value": "ER11A, ER16A, ER20A, ER25UM, ER32UM"
+    }
+  ],
+  "description": [
+    "Ключ для затяжки цанговой гайки на шпинделе."
+  ],
+  "sku": "30246",
+  "slug": "klyuch-dlya-tsang-er11-er32"
+}

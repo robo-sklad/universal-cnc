@@ -1,0 +1,26 @@
+{
+  "id": "zashchita-napravlyayushchih",
+  "cat": "mechanics",
+  "title": "Защита направляющих (гармошка), 1.5 м",
+  "short": "Пылезащитная гармошка для направляющих и ШВП",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "photos": [
+    "images/products/zashchita-napravlyayushchih.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Длина",
+      "value": "1.5 м в растянутом виде"
+    },
+    {
+      "name": "Тип",
+      "value": "ширина 15 мм"
+    }
+  ],
+  "description": [
+    "Гармошка закрывает направляющие от стружки и пыли и продлевает срок службы кареток и ШВП."
+  ],
+  "sku": "30258",
+  "slug": "zashchita-napravlyayushchikh-garmoshka-1-5-m"
+}

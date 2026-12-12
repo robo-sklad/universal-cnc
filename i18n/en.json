@@ -411,7 +411,11 @@
     "5 осей, ПО в комплекте": "5 axes, software included",
     "цирконий, воск, ПММА, композиты": "zirconia, wax, PMMA, composites",
     "4 оси, поворотная ось": "4 axes, rotary axis",
-    "дерево, камень, акрил, мягкие металлы": "wood, stone, acrylic, soft metals"
+    "дерево, камень, акрил, мягкие металлы": "wood, stone, acrylic, soft metals",
+    "Станок ЧПУ 6012 для камня и надгробий": "CNC machine 6012 for stone and headstones",
+    "водяное охлаждение зоны резания": "water cooling of the cutting zone",
+    "DSP-контроллер (уточняется)": "DSP controller (to be confirmed)",
+    "гранит, мрамор, песчаник, дерево, МДФ, акрил": "granite, marble, sandstone, wood, MDF, acrylic"
   },
   "units": {
     "об/мин": "rpm",

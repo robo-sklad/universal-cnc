@@ -1,0 +1,27 @@
+{
+  "id": "nasos-ohlazhdeniya",
+  "cat": "consumables",
+  "title": "Насос охлаждения шпинделя, 80 Вт",
+  "short": "Погружной насос для системы водяного охлаждения, напор 3.5–5 м",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "photos": [
+    "images/products/nasos-ohlazhdeniya.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Мощность",
+      "value": "80 Вт"
+    },
+    {
+      "name": "Тип",
+      "value": "погружной, напор 3.5–5 м"
+    }
+  ],
+  "description": [
+    "Насос подаёт охлаждающую жидкость к шпинделю и в радиатор.",
+    "Меняется при падении напора или шуме подшипника."
+  ],
+  "sku": "30250",
+  "slug": "nasos-okhlazhdeniya-shpindelya-80-vt"
+}

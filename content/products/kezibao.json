@@ -1,0 +1,26 @@
+{
+  "id": "kezibao",
+  "cat": "electronics",
+  "title": "Лазерный указатель Kezibao для каменных работ",
+  "short": "Влагозащищённый указатель с автоматическим выравниванием для гравировки надгробий и плит",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "photos": [
+    "images/products/kezibao.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Производитель",
+      "value": "Bingtai"
+    },
+    {
+      "name": "Тип",
+      "value": "влагозащищённый корпус"
+    }
+  ],
+  "description": [
+    "Указатель проецирует линию на камень: так выставляют плиту и проверяют положение рисунка до гравировки."
+  ],
+  "sku": "30245",
+  "slug": "lazernyy-ukazatel-kezibao-dlya-kamennykh-rabot"
+}

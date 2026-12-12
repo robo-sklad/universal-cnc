@@ -1,0 +1,30 @@
+{
+  "id": "datchik-koncevoj",
+  "cat": "electronics",
+  "title": "Датчик концевой индуктивный PNP/NPN, 5–36 В",
+  "short": "Бесконтактный индуктивный датчик для концевых упоров и нулевой точки",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "photos": [
+    "images/products/datchik-koncevoj.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Питание",
+      "value": "5–36 В"
+    },
+    {
+      "name": "Выход",
+      "value": "PNP или NPN"
+    },
+    {
+      "name": "Тип",
+      "value": "нормально открытый"
+    }
+  ],
+  "description": [
+    "Датчик срабатывает при подходе металлического флажка. Используется как концевой выключатель оси или датчик нуля."
+  ],
+  "sku": "30237",
+  "slug": "datchik-kontsevoy-induktivnyy-pnp-npn-5-36-v"
+}

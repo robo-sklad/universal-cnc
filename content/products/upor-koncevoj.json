@@ -1,0 +1,22 @@
+{
+  "id": "upor-koncevoj",
+  "cat": "mechanics",
+  "title": "Упор концевой (жёсткий)",
+  "short": "Металлические упоры-ограничители хода осей и флажки для датчиков",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "photos": [
+    "images/products/upor-koncevoj.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Материал",
+      "value": "сталь"
+    }
+  ],
+  "description": [
+    "Жёсткий упор ограничивает ход оси и защищает механику от удара при сбое программы."
+  ],
+  "sku": "30257",
+  "slug": "upor-kontsevoy-zhestkiy"
+}
