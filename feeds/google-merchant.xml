@@ -1922,6 +1922,107 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>laser-atomstack-a10-pro-v2</g:id>
+      <title>Диодный лазерный гравер ATOMSTACK A10 Pro V2, 10 Вт</title>
+      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. Настольный диодный лазерный гравер для гравировки и резки дерева, фанеры, кожи, картона, тёмного акрила; маркировка анодированного алюминия и окрашенного металла. Подходит для мастерской и малого производства сувениров, табличек и упаковки. Работает с программой LightBurn.</description>
+      <link>https://чпу-склад.рф/products/lazernyj-graver-atomstack-a10-pro-v2-10vt.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/atomstack-a10-pro-v2.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>29900 RUB</g:price>
+      <g:brand>ATOMSTACK</g:brand>
+      <g:mpn>A10 Pro V2</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Лазерные граверы и маркеры</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходная мощность лазера</g:attribute_name>
+        <g:attribute_value>10 Вт (диодный)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина волны</g:attribute_name>
+        <g:attribute_value>455 ± 5 нм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>400 × 365 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальная скорость</g:attribute_name>
+        <g:attribute_value>400 мм/с</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Программы</g:attribute_name>
+        <g:attribute_value>LightBurn, AtomStack Studio</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес нетто</g:attribute_name>
+        <g:attribute_value>6 кг</g:attribute_value>
+      </g:product_detail>
+    </item>
+    <item>
+      <g:id>laser-atomstack-a20-pro-v2</g:id>
+      <title>Диодный лазерный гравер ATOMSTACK A20 Pro V2, 20 Вт</title>
+      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. Диодный лазерный гравер мощностью 20 Вт: гравировка и резка дерева, фанеры, кожи, тёмного акрила, маркировка окрашенного и анодированного металла. Есть датчик опрокидывания и продолжение гравировки после остановки. Форматы: JPG, PNG, SVG, DXF, G-код.</description>
+      <link>https://чпу-склад.рф/products/lazernyj-graver-atomstack-a20-pro-v2-20vt.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/atomstack-a20-pro-v2.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>48900 RUB</g:price>
+      <g:brand>ATOMSTACK</g:brand>
+      <g:mpn>A20 Pro V2</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Лазерные граверы и маркеры</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходная мощность лазера</g:attribute_name>
+        <g:attribute_value>20 Вт (диодный)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Потребляемая мощность</g:attribute_name>
+        <g:attribute_value>120 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина волны</g:attribute_name>
+        <g:attribute_value>455 ± 5 нм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>400 × 365 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальная скорость</g:attribute_name>
+        <g:attribute_value>400 мм/с</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пятно лазера</g:attribute_name>
+        <g:attribute_value>0,08 × 0,10 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подключение</g:attribute_name>
+        <g:attribute_value>USB, Wi-Fi 2,4 ГГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Программы</g:attribute_name>
+        <g:attribute_value>LightBurn, LaserGRBL, AtomStack</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес нетто</g:attribute_name>
+        <g:attribute_value>6 кг</g:attribute_value>
+      </g:product_detail>
+    </item>
+    <item>
       <g:id>controller-ps070z301-10-1</g:id>
       <title>Автономный контроллер ЧПУ PS070Z301, экран 10,1″ усиленный</title>
       <description>Контроллер ЧПУ (блок управления станком). Автономная система управления для фрезерных и гравировальных станков с ЧПУ: станок работает без компьютера. Усиленный сенсорный экран 10,1″ и 6-осевой контроллер, поддержка 3, 4 и 5 осей. Функции RTCP и 3+2 активируются отдельно: оформите услугу «Активация RTCP» после покупки контроллера. Преимущества: работа без компьютера (программа запускается с экрана), магазин инструментов, продолжение с точки останова, компенсация люфта, память координат при отключении питания, готовые стратегии обработки без программирования, обновление через TF-карту. Где применяется: фрезерные и гравировальные станки с ЧПУ, станки с 4-й и 5-й осью, модернизация станков с устаревшей системой управления, станки, где нужен пульт без ПК. Как выбрать комплектацию: укажите маховик (проводной, беспроводной или без маховика), карту памяти TF 32 ГБ или без неё и длину контроллера. Длинный контроллер нужен, если требуются раздельные сигналы «дом» по осям, управление магазином инструментов без IO-модуля или подключение пульта одним кабелем.</description>
