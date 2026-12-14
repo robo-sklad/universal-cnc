@@ -34,6 +34,7 @@ const fill = (t, o) => String(t).replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] 
 const { SPINDLES, SPINDLE_SPEC_LABELS, spindleTitle, spindleMainPhoto } = require(path.join(ROOT, 'data', 'spindles.js'));
 const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
 const { PRODUCTS } = require(path.join(ROOT, 'data', 'products.js'));
+const SI = require('./site-info.js');
 const DICT = Object.fromEntries(LANGS.map(l => [l, JSON.parse(read(`i18n/${l}.json`))]));
 
 // --- словари: у всех языков одинаковый набор ключей ---
@@ -256,8 +257,8 @@ function itemPage(l, it) {
   const mp = relFrom(file, `${l}/marketplace.html`);
   const url = absUrl(file);
   const ld = [
-    { '@context': 'https://schema.org', '@type': 'Product', name: title, description: `${cat}. ${DICT[l].catDesc[it.cat]}`, image: imgAbs || undefined, sku: it.sku, productID: it.id, url,
-      ...(it.price ? { offers: { '@type': 'Offer', price: it.price, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' } } : {}) },
+    SI.decorateProduct({ '@context': 'https://schema.org', '@type': 'Product', name: title, description: `${cat}. ${DICT[l].catDesc[it.cat]}`, image: imgAbs || undefined, sku: it.sku, productID: it.id, url,
+      ...(it.price ? { offers: { '@type': 'Offer', price: it.price, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' } } : {}) }, it),
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: ui.navHome, item: `${SITE}/${l}/` },
       { '@type': 'ListItem', position: 2, name: ui.navCatalog, item: `${SITE}/${l}/marketplace.html` },
@@ -425,7 +426,7 @@ function homePage(l) {
         .cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 12px 0; }
         .cat-grid a { display: block; background: #fff; border-radius: 10px; padding: 14px 16px; box-shadow: 0 2px 10px rgba(0,0,0,0.07); text-decoration: none; color: #0d6efd; font-weight: 600; }
         .cat-grid a span { display: block; color: #666; font-weight: normal; font-size: 0.85rem; margin-top: 4px; }`;
-  const ld = [{ '@context': 'https://schema.org', '@type': 'Organization', name: ui.brand, url: `${SITE}/${l}/`, logo: `${SITE}/logo.jpg`, email: 'stepmotoren@yandex.ru', telephone: '+79619910176' }];
+  const ld = [SI.organizationLd({ name: ui.brand, url: `${SITE}/${l}/` })];
   return `${head(l, file, pg, { title: fill(ui.homeTitle, { brand: ui.brand }), desc: fill(ui.homeIntro, { brand: ui.brand }), ld, css })}
 <body>
 ${header(l, file, pg, 'home')}
