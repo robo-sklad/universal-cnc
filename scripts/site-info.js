@@ -58,6 +58,9 @@ function originRowHtml(item) {
   return c ? '\n            <tr><th>Страна производства</th><td>' + c.ru + '</td></tr>' : '';
 }
 
+// Страны, куда доставляем: Россия и страны СНГ (ISO-коды). TODO(shippingDetails): тарифы и сроки доставки не подтверждены — shippingDetails не добавляем.
+const AREA_SERVED = ['RU', 'AM', 'AZ', 'BY', 'KZ', 'KG', 'MD', 'TJ', 'UZ'].map(c => ({ '@type': 'Country', name: c }));
+
 // --- разметка schema.org ---
 const ORG_ID = SITE + '/#organization';
 const postalAddress = () => ({ '@type': 'PostalAddress', streetAddress: ADDRESS.street, addressLocality: ADDRESS.locality,
@@ -70,7 +73,7 @@ function organizationLd(overrides) {
     description: 'Поставка фрезерно-гравировальных станков ЧПУ, шпинделей, комплектующих и программного обеспечения для управления станками',
     taxID: INN,
     identifier: [{ '@type': 'PropertyValue', propertyID: 'ОГРНИП', value: OGRNIP }, { '@type': 'PropertyValue', propertyID: 'ИНН', value: INN }],
-    email: EMAIL, telephone: PHONES.map(p => p.tel), address: postalAddress(), areaServed: 'RU',
+    email: EMAIL, telephone: PHONES.map(p => p.tel), address: postalAddress(), areaServed: AREA_SERVED,
     contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: PHONES[1].tel, email: EMAIL, areaServed: 'RU', availableLanguage: 'ru' }
   }, overrides || {});
 }
@@ -150,6 +153,7 @@ function applySiteInfo() {
     if (out !== text) fs.writeFileSync(file, out);
   }
   applyOriginTexts();
+  applyDelivery();
   console.log('Реквизиты: подвалов обновлено ' + footers + ', страниц с Organization ' + orgs);
 }
 
@@ -234,6 +238,73 @@ function applyOriginTexts() {
     fs.writeFileSync(file, t);
   }
   console.log('Страна производства: английских карточек со строкой ' + rows + ', с фразой о сборке ' + notes);
+}
+
+// --- блок «Доставка» (утверждён владельцем 14.12.2026) ---
+// Текст ставится на карточки товаров того же круга, что и строка «Страна производства» (без ПО, роботизированных ячеек и страницы 3040),
+// на русские страницы и на английские. Языки kk, uz, hy, ka, ky не трогаем. Блок между маркерами DELIVERY:START/END перезаписывается при каждой сборке.
+const DELIVERY_RU = 'Доставка по всей России и в страны СНГ, по запросу отправляем в любую страну мира. Основные службы доставки СДЭК и DPD, с ними у нас заключены договоры. В зависимости от региона также отправляем через ПЭК и «Энергию». Стоимость и сроки зависят от города и размеров груза, рассчитаем их при оформлении заказа';
+const DELIVERY_EN = 'Delivery throughout Russia and to the CIS countries; on request we ship to any country in the world. Our main delivery services are CDEK and DPD, with which we have contracts. Depending on the region, we also ship via PEC and Energia. The cost and delivery time depend on the city and the size of the cargo; we will calculate them when the order is placed.';
+const DEL_A = '<!-- DELIVERY:START (генерируется scripts/site-info.js) -->';
+const DEL_B = '<!-- DELIVERY:END -->';
+const DEL_RE = new RegExp('\\n?[ \\t]*' + DEL_A.replace(/[()]/g, '\\$&') + '[\\s\\S]*?' + DEL_B, 'g');
+function deliveryBlock(lang, indent) {
+  const h = lang === 'en' ? 'Delivery' : 'Доставка';
+  const txt = lang === 'en' ? DELIVERY_EN : DELIVERY_RU;
+  return '\n' + indent + DEL_A + '\n' + indent + '<div class="delivery-note">\n' + indent + '    <h2>' + h + '</h2>\n' + indent + '    <p>' + txt + '</p>\n' + indent + '</div>\n' + indent + DEL_B;
+}
+// Раздел «Доставка» на странице «О компании»
+const ABOUT_DELIVERY = [
+  'Отправляем товары во все регионы России и в страны СНГ. По запросу организуем доставку в любую страну мира.',
+  'Основные транспортные компании: СДЭК и DPD, с ними у нас заключены договоры.',
+  'В зависимости от региона и размеров груза также работаем с ПЭК и «Энергией».',
+  'Стоимость и сроки доставки рассчитываем индивидуально под ваш город и заказ'
+];
+function aboutDeliveryBlock() {
+  return DEL_A + '\n        <h2>Доставка</h2>\n' + ABOUT_DELIVERY.map(s => '        <p>' + s + '</p>').join('\n') + '\n        ' + DEL_B;
+}
+
+function applyDelivery() {
+  const { SPINDLES } = require(path.join(ROOT, 'data', 'spindles.js'));
+  const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
+  const { PRODUCTS } = require(path.join(ROOT, 'data', 'products.js'));
+  const byKey = new Map();
+  for (const s of SPINDLES) byKey.set('spindles/' + s.slug, Object.assign({ cat: 'spindle' }, s));
+  for (const m of MACHINES) byKey.set('machines/' + m.slug, Object.assign({ cat: 'machines' }, m));
+  for (const p of PRODUCTS) byKey.set('products/' + p.slug, p);
+  for (const c of CATALOG) if (c.slug) byKey.set('catalog/' + c.slug, c);
+  let ru = 0, en = 0;
+  for (const [key, item] of byKey) {
+    if (isCnc3040(item) || !countryOf(item)) continue;
+    for (const lang of ['ru', 'en']) {
+      const file = lang === 'ru' ? path.join(ROOT, key + '.html') : path.join(ROOT, 'en', key + '.html');
+      if (!fs.existsSync(file)) continue;
+      const t = fs.readFileSync(file, 'utf8');
+      let out = t.replace(DEL_RE, '');
+      const tbl = /<table class="specs">[\s\S]*?<\/table>/.exec(out);
+      if (!tbl) { if (out !== t) fs.writeFileSync(file, out); continue; }
+      let pos = tbl.index + tbl[0].length;
+      // если сразу после таблицы стоит фраза о комплектации станка — блок доставки идёт после неё
+      const after = out.slice(pos);
+      const om = /^\s*<!-- ORIGIN:START[\s\S]*?<!-- ORIGIN:END -->/.exec(after);
+      if (om) pos += om[0].length;
+      const indent = key.startsWith('spindles/') ? '    ' : '        ';
+      out = out.slice(0, pos) + deliveryBlock(lang, indent) + out.slice(pos);
+      if (out !== t) fs.writeFileSync(file, out);
+      if (lang === 'ru') ru++; else en++;
+    }
+  }
+  // страница «О компании»
+  const about = path.join(ROOT, 'o-kompanii.html');
+  if (fs.existsSync(about)) {
+    const t = fs.readFileSync(about, 'utf8');
+    let out = t.replace(DEL_RE, '').replace(/\n{3,}(?=[ \t]*<h2>Полезные страницы)/g, '\n\n');
+    const anchor = '        <h2>Полезные страницы</h2>';
+    const i = out.indexOf(anchor);
+    if (i >= 0) out = out.slice(0, i) + aboutDeliveryBlock() + '\n' + out.slice(i);
+    if (out !== t) fs.writeFileSync(about, out);
+  }
+  console.log('Доставка: русских карточек ' + ru + ', английских ' + en);
 }
 
 module.exports = { SITE, BRAND, LEGAL_NAME, SHORT_NAME, INN, OGRNIP, EMAIL, ADDRESS, PHONES, organizationLd, sellerLd, returnPolicyLd,
