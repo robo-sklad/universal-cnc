@@ -917,7 +917,7 @@ ${NAV('../')}
             </div>
             <table class="specs">
             ${specRows}
-            </table>
+            </table>${SI.machineNoteHtml(m, 'ru')}
         </div>
     </div>
 ${payBlock(m.sku, payTitle, payPrice)}    <div class="section">

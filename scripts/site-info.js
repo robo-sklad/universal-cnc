@@ -42,7 +42,7 @@ const ORIGIN_DEFAULT = { code: 'CN', ru: 'Китай' };
 const NO_ORIGIN_CATS = new Set(['software', 'robocells']);
 // Видимый текст «Страна производства» в таблице характеристик. Пока владелец не утвердил формулировку — выключено.
 // Включить: поставить true и выполнить node scripts/build-spindles.js (строка появится в таблице у каждой карточки с разметкой страны).
-const SHOW_ORIGIN_TEXT = false;
+const SHOW_ORIGIN_TEXT = true; // утверждено владельцем 14.12.2026
 
 const COUNTRY_RU = { CN: 'Китай', RU: 'Россия' };
 function countryOf(item) {
@@ -52,8 +52,9 @@ function countryOf(item) {
 }
 const countryLd = c => ({ '@type': 'Country', name: c.ru, alternateName: c.code });
 // Строка таблицы характеристик «Страна производства» (пустая, пока SHOW_ORIGIN_TEXT = false)
+const isCnc3040 = item => !!item && (item.id === 'cnc-3040' || item.slug === 'cnc-3040');
 function originRowHtml(item) {
-  const c = SHOW_ORIGIN_TEXT ? countryOf(item) : null;
+  const c = SHOW_ORIGIN_TEXT && !isCnc3040(item) ? countryOf(item) : null;
   return c ? '\n            <tr><th>Страна производства</th><td>' + c.ru + '</td></tr>' : '';
 }
 
@@ -148,8 +149,88 @@ function applySiteInfo() {
     }
     if (out !== text) fs.writeFileSync(file, out);
   }
+  applyOriginTexts();
   console.log('Реквизиты: подвалов обновлено ' + footers + ', страниц с Organization ' + orgs);
 }
 
+
+// --- видимые тексты о стране производства (утверждены владельцем) ---
+const T_MACHINE_RU = 'Станок поставляется в заводской комплектации. По запросу собираем в России версию под ваши задачи: с другим рабочим ходом, дополнительными опциями и доработкой под требования заказчика';
+const T_MACHINE_EN = 'The machine is supplied in the factory configuration. On request, we assemble a version in Russia for your tasks: with a different working travel, additional options and customization to the customer' + "'" + 's requirements.';
+const T_CAT_RU = 'Станки в каталоге произведены в Китае. Часть из них мы поставляем в сборе, часть приходит комплектами, а потом мы собираем и дооснащаем их в России под требования заказчика: под нестандартный рабочий ход, с дополнительными опциями, под особые условия работы.';
+const T_CAT_EN = 'The machines in the catalog are manufactured in China. Some of them we supply assembled, some arrive as kits, and then we assemble and equip them in Russia to the customer' + "'" + 's requirements: for a non-standard working travel, with additional options, for special operating conditions.';
+const ORIGIN_A = '<!-- ORIGIN:START (генерируется scripts/site-info.js) -->';
+const ORIGIN_B = '<!-- ORIGIN:END -->';
+const ORIGIN_RE = new RegExp('\\n?' + '\\s*' + ORIGIN_A.replace(/[()]/g, '\\$&') + '[\s\S]*?' + ORIGIN_B, 'g');
+
+// Фраза о заводской комплектации и сборке в России — сразу под таблицей характеристик карточки станка (русские карточки)
+function machineNoteHtml(m, lang) {
+  if (!SHOW_ORIGIN_TEXT || !m || m.cat !== 'machines' || isCnc3040(m) || !countryOf(m)) return '';
+  const t = lang === 'en' ? T_MACHINE_EN : T_MACHINE_RU;
+  return '\n            ' + ORIGIN_A + '\n            <p class="origin-note">' + t + '</p>\n            ' + ORIGIN_B;
+}
+
+// Видимый текст о станках на странице каталога: показывается, когда выбрана категория «Станки».
+// Блок и его скрипт ставятся в конце сборки на marketplace.html (ru) и en/marketplace.html (en). Остальные языки не трогаем.
+const CAT_A = '<!-- ORIGIN-CAT:START (генерируется scripts/site-info.js) -->';
+const CAT_B = '<!-- ORIGIN-CAT:END -->';
+function catNoteHtml(lang) {
+  const t = lang === 'en' ? T_CAT_EN : T_CAT_RU;
+  return CAT_A + '\n            <p id="machinesOriginNote" class="origin-note" hidden style="margin:0 0 14px;">' + t + '</p>\n            ' + CAT_B;
+}
+function catNoteScript() {
+  return CAT_A + "\n<script>(function(){var n=document.getElementById('machinesOriginNote');if(!n)return;function u(){var b=document.querySelector('.categories button.active');n.hidden=!(b&&b.getAttribute('data-cat')==='machines');}document.addEventListener('click',function(){setTimeout(u,0);});window.addEventListener('popstate',u);u();})();<\/script>\n" + CAT_B;
+}
+function upsertMarked(text, a, b, block, anchorRe, before) {
+  const re = new RegExp('\\n?' + '\\s*' + a.replace(/[()]/g, '\\$&') + '[\s\S]*?' + b);
+  if (re.test(text)) return text.replace(re, () => '\n            ' + block);
+  const m = text.match(anchorRe);
+  if (!m) return text;
+  const i = before ? m.index : m.index + m[0].length;
+  return text.slice(0, i) + '\n            ' + block + text.slice(i);
+}
+
+function applyOriginTexts() {
+  if (!SHOW_ORIGIN_TEXT) return;
+  const { SPINDLES } = require(path.join(ROOT, 'data', 'spindles.js'));
+  const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
+  const { PRODUCTS } = require(path.join(ROOT, 'data', 'products.js'));
+  const byKey = new Map();
+  for (const s of SPINDLES) byKey.set('spindles/' + s.slug, Object.assign({ cat: 'spindle' }, s));
+  for (const m of MACHINES) byKey.set('machines/' + m.slug, Object.assign({ cat: 'machines' }, m));
+  for (const p of PRODUCTS) byKey.set('products/' + p.slug, p);
+  for (const c of CATALOG) if (c.slug) byKey.set('catalog/' + c.slug, c);
+  let rows = 0, notes = 0;
+  // языковые страницы карточек: строка «Country of manufacture: China» только на английских (там таблица на английском)
+  for (const [key, item] of byKey) {
+    const file = path.join(ROOT, 'en', key + '.html');
+    if (!fs.existsSync(file) || isCnc3040(item)) continue;
+    const c = countryOf(item);
+    const t = fs.readFileSync(file, 'utf8'); let out = t;
+    out = out.replace(ORIGIN_RE, '');
+    if (c && /<table class="specs">[\s\S]*?<\/table>/.test(out)) {
+      const row = '\n            ' + ORIGIN_A + '\n            <tr><th>Country of manufacture</th><td>China</td></tr>\n            ' + ORIGIN_B;
+      out = out.replace(/(<table class="specs">[\s\S]*?)(\n\s*<\/table>)/, (mm, a, b) => a + row + b);
+      rows++;
+      if (item.cat === 'machines') {
+        const note = machineNoteHtml(item, 'en');
+        out = out.replace(/(<\/table>)([\s\S]*?<\/div>\s*<\/div>)/, (mm, a, b) => a + note + b);
+        notes++;
+      }
+    }
+    if (out !== t) fs.writeFileSync(file, out);
+  }
+  // каталог: текст о станках
+  for (const [rel, lang] of [['marketplace.html', 'ru'], ['en/marketplace.html', 'en']]) {
+    const file = path.join(ROOT, rel);
+    if (!fs.existsSync(file)) continue;
+    let t = fs.readFileSync(file, 'utf8');
+    t = upsertMarked(t, CAT_A, CAT_B, catNoteHtml(lang), /<div class="products-grid"/, true);
+    t = upsertMarked(t, CAT_A, CAT_B, catNoteScript(), /<\/body>/, true);
+    fs.writeFileSync(file, t);
+  }
+  console.log('Страна производства: английских карточек со строкой ' + rows + ', с фразой о сборке ' + notes);
+}
+
 module.exports = { SITE, BRAND, LEGAL_NAME, SHORT_NAME, INN, OGRNIP, EMAIL, ADDRESS, PHONES, organizationLd, sellerLd, returnPolicyLd,
-  decorateProduct, countryOf, originRowHtml, SHOW_ORIGIN_TEXT, applySiteInfo };
+  decorateProduct, countryOf, originRowHtml, machineNoteHtml, SHOW_ORIGIN_TEXT, applySiteInfo };
