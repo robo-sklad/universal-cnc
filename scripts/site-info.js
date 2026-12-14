@@ -161,7 +161,7 @@ const T_CAT_RU = 'Станки в каталоге произведены в К�
 const T_CAT_EN = 'The machines in the catalog are manufactured in China. Some of them we supply assembled, some arrive as kits, and then we assemble and equip them in Russia to the customer' + "'" + 's requirements: for a non-standard working travel, with additional options, for special operating conditions.';
 const ORIGIN_A = '<!-- ORIGIN:START (генерируется scripts/site-info.js) -->';
 const ORIGIN_B = '<!-- ORIGIN:END -->';
-const ORIGIN_RE = new RegExp('\\n?' + '\\s*' + ORIGIN_A.replace(/[()]/g, '\\$&') + '[\s\S]*?' + ORIGIN_B, 'g');
+const ORIGIN_RE = new RegExp('\\n?' + '\\s*' + ORIGIN_A.replace(/[()]/g, '\\$&') + '[\\s\\S]*?' + ORIGIN_B, 'g');
 
 // Фраза о заводской комплектации и сборке в России — сразу под таблицей характеристик карточки станка (русские карточки)
 function machineNoteHtml(m, lang) {
@@ -174,15 +174,19 @@ function machineNoteHtml(m, lang) {
 // Блок и его скрипт ставятся в конце сборки на marketplace.html (ru) и en/marketplace.html (en). Остальные языки не трогаем.
 const CAT_A = '<!-- ORIGIN-CAT:START (генерируется scripts/site-info.js) -->';
 const CAT_B = '<!-- ORIGIN-CAT:END -->';
+const CAT_NOTE_A = '<!-- ORIGIN-CAT-NOTE:START (генерируется scripts/site-info.js) -->';
+const CAT_NOTE_B = '<!-- ORIGIN-CAT-NOTE:END -->';
+const CAT_JS_A = '<!-- ORIGIN-CAT-JS:START (генерируется scripts/site-info.js) -->';
+const CAT_JS_B = '<!-- ORIGIN-CAT-JS:END -->';
 function catNoteHtml(lang) {
   const t = lang === 'en' ? T_CAT_EN : T_CAT_RU;
-  return CAT_A + '\n            <p id="machinesOriginNote" class="origin-note" hidden style="margin:0 0 14px;">' + t + '</p>\n            ' + CAT_B;
+  return CAT_NOTE_A + '\n            <p id="machinesOriginNote" class="origin-note" hidden style="margin:0 0 14px;">' + t + '</p>\n            ' + CAT_NOTE_B;
 }
 function catNoteScript() {
-  return CAT_A + "\n<script>(function(){var n=document.getElementById('machinesOriginNote');if(!n)return;function u(){var b=document.querySelector('.categories button.active');n.hidden=!(b&&b.getAttribute('data-cat')==='machines');}document.addEventListener('click',function(){setTimeout(u,0);});window.addEventListener('popstate',u);u();})();<\/script>\n" + CAT_B;
+  return CAT_JS_A + "\n<script>(function(){var n=document.getElementById('machinesOriginNote');if(!n)return;function u(){var b=document.querySelector('.categories button.active');n.hidden=!(b&&b.getAttribute('data-cat')==='machines');}document.addEventListener('click',function(){setTimeout(u,0);});window.addEventListener('popstate',u);u();})();<\/script>\n" + CAT_JS_B;
 }
 function upsertMarked(text, a, b, block, anchorRe, before) {
-  const re = new RegExp('\\n?' + '\\s*' + a.replace(/[()]/g, '\\$&') + '[\s\S]*?' + b);
+  const re = new RegExp('\\n?' + '\\s*' + a.replace(/[()]/g, '\\$&') + '[\\s\\S]*?' + b);
   if (re.test(text)) return text.replace(re, () => '\n            ' + block);
   const m = text.match(anchorRe);
   if (!m) return text;
@@ -225,8 +229,8 @@ function applyOriginTexts() {
     const file = path.join(ROOT, rel);
     if (!fs.existsSync(file)) continue;
     let t = fs.readFileSync(file, 'utf8');
-    t = upsertMarked(t, CAT_A, CAT_B, catNoteHtml(lang), /<div class="products-grid"/, true);
-    t = upsertMarked(t, CAT_A, CAT_B, catNoteScript(), /<\/body>/, true);
+    t = upsertMarked(t, CAT_NOTE_A, CAT_NOTE_B, catNoteHtml(lang), /<div class="products-grid"/, true);
+    t = upsertMarked(t, CAT_JS_A, CAT_JS_B, catNoteScript(), /<\/body>/, true);
     fs.writeFileSync(file, t);
   }
   console.log('Страна производства: английских карточек со строкой ' + rows + ', с фразой о сборке ' + notes);
