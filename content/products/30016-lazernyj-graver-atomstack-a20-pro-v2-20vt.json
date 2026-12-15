@@ -6,7 +6,9 @@
   "title": "Диодный лазерный гравер ATOMSTACK A20 Pro V2, 20 Вт",
   "short": "Диодный гравер: выходная мощность лазера 20 Вт, рабочее поле 400×365 мм, USB и Wi-Fi",
   "price": 48900,
-  "photos": [],
+  "photos": [
+    "images/products/atomstack-a20-pro-v2.jpg"
+  ],
   "specs": [
     {
       "name": "Выходная мощность лазера",
