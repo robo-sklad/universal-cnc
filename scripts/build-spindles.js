@@ -27,6 +27,7 @@ require('./sync-content.js');
 const { SPINDLES, SPINDLES_RETIRED = [], SPINDLE_SPEC_LABELS, spindleTitle, spindlePhotos, spindleMainPhoto } = require(path.join(ROOT, 'data', 'spindles.js'));
 const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
 const FK = require('./feed-keywords.js');
+const SI = require('./site-info.js');
 const { PRODUCTS, PRODUCT_CATS } = require(path.join(ROOT, 'data', 'products.js'));
 const today = new Date().toISOString().slice(0, 10);
 
@@ -179,6 +180,7 @@ function specsRows(s, withBrand) {
   if (withBrand) rows.push(`<tr><th>Производитель</th><td>${esc(s.brand)}</td></tr>`);
   rows.push(`<tr><th>Артикул</th><td>${esc(s.sku)}</td></tr>`);
   rows.push(`<tr><th>Модель</th><td>${esc(s.model)}</td></tr>`);
+  if (SI.originRowHtml(s)) rows.push(SI.originRowHtml(s).trim());
   for (const [key, label] of SPINDLE_SPEC_LABELS) {
     const v = fmtVal(key, s.specs[key]);
     if (v != null) rows.push(`<tr><th>${label}</th><td>${v}</td></tr>`);
@@ -454,12 +456,12 @@ function detailPage(s) {
   const photos = spindlePhotos(s);
   const imgAbsList = photos.map(photoAbs);
   const imgAbs = imgAbsList[0] || '';
-  const ld = {
+  const ld = SI.decorateProduct({
     '@context': 'https://schema.org', '@type': 'Product', name: s.model, description: s.short,
     brand: /другие/i.test(s.brand) ? undefined : { '@type': 'Brand', name: s.brand.replace(/\s*\(.*\)$/, '') },
     image: imgAbsList.length > 1 ? imgAbsList : (imgAbs || undefined), sku: s.sku, productID: s.id, url,
     offers: s.price ? { '@type': 'Offer', price: s.price, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' } : undefined
-  };
+  }, s);
   const crumbs = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Главная', item: `${SITE}/` },
@@ -824,7 +826,7 @@ function cardPage(m, opt) {
     <span class="gallery-counter" aria-live="polite">1 / ${gPhotos.length}</span>
 </div>\n`
     : '';
-  const specRows = opt.specRows;
+  const specRows = opt.specRows + SI.originRowHtml(m);
   const description = (m.description && m.description.length ? m.description : [m.short])
     .map(p => `<p>${esc(p)}</p>`).join('\n        ');
   const extraSections = cardExtraHtml(m);
@@ -835,14 +837,14 @@ function cardPage(m, opt) {
     ? `<p><a href="../${esc(m.techLink)}">Техническая информация, инструкции и файлы</a> · <a href="../marketplace.html">Товары</a></p>`
     : opt.catName ? `<p><a href="${esc(opt.catHref)}">← ${esc(opt.catName)}</a> · <a href="../marketplace.html">Все товары</a></p>`
     : `<p><a href="../marketplace.html">← К товарам</a></p>`;
-  const ld = {
+  const ld = SI.decorateProduct({
     '@context': 'https://schema.org', '@type': 'Product', name: m.title, description: m.short,
     image: imgAbs || undefined, sku: m.sku, productID: m.id, url,
     brand: m.brand ? { '@type': 'Brand', name: m.brand } : undefined,
     offers: onReq ? undefined : variants && minPrice !== maxPrice
       ? { '@type': 'AggregateOffer', lowPrice: minPrice, highPrice: maxPrice, offerCount: variants.length, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
       : { '@type': 'Offer', price: payPrice, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
-  };
+  }, m);
   const faqLd = Array.isArray(m.faq) && m.faq.length ? {
     '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: m.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } }))
@@ -915,7 +917,7 @@ ${NAV('../')}
             </div>
             <table class="specs">
             ${specRows}
-            </table>
+            </table>${SI.machineNoteHtml(m, 'ru')}
         </div>
     </div>
 ${payBlock(m.sku, payTitle, payPrice)}    <div class="section">
@@ -1015,6 +1017,9 @@ fs.writeFileSync(path.join(ROOT, 'docs', 'articles.csv'),
 
 // 4б) языковые версии /en/, /kk/, /uz/, /hy/, /ka/, /ky/ — до меток ?v=, чтобы метки получили и они
 require('./build-i18n.js');
+
+// 4в) реквизиты ИП в подвале всех страниц и Organization на ключевых страницах (scripts/site-info.js)
+SI.applySiteInfo();
 
 // 5) метки версии ?v=<хэш> у общих файлов с данными и стилями — чтобы после обновления цен
 //    браузер не брал старую копию из кэша (GitHub Pages отдаёт их с max-age=600).
