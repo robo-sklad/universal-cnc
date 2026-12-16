@@ -23,5 +23,19 @@
   ],
   "description": [
     "Набор цанг для шпинделей 1,5–2,2 кВт с патроном ER16: можно ставить фрезы с хвостовиком от 1 до 10 мм."
+  ],
+  "seeAlso": [
+    {
+      "title": "Шпиндель Changsheng GDZ-80-1.5, 1,5 кВт, ER16, водяное охлаждение",
+      "href": "spindles/changsheng-80-1-5kw-skf.html"
+    },
+    {
+      "title": "Шпиндель Changsheng GDZ-80F-1.5, 1,5 кВт, ER16, воздушное охлаждение",
+      "href": "spindles/changsheng-gdz-80f-1-5.html"
+    },
+    {
+      "title": "Набор цанг ER20 (13 шт, от 1 до 13 мм)",
+      "href": "products/nabor-cang-er20-13-sht.html"
+    }
   ]
 }

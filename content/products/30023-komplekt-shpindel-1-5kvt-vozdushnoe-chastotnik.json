@@ -39,5 +39,19 @@
   ],
   "description": [
     "Комплект для станков 3040/6040 без системы водяного охлаждения: шпиндель 1,5 кВт с воздушным охлаждением и частотный преобразователь 1,5 кВт."
+  ],
+  "seeAlso": [
+    {
+      "title": "Частотный преобразователь Huanyang HY01D523B, 1,5 кВт, 220 В",
+      "href": "products/chastotnyj-preobrazovatel-huanyang-hy01d523b-1-5kvt.html"
+    },
+    {
+      "title": "Шпиндель Changsheng GDZ-80-1.5, 1,5 кВт, ER16, водяное охлаждение",
+      "href": "spindles/changsheng-80-1-5kw-skf.html"
+    },
+    {
+      "title": "Шпиндель Changsheng GDZ-80F-1.5, 1,5 кВт, ER11, воздушное охлаждение",
+      "href": "spindles/changsheng-gdz-80f-1-5-er11-skf.html"
+    }
   ]
 }

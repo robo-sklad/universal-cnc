@@ -29,5 +29,19 @@
   ],
   "description": [
     "Набор цанг ER20, 13 шт, для шпинделей с цанговым патроном ER20. В наборе цанги диаметром от 1 до 13 мм: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 и 13 мм."
+  ],
+  "seeAlso": [
+    {
+      "title": "Шпиндель Changsheng GDZ-80-2.2B, 2,2 кВт, ER20, водяное охлаждение",
+      "href": "spindles/changsheng-gdz-80-2-2b.html"
+    },
+    {
+      "title": "Шпиндель Changsheng GDZ-80F-2.2, 2,2 кВт, ER20, воздушное охлаждение",
+      "href": "spindles/changsheng-80-2-2kw-air.html"
+    },
+    {
+      "title": "Набор цанг ER16 (10 шт, 1–10 мм)",
+      "href": "products/nabor-cang-er16-10-sht.html"
+    }
   ]
 }
