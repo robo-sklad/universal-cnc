@@ -1,0 +1,53 @@
+{
+  "id": "hj-891184461949",
+  "sku": "30263",
+  "slug": "drayver-shagovyy-elektcat-rs485-canopen",
+  "cat": "drives",
+  "title": "Драйвер шаговый EtherCAT / RS485 / CANopen: 28–110 мм",
+  "short": "Шаговый драйвер с полевыми шинами EtherCAT, RS485 или CANopen: ток до 8,4 А, модели под двигатели 28–110 мм.",
+  "price": 1140,
+  "photos": [
+    "images/products/drayver-shagovyy-elektcat-rs485-canopen.jpg",
+    "images/products/drayver-shagovyy-elektcat-rs485-canopen-2.jpg",
+    "images/products/drayver-shagovyy-elektcat-rs485-canopen-3.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Модели",
+      "value": "EO42D, EO60D, EO86D, EO11A, EO86X, RSO86, CSO86"
+    },
+    {
+      "name": "Двигатели",
+      "value": "28–42 / 57–60 / 60–86 / 86–110 мм"
+    },
+    {
+      "name": "Ток",
+      "value": "0,2–2,5 А; 1–8,4 А; 1–6 А (по модели)"
+    },
+    {
+      "name": "Интерфейсы",
+      "value": "EtherCAT, RS485, CANopen"
+    },
+    {
+      "name": "Режимы",
+      "value": "CSP, CSV, PV, HM"
+    },
+    {
+      "name": "Изоляция",
+      "value": "гальваническая развязка шины (RS485/CANopen)"
+    },
+    {
+      "name": "Исполнение",
+      "value": "открытый или закрытый контур, часть моделей с дисплеем"
+    }
+  ],
+  "description": [
+    "Драйверы для шаговых двигателей с полевыми шинами: EtherCAT для быстрых многокоординатных систем, RS485 и CANopen — для распределённой автоматики.",
+    "Семь моделей перекрывают двигатели от 28 до 110 мм с током от 0,2 до 8,4 А. Режимы CSP, CSV, PV и HM, гальваническая развязка шины, у части моделей — встроенный дисплей для настройки.",
+    "Схема с изменением тока и частоты снижает нагрев драйвера и вибрацию двигателя, поэтому шаговый привод работает плавнее. Цена указана за базовую модель EO42D (28–42 мм, EtherCAT, открытый контур)."
+  ],
+  "ruOnly": true,
+  "supplierUrl": "https://item.taobao.com/item.htm?id=891184461949",
+  "packageWeight": 0.5,
+  "costPrice": 824
+}
