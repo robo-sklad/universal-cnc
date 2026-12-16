@@ -39,5 +39,19 @@
   ],
   "description": [
     "Самый распространённый частотник для шпинделей 2,2 кВт (ER20, 24 000 об/мин). Питание от сети 220 В, управление с панели, аналоговым сигналом 0–10 В или по RS485."
+  ],
+  "seeAlso": [
+    {
+      "title": "Шпиндель Changsheng GDZ-80-2.2B, 2,2 кВт, ER20, водяное охлаждение",
+      "href": "spindles/changsheng-gdz-80-2-2b.html"
+    },
+    {
+      "title": "Шпиндель Changsheng GDZ-80F-2.2, 2,2 кВт, ER20, воздушное охлаждение",
+      "href": "spindles/changsheng-80-2-2kw-air.html"
+    },
+    {
+      "title": "Комплект: шпиндель 2,2 кВт (водяное охлаждение, ER20) + частотный преобразователь 2,2 кВт",
+      "href": "products/komplekt-shpindel-2-2kvt-vodyanoe-chastotnik.html"
+    }
   ]
 }

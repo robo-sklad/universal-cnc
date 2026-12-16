@@ -35,5 +35,19 @@
   ],
   "description": [
     "Преобразователь частоты с запасом по мощности для шпинделей 3,0 кВт на 220 В. Запас по току нужен для тяжёлых режимов фрезерования."
+  ],
+  "seeAlso": [
+    {
+      "title": "Частотный преобразователь Huanyang HY01D523B, 1,5 кВт, 220 В",
+      "href": "products/chastotnyj-preobrazovatel-huanyang-hy01d523b-1-5kvt.html"
+    },
+    {
+      "title": "Частотный преобразователь Huanyang HY02D223B, 2,2 кВт, 220 В",
+      "href": "products/chastotnyj-preobrazovatel-huanyang-hy02d223b-2-2kvt.html"
+    },
+    {
+      "title": "Комплект: шпиндель 2,2 кВт (водяное охлаждение, ER20) + частотный преобразователь 2,2 кВт",
+      "href": "products/komplekt-shpindel-2-2kvt-vodyanoe-chastotnik.html"
+    }
   ]
 }
