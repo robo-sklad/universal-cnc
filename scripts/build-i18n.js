@@ -388,6 +388,7 @@ ${header(l, file, pg, 'marketplace')}
 </main>
 ${footer(l, file)}
 <script src="${relFrom(file, 'data/product-search.js')}"></script>
+<script src="${relFrom(file, 'assets/hover-zoom/hover-zoom.js')}" defer></script>
 <script>
 ${cartJs(l)}
 (function () {
