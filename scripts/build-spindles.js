@@ -1339,6 +1339,9 @@ fs.writeFileSync(path.join(ROOT, 'docs', 'articles.csv'),
   '\ufeff' + [['Артикул', 'Тип', 'Название', 'id (ключ корзины)', 'Ссылка'], ...csvRows].map(r => r.map(csvCell).join(';')).join('\r\n') + '\r\n');
 
 // 4б) языковые версии /en/, /kk/, /uz/, /hy/, /ka/, /ky/ — до меток ?v=, чтобы метки получили и они
+// заглушки скрытых товаров пишем до языковой сборки: иначе при ошибке перевода build-i18n.js удалит их языковые страницы
+delete require.cache[require.resolve('./hidden-products.js')];
+require('./hidden-products.js');
 require('./build-i18n.js');
 
 // 4в) реквизиты ИП в подвале всех страниц и Organization на ключевых страницах (scripts/site-info.js)
@@ -1401,4 +1404,5 @@ require('./build-google-merchant-feed.js');
 console.log(`OK: ${SPINDLES.length} страниц в spindles/, ${MACHINES.length} карточек станков в machines/, ${PRODUCTS.length} карточек товаров в products/, ${catalogPaged.length} карточек простых позиций в catalog/, список и sitemap обновлены`);
 
 // 9) страницы-заглушки скрытых товаров (hidden: true)
+delete require.cache[require.resolve('./hidden-products.js')];
 require('./hidden-products.js');

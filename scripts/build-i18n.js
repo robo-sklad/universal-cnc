@@ -624,7 +624,8 @@ for (const l of LANGS) {
     const d = path.join(dir, k);
     if (!fs.existsSync(d)) continue;
     const want = new Set(ITEMS.filter(it => it.kind === k).map(it => it.slug + '.html'));
-    for (const f of fs.readdirSync(d)) if (f.endsWith('.html') && !want.has(f)) fs.unlinkSync(path.join(d, f));
+    for (const f of fs.readdirSync(d)) // не удалять языковую страницу, если русская страница с тем же адресом существует (например, заглушка скрытого товара)
+      if (f.endsWith('.html') && !want.has(f) && !fs.existsSync(path.join(ROOT, k, f))) fs.unlinkSync(path.join(d, f));
   }
   write(`${l}/index.html`, homePage(l));
   write(`${l}/marketplace.html`, marketplacePage(l));
