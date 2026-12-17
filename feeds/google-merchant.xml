@@ -1904,6 +1904,118 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>20039</g:id>
+      <title>Шпиндель для ЧПУ Lusintun BT30-100 ATC 3 кВт 3,0 кВт, 100 мм, 220 В</title>
+      <description>Электрошпиндель для ЧПУ 3,0 кВт (корпус Ø100 мм, 220 В, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400–800 Гц, сам преобразователь не входит. Электрошпиндель Lusintun BT30-100 с автоматической сменой инструмента (ATC) под оправки BT30: мощность 3,0 кВт, питание 220 В, скорость до 24 000 об/мин. Корпус диаметром 100 мм, общая длина 415 мм. Автоматическая смена инструмента позволяет станку менять оправки BT30 по программе, без участия оператора. Это удобно, когда за одну программу деталь обрабатывается несколькими разными фрезами. Номинальная скорость 12 000 об/мин достигается при частоте 400 Гц, максимальная 24 000 об/мин — при 800 Гц. Номинальный ток 8,6 А, номинальный крутящий момент 2,9 Н·м. В шпинделе установлены высокоточные керамические подшипники: 7007 — 2 шт. и 7005 — 1 шт. Охлаждение жидкостное, рекомендуемый расход — не менее 5 л/мин. Для работы механизма смены инструмента нужен сухой, очищенный от пыли сжатый воздух давлением 0,8 МПа. Шпиндель можно устанавливать горизонтально и вертикально; крепить его следует в зоне зажима, отмеченной на чертеже. Для питания нужен частотный преобразователь с управлением V/F и максимальной частотой не менее 800 Гц. Подходит для станков с ЧПУ с автоматической сменой инструмента при обработке алюминия, пластика, древесины и композитов, в том числе в мелкосерийном и среднесерийном производстве.</description>
+      <link>https://чпу-склад.рф/spindles/lusintun-atc-bt30-100-3kw-220v.html</link>
+      <g:image_link>https://чпу-склад.рф/images/lusintun/lusintun-atc-bt30-100-photo-2.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/lusintun/lusintun-atc-bt30-100-photo-1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/lusintun/lusintun-atc-bt30-100-photo-4.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/lusintun/lusintun-atc-bt30-100-photo-3.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>179929 RUB</g:price>
+      <g:brand>Lusintun</g:brand>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>3,0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8,6 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400–800 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Жидкостное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>Керамические высокоточные: 7007 — 2 шт., 7005 — 1 шт.</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>Ø100×415 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>20040</g:id>
+      <title>Шпиндель для ЧПУ Lusintun BT30-100 ATC 3 кВт 3,0 кВт, 100 мм, 380 В</title>
+      <description>Электрошпиндель для ЧПУ 3,0 кВт (корпус Ø100 мм, 380 В, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400–800 Гц, сам преобразователь не входит. Электрошпиндель Lusintun BT30-100 с автоматической сменой инструмента (ATC) под оправки BT30: мощность 3,0 кВт, питание 380 В, скорость до 24 000 об/мин. Корпус диаметром 100 мм, общая длина 415 мм. Автоматическая смена инструмента позволяет станку менять оправки BT30 по программе, без участия оператора. Это удобно, когда за одну программу деталь обрабатывается несколькими разными фрезами. Номинальная скорость 12 000 об/мин достигается при частоте 400 Гц, максимальная 24 000 об/мин — при 800 Гц. Номинальный ток 8,6 А, номинальный крутящий момент 2,9 Н·м. В шпинделе установлены высокоточные керамические подшипники: 7007 — 2 шт. и 7005 — 1 шт. Охлаждение жидкостное, рекомендуемый расход — не менее 5 л/мин. Для работы механизма смены инструмента нужен сухой, очищенный от пыли сжатый воздух давлением 0,8 МПа. Шпиндель можно устанавливать горизонтально и вертикально; крепить его следует в зоне зажима, отмеченной на чертеже. Для питания нужен частотный преобразователь с управлением V/F и максимальной частотой не менее 800 Гц. Подходит для станков с ЧПУ с автоматической сменой инструмента при обработке алюминия, пластика, древесины и композитов, в том числе в мелкосерийном и среднесерийном производстве.</description>
+      <link>https://чпу-склад.рф/spindles/lusintun-atc-bt30-100-3kw-380v.html</link>
+      <g:image_link>https://чпу-склад.рф/images/lusintun/lusintun-atc-bt30-100-photo-2.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/lusintun/lusintun-atc-bt30-100-photo-1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/lusintun/lusintun-atc-bt30-100-photo-4.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/lusintun/lusintun-atc-bt30-100-photo-3.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>169999 RUB</g:price>
+      <g:brand>Lusintun</g:brand>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шпиндели для ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>3,0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8,6 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400–800 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты, об/мин</g:attribute_name>
+        <g:attribute_value>24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>Жидкостное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>Керамические высокоточные: 7007 — 2 шт., 7005 — 1 шт.</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>Ø100×415 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>collet-er20</g:id>
       <title>Набор цанг ER20 (13 шт, от 1 до 13 мм)</title>
       <description>Цанги ER16 для цангового патрона шпинделя ЧПУ. Набор цанг ER20, 13 шт, для шпинделей с цанговым патроном ER20. В наборе цанги диаметром от 1 до 13 мм: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 и 13 мм.</description>
