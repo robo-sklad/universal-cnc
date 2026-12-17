@@ -6988,48 +6988,139 @@
     </item>
     <item>
       <g:id>hj-805515379841</g:id>
-      <title>Контроллер ЧПУ M3C: сенсорный, 1–6 осей, PLC-логика</title>
-      <description>Контроллер ЧПУ (блок управления станком). Сенсорный контроллер движения для станка или автоматической позиции. Программируется как PLC: логика, последовательности, привязка к осям — всё настраивается на самом экране. Поддерживает от одной до шести осей, связанное движение с интерполяцией и независимое управление осями. Дискретные входы 24 В, выходы до 0,7 А на канал. Электронный маховик подключается как опция. Контроллер ставят на фрезерные и сверлильные станки, сборочные и упаковочные линии. Цена указана за базовый вариант — одноосевой контроллер.</description>
+      <title>Контроллер ЧПУ TOPCNC M3C: сенсорный 7″, 1–6 осей, PLC-логика</title>
+      <description>Контроллер ЧПУ (блок управления станком). TOPCNC M3C — контроллер движения с сенсорным экраном 7″ (800×480), который совмещает управление осями и логику программируемого контроллера (PLC). Программы пишут прямо на экране в табличном виде, без компьютера: команды задаются по шагам, поэтому освоить систему проще, чем классическое программирование в G-коде. Интерфейс и программирование — на китайском или английском языке. Контроллер управляет от одной до шести осей (X, Y, Z, A, B, C) шаговых или серводвигателей через импульсные выходы «импульс + направление» с частотой до 350 кГц. Оси X, Y, Z и A могут двигаться согласованно с линейной интерполяцией, X и Y — по дуге; оси B и C работают независимо. Контроллер подходит для фрезерных, сверлильных и других станков, а также для сборочных, упаковочных и дозирующих автоматов и специализированных установок. Система выполняет до 20 задач одновременно, последовательно или параллельно, поэтому можно совмещать движение осей и логические операции. Есть таймеры и M-регистры, компенсация люфта, запоминание координат и счётчика деталей при отключении питания, возврат в механический ноль при включении, вручную или по команде программы, а также ограничение времени работы (блокировка по таймеру). Экран можно настроить под свою задачу с помощью программы конфигурации. На задней панели расположены 28 входов и 18 выходов 24 В с опторазвязкой, выходы осей, разъём электронного маховика, RS485 для модулей расширения входов-выходов и аналоговых выходов, USB для флешки и клеммы питания. Любому входу можно назначить пуск, паузу, аварию, аварийный останов или концевой ограничитель и подключить внешние кнопки. Питание — 24 В постоянного тока, система и входы-выходы питаются раздельно. Цена указана за базовый вариант — одноосевой контроллер.</description>
       <link>https://чпу-склад.рф/products/kontroller-m3c-sensornyy-1-6-osey-plc.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/kontroller-m3c-sensornyy-1-6-osey-plc.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kontroller-m3c-razemy-razmery.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>17220 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Производитель</g:attribute_name>
+        <g:attribute_value>TOPCNC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модель</g:attribute_name>
-        <g:attribute_value>M3C4010</g:attribute_value>
+        <g:attribute_value>M3C (исполнение M3C4010)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран</g:attribute_name>
+        <g:attribute_value>7″ цветной сенсорный, 800×480</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Язык интерфейса</g:attribute_name>
+        <g:attribute_value>китайский или английский</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Оси</g:attribute_name>
-        <g:attribute_value>1 / 2 / 3 / 4 / 6</g:attribute_value>
+        <g:attribute_value>1–6 (X, Y, Z, A, B, C)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Управление</g:attribute_name>
-        <g:attribute_value>связанное (интерполяция) и несвязанное по осям</g:attribute_value>
+        <g:attribute_name>Интерполяция</g:attribute_name>
+        <g:attribute_value>линейная по X, Y, Z, A; круговая по X, Y</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходной сигнал</g:attribute_name>
+        <g:attribute_value>импульс + направление, до 350 кГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Двигатели</g:attribute_name>
+        <g:attribute_value>шаговые и серво</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Макс. скорость подачи</g:attribute_name>
+        <g:attribute_value>21 м/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дискретность</g:attribute_name>
+        <g:attribute_value>0,001 мм (0,001° или 0,001 оборота)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диапазон координат</g:attribute_name>
+        <g:attribute_value>±99999,999 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Входы</g:attribute_name>
-        <g:attribute_value>24 В DC, ток 15 мА, активный уровень 0 В</g:attribute_value>
+        <g:attribute_value>28 оптоизолированных, 24 В</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Выходы</g:attribute_name>
-        <g:attribute_value>24 В DC, до 0,7 А на канал</g:attribute_value>
+        <g:attribute_value>18 оптоизолированных, 24 В, до 0,7 А на канал</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Расширение I/O</g:attribute_name>
+        <g:attribute_value>по RS485: входы до 64, выходы до 64</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Аналоговые выходы</g:attribute_name>
+        <g:attribute_value>S1, S2 (0–10 В, через модуль расширения RS485) — управление шпинделем или преобразователем частоты</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Программирование</g:attribute_name>
+        <g:attribute_value>табличное, 48 команд; до 20 файлов программ, до 20 параллельных задач, до 512 строк в задаче</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Маховик</g:attribute_name>
+        <g:attribute_value>1 стандартный вход MPG для электронного маховика</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>USB</g:attribute_name>
+        <g:attribute_value>USB-порт для флешки: импорт программ, параметров, заставки и конфигурации, экспорт программ и параметров</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Питание</g:attribute_name>
-        <g:attribute_value>24 В DC (VG/24V)</g:attribute_value>
+        <g:attribute_value>24 В DC, раздельное питание системы (24V/24G) и входов-выходов (V/G)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Опции</g:attribute_name>
-        <g:attribute_value>электронный маховик</g:attribute_value>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>от перенапряжения, перегрузки по току, переполюсовки; аппаратные и программные концевые ограничители</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>сплав</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты</g:attribute_name>
+        <g:attribute_value>200 × 140 × 42 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Окно для врезки</g:attribute_name>
+        <g:attribute_value>192 × 130 × 37 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочая температура</g:attribute_name>
+        <g:attribute_value>0…40 °C</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>контроллер, 4 монтажных зажима, разъём D15 под пайку с корпусом (1 компл.)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
