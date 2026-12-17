@@ -195,6 +195,41 @@ const products = collections.products.map(e => {
     });
   }
   if (photos.length > 1) out.photos = photos;
+  // модификации (кнопки выбора, как группы опций у поставщика); prices — цена каждой модификации в ₽,
+  // выбранная модификация попадает в название в корзине и в заказе. Формат:
+  // options: { groups: [{ key, name, values: [{ id, label }] }], extras: [{ id, label }] }
+  if (d.options && typeof d.options === 'object' && Array.isArray(d.options.groups) && d.options.groups.length) {
+    const ID = /^[a-z0-9]+$/;
+    const groups = d.options.groups.map((g, i) => {
+      const key = str(g && g.key), name = str(g && g.name);
+      if (!ID.test(key) || !name) fail(`${e.file}: группа опций ${i + 1} без key (латиница/цифры) или name`);
+      const values = (Array.isArray(g.values) ? g.values : []).map(v => { const o = { id: str(v && v.id), label: str(v && v.label) }; if (str(v && v.summary)) o.summary = str(v.summary); if (str(v && v.img)) o.img = normPhoto(v.img); return o; });
+      if (!values.length || values.some(v => !ID.test(v.id) || !v.label)) fail(`${e.file}: плохие значения в группе опций «${name}»`);
+      return { key, name, values };
+    });
+    const extras = (Array.isArray(d.options.extras) ? d.options.extras : []).map(x => {
+      const o = { id: str(x && x.id), label: str(x && x.label) };
+      if (str(x && x.summary)) o.summary = str(x.summary);
+      if (x && x.price != null) { const xp = Math.round(Number(x.price)); if (!(xp > 0)) fail(`${e.file}: плохая цена дополнения ${o.id}`); o.price = xp; }
+      if (x && Array.isArray(x.only)) o.only = x.only.map(str);
+      if (x && x.priceAlone != null) { const pa = Math.round(Number(x.priceAlone)); if (pa > 0) o.priceAlone = pa; }
+      return o;
+    });
+    if (extras.some(x => !ID.test(x.id) || !x.label)) fail(`${e.file}: плохие дополнения в options.extras`);
+    out.options = extras.length ? { groups, extras } : { groups };
+    // цены модификаций: { "bc-h100": 11700, ... } — ключ = id значений групп через дефис; нет ключа = такой модификации нет
+    if (d.options.prices && typeof d.options.prices === 'object') {
+      const prices = {};
+      for (const [k, v] of Object.entries(d.options.prices)) {
+        const pv = Math.round(Number(v));
+        if (!/^[a-z0-9-]+$/.test(k) || !(pv > 0)) fail(`${e.file}: плохая цена модификации ${k}`);
+        prices[k] = pv;
+      }
+      out.options.prices = prices;
+      const lo = Math.min(...Object.values(prices));
+      if (!onRequest && out.price !== lo) out.price = lo; // цена карточки = самая дешёвая модификация («от …»)
+    }
+  }
   // комплектации с разными ценами (маховик, карта TF, длина контроллера): админка их не редактирует, но при сохранении карточки поле сохраняет
   if (Array.isArray(d.variants) && d.variants.length) {
     const seen = new Set();

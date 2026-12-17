@@ -117,7 +117,7 @@
 
 <script src="data/spindles.js?v=b35175c0"></script>
 <script src="data/catalog.js?v=85a9689e"></script>
-<script src="data/products.js?v=efcca1c6"></script>
+<script src="data/products.js?v=f6c50d07"></script>
 <script src="assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 const products = [
@@ -179,6 +179,36 @@ if (typeof PRODUCTS !== 'undefined') {
                 }
             });
         }
+    });
+}
+
+// Модификации (пилот и др.): id вида <id товара>--<опции> → название с выбранной модификацией и цена этой модификации
+if (typeof PRODUCTS !== 'undefined') {
+    const low = x => String(x).toLowerCase();
+    PRODUCTS.forEach(p => {
+        const o = p.options;
+        if (!o || !Array.isArray(o.groups) || !o.groups.length) return;
+        let combos = [{ ids: [], labels: [], first: null }];
+        o.groups.forEach(g => {
+            const next = [];
+            combos.forEach(c => g.values.forEach(v => next.push({ ids: c.ids.concat([v.id]), labels: c.labels.concat([v.summary || (low(g.name) + ' ' + low(v.label))]), first: c.first || v.id })));
+            combos = next;
+        });
+        const extras = Array.isArray(o.extras) ? o.extras : [];
+        const img = p.img || (p.photos && p.photos[0]) || '';
+        combos.forEach(c => {
+            const key = c.ids.join('-');
+            if (o.prices && !(o.prices[key] > 0)) return;
+            const base = o.prices ? o.prices[key] : p.price;
+            const avail = extras.filter(x => !Array.isArray(x.only) || x.only.includes(c.first));
+            for (let mask = 0; mask < (1 << avail.length); mask++) {
+                const ids = c.ids.slice(), labels = c.labels.slice();
+                let price = base;
+                avail.forEach((x, i) => { if (mask & (1 << i)) { ids.push(x.id); labels.push(x.summary || ('+ ' + low(x.label))); price += x.price || 0; } });
+                const id = p.id + '--' + ids.join('-');
+                if (!products.some(x => x.id === id)) products.push({ id: id, sku: p.sku, title: p.title + ': ' + labels.join(', '), price: price, img: img });
+            }
+        });
     });
 }
 
