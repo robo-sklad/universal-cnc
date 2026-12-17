@@ -473,7 +473,8 @@
     "2 — см. таблицу исполнений": "2 — see the versions table",
     "8 — см. таблицу исполнений": "8 — see the versions table",
     "178 В или 220 В": "178 V or 220 V",
-    "Исполнение": "Version"
+    "Исполнение": "Version",
+    "380 В, для обработки камня": "380 V, for stone processing"
   },
   "units": {
     "об/мин": "rpm",
