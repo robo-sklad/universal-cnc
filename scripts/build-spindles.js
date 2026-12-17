@@ -1076,3 +1076,6 @@ require('./keep-lastmod.js');
 require('./build-google-merchant-feed.js');
 
 console.log(`OK: ${SPINDLES.length} страниц в spindles/, ${MACHINES.length} карточек станков в machines/, ${PRODUCTS.length} карточек товаров в products/, ${catalogPaged.length} карточек простых позиций в catalog/, список и sitemap обновлены`);
+
+// 9) страницы-заглушки скрытых товаров (hidden: true)
+require('./hidden-products.js');

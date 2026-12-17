@@ -85,11 +85,6 @@
 30038;Товары;"ШВП SFU1605, 600 мм, с гайкой и опорами BK12/BF12";ballscrew-sfu1605-600-kit;https://чпу-склад.рф/products/shvp-sfu1605-600mm-opory-bk12-bf12.html
 30039;Товары;"Фреза компрессионная Ø6 мм, рабочая длина 22 мм, Z2+2";freza-compression-6mm;https://чпу-склад.рф/products/freza-kompressionnaya-6mm-z2-2.html
 30040;Товары;"Набор цанг ER16 (10 шт, 1–10 мм)";collet-er16-set-10;https://чпу-склад.рф/products/nabor-cang-er16-10-sht.html
-30041;Товары;"Автономный контроллер ЧПУ PS070Z301, экран 10,1″ усиленный";controller-ps070z301-10-1;https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-10-1-usilennyj.html
-30042;Товары;"Автономный контроллер ЧПУ PS070Z301, экран 7″ усиленный";controller-ps070z301-7-usilennyj;https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-7-usilennyj.html
-30043;Товары;"Автономный контроллер ЧПУ PS070Z301, экран 7″ монтажный";controller-ps070z301-7-montazhnyj;https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-7-montazhnyj.html
-30044;Товары;"Автономный контроллер ЧПУ PS070Z301, экран 4,3″ монтажный";controller-ps070z301-4-3-montazhnyj;https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-4-3-montazhnyj.html
-30045;Товары;"Автономный контроллер ЧПУ PS070Z301, экран 4,3″ ручной";controller-ps070z301-4-3-ruchnoj;https://чпу-склад.рф/products/avtonomnyj-kontroller-chpu-ps070z301-ekran-4-3-ruchnoj.html
 30046;Товары;Активация RTCP для контроллера ЧПУ PS070Z301;usluga-aktivacii-rtcp-ps070z301;https://чпу-склад.рф/products/aktivaciya-rtcp-kontroller-ps070z301.html
 30047;Товары;"Коллаборативный робот AUBO i3 (3 кг, радиус 625 мм)";robot-aubo-i3;https://чпу-склад.рф/products/kollaborativnyj-robot-aubo-i3.html
 30048;Товары;"Коллаборативный робот AUBO i5 (5 кг, радиус 886,5 мм)";robot-aubo-i5;https://чпу-склад.рф/products/kollaborativnyj-robot-aubo-i5.html
@@ -146,7 +141,6 @@
 30099;Товары;Робот для сбора томатов AUBO Farm200 для теплиц;robot-aubo-robot-sborshchik-tomatov-aubo-farm200;https://чпу-склад.рф/products/robot-sborshchik-tomatov-aubo-farm200.html
 30100;Товары;Кофейный робот AUBO CF-S / CF-F с двумя коллаборативными руками (латте-арт);robot-aubo-kofe-robot-aubo-cf;https://чпу-склад.рф/products/kofe-robot-aubo-cf.html
 30101;Товары;Робот-мороженщик AUBO IC100 с коллаборативным роботом AUBO C3;robot-aubo-robot-morozhenshchik-aubo-ic100;https://чпу-склад.рф/products/robot-morozhenshchik-aubo-ic100.html
-30102;Товары;"Мотор-редуктор BLDC с регулировкой скорости, 24 В, повышенный момент";hj-1018921434781;https://чпу-склад.рф/products/motor-reduktor-bldc-s-regulirovkoy-skorosti-24-v-povyshennyy-moment.html
 30103;Товары;"Модуль GTH8 (Toyo, 1:1): закрытый, ШВП, рельса, пылезащита";hj-1032155295065;https://чпу-склад.рф/products/modul-gth8-toyo-1-1-zakrytyy-shvp-relsa-pylezashchita.html
 30104;Товары;"Модуль H150BD: тяжёлый, ШВП, две рельсы, под серво- или шаговый двигатель";hj-1086141413340;https://чпу-склад.рф/products/modul-h150bd-tyazhelyy-shvp-dve-relsy-pod-servo-ili-shagovyy-dvigatel.html
 30105;Товары;"Замкнутый шаговый двигатель 60 (HBS60): 3–4,5 Н·м, энкодер 1000 линий";hj-558157960055;https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-60-hbs60-3-4-5-n-m-enkoder-1000-liniy.html
@@ -157,14 +151,11 @@
 30110;Товары;"Замкнутый шаговый двигатель 57 (HBS57): 2,4 Н·м, энкодер";hj-558409764050;https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-57-hbs57-2-2-n-m-enkoder.html
 30111;Товары;"Ременной модуль: линейная рельса, высокоскоростной, для крестовых схем";hj-558435334145;https://чпу-склад.рф/products/remennoy-modul-lineynaya-relsa-vysokoskorostnoy-dlya-krestovykh-skhem.html
 30112;Товары;Блок питания Mean Well LRS-100-12: 12 В;hj-558489462789;https://чпу-склад.рф/products/blok-pitaniya-mean-well-lrs-100-24-24-v-50-200-vt.html
-30113;Товары;"Модуль H80B: ШВП, две линейные рельсы, шаговый двигатель";hj-558594988974;https://чпу-склад.рф/products/modul-h80b-shvp-dve-lineynye-relsy-shagovyy-dvigatel.html
 30114;Товары;Модуль с ШВП и шаговым двигателем 57: рабочий стол / подъёмник;hj-558654602770;https://чпу-склад.рф/products/modul-s-shvp-i-shagovym-dvigatelem-57-rabochiy-stol-podemnik.html
 30115;Товары;"Контроллер CL-01A: одна ось, программируемый генератор импульсов";hj-558668283393;https://чпу-склад.рф/products/kontroller-cl-01a-odna-os-programmiruemyy-generator-impulsov.html
 30116;Товары;"Блок питания Mean Well SE-600-24: 24 В, 600 Вт, 25 А";hj-558723052681;https://чпу-склад.рф/products/blok-pitaniya-mean-well-se-600-24-24-v-450-1500-vt.html
 30117;Товары;Модуль ШВП с шаговым двигателем 57 на прецизионных рельсах;hj-559072517863;https://чпу-склад.рф/products/modul-shvp-s-shagovym-dvigatelem-57-na-pretsizionnykh-relsakh.html
 30118;Товары;"Мини-модуль 28: трапецеидальный винт, шаговый двигатель, вертикальная подача";hj-559530275394;https://чпу-склад.рф/products/mini-modul-28-trapetseidalnyy-vint-shagovyy-dvigatel-vertikalnaya-podacha.html
-30119;Товары;Комплект: мини-модуль 28 с трапецеидальным винтом и драйвером;hj-559567579091;https://чпу-склад.рф/products/komplekt-mini-modul-28-s-trapetseidalnym-vintom-i-drayverom.html
-30120;Товары;"Контроллер HJ10G-10 (серия G): одна ось, генератор импульсов";hj-561383822545;https://чпу-склад.рф/products/kontroller-hj10g-10-seriya-g-odna-os-generator-impulsov.html
 30121;Товары;"Комплект датчиков для модулей: индуктивный концевой, оптический ноль, крепёж";hj-561447894245;https://чпу-склад.рф/products/komplekt-datchikov-dlya-moduley-induktivnyy-kontsevoy-opticheskiy-nol-krepezh.html
 30122;Товары;"Портал XYZ на модулях EB: ШВП, цилиндрические направляющие, 3 шаговых двигателя";hj-561491638159;https://чпу-склад.рф/products/portal-xyz-na-modulyakh-eb-shvp-tsilindricheskie-napravlyayushchie-3-shagovykh-d.html
 30123;Товары;"Шаговый двигатель 57BYG250 (двухвальный) с драйвером, комплект";hj-562712348397;https://чпу-склад.рф/products/shagovyy-dvigatel-57byg250-dvukhvalnyy-s-drayverom-komplekt.html
@@ -177,7 +168,6 @@
 30130;Товары;"Замкнутый шаговый двигатель 86 (HBS86H): большой момент, энкодер 1000 линий";hj-566267067559;https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-86-hbs86h-bolshoy-moment-enkoder-1000-liniy.html
 30131;Товары;"Модуль HM90: ШВП, пылезащита, шаговый двигатель 57";hj-566413530470;https://чпу-склад.рф/products/modul-hm90-shvp-pylezashchita-shagovyy-dvigatel-57.html
 30132;Товары;"Контроллер HJ20K: 1–6 осей, программирование, регулировка скорости";hj-566577493797;https://чпу-склад.рф/products/kontroller-hj20k-1-6-osey-programmirovanie-regulirovka-skorosti.html
-30133;Товары;"Шаговый двигатель 86, 8,5 Н·м, с тормозом, драйвер DM860H и кронштейн";hj-568093926696;https://чпу-склад.рф/products/shagovyy-dvigatel-86-8-5-n-m-s-tormozom-drayver-dm860-i-kronshteyn.html
 30134;Товары;"Крестовый стол XY: ШВП, шаговый двигатель, вертикальная подача";hj-570029223222;https://чпу-склад.рф/products/krestovyy-stol-xy-shvp-shagovyy-dvigatel-vertikalnaya-podacha.html
 30135;Товары;"Мини-модуль CB: ШВП, линейная рельса, шаговый двигатель";hj-579633753816;https://чпу-склад.рф/products/mini-modul-cb-shvp-lineynaya-relsa-shagovyy-dvigatel.html
 30136;Товары;Ременной модуль LD4575 с шаговым двигателем 57;hj-579859758893;https://чпу-склад.рф/products/remennoy-modul-ld4575-s-shagovym-dvigatelem-57.html
@@ -189,7 +179,6 @@
 30142;Товары;"Реле 24 В, 2 канала, радиоуправление реверсивным ходом";hj-589647903886;https://чпу-склад.рф/products/rele-24-v-2-kanala-radiopupravlenie-reversivnym-khodom.html
 30143;Товары;"Ручной модуль: ШВП, рельса, маховик, крестовая схема";hj-591018219741;https://чпу-склад.рф/products/ruchnoy-modul-shvp-relsa-makhovik-krestovaya-skhema.html
 30144;Товары;Крестовый стол XY на ШВП с шаговыми двигателями;hj-592736344326;https://чпу-склад.рф/products/krestovyy-stol-xy-na-shvp-s-shagovymi-dvigatelyami.html
-30145;Товары;"Шаговый двигатель 86BYG250 (8, 10, 12 Н·м) с драйвером DM860H и кронштейном";hj-592863038078;https://чпу-склад.рф/products/shagovyy-dvigatel-86byg250-8-10-12-n-m-s-drayverom-dm860-i-kronshteynom.html
 30146;Товары;"Драйвер DM542M: 4,2 А, микрошаг 128, для 57 и 86";hj-593484053294;https://чпу-склад.рф/products/drayver-dm542m-4-2-a-mikroshag-128-dlya-57-i-86.html
 30147;Товары;"Драйвер DM430/DM442: 2 А, микрошаг 128, для 20–42";hj-593872987293;https://чпу-склад.рф/products/drayver-dm430-dm442-2-a-mikroshag-128-dlya-20-42.html
 30148;Товары;"Ременной модуль 45 мм: высокоскоростной, пылезащищённый, портальный";hj-594671135730;https://чпу-склад.рф/products/remennoy-modul-45-mm-vysokoskorostnoy-pylezashchishchennyy-portalnyy.html
@@ -212,7 +201,6 @@
 30165;Товары;"Модуль тяжёлый: полностью закрытый, ШВП, две рельсы";hj-634349629358;https://чпу-склад.рф/products/modul-tyazhelyy-polnostyu-zakrytyy-shvp-dve-relsy.html
 30166;Товары;Реечный модуль под серводвигатель с редуктором;hj-634747943528;https://чпу-склад.рф/products/reechnyy-modul-pod-servodvigatel-s-reduktorom.html
 30167;Товары;"Тяжёлый ручной стол: ШВП, обратная установка, замок и маховик";hj-634944801871;https://чпу-склад.рф/products/tyazhelyy-ruchnoy-stol-shvp-obratnaya-ustanovka-zamok-i-makhovik.html
-30168;Товары;"Модуль-подъёмник: рельсы, ШВП, программируемый контроллер";hj-638413854556;https://чпу-склад.рф/products/modul-podemnik-relsy-shvp-programmiruemyy-kontroller.html
 30169;Товары;"Модуль тяжёлый: ШВП, пылезащита, рельсы, шаговый двигатель";hj-645497002266;https://чпу-склад.рф/products/modul-tyazhelyy-shvp-pylezashchita-relsy-shagovyy-dvigatel.html
 30170;Товары;Крестовый ручной стол XY на ШВП с маховиками;hj-651467889150;https://чпу-склад.рф/products/krestovyy-ruchnoy-stol-xy-na-shvp-s-makhovikami.html
 30171;Товары;"Мини-модуль 28: трапецеидальный винт, шаговый двигатель и драйвер, комплект";hj-653005221382;https://чпу-склад.рф/products/mini-modul-28-trapetseidalnyy-vint-shagovyy-dvigatel-i-drayver-komplekt.html
@@ -241,7 +229,6 @@
 30194;Товары;"Оптический датчик EE-SX672-WR: концевой, NPN, с кабелем";hj-723303344072;https://чпу-склад.рф/products/opticheskiy-datchik-ee-sx672-wr-kontsevoy-npn-s-kabelem.html
 30195;Товары;"Мини-модуль 28 на T-винте: крестовый, прецизионный";hj-724181795688;https://чпу-склад.рф/products/mini-modul-28-na-t-vinte-krestovyy-pretsizionnyy.html
 30196;Товары;"Серводвигатель 130, 850 Вт – 2,3 кВт, 220 В, с драйвером";hj-726817518815;https://чпу-склад.рф/products/servodvigatel-130-850-vt-2-3-kvt-220-v-s-drayverom.html
-30197;Товары;"Модуль LH60125: ременной, тяжёлый, алюминиевый профиль, шаговый двигатель";hj-727126515787;https://чпу-склад.рф/products/modul-lh60125-remennoy-tyazhelyy-alyuminievyy-profil-shagovyy-dvigatel.html
 30198;Товары;"Модуль LHA60125: ременной, под серводвигатель";hj-727241901718;https://чпу-склад.рф/products/modul-lha60125-remennoy-pod-servodvigatel.html
 30199;Товары;"Контроллер HJ45G: маховик, программирование G-кодом, 1–4 оси";hj-727483388592;https://чпу-склад.рф/products/kontroller-hj45g-makhovik-programmirovanie-g-kodom-1-4-osi.html
 30200;Товары;"Модуль H150BD с шаговым двигателем 86: тяжёлый, две рельсы, ШВП";hj-728970707490;https://чпу-склад.рф/products/modul-h150bd-s-shagovym-dvigatelem-86-tyazhelyy-dve-relsy-shvp.html
@@ -273,9 +260,6 @@
 30226;Товары;"Планетарный редуктор 90° (AD/ADR64/90/110), фланцевый выход";hj-873797859385;https://чпу-склад.рф/products/planetarnyy-reduktor-90-ad-adr64-90-110-flantsevyy-vykhod.html
 30227;Товары;"BLDC-комплект 60/80/86/110, 24/48 В";hj-873846765275;https://чпу-склад.рф/products/bldc-komplekt-60-80-86-110-550-2000-vt-3000-ob-min.html
 30228;Товары;"T-образный планетарный редуктор: двусторонний выход, для серво 110";hj-889620099979;https://чпу-склад.рф/products/t-obraznyy-planetarnyy-reduktor-dvustoronniy-vykhod-dlya-servo-110.html
-30229;Товары;"BLDC 57: 60–210 Вт, 24 В, драйвер ZM6505A";hj-892940039143;https://чпу-склад.рф/products/bldc-57-60-210-vt-24-v-drayver-zm6505a.html
-30230;Товары;"BLDC 42: 30–90 Вт, 24 В, 4000 об/мин";hj-893154710094;https://чпу-склад.рф/products/bldc-42-30-90-vt-24-v-4000-ob-min.html
-30231;Товары;"BLDC 57: 60–180 Вт, 24 В, с датчиками Холла";hj-894737929106;https://чпу-склад.рф/products/bldc-57-60-180-vt-24-v-s-datchikami-kholla.html
 30232;Товары;"Мотор-редуктор BLDC 60: 60 Вт, 3000 об/мин, 310 В DC";hj-896195221449;https://чпу-склад.рф/products/motor-reduktor-bldc-60-60-vt-3000-ob-min-24-ili-220-v.html
 30233;Товары;"Модуль GX80: трапецеидальный винт, две рельсы, ручной и моторный режим";hj-938658497878;https://чпу-склад.рф/products/modul-gx80-trapetseidalnyy-vint-dve-relsy-ruchnoy-i-motornyy-rezhim.html
 30234;Товары;"Модуль GX80 (моторный): трапецеидальный винт, две рельсы, крестовый стол";hj-938662201145;https://чпу-склад.рф/products/modul-gx80-motornyy-trapetseidalnyy-vint-dve-relsy-krestovyy-stol.html

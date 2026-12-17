@@ -16,6 +16,8 @@
  *   - цену в долларах у шпинделей считает сам: рубли ÷ 95, округление до целого;
  *   - главное фото = первое в списке photos; пути приводятся к виду images/файл.jpg (без «/» в начале);
  *   - карточки с отметкой archived: true на сайт не попадают (страница удаляется), но артикул остаётся занятым;
+ *   - карточки с отметкой hidden: true тоже не попадают в списки, поиск, sitemap и фид, но их страница остаётся
+ *     как заглушка «Товар временно недоступен» со ссылкой на каталог (scripts/build-spindles.js, шаг 9);
  *   - ведёт content/sku-registry.json: все когда-либо выданные артикулы, чтобы номер удалённой карточки
  *     не выдали повторно.
  */
@@ -214,7 +216,7 @@ const products = collections.products.map(e => {
     });
     out.price = Math.min(...out.variants.map(v => v.price));
   }
-  return { archived: d.archived === true, item: out };
+  return { archived: d.archived === true || d.hidden === true, item: out };
 });
 
 // --- простые позиции ---
