@@ -4,25 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Где заказ — ЧПУ-склад</title>
-    <meta name="description" content="Проверка статуса заказа ЧПУ-склад по номеру заказа: текущий этап, ожидаемая дата и трек-номер службы доставки.">
+    <meta name="description" content="Статус заказа ЧПУ-склад по номеру заказа.">
     <meta name="robots" content="noindex, follow">
     <link rel="canonical" href="https://чпу-склад.рф/track.html">
-    <link rel="stylesheet" href="style.css?v=track2">
+    <link rel="stylesheet" href="style.css?v=track3">
     <style>
         .track-lead { max-width: 720px; }
         .finder { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
         .finder input { flex: 1 1 220px; min-height: 48px; border: 1px solid #d5dee8; border-radius: 8px; padding: 0 14px; font: inherit; font-family: ui-monospace, monospace; }
         .finder button { min-height: 48px; border: 0; border-radius: 8px; background: #0d6efd; color: #fff; font: inherit; font-weight: 700; padding: 0 16px; cursor: pointer; }
-        .card { background: #fff; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,.08); margin-top: 18px; overflow: hidden; }
-        .card-head, .tracks { padding: 16px 18px; }
-        .card-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid #e6edf5; }
+        .card { background: #fff; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,.08); margin-top: 18px; padding: 16px 18px; }
+        .card-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
         .code { font-family: ui-monospace, monospace; font-size: 1.45rem; font-weight: 700; color: #0b5ed7; margin: 0; }
-        .badge { align-self: flex-start; background: #e7f0ff; color: #0b5ed7; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
-        .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .badge { background: #e7f0ff; color: #0b5ed7; border-radius: 999px; padding: 6px 12px; font-weight: 700; }
+        .card p { margin: 8px 0 0; }
         .muted { color: #5c6b7e; }
         .mono { font-family: ui-monospace, monospace; font-weight: 700; }
+        .copy { min-height: 32px; margin-left: 8px; border: 1px solid #d5dee8; border-radius: 6px; background: #fff; color: #142033; font: inherit; font-size: 0.9rem; padding: 0 10px; cursor: pointer; }
         .example-note { display: inline-block; background: #fff4e8; color: #9a3412; border-radius: 6px; padding: 4px 10px; font-weight: 700; font-size: 0.9rem; }
-        @media (max-width: 700px) { .tracks { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -47,13 +46,12 @@
 <main>
     <h1>Где заказ</h1>
     <section class="track-lead">
-        <p>Введите номер заказа, который вы получили при оформлении. Здесь видны текущий статус заказа, ожидаемая дата и трек-номер службы доставки, когда заказ передан в доставку.</p>
+        <p>Введите номер заказа, чтобы узнать его статус.</p>
         <form class="finder" id="finder">
-            <input id="q" name="q" placeholder="Номер заказа, например ЧПУ-000001" autocomplete="off" aria-label="Номер заказа">
+            <input id="q" name="q" placeholder="Номер заказа" autocomplete="off" aria-label="Номер заказа">
             <button type="submit">Проверить</button>
         </form>
         <div id="out"></div>
-        <p class="muted" style="margin-top:18px">Не нашли заказ или статус давно не меняется? Напишите нам в <a href="tel:+79619910176">WhatsApp: +7 961 991 01 76</a>.</p>
     </section>
 </main>
 <footer>
@@ -68,21 +66,14 @@
 </footer>
 <script>
 const STATUS = {
-  accepted: "Заказ принят",
-  preparing: "Товар собирается у поставщика",
-  in_transit: "В пути в Россию",
-  arrived: "Прибыл на склад в России",
-  shipped: "Передан в службу доставки",
-  delivered: "Доставлен",
-  cancelled: "Заказ отменён"
+  accepted: "Принят",
+  preparing: "Собирается",
+  shipped: "Отправлен",
+  in_transit: "В пути",
+  pickup: "Прибыл в пункт выдачи",
+  delivered: "Получен",
+  cancelled: "Отменён"
 };
-const CARRIER = {cdek: "СДЭК", post: "Почта России", yandex: "Яндекс Доставка", other: "Служба доставки"};
-function trackUrl(carrier, num) {
-  const n = encodeURIComponent(num);
-  if (carrier === "cdek") return "https://www.cdek.ru/ru/tracking?order_id=" + n;
-  if (carrier === "post") return "https://www.pochta.ru/tracking#" + n;
-  return "";
-}
 let db = {shipments: []};
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
@@ -105,40 +96,40 @@ function find(q) {
   const query = norm(q);
   if (!query) return [];
   return db.shipments.filter(s => String(s.code || "").toUpperCase() === query ||
-    (s.ruTrack && String(s.ruTrack).replace(/\s+/g, "").toUpperCase() === query));
+    (s.track && String(s.track).replace(/\s+/g, "").toUpperCase() === query));
 }
 function renderHit(s) {
   const status = STATUS[s.status] || STATUS.accepted;
   const eta = dateRu(s.eta);
   const upd = dateRu(s.updatedAt);
-  const carrier = CARRIER[s.ruCarrier] || "";
-  let track = '<span class="muted">Появится, когда заказ передадут в службу доставки</span>';
-  if (s.ruTrack) {
-    const url = trackUrl(s.ruCarrier, s.ruTrack);
-    track = url ? '<a class="mono" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.ruTrack) + '</a>' : '<span class="mono">' + esc(s.ruTrack) + '</span>';
-  }
-  const example = s.example ? '<p><span class="example-note">Пример: демонстрационный заказ, не настоящий</span></p>' : '';
-  return '<article class="card"><div class="card-head"><div><p class="code">' + esc(s.code) + '</p>' +
-    (s.title ? '<h2>' + esc(s.title) + '</h2>' : '') + example + '</div><div class="badge">' + esc(status) + '</div></div>' +
-    '<div class="tracks"><div><div class="muted">Статус</div><div><strong>' + esc(status) + '</strong></div>' +
-    (upd ? '<div class="muted">Обновлено: ' + esc(upd) + '</div>' : '') + '</div>' +
-    '<div>' + (eta && s.status !== "delivered" ? '<div class="muted">Ожидаемая дата</div><div>' + esc(eta) + '</div>' : '') +
-    '<div class="muted" style="margin-top:8px">' + esc(carrier ? "Трек-номер · " + carrier : "Трек-номер службы доставки") + '</div><div>' + track + '</div></div></div></article>';
+  let html = '<article class="card"><div class="card-top"><p class="code">' + esc(s.code) + '</p><span class="badge">' + esc(status) + '</span></div>';
+  if (s.example) html += '<p><span class="example-note">Пример, не настоящий заказ</span></p>';
+  if (s.title) html += '<p>' + esc(s.title) + '</p>';
+  if (eta && s.status !== "delivered" && s.status !== "cancelled") html += '<p><span class="muted">Ожидаемая дата:</span> ' + esc(eta) + '</p>';
+  if (s.track) html += '<p>Трек-номер: <span class="mono">' + esc(s.track) + '</span><button type="button" class="copy" data-track="' + esc(s.track) + '">Скопировать</button></p>';
+  if (upd) html += '<p class="muted">Обновлено: ' + esc(upd) + '</p>';
+  return html + '</article>';
 }
 function show(q) {
   const out = document.getElementById("out");
   if (!String(q || "").trim()) { out.innerHTML = ""; return; }
   const hits = find(q);
   out.innerHTML = hits.length ? hits.map(renderHit).join("") :
-    '<div class="card"><div class="card-head"><div><strong>Такого номера нет</strong><p class="muted">Проверьте номер заказа. Если номер верный, напишите нам в WhatsApp.</p></div></div></div>';
+    '<div class="card"><strong>Заказ не найден</strong><p class="muted">Проверьте номер заказа.</p></div>';
 }
 document.getElementById("finder").onsubmit = (e) => { e.preventDefault(); show(document.getElementById("q").value); };
+document.getElementById("out").onclick = (e) => {
+  const btn = e.target.closest && e.target.closest(".copy");
+  if (!btn) return;
+  const done = () => { btn.textContent = "Скопировано"; setTimeout(() => { btn.textContent = "Скопировать"; }, 1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(btn.dataset.track).then(done, () => {});
+};
 fetch("data/shipments.json", {cache: "no-store"}).then(r => r.json()).then(data => {
   db = data && Array.isArray(data.shipments) ? data : {shipments: []};
   const q = new URLSearchParams(location.search).get("q");
   if (q) { document.getElementById("q").value = q; show(q); }
 }).catch(() => {
-  document.getElementById("out").innerHTML = '<p>Не удалось загрузить данные о заказах. Попробуйте позже.</p>';
+  document.getElementById("out").innerHTML = '<p>Не удалось загрузить данные. Попробуйте позже.</p>';
 });
 </script>
 </body>
