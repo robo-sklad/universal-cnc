@@ -105,7 +105,7 @@
       var img = f.img ? '<img src="' + esc(f.img) + '" alt="">' : '';
       d.innerHTML = img + '<div><a class="fav-title" href="' + esc(f.url || 'marketplace.html') + '">' + esc(f.title) + '</a>'
         + (f.sku ? '<div class="fav-meta">Артикул: ' + esc(f.sku) + '</div>' : '')
-        + (f.price > 0 ? '<div class="fav-price">от ' + Number(f.price).toLocaleString('ru-RU') + ' ₽</div>' : '') + '</div>'
+        + (f.price > 0 ? '<div class="fav-price">' + (f.key && f.key.indexOf('--') >= 0 ? '' : 'от ') + Number(f.price).toLocaleString('ru-RU') + ' ₽</div>' : '') + '</div>'
         + '<button type="button" class="fav-remove" data-key="' + esc(f.key) + '">Удалить</button>';
       el.appendChild(d);
     });

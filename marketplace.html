@@ -168,7 +168,7 @@
 
 <script src="data/spindles.js?v=b35175c0"></script>
 <script src="data/catalog.js?v=85a9689e"></script>
-<script src="data/products.js?v=4066b2da"></script>
+<script src="data/products.js?v=9b30f330"></script>
 <script src="data/product-search.js?v=72ea9404"></script>
 <script>
 const products = [
@@ -180,9 +180,10 @@ const products = [
         const prices = [p.price].concat((p.variants || []).map(v => v.price)).filter(x => x > 0);
         const min = prices.length ? Math.min.apply(null, prices) : p.price;
         const hasRange = (p.variants || []).length > 1 && Math.min.apply(null, prices) !== Math.max.apply(null, prices);
+        const optRange = !!(p.options && p.options.prices && new Set(Object.values(p.options.prices)).size > 1);
         const specText = (p.specs || []).map(function (row) { return Array.isArray(row) ? row.join(' ') : row; }).join(' ');
         return {
-            id: p.id, sku: p.sku, title: p.title, price: min, priceFrom: hasRange, priceOnRequest: !!p.priceOnRequest,
+            id: p.id, sku: p.sku, title: p.title, price: min, priceFrom: hasRange || optRange, priceOnRequest: !!p.priceOnRequest,
             cat: p.cat, desc: p.short || '',
             searchText: [p.title, p.sku, p.id, p.slug, p.brand, p.model, p.name, p.short, p.desc, specText].filter(Boolean).join(' '),
             img: img, photoTbd: !img, link: 'products/' + p.slug + '.html'

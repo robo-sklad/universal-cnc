@@ -1951,12 +1951,12 @@
     <item>
       <g:id>hj-1032155295065</g:id>
       <title>Модуль GTH8 (Toyo, 1:1): закрытый, ШВП, рельса, пылезащита</title>
-      <description>Встроенный (in-line) модуль GTH8 с прямой передачей 1:1: ШВП и рельса находятся внутри закрытого профиля, поэтому пыль не попадает на винт, а ход остаётся плавным и тихим. Продавец указывает точность 0,005 мм. Длина хода выбирается при заказе, есть возвратное исполнение (двигатель разворачивается вдоль корпуса), предоставляется 3D-модель для проектирования. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Встроенный (in-line) модуль GTH8 с прямой передачей 1:1: ШВП и рельса находятся внутри закрытого профиля, поэтому пыль не попадает на винт, а ход остаётся плавным и тихим. Заявленная точность 0,005 мм. Длина хода выбирается при заказе, есть возвратное исполнение (двигатель разворачивается вдоль корпуса), предоставляется 3D-модель для проектирования. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/modul-gth8-toyo-1-1-zakrytyy-shvp-relsa-pylezashchita.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/modul-gth8-toyo-1-1-zakrytyy-shvp-relsa-pylezaschita.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>2430 RUB</g:price>
+      <g:price>11700 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Линейные модули и рабочие столы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -1970,7 +1970,7 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Точность (по данным продавца)</g:attribute_name>
+        <g:attribute_name>Точность</g:attribute_name>
         <g:attribute_value>0,005 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
@@ -1983,22 +1983,17 @@
         <g:attribute_name>Исполнение</g:attribute_name>
         <g:attribute_value>прямое или возвратное</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>hj-1086141413340</g:id>
       <title>Модуль H150BD: тяжёлый, ШВП, две рельсы, под серво- или шаговый двигатель</title>
-      <description>Тяжёлый модуль H150BD для больших нагрузок: ШВП и две линейные рельсы на жёстком основании, монтаж серво- или шагового двигателя. Рабочий стол увеличен до 164×160 мм, поэтому груз стоит устойчиво. Модуль рассчитан на высокую жёсткость и нагрузку, исполнение изготавливается под заказ. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Тяжёлый модуль H150BD для больших нагрузок: ШВП и две линейные рельсы на жёстком основании, монтаж серво- или шагового двигателя. Рабочий стол увеличен до 164×160 мм, поэтому груз стоит устойчиво. Модуль рассчитан на высокую жёсткость и нагрузку, исполнение изготавливается под заказ. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/modul-h150bd-tyazhelyy-shvp-dve-relsy-pod-servo-ili-shagovyy-dvigatel.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/clean-30104-modul-h150bd-tyazhelyy-shvp-dve-relsy-po.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>14400 RUB</g:price>
+      <g:price>17100 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Линейные модули и рабочие столы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -2020,17 +2015,12 @@
         <g:attribute_name>Двигатель</g:attribute_name>
         <g:attribute_value>серво или шаговый</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>hj-558157960055</g:id>
       <title>Замкнутый шаговый двигатель 60 (HBS60): 3–4,5 Н·м, энкодер 1000 линий</title>
-      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект замкнутого шагового привода 60: двигатель с энкодером 1000 линий и драйвер HBS60 (Hybrid Servo Drive). Драйвер в реальном времени сверяет положение вала с командой, поэтому привод не теряет шаги, а на низких оборотах меньше вибрирует и шумит. По описанию производителя драйвер питается постоянным напряжением от 12 до 48 В. Двигатели на фото — 60EB128LC-42DA и 60EB111LC-52DA, шаг 1,8°; по шильдикам доступны исполнения 3,0 Н·м при токе 5,2 А и 4,5 Н·м при токе 5,8 А. Привод подходит для осей станков и модулей, где нужен больший момент, чем у обычного шагового двигателя, без перехода на серво. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект замкнутого шагового привода 60: двигатель с энкодером 1000 линий и драйвер HBS60 (Hybrid Servo Drive). Драйвер в реальном времени сверяет положение вала с командой, поэтому привод не теряет шаги, а на низких оборотах меньше вибрирует и шумит. По описанию производителя драйвер питается постоянным напряжением от 12 до 48 В. Двигатели на фото — 60EB128LC-42DA и 60EB111LC-52DA, шаг 1,8°; по шильдикам доступны исполнения 3,0 Н·м при токе 5,2 А и 4,5 Н·м при токе 5,8 А. Привод подходит для осей станков и модулей, где нужен больший момент, чем у обычного шагового двигателя, без перехода на серво. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-60-hbs60-3-4-5-n-m-enkoder-1000-liniy.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/zamknutyy-shagovyy-dvigatel-60-hbs60-34-5-n-m-enkoder-1000-l.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2073,17 +2063,12 @@
         <g:attribute_name>Шаг</g:attribute_name>
         <g:attribute_value>1,8°</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>hj-558200281899</g:id>
       <title>Драйвер DM542: 4,2 А, микрошаг до 128, для шаговых двигателей 57 и 86</title>
-      <description>Цифровой драйвер DM542 для двухфазных шаговых двигателей 57 (NEMA 23). Питание постоянным напряжением от 20 до 50 В, выходной ток до 4,2 А, 15 вариантов микрошага с делением до 128. Входы PUL, DIR и ENA развязаны оптронами и принимают дифференциальный сигнал частотой до 200 кГц. В покое ток автоматически снижается вдвое, что уменьшает нагрев двигателя; есть защита от перенапряжения и короткого замыкания. Ток и микрошаг выставляются переключателями на корпусе. Размер 12×7×3 см. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Цифровой драйвер DM542 для двухфазных шаговых двигателей 57 (NEMA 23). Питание постоянным напряжением от 20 до 50 В, выходной ток до 4,2 А, 15 вариантов микрошага с делением до 128. Входы PUL, DIR и ENA развязаны оптронами и принимают дифференциальный сигнал частотой до 200 кГц. В покое ток автоматически снижается вдвое, что уменьшает нагрев двигателя; есть защита от перенапряжения и короткого замыкания. Ток и микрошаг выставляются переключателями на корпусе. Размер 12×7×3 см. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/drayver-dm542-4-a-mikroshag-do-128-dlya-shagovykh-dvigateley-57-i-86.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/drayver-dm542-4-a-mikroshag-do-128-dlya-shagovyh-dvigateley.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2131,17 +2116,12 @@
         <g:attribute_name>Размер</g:attribute_name>
         <g:attribute_value>12×7×3 см</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>hj-558255054173</g:id>
       <title>Модуль CBN: ШВП, шаговый двигатель, крестовый стол с вертикальной подачей</title>
-      <description>Модуль серии CB: ШВП и одна линейная рельса в профиле сечением 42×20 мм, под шаговые или серводвигатели 42, 57 и 60. Из таких модулей собирают крестовые столы с горизонтальным перемещением и вертикальной подачей. Рабочий ход от 50 до 1500 мм, ШВП 1204, 1605 или 1610 на выбор. Длина хода и схема сборки согласуются при заказе. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Модуль серии CB: ШВП и одна линейная рельса в профиле сечением 42×20 мм, под шаговые или серводвигатели 42, 57 и 60. Из таких модулей собирают крестовые столы с горизонтальным перемещением и вертикальной подачей. Рабочий ход от 50 до 1500 мм, ШВП 1204, 1605 или 1610 на выбор. Длина хода и схема сборки согласуются при заказе. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/modul-cbn-shvp-shagovyy-dvigatel-krestovyy-stol-s-vertikalnoy-podachey.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/modul-cbn-shvp-shagovyy-dvigatel-krestovyy-stol-s-vertikalno-2.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/modul-cbn-shvp-shagovyy-dvigatel-krestovyy-stol-s-vertikalno.jpg</g:additional_image_link>
@@ -2184,24 +2164,19 @@
         <g:attribute_name>Двигатели</g:attribute_name>
         <g:attribute_value>42, 57, 60</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>hj-558294390321</g:id>
       <title>Модуль EB: ШВП, две цилиндрические направляющие, шаговый двигатель 57</title>
-      <description>Модуль серии EB с ШВП и двумя цилиндрическими направляющими (валами), шаговый двигатель 57. Подходит для сборки осей и вертикального подъёма. Модуль изготавливается под заказ, продавец предоставляет 3D-модель. Гарантия производителя 2 года. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Модуль серии EB с ШВП и двумя цилиндрическими направляющими (валами), шаговый двигатель 57. Подходит для сборки осей и вертикального подъёма. Модуль изготавливается под заказ, продавец предоставляет 3D-модель. Гарантия производителя 2 года. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/modul-eb-shvp-dve-tsilindricheskie-napravlyayushchie-shagovyy-dvigatel-57.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/modul-eb-shvp-dve-cilindricheskie-napravlyayuschie-shagovyy-2.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/modul-eb-shvp-dve-cilindricheskie-napravlyayuschie-shagovyy.jpg</g:additional_image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/modul-eb-shvp-dve-cilindricheskie-napravlyayuschie-shagovyy-3.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>4140 RUB</g:price>
+      <g:price>4230 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Линейные модули и рабочие столы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -2218,17 +2193,12 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>hj-558367255900</g:id>
       <title>Импульсный блок питания 24 В, 120–500 Вт (220 В на входе)</title>
-      <description>Импульсный блок питания серии S: вход 220 В переменного тока, выход 24 В постоянного тока. Питает драйверы шаговых двигателей, контроллеры и автоматику. Выходное напряжение подстраивается регулятором ADJ на корпусе. Мощность выбирается от 120 до 500 Вт (на фото S-120-24V). Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Импульсный блок питания серии S: вход 220 В переменного тока, выход 24 В постоянного тока. Питает драйверы шаговых двигателей, контроллеры и автоматику. Выходное напряжение подстраивается регулятором ADJ на корпусе. Мощность выбирается от 120 до 500 Вт (на фото S-120-24V). Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/impulsnyy-blok-pitaniya-24-v-120-500-vt-220-v-na-vkhode.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/impulsnyy-blok-pitaniya-24-v-120500-vt-220-v-na-vhode.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2255,17 +2225,12 @@
         <g:attribute_name>Модель на фото</g:attribute_name>
         <g:attribute_value>S-120-24V</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>hj-558409764050</g:id>
       <title>Замкнутый шаговый двигатель 57 (HBS57): 2,4 Н·м, энкодер</title>
-      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект замкнутого шагового привода 57: двигатель с энкодером и драйвер HBS57 (Hybrid Servo Drive). Обратная связь по энкодеру замыкает контуры положения, скорости и тока, поэтому привод не теряет шаги и меньше греется. Драйвер HBS57 по даташиту модели питается постоянным напряжением от 20 до 50 В, даёт пиковый ток до 8 А и принимает импульсы частотой до 200 кГц; у него есть выход аварии ALM. На фото двигатель 57EB106LC-42DA с моментом 2,4 Н·м и током 4,2 А, вал 8 мм с лыской. Кабель энкодера длиной 2 м входит в комплект. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект замкнутого шагового привода 57: двигатель с энкодером и драйвер HBS57 (Hybrid Servo Drive). Обратная связь по энкодеру замыкает контуры положения, скорости и тока, поэтому привод не теряет шаги и меньше греется. Драйвер HBS57 по даташиту модели питается постоянным напряжением от 20 до 50 В, даёт пиковый ток до 8 А и принимает импульсы частотой до 200 кГц; у него есть выход аварии ALM. На фото двигатель 57EB106LC-42DA с моментом 2,4 Н·м и током 4,2 А, вал 8 мм с лыской. Кабель энкодера длиной 2 м входит в комплект. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-57-hbs57-2-2-n-m-enkoder.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/zamknutyy-shagovyy-dvigatel-57-hbs57-2-2-n-m-enkoder.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2318,22 +2283,17 @@
         <g:attribute_name>Частота импульсов</g:attribute_name>
         <g:attribute_value>до 200 кГц</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>hj-558435334145</g:id>
       <title>Ременной модуль: линейная рельса, высокоскоростной, для крестовых схем</title>
-      <description>Модуль LC на зубчатом ремне с линейной рельсой: эффективная передача, высокая скорость и низкий шум. Подходит для крестовых и возвратных схем. По умолчанию ставится шаговый двигатель 42×48. Максимальная длина модуля — 3 м. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Модуль LC на зубчатом ремне с линейной рельсой: эффективная передача, высокая скорость и низкий шум. Подходит для крестовых и возвратных схем. По умолчанию ставится шаговый двигатель 42×48. Максимальная длина модуля — 3 м. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/remennoy-modul-lineynaya-relsa-vysokoskorostnoy-dlya-krestovykh-skhem.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/clean-30111-remennoy-modul-lineynaya-relsa-vysokosko.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>2430 RUB</g:price>
+      <g:price>8640 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Линейные модули и рабочие столы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -2345,17 +2305,12 @@
         <g:attribute_name>Длина</g:attribute_name>
         <g:attribute_value>до 3 м</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>hj-558489462789</g:id>
       <title>Блок питания Mean Well LRS-100-12: 12 В</title>
-      <description>Оригинальный блок питания Mean Well LRS-100-12 в металлическом корпусе-сетке: выход 12 В, ток до 8,5 А, мощность 102 Вт. Выходное напряжение подстраивается от 10,2 до 13,8 В, пульсации не более 120 мВ. Номинальный вход 100–240 В переменного тока, рабочий диапазон 85–264 В (47–63 Гц) или 120–373 В постоянного тока; блок выдерживает импульс 300 В переменного тока в течение 5 секунд. Охлаждение естественное, без вентилятора, работает при температуре до 70 °C. Подходит для приводов, контроллеров и автоматики. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Оригинальный блок питания Mean Well LRS-100-12 в металлическом корпусе-сетке: выход 12 В, ток до 8,5 А, мощность 102 Вт. Выходное напряжение подстраивается от 10,2 до 13,8 В, пульсации не более 120 мВ. Номинальный вход 100–240 В переменного тока, рабочий диапазон 85–264 В (47–63 Гц) или 120–373 В постоянного тока; блок выдерживает импульс 300 В переменного тока в течение 5 секунд. Охлаждение естественное, без вентилятора, работает при температуре до 70 °C. Подходит для приводов, контроллеров и автоматики. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/blok-pitaniya-mean-well-lrs-100-24-24-v-50-200-vt.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/blok-pitaniya-mean-well-lrs-100-24-24-v-50200-vt.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2386,11 +2341,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Регулировка выхода</g:attribute_name>
         <g:attribute_value>10,2–13,8 В</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>

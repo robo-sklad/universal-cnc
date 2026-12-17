@@ -778,20 +778,32 @@ function cardExtraHtml(m) {
 
 // --- модификации без своей цены (пилот 30103): кнопки-опции, количество, избранное ---
 const optionsOf = m => (m.options && Array.isArray(m.options.groups) && m.options.groups.length ? m.options : null);
+// все существующие модификации товара: комбинации групп (ключ есть в options.prices) + подмножества дополнений
+const optPrices = m => optionCombos(m).map(c => c.price);
 function optionCombos(m) {
   const o = optionsOf(m);
   if (!o) return [];
-  let combos = [{ ids: [], labels: [] }];
+  let combos = [{ ids: [], labels: [], first: null }];
   for (const g of o.groups) {
     const next = [];
-    for (const c of combos) for (const v of g.values) next.push({ ids: [...c.ids, v.id], labels: [...c.labels, v.summary || (g.name.toLowerCase() + ' ' + v.label.toLowerCase())] });
+    for (const c of combos) for (const v of g.values) next.push({ ids: [...c.ids, v.id], labels: [...c.labels, v.summary || (g.name.toLowerCase() + ' ' + v.label.toLowerCase())], first: c.first || v.id });
     combos = next;
   }
+  const prices = o.prices || {};
   const extras = Array.isArray(o.extras) ? o.extras : [];
   const out = [];
   for (const c of combos) {
-    out.push({ id: `${m.id}--${c.ids.join('-')}`, title: `${m.title}: ${c.labels.join(', ')}` });
-    for (const x of extras) out.push({ id: `${m.id}--${c.ids.join('-')}-${x.id}`, title: `${m.title}: ${c.labels.join(', ')}, ${x.summary || ('+ ' + x.label.toLowerCase())}` });
+    const key = c.ids.join('-');
+    if (o.prices && !(prices[key] > 0)) continue;
+    const base = o.prices ? prices[key] : m.price;
+    const avail = extras.filter(x => !Array.isArray(x.only) || x.only.includes(c.first));
+    const n = avail.length;
+    for (let mask = 0; mask < (1 << n); mask++) {
+      const ids = [...c.ids], labels = [...c.labels];
+      let price = base;
+      avail.forEach((x, i) => { if (mask & (1 << i)) { ids.push(x.id); labels.push(x.summary || ('+ ' + x.label.toLowerCase())); price += x.price || 0; } });
+      out.push({ id: `${m.id}--${ids.join('-')}`, title: `${m.title}: ${labels.join(', ')}`, price });
+    }
   }
   return out;
 }
@@ -815,6 +827,10 @@ const OPTIONS_CSS = `
         .opt-values { display: flex; flex-wrap: wrap; gap: 8px; }
         .opt-chip { border: 1px solid #d0d5dd; background: #fff; border-radius: 6px; padding: 7px 14px; font: inherit; font-size: 0.92rem; cursor: pointer; color: #222; transition: border-color .15s, color .15s; }
         .opt-chip:hover { border-color: #ff6a00; }
+        .opt-chip.is-off { opacity: .45; cursor: not-allowed; text-decoration: line-through; }
+        .opt-chip.is-off:hover { border-color: #d0d5dd; }
+        .opt-plus { color: #888; font-size: .82rem; margin-left: 4px; }
+        .opt-chip.is-active .opt-plus { color: #e65100; }
         .opt-chip.is-active { border-color: #ff6a00; color: #e65100; box-shadow: inset 0 0 0 1px #ff6a00; background: #fffaf5; }
         .opt-chip img { width: 28px; height: 28px; object-fit: contain; vertical-align: middle; margin-right: 6px; }
         .opt-group.needs .opt-chip { border-color: #dc3545; }
@@ -847,9 +863,9 @@ function optionsBlockHtml(m) {
             </div>`).join('\n            ');
   const extras = (o.extras || []).length ? `<div class="opt-group" data-opt-extras>
                 <div class="opt-name">Дополнительно</div>
-                <div class="opt-values">${o.extras.map(x => `<button type="button" class="opt-chip" data-opt-extra="${esc(x.id)}" aria-pressed="false">+ ${esc(x.label)}</button>`).join('')}</div>
+                <div class="opt-values">${o.extras.map(x => `<button type="button" class="opt-chip" data-opt-extra="${esc(x.id)}" aria-pressed="false">+ ${esc(x.label)}${x.price ? ` <span class="opt-plus">+${fmtRub(x.price)}</span>` : ''}</button>`).join('')}</div>
             </div>` : '';
-  return `<div class="tb-options" data-options data-base-id="${esc(m.id)}" data-sku="${esc(m.sku)}" data-title="${esc(m.title)}" data-price="${esc(m.price)}" data-img="${esc(m.img || '')}" data-url="products/${esc(m.slug)}.html" data-groups="${esc(JSON.stringify(o.groups.map(g => ({ key: g.key, name: g.name, values: g.values }))))}" data-extras="${esc(JSON.stringify(o.extras || []))}">
+  return `<div class="tb-options" data-options data-base-id="${esc(m.id)}" data-sku="${esc(m.sku)}" data-title="${esc(m.title)}" data-price="${esc(m.price)}" data-img="${esc(m.img || '')}" data-url="products/${esc(m.slug)}.html" data-groups="${esc(JSON.stringify(o.groups.map(g => ({ key: g.key, name: g.name, values: g.values }))))}" data-extras="${esc(JSON.stringify(o.extras || []))}" data-prices="${esc(JSON.stringify(o.prices || null))}">
             ${groups}
             ${extras}
             <div class="qty-row"><div class="opt-name">Количество</div>
@@ -864,6 +880,49 @@ const OPTIONS_JS = `function cncInitOptions() {
   var extras = JSON.parse(root.getAttribute('data-extras') || '[]');
   var baseId = root.getAttribute('data-base-id'), title = root.getAttribute('data-title'), sku = root.getAttribute('data-sku');
   var price = parseFloat(root.getAttribute('data-price'));
+  var prices = JSON.parse(root.getAttribute('data-prices') || 'null');
+  var priceEl = document.querySelector('[data-opt-price]');
+  function fmtP(n) { return Number(n).toLocaleString('ru-RU').replace(/\u00a0/g, ' ') + ' ₽'; }
+  function comboKey() { return groups.map(function (g) { return sel[g.key] ? sel[g.key].id : null; }); }
+  // есть ли модификация, где группа gi имеет значение vid, совместимая с уже выбранными в других группах
+  function possible(gi, vid) {
+    if (!prices) return true;
+    return Object.keys(prices).some(function (k) {
+      var ids = k.split('-');
+      if (ids[gi] !== vid) return false;
+      for (var j = 0; j < groups.length; j++) if (j !== gi && sel[groups[j].key] && ids[j] !== sel[groups[j].key].id) return false;
+      return true;
+    });
+  }
+  function extraAllowed(x) { return !x.only || !sel[groups[0].key] || x.only.indexOf(sel[groups[0].key].id) >= 0; }
+  function curPrice() {
+    if (!prices || missing().length) return null;
+    var k = comboKey().join('-');
+    if (!(prices[k] > 0)) return null;
+    var p = prices[k];
+    extras.forEach(function (x) { if (extra[x.id] && extraAllowed(x)) p += x.price || 0; });
+    return p;
+  }
+  function refreshChips() {
+    root.querySelectorAll('[data-opt-group]').forEach(function (grp) {
+      var key = grp.getAttribute('data-opt-group'), gi = -1;
+      groups.forEach(function (g, i) { if (g.key === key) gi = i; });
+      grp.querySelectorAll('.opt-chip').forEach(function (c) {
+        var ok = possible(gi, c.getAttribute('data-opt-value'));
+        c.classList.toggle('is-off', !ok);
+        c.disabled = !ok;
+      });
+    });
+    extras.forEach(function (x) {
+      var c = root.querySelector('[data-opt-extra="' + x.id + '"]');
+      if (!c) return;
+      var ok = extraAllowed(x);
+      if (!ok && extra[x.id]) { extra[x.id] = false; c.classList.remove('is-active'); c.setAttribute('aria-pressed', 'false'); }
+      c.hidden = !ok;
+    });
+    var ex = root.querySelector('[data-opt-extras]');
+    if (ex) ex.hidden = !extras.some(function (x) { return extraAllowed(x); });
+  }
   var sel = {}, extra = {};
   var selEl = document.querySelector('[data-selected]');
   var hint = document.querySelector('[data-opt-hint]');
@@ -884,10 +943,14 @@ const OPTIONS_JS = `function cncInitOptions() {
   function fullTitle() { var s = summary(); return s.length ? title + ': ' + s.join(', ') : title; }
   function render() {
     var parts = summary();
-    if (selEl) selEl.innerHTML = parts.length ? 'Выбрано: <b>' + parts.join(', ').replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</b>' : 'Выберите модификацию';
+    refreshChips();
+    var cp = curPrice();
+    if (priceEl) priceEl.textContent = cp ? fmtP(cp) : priceEl.getAttribute('data-from');
+    if (selEl) selEl.innerHTML = parts.length ? 'Выбрано: <b>' + parts.join(', ').replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</b>' + (cp ? ' — ' + fmtP(cp) : '') : 'Выберите модификацию';
     var pay = document.querySelector('section[data-pay]:not([data-pay="cart"])');
     if (pay && !missing().length) {
       pay.setAttribute('data-title', fullTitle());
+      if (cp) pay.setAttribute('data-price', String(cp));
       if (window.CncPay && typeof CncPay.refresh === 'function') CncPay.refresh(pay);
       var q = pay.querySelector('#pay-qty'); if (q) { q.value = qty(); q.dispatchEvent(new Event('input')); }
     }
@@ -917,6 +980,10 @@ const OPTIONS_JS = `function cncInitOptions() {
   function check() {
     var miss = missing();
     root.querySelectorAll('[data-opt-group]').forEach(function (grp) { grp.classList.toggle('needs', miss.some(function (g) { return g.key === grp.getAttribute('data-opt-group'); })); });
+    if (!miss.length && prices && !(prices[comboKey().join('-')] > 0)) {
+      if (hint) { hint.className = 'tb-hint'; hint.textContent = 'Такой модификации нет — выберите другой вариант'; }
+      return false;
+    }
     if (miss.length) {
       if (hint) { hint.className = 'tb-hint'; hint.textContent = 'Выберите: ' + miss.map(function (g) { return g.name; }).join(', '); }
       var first = root.querySelector('[data-opt-group="' + miss[0].key + '"]'); if (first && first.scrollIntoView) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -958,7 +1025,7 @@ const OPTIONS_JS = `function cncInitOptions() {
     var list = favs(), k = favKey(), i = -1;
     list.forEach(function (f, j) { if (f.key === k) i = j; });
     if (i >= 0) list.splice(i, 1);
-    else list.push({ key: k, id: baseId, sku: sku, title: missing().length ? title : fullTitle(), price: price, img: root.getAttribute('data-img'), url: root.getAttribute('data-url') });
+    else list.push({ key: k, id: baseId, sku: sku, title: missing().length ? title : fullTitle(), price: curPrice() || price, img: root.getAttribute('data-img'), url: root.getAttribute('data-url') });
     localStorage.setItem('cncFav', JSON.stringify(list));
     favRender();
   });
@@ -1036,7 +1103,9 @@ function cardPage(m, opt) {
     '@context': 'https://schema.org', '@type': 'Product', name: m.title, description: m.short,
     image: imgAbs || undefined, sku: m.sku, productID: m.id, url,
     brand: m.brand ? { '@type': 'Brand', name: m.brand } : undefined,
-    offers: onReq ? undefined : variants && minPrice !== maxPrice
+    offers: onReq ? undefined : opts && opts.prices && optPrices(m).length
+      ? { '@type': 'AggregateOffer', lowPrice: Math.min(...optPrices(m)), highPrice: Math.max(...optPrices(m)), offerCount: optPrices(m).length, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
+      : variants && minPrice !== maxPrice
       ? { '@type': 'AggregateOffer', lowPrice: minPrice, highPrice: maxPrice, offerCount: variants.length, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
       : { '@type': 'Offer', price: payPrice, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
   }, m);
@@ -1106,8 +1175,8 @@ ${opts ? `    <nav class="breadcrumbs" aria-label="Навигация"><a href="
             ${m.short && m.short !== m.title ? `<p class="tb-short">${esc(m.short)}</p>` : ''}
             ${skuLine(m.sku)}
             <div class="tb-pricebox">
-                <div class="machine-price">от ${fmtRub(m.price)}</div>
-                <div class="tb-price-note">Цена базовой комплектации. Стоимость выбранной модификации уточним при подтверждении заказа.</div>
+                <div class="machine-price" data-opt-price data-from="от ${fmtRub(m.price)}">от ${fmtRub(m.price)}</div>
+                <div class="tb-price-note" data-opt-pricenote>${opts.prices && Math.max(...optPrices(m)) !== m.price ? `Цена зависит от модификации: от ${fmtRub(m.price).replace(' ₽', '')} до ${fmtRub(Math.max(...optPrices(m)))}.` : ''}</div>
                 <div class="tb-selected" data-selected aria-live="polite">Выберите модификацию</div>
             </div>
             ${optionsBlockHtml(m)}
