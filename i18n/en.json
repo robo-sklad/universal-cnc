@@ -84,7 +84,9 @@
     "step4": "Payment according to the agreed details.",
     "step5": "Shipment and a tracking number.",
     "otherLangs": "Other languages",
-    "onRequest": "Price on request"
+    "onRequest": "Price on request",
+    "choiceSelected": "Selected",
+    "choiceCode": "version"
   },
   "cats": {
     "machines": "CNC machines",

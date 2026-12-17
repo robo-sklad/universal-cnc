@@ -87,7 +87,7 @@ const ITEMS = [
     short: m.short || m.desc || '',
     specs: MACHINE_LABELS.filter(([k]) => m.specs && m.specs[k]).map(([k, lbl]) => [lbl, k, m.specs[k]]) })),
   ...SPINDLES.map(s => ({ kind: 'spindles', id: s.id, sku: s.sku, slug: s.slug, cat: 'spindle', title: spindleTitle(s), price: s.price, priceUsd: s.priceUsd, priceOnRequest: !!s.priceOnRequest, img: spindleMainPhoto(s) || '',
-    short: s.short || '', extraSearch: [s.brand, s.model, s.name, s.slug, (s.description || []).join(' ')].filter(Boolean).join(' '),
+    choices: s.choices || null, short: s.short || '', extraSearch: [s.brand, s.model, s.name, s.slug, (s.description || []).join(' ')].filter(Boolean).join(' '),
     specs: [['Производитель', null, s.brand.replace(/\s*\(.*\)$/, '')], ['Модель', null, s.model.replace(/^Шпиндель\s+/i, '')],
       ...SPINDLE_SPEC_LABELS.filter(([k]) => s.specs[k] != null && s.specs[k] !== '' && !(s.hideUnknownSpecs && s.specs[k] === 'уточнить')).map(([k, lbl]) => [lbl, k, s.specs[k]]), ...(s.extraSpecs || []).map(([k, v]) => [k, null, v])] })),
   ...PRODUCTS.filter(p => !p.ruOnly).map(p => ({ kind: 'products', id: p.id, sku: p.sku, slug: p.slug, cat: p.cat, title: p.title, price: p.price, priceOnRequest: !!p.priceOnRequest, img: p.img || '',
@@ -246,6 +246,24 @@ function footer(l, file) {
 const contactsBlock = l => `<p>${esc(DICT[l].ui.askDelivery)}</p>
         <p><strong>${esc(DICT[l].ui.email)}:</strong> <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a><br><strong>${esc(DICT[l].ui.phone)}:</strong> <a href="https://wa.me/79619910176">+7 961 991 01 76</a></p>`;
 
+// выбор исполнения шпинделя (choices) на языковых страницах — тот же блок и скрипт, что на русской странице (scripts/build-spindles.js)
+const SPB = fs.readFileSync(path.join(ROOT, 'scripts', 'build-spindles.js'), 'utf8');
+const CHOICES_JS = (SPB.match(/const CHOICES_JS = (`[\s\S]*?`);\n/) || [])[1];
+const CHOICES_CSS = (SPB.match(/const CHOICES_CSS = (`[\s\S]*?`);\n/) || [])[1];
+if (!CHOICES_JS || !CHOICES_CSS) throw new Error('Не найден блок выбора исполнения в scripts/build-spindles.js');
+function i18nChoicesHtml(l, it) {
+  const c = it.choices;
+  if (!c || !Array.isArray(c.groups) || !c.groups.length || !c.items) return '';
+  const ui = DICT[l].ui;
+  const tName = n => (DICT[l].specLabels[n] || tr(l, n));
+  const groups = c.groups.map(g => '<div class="sp-choice-group" data-sp-group="' + esc(g.key) + '" role="group" aria-label="' + esc(tName(g.name)) + '">'
+    + '<div class="sp-choice-name">' + esc(tName(g.name)) + '</div>'
+    + '<div class="sp-choice-values">' + g.values.map(v => '<button type="button" class="sp-chip" data-sp-value="' + esc(v.id) + '" aria-pressed="false">' + esc(tr(l, v.label)) + '</button>').join('') + '</div></div>').join('\n            ');
+  const data = { groups: c.groups.map(g => ({ key: g.key, name: tName(g.name), values: g.values.map(v => ({ id: v.id, label: tr(l, v.label) })) })), items: c.items };
+  return '<style>' + CHOICES_CSS.slice(1, -1) + '</style>\n            <div class="sp-choices" data-sp-choices data-base-id="' + esc(it.id) + '" data-onreq="' + (it.priceOnRequest || !it.price ? '1' : '') + '" data-base-price="' + esc(it.price || '') + '" data-choices="' + esc(JSON.stringify(data)) + '" data-t-selected="' + esc(ui.choiceSelected || 'Выбрано') + '" data-t-code="' + esc(ui.choiceCode || 'исполнение') + '">\n            '
+    + groups + '\n            <div class="sp-selected" data-sp-selected aria-live="polite"></div>\n            </div>';
+}
+
 // --- карточка товара ---
 function itemPage(l, it) {
   const ui = DICT[l].ui, file = `${l}/${it.kind}/${it.slug}.html`, pg = PAGES.find(p => p.key === 'item:' + it.id);
@@ -277,7 +295,7 @@ ${header(l, file, pg, 'marketplace')}
         <div class="card-buy">
             ${skuLine(l, it.sku)}
             <div class="card-price">${priceOf(l, it)}</div>
-            <p><button type="button" class="btn btn-primary" onclick="addToCart('${esc(it.id)}')">${esc(ui.addToCart)}</button></p>
+            ${it.choices ? i18nChoicesHtml(l, it) + '\n            ' : ''}<p><button type="button" class="btn btn-primary"${it.choices ? ` data-sp-cart data-base-id="${esc(it.id)}" data-id="${esc(it.id)}" onclick="addChoiceToCart(this)"` : ` onclick="addToCart('${esc(it.id)}')"`}>${esc(ui.addToCart)}</button></p>
             <h2 style="font-size:1.15rem;">${esc(ui.specs)}</h2>
             <table class="specs">
             ${rows}
@@ -294,7 +312,7 @@ ${header(l, file, pg, 'marketplace')}
 </main>
 ${footer(l, file)}
 <script>
-${cartJs(l)}
+${cartJs(l)}${it.choices ? '\n' + CHOICES_JS.slice(1, -1) : ''}
 </script>
 </body>
 </html>

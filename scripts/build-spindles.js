@@ -478,6 +478,99 @@ function lightboxHtml(s) {
 </div>`;
 }
 
+
+// --- выбор исполнения шпинделя (choices): кнопки «Мощность / Напряжение / Максимальные обороты» ---
+const choicesOf = s => (s.choices && Array.isArray(s.choices.groups) && s.choices.groups.length && s.choices.items ? s.choices : null);
+const CHOICES_CSS = `
+        .sp-choices { margin: 10px 0 6px; padding: 10px 12px; background: #f8f9fa; border-radius: 10px; }
+        .sp-choice-group { display: grid; grid-template-columns: 150px 1fr; gap: 6px 12px; margin: 6px 0; align-items: start; }
+        .sp-choice-name { color: #555; font-size: 0.92rem; padding-top: 7px; }
+        .sp-choice-values { display: flex; flex-wrap: wrap; gap: 8px; }
+        .sp-chip { border: 1px solid #cfd6df; background: #fff; border-radius: 6px; padding: 6px 14px; font: inherit; font-size: 0.92rem; cursor: pointer; color: #222; }
+        .sp-chip:hover { border-color: #0d6efd; }
+        .sp-chip.is-active { border-color: #0d6efd; color: #0d6efd; box-shadow: inset 0 0 0 1px #0d6efd; background: #f3f8ff; }
+        .sp-chip.is-off { opacity: .45; cursor: not-allowed; text-decoration: line-through; }
+        .sp-selected { margin-top: 8px; font-size: 0.95rem; color: #222; }
+        @media (max-width: 820px) { .sp-choice-group { grid-template-columns: 1fr; gap: 4px; } .sp-choice-name { padding-top: 0; } }
+`;
+function choicesBlockHtml(s, t) {
+  const c = choicesOf(s);
+  if (!c) return '';
+  const groups = c.groups.map(g => '<div class="sp-choice-group" data-sp-group="' + esc(g.key) + '" role="group" aria-label="' + esc(t(g.name)) + '">'
+    + '<div class="sp-choice-name">' + esc(t(g.name)) + '</div>'
+    + '<div class="sp-choice-values">' + g.values.map(v => '<button type="button" class="sp-chip" data-sp-value="' + esc(v.id) + '" aria-pressed="false">' + esc(t(v.label)) + '</button>').join('') + '</div></div>').join('\n            ');
+  const data = { groups: c.groups.map(g => ({ key: g.key, name: t(g.name), values: g.values.map(v => ({ id: v.id, label: t(v.label) })) })), items: c.items };
+  return '<div class="sp-choices" data-sp-choices data-base-id="' + esc(s.id) + '" data-onreq="' + (s.priceOnRequest || !s.price ? '1' : '') + '" data-base-price="' + esc(s.price || '') + '" data-choices="' + esc(JSON.stringify(data)) + '" data-t-selected="' + esc(t('Выбрано')) + '" data-t-code="' + esc(t('исполнение')) + '">\n            '
+    + groups + '\n            <div class="sp-selected" data-sp-selected aria-live="polite"></div>\n        </div>';
+}
+const CHOICES_JS = `function cncInitChoices() {
+  var root = document.querySelector('[data-sp-choices]');
+  if (!root) return;
+  var data = JSON.parse(root.getAttribute('data-choices') || '{}');
+  var groups = data.groups || [], items = data.items || {};
+  var baseId = root.getAttribute('data-base-id');
+  var onReq = root.getAttribute('data-onreq') === '1';
+  var sel = {};
+  var keys = Object.keys(items);
+  var first = keys[0] ? keys[0].split('-') : [];
+  groups.forEach(function (g, i) { sel[g.key] = first[i]; });
+  function key() { return groups.map(function (g) { return sel[g.key]; }).join('-'); }
+  function possible(gi, vid) {
+    return keys.some(function (k) {
+      var ids = k.split('-');
+      if (ids[gi] !== vid) return false;
+      for (var j = 0; j < groups.length; j++) if (j !== gi && ids[j] !== sel[groups[j].key]) return false;
+      return true;
+    });
+  }
+  function fmt(n) { return Number(n).toLocaleString('ru-RU').replace(/[ \u00a0]/g, '\u00a0') + '\u00a0\u20bd'; }
+  function render() {
+    root.querySelectorAll('[data-sp-group]').forEach(function (grp) {
+      var gi = -1;
+      groups.forEach(function (g, i) { if (g.key === grp.getAttribute('data-sp-group')) gi = i; });
+      grp.querySelectorAll('.sp-chip').forEach(function (c) {
+        var vid = c.getAttribute('data-sp-value');
+        var active = sel[groups[gi].key] === vid;
+        var ok = active || possible(gi, vid);
+        c.classList.toggle('is-active', active);
+        c.setAttribute('aria-pressed', active ? 'true' : 'false');
+        c.classList.toggle('is-off', !ok);
+        c.disabled = !ok;
+      });
+    });
+    var k = key(), it = items[k] || {};
+    var parts = groups.map(function (g) {
+      var v = g.values.filter(function (x) { return x.id === sel[g.key]; })[0];
+      return v ? v.label : '';
+    }).filter(Boolean);
+    var priceEl = document.querySelector('.spindle-price, .card-price');
+    if (priceEl && !onReq && it.price > 0) priceEl.textContent = fmt(it.price);
+    var out = root.querySelector('[data-sp-selected]');
+    var txt = root.getAttribute('data-t-selected') + ': ' + parts.join(', ') + (it.code ? ' (' + root.getAttribute('data-t-code') + ' ' + it.code + ')' : '');
+    if (!onReq && it.price > 0) txt += ' \u2014 ' + fmt(it.price);
+    out.textContent = txt;
+    var btn = document.querySelector('[data-sp-cart]');
+    if (btn) btn.setAttribute('data-id', baseId + '--' + k);
+  }
+  root.addEventListener('click', function (e) {
+    var b = e.target.closest('.sp-chip');
+    if (!b || b.disabled) return;
+    var grp = b.closest('[data-sp-group]');
+    var key0 = grp.getAttribute('data-sp-group');
+    sel[key0] = b.getAttribute('data-sp-value');
+    if (!items[key()]) {
+      var gi = groups.map(function (g) { return g.key; }).indexOf(key0);
+      var hit = keys.filter(function (k) { return k.split('-')[gi] === sel[key0]; })[0];
+      if (hit) hit.split('-').forEach(function (id, i) { sel[groups[i].key] = id; });
+    }
+    render();
+  });
+  render();
+}
+function addChoiceToCart(btn) { addToCart(btn.getAttribute('data-id') || btn.getAttribute('data-base-id')); }
+document.addEventListener('DOMContentLoaded', cncInitChoices);
+if (document.readyState !== 'loading') cncInitChoices();`;
+
 function detailPage(s) {
   const url = `${SITE}/spindles/${s.slug}.html`;
   const title = `${FK.spindleTitle(s)} — цена и характеристики | ЧПУ-склад`;
@@ -549,7 +642,7 @@ function detailPage(s) {
         .sku-line { margin: 4px 0 8px; color: #444; font-size: 0.95rem; }
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
-${hasGallery ? GALLERY_CSS : ''}${(s.sections || []).length ? '        .specs-grid th, .specs-grid td { width: auto; white-space: nowrap; }\n        .sec-img { margin: 12px 0; text-align: center; }\n        .sec-img img { max-width: 100%; height: auto; border: 1px solid #eee; border-radius: 8px; }\n' : ''}    </style>
+${choicesOf(s) ? CHOICES_CSS : ''}${hasGallery ? GALLERY_CSS : ''}${(s.sections || []).length ? '        .specs-grid th, .specs-grid td { width: auto; white-space: nowrap; }\n        .sec-img { margin: 12px 0; text-align: center; }\n        .sec-img img { max-width: 100%; height: auto; border: 1px solid #eee; border-radius: 8px; }\n' : ''}    </style>
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
     <script type="application/ld+json">${JSON.stringify(crumbs)}</script>
 <!-- Yandex.Metrika counter -->
@@ -578,8 +671,8 @@ ${NAV('../')}
             <p>${esc(s.name)}</p>
             <div class="spindle-price">${priceText(s)}${s.price && s.priceUsd ? ` <span class="price-usd">/ ${s.priceUsd} $</span>` : ''}</div>
             <p>${esc(s.short)}</p>
-            <div class="spindle-actions">
-                <button class="btn btn-primary" onclick="addToCart('${esc(s.id)}')">${s.price ? 'В корзину' : 'Запросить цену (в корзину)'}</button>
+            ${choicesOf(s) ? choicesBlockHtml(s, x => x) + '\n            ' : ''}<div class="spindle-actions">
+                <button class="btn btn-primary"${choicesOf(s) ? ` data-sp-cart data-base-id="${esc(s.id)}" data-id="${esc(s.id)}" onclick="addChoiceToCart(this)"` : ` onclick="addToCart('${esc(s.id)}')"`}>${s.price ? 'В корзину' : 'Запросить цену (в корзину)'}</button>
                 <a class="btn btn-secondary" href="mailto:stepmotoren@yandex.ru?subject=${mailSubj}">Задать вопрос</a>
             </div>
             <p style="font-size:0.85rem;color:#666;">Цены и наличие уточняйте у менеджера: stepmotoren@yandex.ru</p>
@@ -634,7 +727,7 @@ ${notes ? `
     <p><a href="../obuchenie/">Обучение операторов ЧПУ</a></p>
 </footer>
 ${hasGallery ? lightboxHtml(s) + '\n' : ''}${s.price > 0 ? PAY_SCRIPT : ''}<script>
-${CART_JS}${hasGallery ? '\n' + GALLERY_JS : ''}
+${CART_JS}${choicesOf(s) ? '\n' + CHOICES_JS : ''}${hasGallery ? '\n' + GALLERY_JS : ''}
 </script>
 </body>
 </html>
