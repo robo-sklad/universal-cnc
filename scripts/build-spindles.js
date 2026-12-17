@@ -830,6 +830,9 @@ const OPTIONS_CSS = `
         .opt-chip:hover { border-color: #ff6a00; }
         .opt-chip.is-off { opacity: .45; cursor: not-allowed; text-decoration: line-through; }
         .opt-chip.is-off:hover { border-color: #d0d5dd; }
+        .opt-alone { color: #999; font-size: .78rem; white-space: nowrap; }
+        .opt-extra-note { grid-column: 2; margin: 6px 0 0; font-size: .82rem; color: #777; line-height: 1.35; }
+        @media (max-width: 820px) { .opt-extra-note { grid-column: 1; } }
         .opt-plus { color: #888; font-size: .82rem; margin-left: 4px; }
         .opt-chip.is-active .opt-plus { color: #e65100; }
         .opt-chip.is-active { border-color: #ff6a00; color: #e65100; box-shadow: inset 0 0 0 1px #ff6a00; background: #fffaf5; }
@@ -864,7 +867,8 @@ function optionsBlockHtml(m) {
             </div>`).join('\n            ');
   const extras = (o.extras || []).length ? `<div class="opt-group" data-opt-extras>
                 <div class="opt-name">Дополнительно</div>
-                <div class="opt-values">${o.extras.map(x => `<button type="button" class="opt-chip" data-opt-extra="${esc(x.id)}" aria-pressed="false">+ ${esc(x.label)}${x.price ? ` <span class="opt-plus">+${fmtRubNb(x.price)}</span>` : ''}</button>`).join('')}</div>
+                <div class="opt-values">${o.extras.map(x => `<button type="button" class="opt-chip" data-opt-extra="${esc(x.id)}" aria-pressed="false">+ ${esc(x.label)}${x.price ? ` <span class="opt-plus">+${fmtRubNb(x.price)}${x.priceAlone && x.priceAlone > x.price ? ` <span class="opt-alone">(отдельно ${fmtRubNb(x.priceAlone)})</span>` : ''}</span>` : ''}</button>`).join('')}</div>
+                <p class="opt-extra-note">Цена дополнений — при заказе вместе с товаром. При заказе отдельно — дороже.</p>
             </div>` : '';
   return `<div class="tb-options" data-options data-base-id="${esc(m.id)}" data-sku="${esc(m.sku)}" data-title="${esc(m.title)}" data-price="${esc(m.price)}" data-img="${esc(m.img || '')}" data-url="products/${esc(m.slug)}.html" data-groups="${esc(JSON.stringify(o.groups.map(g => ({ key: g.key, name: g.name, values: g.values }))))}" data-extras="${esc(JSON.stringify(o.extras || []))}" data-prices="${esc(JSON.stringify(o.prices || null))}">
             ${groups}

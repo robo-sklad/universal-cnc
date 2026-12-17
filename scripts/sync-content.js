@@ -212,6 +212,7 @@ const products = collections.products.map(e => {
       if (str(x && x.summary)) o.summary = str(x.summary);
       if (x && x.price != null) { const xp = Math.round(Number(x.price)); if (!(xp > 0)) fail(`${e.file}: плохая цена дополнения ${o.id}`); o.price = xp; }
       if (x && Array.isArray(x.only)) o.only = x.only.map(str);
+      if (x && x.priceAlone != null) { const pa = Math.round(Number(x.priceAlone)); if (pa > 0) o.priceAlone = pa; }
       return o;
     });
     if (extras.some(x => !ID.test(x.id) || !x.label)) fail(`${e.file}: плохие дополнения в options.extras`);
