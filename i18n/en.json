@@ -411,7 +411,8 @@
     "5 осей, ПО в комплекте": "5 axes, software included",
     "цирконий, воск, ПММА, композиты": "zirconia, wax, PMMA, composites",
     "4 оси, поворотная ось": "4 axes, rotary axis",
-    "дерево, камень, акрил, мягкие металлы": "wood, stone, acrylic, soft metals"
+    "дерево, камень, акрил, мягкие металлы": "wood, stone, acrylic, soft metals",
+    "после покупки контроллера": "after purchasing the controller"
   },
   "units": {
     "об/мин": "rpm",
