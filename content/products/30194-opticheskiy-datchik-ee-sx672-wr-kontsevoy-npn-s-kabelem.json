@@ -7,7 +7,8 @@
   "short": "Щелевой оптический датчик EE-SX672-WR: концевой и нулевой, выход NPN, нормально открытый или закрытый, кабель в комплекте.",
   "price": 1080,
   "photos": [
-    "images/products/opticheskiy-datchik-ee-sx672-wr-koncevoy-npn-s-kabelem.jpg"
+    "images/products/opticheskiy-datchik-ee-sx672-wr-koncevoy-npn-s-kabelem.jpg",
+    "images/products/omron-ee-sx672-wr-chertezh.jpg"
   ],
   "specs": [
     {
@@ -44,5 +45,44 @@
   "supplierUrl": "https://item.taobao.com/item.htm?id=723303344072",
   "packageWeight": 0.2,
   "costPrice": 781,
-  "descriptionSource": "фото товара и название карточки (страница Taobao недоступна без входа)"
+  "descriptionSource": "фото товара и название карточки (страница Taobao недоступна без входа)",
+  "sections": [
+    {
+      "id": "razmery-chertezhi",
+      "title": "Размеры и чертежи",
+      "paragraphs": [
+        "По чертежу Omron для EE-SX672-WR (см. фото с чертежом в галерее)."
+      ],
+      "table": [
+        {
+          "name": "Ширина корпуса с крепёжными ушками",
+          "value": "26 мм"
+        },
+        {
+          "name": "Расстояние между крепёжными отверстиями",
+          "value": "19 мм"
+        },
+        {
+          "name": "Высота корпуса",
+          "value": "26,2 мм"
+        },
+        {
+          "name": "Ширина щели",
+          "value": "5 мм"
+        },
+        {
+          "name": "Крепёжные отверстия",
+          "value": "два, под винт М3 (R1,6)"
+        },
+        {
+          "name": "Кабель",
+          "value": "4 жилы, диаметр 2,8 мм, стандартная длина 1 м"
+        },
+        {
+          "name": "Провода",
+          "value": "коричневый — питание (+), розовый — L (выбор режима), синий — общий (0 В), чёрный — выход"
+        }
+      ]
+    }
+  ]
 }

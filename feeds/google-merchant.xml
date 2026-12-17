@@ -2618,9 +2618,12 @@
     <item>
       <g:id>hj-558489462789</g:id>
       <title>Блок питания Mean Well LRS: 24 В, от 150 до 600 Вт</title>
-      <description>Блок питания Mean Well серии LRS в металлическом корпусе-сетке с выходом 24 В. Мощность выбирается на этой странице: 150, 350 или 600 Вт, цена пересчитывается для выбранного варианта. Номинальный вход 100–240 В переменного тока, рабочий диапазон 85–264 В (47–63 Гц) или 120–373 В постоянного тока; блок выдерживает импульс 300 В переменного тока в течение 5 секунд. Охлаждение естественное, без вентилятора, работает при температуре до 70 °C. Подходит для приводов, контроллеров и автоматики.</description>
+      <description>Блок питания Mean Well серии LRS в металлическом корпусе-сетке с выходом 24 В. Мощность выбирается на этой странице: 150, 350 или 600 Вт, цена пересчитывается для выбранного варианта. Габариты (Д × Ш × В) по данным Mean Well: LRS-150-24 — 159 × 97 × 30 мм, LRS-350-24 — 215 × 115 × 30 мм, LRS-600-24 — 225 × 124 × 41 мм. Номинальный выходной ток при 24 В: 6,5 А у LRS-150-24, 14,6 А у LRS-350-24, 25 А у LRS-600-24. Номинальный вход 100–240 В переменного тока, рабочий диапазон 85–264 В (47–63 Гц) или 120–373 В постоянного тока; блок выдерживает импульс 300 В переменного тока в течение 5 секунд. LRS-150 охлаждается естественным образом, без вентилятора; у LRS-350 и LRS-600 есть встроенный вентилятор, который включается при нагреве. Блоки работают при температуре до 70 °C. Подходит для приводов, контроллеров и автоматики.</description>
       <link>https://чпу-склад.рф/products/blok-pitaniya-mean-well-lrs-100-24-24-v-50-200-vt.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/blok-pitaniya-mean-well-lrs-100-24-24-v-50200-vt.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/mean-well-lrs-150-24-chertezh.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/mean-well-lrs-350-24-chertezh.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/mean-well-lrs-600-24-chertezh.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>4050 RUB</g:price>
@@ -4675,6 +4678,7 @@
       <description>Щелевой (U-образный) оптический датчик Omron EE-SX672-WR с кабелем 1 м: концевой и нулевой датчик для линейных модулей, срабатывает на флажок каретки. Выход NPN с открытым коллектором, до 100 мА; можно включить как нормально открытый или нормально закрытый. Ширина щели 5 мм, минимальный объект 2×0,8 мм, источник — инфракрасный светодиод, частота срабатывания не менее 1 кГц. Питание 5–24 В постоянного тока, потребление до 12 мА, защита от короткого замыкания нагрузки, степень защиты IP50. Работает при температуре от −25 до +55 °C. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
       <link>https://чпу-склад.рф/products/opticheskiy-datchik-ee-sx672-wr-kontsevoy-npn-s-kabelem.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/opticheskiy-datchik-ee-sx672-wr-koncevoy-npn-s-kabelem.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/omron-ee-sx672-wr-chertezh.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>1080 RUB</g:price>
