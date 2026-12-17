@@ -776,6 +776,200 @@ function cardExtraHtml(m) {
   return out.length ? out.join('\n    ') + '\n    ' : '';
 }
 
+// --- модификации без своей цены (пилот 30103): кнопки-опции, количество, избранное ---
+const optionsOf = m => (m.options && Array.isArray(m.options.groups) && m.options.groups.length ? m.options : null);
+function optionCombos(m) {
+  const o = optionsOf(m);
+  if (!o) return [];
+  let combos = [{ ids: [], labels: [] }];
+  for (const g of o.groups) {
+    const next = [];
+    for (const c of combos) for (const v of g.values) next.push({ ids: [...c.ids, v.id], labels: [...c.labels, v.summary || (g.name.toLowerCase() + ' ' + v.label.toLowerCase())] });
+    combos = next;
+  }
+  const extras = Array.isArray(o.extras) ? o.extras : [];
+  const out = [];
+  for (const c of combos) {
+    out.push({ id: `${m.id}--${c.ids.join('-')}`, title: `${m.title}: ${c.labels.join(', ')}` });
+    for (const x of extras) out.push({ id: `${m.id}--${c.ids.join('-')}-${x.id}`, title: `${m.title}: ${c.labels.join(', ')}, ${x.summary || ('+ ' + x.label.toLowerCase())}` });
+  }
+  return out;
+}
+const OPTIONS_CSS = `
+        .tb-layout .machine-top { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); gap: 28px; align-items: start; background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+        .tb-layout .machine-photo { flex: none; background: #f8f9fa; }
+        .tb-gallery { display: flex; flex-direction: column; gap: 10px; }
+        .tb-gallery .tb-thumbs { display: flex; gap: 8px; flex-wrap: wrap; }
+        .tb-gallery .tb-thumb { width: 64px; height: 64px; padding: 2px; border: 2px solid #e5e7eb; border-radius: 8px; background: #fff; cursor: pointer; }
+        .tb-gallery .tb-thumb.is-active { border-color: #ff6a00; }
+        .tb-gallery .tb-thumb img { width: 100%; height: 100%; object-fit: contain; }
+        .tb-title { font-size: 1.45rem; line-height: 1.3; margin: 0 0 8px; }
+        .tb-short { color: #555; margin: 0 0 10px; font-size: 0.95rem; }
+        .tb-pricebox { background: #fff7f0; border-radius: 10px; padding: 10px 14px; margin: 8px 0 14px; }
+        .tb-pricebox .machine-price { color: #e65100; margin: 0; }
+        .tb-price-note { font-size: 0.85rem; color: #666; margin-top: 2px; }
+        .tb-selected { margin-top: 6px; font-size: 0.95rem; color: #222; }
+        .tb-selected b { font-weight: 600; }
+        .opt-group { display: grid; grid-template-columns: 130px 1fr; gap: 8px 12px; margin: 10px 0; align-items: start; }
+        .opt-name { color: #666; font-size: 0.92rem; padding-top: 8px; }
+        .opt-values { display: flex; flex-wrap: wrap; gap: 8px; }
+        .opt-chip { border: 1px solid #d0d5dd; background: #fff; border-radius: 6px; padding: 7px 14px; font: inherit; font-size: 0.92rem; cursor: pointer; color: #222; transition: border-color .15s, color .15s; }
+        .opt-chip:hover { border-color: #ff6a00; }
+        .opt-chip.is-active { border-color: #ff6a00; color: #e65100; box-shadow: inset 0 0 0 1px #ff6a00; background: #fffaf5; }
+        .opt-chip img { width: 28px; height: 28px; object-fit: contain; vertical-align: middle; margin-right: 6px; }
+        .opt-group.needs .opt-chip { border-color: #dc3545; }
+        .qty-row { display: grid; grid-template-columns: 130px 1fr; gap: 8px 12px; align-items: center; margin: 12px 0; }
+        .qty-stepper { display: inline-flex; border: 1px solid #d0d5dd; border-radius: 6px; overflow: hidden; width: max-content; }
+        .qty-stepper button { width: 36px; height: 36px; border: none; background: #f6f7f9; font-size: 1.1rem; cursor: pointer; }
+        .qty-stepper input { width: 52px; height: 36px; border: none; border-left: 1px solid #d0d5dd; border-right: 1px solid #d0d5dd; text-align: center; font: inherit; }
+        .tb-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 6px; }
+        .tb-actions .btn { padding: 12px 22px; border-radius: 8px; font-size: 1rem; cursor: pointer; border: none; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+        .tb-buy { background: linear-gradient(90deg, #ff9000, #ff5000); color: #fff; font-weight: 600; }
+        .tb-cart { background: #fff1e6; color: #e65100; border: 1px solid #ffb37a !important; font-weight: 600; }
+        .tb-fav { background: #fff; color: #444; border: 1px solid #d0d5dd !important; }
+        .tb-fav.is-active { color: #e11d48; border-color: #fda4af !important; }
+        .tb-fav .heart { font-size: 1.1rem; line-height: 1; }
+        .tb-favlink { align-self: center; font-size: 0.88rem; color: #666; text-decoration: none; margin-left: 4px; }
+        .tb-hint { min-height: 1.2em; color: #dc3545; font-size: 0.92rem; margin: 4px 0 8px; }
+        .tb-ok { color: #15803d; }
+        @media (max-width: 820px) {
+          .tb-layout .machine-top { grid-template-columns: 1fr; padding: 14px; gap: 16px; }
+          .opt-group, .qty-row { grid-template-columns: 1fr; gap: 6px; }
+          .opt-name { padding-top: 0; }
+          .tb-actions .btn { flex: 1 1 140px; justify-content: center; }
+        }
+`;
+function optionsBlockHtml(m) {
+  const o = optionsOf(m);
+  const groups = o.groups.map(g => `<div class="opt-group" data-opt-group="${esc(g.key)}" role="group" aria-label="${esc(g.name)}">
+                <div class="opt-name">${esc(g.name)}</div>
+                <div class="opt-values">${g.values.map(v => `<button type="button" class="opt-chip" data-opt-value="${esc(v.id)}" aria-pressed="false">${v.img ? `<img src="${esc(v.img)}" alt="">` : ''}${esc(v.label)}</button>`).join('')}</div>
+            </div>`).join('\n            ');
+  const extras = (o.extras || []).length ? `<div class="opt-group" data-opt-extras>
+                <div class="opt-name">Дополнительно</div>
+                <div class="opt-values">${o.extras.map(x => `<button type="button" class="opt-chip" data-opt-extra="${esc(x.id)}" aria-pressed="false">+ ${esc(x.label)}</button>`).join('')}</div>
+            </div>` : '';
+  return `<div class="tb-options" data-options data-base-id="${esc(m.id)}" data-sku="${esc(m.sku)}" data-title="${esc(m.title)}" data-price="${esc(m.price)}" data-img="${esc(m.img || '')}" data-url="products/${esc(m.slug)}.html" data-groups="${esc(JSON.stringify(o.groups.map(g => ({ key: g.key, name: g.name, values: g.values }))))}" data-extras="${esc(JSON.stringify(o.extras || []))}">
+            ${groups}
+            ${extras}
+            <div class="qty-row"><div class="opt-name">Количество</div>
+                <div class="qty-stepper"><button type="button" data-qty-minus aria-label="Меньше">−</button><input type="number" min="1" max="999" value="1" inputmode="numeric" data-qty aria-label="Количество"><button type="button" data-qty-plus aria-label="Больше">+</button></div>
+            </div>
+        </div>`;
+}
+const OPTIONS_JS = `function cncInitOptions() {
+  var root = document.querySelector('[data-options]');
+  if (!root) return;
+  var groups = JSON.parse(root.getAttribute('data-groups') || '[]');
+  var extras = JSON.parse(root.getAttribute('data-extras') || '[]');
+  var baseId = root.getAttribute('data-base-id'), title = root.getAttribute('data-title'), sku = root.getAttribute('data-sku');
+  var price = parseFloat(root.getAttribute('data-price'));
+  var sel = {}, extra = {};
+  var selEl = document.querySelector('[data-selected]');
+  var hint = document.querySelector('[data-opt-hint]');
+  var qtyEl = root.querySelector('[data-qty]');
+  function qty() { var q = parseInt(qtyEl.value, 10); if (!(q >= 1)) q = 1; if (q > 999) q = 999; qtyEl.value = q; return q; }
+  function missing() { return groups.filter(function (g) { return !sel[g.key]; }); }
+  function summary() {
+    var parts = [];
+    groups.forEach(function (g) { if (sel[g.key]) parts.push(sel[g.key].summary || (g.name.toLowerCase() + ' ' + sel[g.key].label.toLowerCase())); });
+    extras.forEach(function (x) { if (extra[x.id]) parts.push(x.summary || ('+ ' + x.label.toLowerCase())); });
+    return parts;
+  }
+  function cartId() {
+    var ids = groups.map(function (g) { return sel[g.key].id; });
+    extras.forEach(function (x) { if (extra[x.id]) ids.push(x.id); });
+    return baseId + '--' + ids.join('-');
+  }
+  function fullTitle() { var s = summary(); return s.length ? title + ': ' + s.join(', ') : title; }
+  function render() {
+    var parts = summary();
+    if (selEl) selEl.innerHTML = parts.length ? 'Выбрано: <b>' + parts.join(', ').replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</b>' : 'Выберите модификацию';
+    var pay = document.querySelector('section[data-pay]:not([data-pay="cart"])');
+    if (pay && !missing().length) {
+      pay.setAttribute('data-title', fullTitle());
+      if (window.CncPay && typeof CncPay.refresh === 'function') CncPay.refresh(pay);
+      var q = pay.querySelector('#pay-qty'); if (q) { q.value = qty(); q.dispatchEvent(new Event('input')); }
+    }
+  }
+  root.addEventListener('click', function (e) {
+    var b = e.target.closest('.opt-chip');
+    if (b) {
+      var gx = b.getAttribute('data-opt-extra');
+      if (gx) { extra[gx] = !extra[gx]; b.classList.toggle('is-active', !!extra[gx]); b.setAttribute('aria-pressed', extra[gx] ? 'true' : 'false'); }
+      else {
+        var grp = b.closest('[data-opt-group]'), key = grp.getAttribute('data-opt-group');
+        var g = groups.filter(function (x) { return x.key === key; })[0];
+        var v = g.values.filter(function (x) { return x.id === b.getAttribute('data-opt-value'); })[0];
+        var off = sel[key] && sel[key].id === v.id;
+        sel[key] = off ? null : v;
+        grp.classList.remove('needs');
+        grp.querySelectorAll('.opt-chip').forEach(function (c) { var on = !off && c === b; c.classList.toggle('is-active', on); c.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      }
+      if (hint) { hint.textContent = ''; hint.className = 'tb-hint'; }
+      render();
+      return;
+    }
+    if (e.target.closest('[data-qty-minus]')) { qtyEl.value = Math.max(1, qty() - 1); render(); }
+    if (e.target.closest('[data-qty-plus]')) { qtyEl.value = Math.min(999, qty() + 1); render(); }
+  });
+  qtyEl.addEventListener('change', function () { qty(); render(); });
+  function check() {
+    var miss = missing();
+    root.querySelectorAll('[data-opt-group]').forEach(function (grp) { grp.classList.toggle('needs', miss.some(function (g) { return g.key === grp.getAttribute('data-opt-group'); })); });
+    if (miss.length) {
+      if (hint) { hint.className = 'tb-hint'; hint.textContent = 'Выберите: ' + miss.map(function (g) { return g.name; }).join(', '); }
+      var first = root.querySelector('[data-opt-group="' + miss[0].key + '"]'); if (first && first.scrollIntoView) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return false;
+    }
+    return true;
+  }
+  function add(n) {
+    var cart = JSON.parse(localStorage.getItem('cncCart') || '{}');
+    var id = cartId();
+    cart[id] = (cart[id] || 0) + n;
+    localStorage.setItem('cncCart', JSON.stringify(cart));
+    if (typeof updateCartBadge === 'function') updateCartBadge();
+  }
+  var cartBtn = document.querySelector('[data-opt-cart]');
+  if (cartBtn) cartBtn.addEventListener('click', function () {
+    if (!check()) return;
+    add(qty());
+    if (hint) { hint.className = 'tb-hint tb-ok'; hint.innerHTML = 'Добавлено в корзину: ' + fullTitle().replace(/</g, '&lt;') + ', ' + qty() + ' шт. <a href="../cart.html">Перейти в корзину</a>'; }
+  });
+  var buyBtn = document.querySelector('[data-opt-buy]');
+  if (buyBtn) buyBtn.addEventListener('click', function () {
+    if (!check()) return;
+    add(qty());
+    location.href = '../cart.html#oplata';
+  });
+  var favBtn = document.querySelector('[data-opt-fav]');
+  function favs() { try { return JSON.parse(localStorage.getItem('cncFav') || '[]'); } catch (e) { return []; } }
+  function favKey() { return missing().length ? baseId : cartId(); }
+  function favRender() {
+    if (!favBtn) return;
+    var k = favKey(), on = favs().some(function (f) { return f.key === k; });
+    favBtn.classList.toggle('is-active', on);
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.querySelector('.fav-text').textContent = on ? 'В избранном' : 'В избранное';
+    favBtn.querySelector('.heart').textContent = on ? '♥' : '♡';
+  }
+  if (favBtn) favBtn.addEventListener('click', function () {
+    var list = favs(), k = favKey(), i = -1;
+    list.forEach(function (f, j) { if (f.key === k) i = j; });
+    if (i >= 0) list.splice(i, 1);
+    else list.push({ key: k, id: baseId, sku: sku, title: missing().length ? title : fullTitle(), price: price, img: root.getAttribute('data-img'), url: root.getAttribute('data-url') });
+    localStorage.setItem('cncFav', JSON.stringify(list));
+    favRender();
+  });
+  root.addEventListener('click', function () { setTimeout(favRender, 0); });
+  favRender();
+  render();
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', cncInitOptions);
+else cncInitOptions();
+`;
+
 function cardPage(m, opt) {
   const url = `${SITE}/${opt.dir}/${m.slug}.html`;
   const variants = Array.isArray(m.variants) && m.variants.length ? m.variants : null;
@@ -826,6 +1020,7 @@ function cardPage(m, opt) {
     <span class="gallery-counter" aria-live="polite">1 / ${gPhotos.length}</span>
 </div>\n`
     : '';
+  const opts = opt.dir === 'products' ? optionsOf(m) : null;
   const specRows = opt.specRows + SI.originRowHtml(m);
   const description = (m.description && m.description.length ? m.description : [m.short])
     .map(p => `<p>${esc(p)}</p>`).join('\n        ');
@@ -894,7 +1089,7 @@ function cardPage(m, opt) {
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
         .no-photo { padding: 40px 16px; color: #888; }
-${extraSections ? CARD_EXTRA_CSS : ''}${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}    </style>
+${extraSections ? CARD_EXTRA_CSS : ''}${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}${opts ? OPTIONS_CSS : ''}    </style>
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
     <script type="application/ld+json">${JSON.stringify(crumbs)}</script>${faqLd ? `\n    <script type="application/ld+json">${JSON.stringify(faqLd)}</script>` : ''}
 ${METRIKA}
@@ -902,7 +1097,33 @@ ${METRIKA}
 <body>
 ${NAV('../')}
 <main style="max-width:1100px;margin:20px auto;padding:0 16px;">
-    <nav class="breadcrumbs" aria-label="Навигация"><a href="../index.html">Главная</a> › <a href="../marketplace.html">Товары</a> › ${opt.catName ? `<a href="${esc(opt.catHref)}">${esc(opt.catName)}</a> › ` : ''}${esc(m.title)}</nav>
+${opts ? `    <nav class="breadcrumbs" aria-label="Навигация"><a href="../index.html">Главная</a> › <a href="../marketplace.html">Товары</a> › ${opt.catName ? `<a href="${esc(opt.catHref)}">${esc(opt.catName)}</a> › ` : ''}${esc(m.title)}</nav>
+    <div class="tb-layout">
+    <div class="machine-top">
+        <div class="machine-photo"><div class="tb-gallery">${photoHtml}${(gPhotos.length > 1 ? '' : (imgSrc ? `<div class="tb-thumbs"><button type="button" class="tb-thumb is-active" aria-label="Фото 1"><img src="${esc(imgSrc)}" alt=""></button></div>` : ''))}</div></div>
+        <div class="machine-buy">
+            <h1 class="tb-title">${esc(m.title)}</h1>
+            ${m.short && m.short !== m.title ? `<p class="tb-short">${esc(m.short)}</p>` : ''}
+            ${skuLine(m.sku)}
+            <div class="tb-pricebox">
+                <div class="machine-price">от ${fmtRub(m.price)}</div>
+                <div class="tb-price-note">Цена базовой комплектации. Стоимость выбранной модификации уточним при подтверждении заказа.</div>
+                <div class="tb-selected" data-selected aria-live="polite">Выберите модификацию</div>
+            </div>
+            ${optionsBlockHtml(m)}
+            <div class="tb-actions">
+                <button type="button" class="btn tb-buy" data-opt-buy>Купить сейчас</button>
+                <button type="button" class="btn tb-cart" data-opt-cart>В корзину</button>
+                <button type="button" class="btn tb-fav" data-opt-fav aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="fav-text">В избранное</span></button>
+                <a class="tb-favlink" href="../favorites.html">Избранное →</a>
+            </div>
+            <div class="tb-hint" data-opt-hint role="status" aria-live="polite"></div>
+            <table class="specs">
+            ${specRows}
+            </table>${SI.machineNoteHtml(m, 'ru')}
+        </div>
+    </div>
+    </div>` : `    <nav class="breadcrumbs" aria-label="Навигация"><a href="../index.html">Главная</a> › <a href="../marketplace.html">Товары</a> › ${opt.catName ? `<a href="${esc(opt.catHref)}">${esc(opt.catName)}</a> › ` : ''}${esc(m.title)}</nav>
     <h1>${esc(m.title)}</h1>
     ${m.model ? `<h2 style="font-size:1.15rem;font-weight:500;color:#475569;margin:-6px 0 16px;">Фрезерно-гравировальный станок с ЧПУ ${esc(m.model)}</h2>` : ''}
     <div class="machine-top">
@@ -919,7 +1140,7 @@ ${NAV('../')}
             ${specRows}
             </table>${SI.machineNoteHtml(m, 'ru')}
         </div>
-    </div>
+    </div>`}
 ${payBlock(m.sku, payTitle, payPrice)}    <div class="section">
         ${description}${m.id === 'cnc-4060' ? `
         <p>Школам, колледжам, техникумам и вузам: поставка по прямому договору, коммерческое предложение и порядок по ПП 1875 на <a href="../equipment/goszakupki.html">странице для госзаказчиков</a>.</p>` : ''}
@@ -939,7 +1160,7 @@ ${payBlock(m.sku, payTitle, payPrice)}    <div class="section">
     <p><a href="../obuchenie/">Обучение операторов ЧПУ</a></p>
 </footer>
 ${lightbox}${m.price > 0 ? PAY_SCRIPT : ''}<script>
-${CART_JS}${hasGallery ? '\n' + GALLERY_JS : ''}${variants ? '\n' + VARIANT_JS : ''}
+${CART_JS}${hasGallery ? '\n' + GALLERY_JS : ''}${variants ? '\n' + VARIANT_JS : ''}${opts ? '\n' + OPTIONS_JS : ''}
 </script>
 </body>
 </html>

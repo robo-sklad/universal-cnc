@@ -117,7 +117,7 @@
 
 <script src="data/spindles.js?v=b35175c0"></script>
 <script src="data/catalog.js?v=85a9689e"></script>
-<script src="data/products.js?v=efcca1c6"></script>
+<script src="data/products.js?v=4066b2da"></script>
 <script src="assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 const products = [
@@ -179,6 +179,31 @@ if (typeof PRODUCTS !== 'undefined') {
                 }
             });
         }
+    });
+}
+
+// Модификации без своей цены (пилот): id вида <id товара>--<опции> → название товара с выбранной модификацией, цена карточки
+if (typeof PRODUCTS !== 'undefined') {
+    const low = s => String(s).toLowerCase();
+    PRODUCTS.forEach(p => {
+        const o = p.options;
+        if (!o || !Array.isArray(o.groups) || !o.groups.length) return;
+        let combos = [{ ids: [], labels: [] }];
+        o.groups.forEach(g => {
+            const next = [];
+            combos.forEach(c => g.values.forEach(v => next.push({ ids: c.ids.concat([v.id]), labels: c.labels.concat([v.summary || (low(g.name) + ' ' + low(v.label))]) })));
+            combos = next;
+        });
+        const extras = Array.isArray(o.extras) ? o.extras : [];
+        const img = p.img || (p.photos && p.photos[0]) || '';
+        combos.forEach(c => {
+            const list = [{ ids: c.ids, labels: c.labels }];
+            extras.forEach(x => list.push({ ids: c.ids.concat([x.id]), labels: c.labels.concat([x.summary || ('+ ' + low(x.label))]) }));
+            list.forEach(k => {
+                const id = p.id + '--' + k.ids.join('-');
+                if (!products.some(x => x.id === id)) products.push({ id: id, sku: p.sku, title: p.title + ': ' + k.labels.join(', '), price: p.price, img: img });
+            });
+        });
     });
 }
 
