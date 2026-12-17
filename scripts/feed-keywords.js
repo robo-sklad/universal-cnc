@@ -78,6 +78,7 @@ function lengthMm(size) {
 }
 
 function spindleTitle(s) {
+  if (s.seoTitle) return String(s.seoTitle);
   const p = spindleParts(s);
   const kit = /комплект из/i.test(s.model) ? 'комплект с частотником HJ200 и помпой' : '';
   let model = String(s.model).replace(/^Шпиндель\s+/i, '');

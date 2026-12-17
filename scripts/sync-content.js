@@ -148,6 +148,8 @@ const spindles = collections.spindles.map(e => {
     }
   };
   if (onRequest) out.item.priceOnRequest = true;
+  // свой заголовок страницы и фида (seoTitle) — только если задан в карточке
+  if (str(d.seoTitle)) out.item.seoTitle = str(d.seoTitle);
   // дополнительные строки характеристик: [[название, значение], ...]
   if (d.hideUnknownSpecs === true) out.item.hideUnknownSpecs = true;
   if (Array.isArray(d.extraSpecs) && d.extraSpecs.length) {
