@@ -307,7 +307,7 @@ ${cartJs(l)}
 // Сборка обновляет только маркеры HREFLANG/LANG и не перезаписывает тело русской страницы.
 // На языковые /<lang>/marketplace.html это предупреждение не выносится: отдельного
 // локализованного баннера на сайте не было.
-const CAT_ORDER = ['machines', 'spindle', 'kits', 'vfd', 'lasers', 'co2', 'drives', 'controllers', 'rotary', 'tools', 'mechanics', 'electronics', 'consumables', 'software'];
+const CAT_ORDER = ['spindle', 'bldc', 'power', 'rotary', 'linear', 'steppers', 'drives', 'controllers', 'gearbox', 'machines', 'robots', 'lasers', 'kits', 'consumables', 'vfd', 'co2', 'mechanics', 'robocells', 'tools', 'electronics', 'software'];
 function marketplacePage(l) {
   const ui = DICT[l].ui, file = `${l}/marketplace.html`, pg = PAGES.find(p => p.key === 'marketplace');
   const cards = ITEMS.map(it => {
