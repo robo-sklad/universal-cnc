@@ -155,6 +155,30 @@ const spindles = collections.spindles.map(e => {
   if (Array.isArray(d.extraSpecs) && d.extraSpecs.length) {
     out.item.extraSpecs = d.extraSpecs.map(r => [str(r && r[0]), str(r && r[1])]).filter(r => r[0] && r[1]);
   }
+  // выбор исполнения (мощность, напряжение, обороты) кнопками на странице шпинделя; выбранное исполнение попадает в корзину и запрос цены.
+  // choices: { groups: [{ key, name, values: [{ id, label }] }], items: { "<id>-<id>": { code?, price? } } }
+  // items — существующие исполнения (ключ = id значений групп через дефис); price — цена исполнения, если известна, иначе цена карточки / «Цена по запросу»
+  if (d.choices && typeof d.choices === 'object' && Array.isArray(d.choices.groups) && d.choices.groups.length) {
+    const ID = /^[a-z0-9]+$/;
+    const groups = d.choices.groups.map((g, i) => {
+      const key = str(g && g.key), name = str(g && g.name);
+      if (!ID.test(key) || !name) fail(e.file + ': группа выбора ' + (i + 1) + ' без key (латиница/цифры) или name');
+      const values = (Array.isArray(g.values) ? g.values : []).map(v => ({ id: str(v && v.id), label: str(v && v.label) }));
+      if (!values.length || values.some(v => !ID.test(v.id) || !v.label)) fail(e.file + ': плохие значения в группе выбора «' + name + '»');
+      return { key, name, values };
+    });
+    const items = {};
+    for (const [k, v] of Object.entries(d.choices.items || {})) {
+      if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(k) || k.split('-').length !== groups.length) fail(e.file + ': плохой ключ исполнения ' + k);
+      k.split('-').forEach((id, gi) => { if (!groups[gi].values.some(x => x.id === id)) fail(e.file + ': исполнение ' + k + ': нет значения ' + id); });
+      const it = {};
+      if (v && str(v.code)) it.code = str(v.code);
+      if (v && v.price != null) { const pv = Math.round(Number(v.price)); if (!(pv > 0)) fail(e.file + ': плохая цена исполнения ' + k); if (onRequest) fail(e.file + ': у шпинделя «по запросу» не должно быть цен исполнений'); it.price = pv; }
+      items[k] = it;
+    }
+    if (!Object.keys(items).length) fail(e.file + ': choices без списка исполнений items');
+    out.item.choices = { groups, items };
+  }
   // дополнительные разделы: [{ id, title, paragraphs, items: [строка | [ячейки]], table: [[a, b]], head, images: [{ src, alt }] }]
   if (Array.isArray(d.sections) && d.sections.length) {
     out.item.sections = d.sections.map((sec, i) => {

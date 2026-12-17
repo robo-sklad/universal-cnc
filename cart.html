@@ -115,7 +115,7 @@
     <!-- REQUISITES:END -->
 </footer>
 
-<script src="data/spindles.js?v=597b2e3b"></script>
+<script src="data/spindles.js?v=16634e51"></script>
 <script src="data/catalog.js?v=d00a1abb"></script>
 <script src="data/products.js?v=565b0c0e"></script>
 <script src="assets/pay/pay.js?v=56d10f25" defer></script>
@@ -142,6 +142,24 @@ if (typeof SPINDLES !== 'undefined') {
         const i = products.findIndex(p => p.id === s.id);
         if (i >= 0) products[i] = Object.assign({}, products[i], { priceOnRequest: item.priceOnRequest, sku: s.sku, img: item.img || products[i].img || '' });
         else products.push(item);
+    });
+}
+
+// Исполнения шпинделей (choices): id вида <id шпинделя>--<исполнение> → название с выбранным исполнением и его цена
+if (typeof SPINDLES !== 'undefined') {
+    SPINDLES.forEach(s => {
+        const c = s.choices;
+        if (!c || !Array.isArray(c.groups) || !c.items) return;
+        const base = products.find(p => p.id === s.id);
+        Object.keys(c.items).forEach(k => {
+            const ids = k.split('-');
+            const labels = c.groups.map((g, gi) => { const v = (g.values || []).find(x => x.id === ids[gi]); return v ? v.label : ids[gi]; });
+            const it = c.items[k] || {};
+            const id = s.id + '--' + k;
+            if (products.some(x => x.id === id)) return;
+            products.push({ id: id, sku: s.sku, title: (base ? base.title : spindleTitle(s)) + ': ' + labels.join(', ') + (it.code ? ' (' + it.code + ')' : ''),
+                price: it.price > 0 ? it.price : s.price, priceOnRequest: !!s.priceOnRequest && !(it.price > 0), img: base ? base.img : (s.img || '') });
+        });
     });
 }
 

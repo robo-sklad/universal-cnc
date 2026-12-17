@@ -84,7 +84,9 @@
     "step4": "Kelishilgan rekvizitlar boʻyicha toʻlov.",
     "step5": "Joʻnatish va trek-raqam.",
     "otherLangs": "Boshqa tillar",
-    "onRequest": "Narx so'rov bo'yicha"
+    "onRequest": "Narx so'rov bo'yicha",
+    "choiceSelected": "Tanlandi",
+    "choiceCode": "ijro"
   },
   "cats": {
     "machines": "CNC dastgohlari",
