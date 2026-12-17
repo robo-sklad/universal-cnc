@@ -7,7 +7,10 @@
   "short": "Комплект: оригинальный серводвигатель Panasonic серии MHMF (200, 400 или 750 Вт) с драйвером.",
   "price": 12600,
   "photos": [
-    "images/products/servodvigatel-panasonic-mhmf-200750-vt-s-drayverom.jpg"
+    "images/products/servodvigatel-panasonic-mhmf-200750-vt-s-drayverom.jpg",
+    "images/products/panasonic-mhmf-200w-chertezh.jpg",
+    "images/products/panasonic-mhmf-400w-chertezh.jpg",
+    "images/products/panasonic-mhmf-750w-chertezh.jpg"
   ],
   "specs": [
     {
@@ -36,5 +39,76 @@
   "supplierUrl": "https://item.taobao.com/item.htm?id=671921570028",
   "packageWeight": 5.0,
   "costPrice": 9034,
-  "descriptionSource": "фото товара и название карточки (страница Taobao недоступна без входа)"
+  "descriptionSource": "фото товара и название карточки (страница Taobao недоступна без входа)",
+  "sections": [
+    {
+      "id": "razmery-chertezhi",
+      "title": "Размеры и чертежи",
+      "paragraphs": [
+        "По каталогу Panasonic MINAS A6 для двигателей MHMF в разъёмном исполнении, без тормоза и без сальника (см. чертежи в галерее). Размеры в мм."
+      ],
+      "table": [
+        {
+          "name": "MHMF 200 Вт: фланец",
+          "value": "60 × 60 мм"
+        },
+        {
+          "name": "MHMF 200 Вт: длина корпуса / общая длина",
+          "value": "67,5 / 97,5 мм"
+        },
+        {
+          "name": "MHMF 200 Вт: вал",
+          "value": "Ø11 мм, вылет 30 мм"
+        },
+        {
+          "name": "MHMF 200 Вт: крепёжные отверстия",
+          "value": "4 × Ø4,5 мм, по окружности Ø70 мм"
+        },
+        {
+          "name": "MHMF 200 Вт: масса",
+          "value": "0,75 кг"
+        },
+        {
+          "name": "MHMF 400 Вт: фланец",
+          "value": "60 × 60 мм"
+        },
+        {
+          "name": "MHMF 400 Вт: длина корпуса / общая длина",
+          "value": "84,5 / 114,5 мм"
+        },
+        {
+          "name": "MHMF 400 Вт: вал",
+          "value": "Ø14 мм, вылет 30 мм"
+        },
+        {
+          "name": "MHMF 400 Вт: крепёжные отверстия",
+          "value": "4 × Ø4,5 мм, по окружности Ø70 мм"
+        },
+        {
+          "name": "MHMF 400 Вт: масса",
+          "value": "1,1 кг"
+        },
+        {
+          "name": "MHMF 750 Вт: фланец",
+          "value": "80 × 80 мм"
+        },
+        {
+          "name": "MHMF 750 Вт: длина корпуса / общая длина",
+          "value": "91,9 / 126,9 мм"
+        },
+        {
+          "name": "MHMF 750 Вт: вал",
+          "value": "Ø19 мм, вылет 35 мм"
+        },
+        {
+          "name": "MHMF 750 Вт: крепёжные отверстия",
+          "value": "4 × Ø6 мм, по окружности Ø90 мм"
+        },
+        {
+          "name": "MHMF 750 Вт: масса",
+          "value": "2,2 кг"
+        }
+      ]
+    }
+  ]
 }
