@@ -45,6 +45,15 @@
 20029;Выбыл (не использовать);"Шпиндель 2,2 кВт GDZ → арт. 20002";spindle-2.2;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b.html
 20030;Выбыл (не использовать);"Шпиндель 1,5 кВт с водяным охлаждением → арт. 20001";spindle-1.5;https://чпу-склад.рф/spindles/changsheng-80-1-5kw-skf.html
 20031;Выбыл (не использовать);"Шпиндель 0,8 кВт с воздушным охлаждением → арт. 20011";spindle-800;https://чпу-склад.рф/spindles/changsheng-65-0-8kw-air.html
+20032;Шпиндель;"Шпиндель Lusintun B100 ATC BT30 3,2 кВт";lusintun-atc-b100;https://чпу-склад.рф/spindles/lusintun-atc-b100-bt30-3-2kw.html
+20033;Шпиндель;"Шпиндель Lusintun серия C, Ø100 мм, ATC BT30 3 / 3,5 кВт";lusintun-atc-c100;https://чпу-склад.рф/spindles/lusintun-atc-c100-bt30-3-3-5kw.html
+20034;Шпиндель;"Шпиндель Lusintun серия C, Ø125 мм, ATC BT30 5,5 / 7,5 кВт";lusintun-atc-c125;https://чпу-склад.рф/spindles/lusintun-atc-c125-bt30-5-5-7-5kw.html
+20035;Шпиндель;"Шпиндель Lusintun серия P, Ø100 мм, ATC BT30 3 / 3,5 кВт";lusintun-atc-p100;https://чпу-склад.рф/spindles/lusintun-atc-p100-bt30-3-3-5kw.html
+20036;Шпиндель;"Шпиндель Lusintun серия P, Ø125 мм, ATC BT30 5,5 / 7,5 кВт";lusintun-atc-p125;https://чпу-склад.рф/spindles/lusintun-atc-p125-bt30-5-5-7-5kw.html
+20037;Шпиндель;"Шпиндель Lusintun серия S, Ø100 мм, ATC HSK 40E 3 / 3,5 кВт";lusintun-atc-s100;https://чпу-склад.рф/spindles/lusintun-atc-s100-hsk40e-3-3-5kw.html
+20038;Шпиндель;"Шпиндель Lusintun серия S, Ø125 мм, ATC HSK 40E 5,5 / 7,5 кВт";lusintun-atc-s125;https://чпу-склад.рф/spindles/lusintun-atc-s125-hsk40e-5-5-7-5kw.html
+20039;Шпиндель;"Шпиндель Lusintun BT30-100 ATC, 3 кВт, 220 В";lusintun-atc-bt30-100-220v;https://чпу-склад.рф/spindles/lusintun-atc-bt30-100-3kw-220v.html
+20040;Шпиндель;"Шпиндель Lusintun BT30-100 ATC, 3 кВт, 380 В";lusintun-atc-bt30-100-380v;https://чпу-склад.рф/spindles/lusintun-atc-bt30-100-3kw-380v.html
 30001;Товары;Комплект фрез для ЧПУ (10 шт);frezy-set;https://чпу-склад.рф/catalog/komplekt-frez-dlya-chpu-10-sht.html
 30002;Товары;Фреза спиральная 6 мм однозаходная;freza-6mm;https://чпу-склад.рф/catalog/freza-spiralnaya-6-mm-odnozakhodnaya.html
 30003;Товары;Линейные направляющие HGR15 комплект;guides-hgr15;https://чпу-склад.рф/catalog/lineynye-napravlyayushchie-hgr15-komplekt.html

@@ -123,7 +123,10 @@ const spindles = collections.spindles.map(e => {
   const d = e.data;
   if (!str(d.model)) fail(`${e.file}: не указана модель`);
   ensureIds(e, '2', x => x.model);
-  const p = price(e);
+  // «Цена по запросу» (priceOnRequest: true): цена не указывается, на карточке — «Цена по запросу»
+  const onRequest = d.priceOnRequest === true;
+  const p = price(e, onRequest);
+  if (onRequest && p) fail(e.file + ': у шпинделя «по запросу» не должно быть цены');
   const specsIn = d.specs || {};
   const specs = {};
   for (const k of SPEC_KEYS) {
@@ -132,7 +135,7 @@ const spindles = collections.spindles.map(e => {
     else if (!OPTIONAL_SPECS.has(k)) specs[k] = 'уточнить';
   }
   const photos = normPhotos(d.photos);
-  return {
+  const out = {
     archived: d.archived === true,
     item: {
       id: d.id, sku: d.sku, slug: d.slug, brand: str(d.brand) || 'Другие модели (производитель уточняется)',
@@ -144,6 +147,35 @@ const spindles = collections.spindles.map(e => {
       clarify: list(d.clarify)
     }
   };
+  if (onRequest) out.item.priceOnRequest = true;
+  // свой заголовок страницы и фида (seoTitle) — только если задан в карточке
+  if (str(d.seoTitle)) out.item.seoTitle = str(d.seoTitle);
+  // дополнительные строки характеристик: [[название, значение], ...]
+  if (d.hideUnknownSpecs === true) out.item.hideUnknownSpecs = true;
+  if (Array.isArray(d.extraSpecs) && d.extraSpecs.length) {
+    out.item.extraSpecs = d.extraSpecs.map(r => [str(r && r[0]), str(r && r[1])]).filter(r => r[0] && r[1]);
+  }
+  // дополнительные разделы: [{ id, title, paragraphs, items: [строка | [ячейки]], table: [[a, b]], head, images: [{ src, alt }] }]
+  if (Array.isArray(d.sections) && d.sections.length) {
+    out.item.sections = d.sections.map((sec, i) => {
+      if (!sec || typeof sec !== 'object' || !str(sec.title)) fail(e.file + ': у раздела ' + (i + 1) + ' нет названия (title)');
+      const o = { title: str(sec.title) };
+      if (str(sec.id)) o.id = str(sec.id);
+      const paragraphs = list(sec.paragraphs);
+      if (paragraphs.length) o.paragraphs = paragraphs;
+      if (Array.isArray(sec.items) && sec.items.length) o.items = sec.items;
+      if (Array.isArray(sec.table)) {
+        const t = sec.table.map(r => (Array.isArray(r) ? r.map(str) : [str(r && r.name), str(r && r.value)])).filter(r => r[0]);
+        if (t.length) o.table = t;
+      }
+      if (Array.isArray(sec.head) && sec.head.length) o.head = sec.head.map(str);
+      if (Array.isArray(sec.images) && sec.images.length) {
+        o.images = sec.images.map(im => ({ src: normPhoto(typeof im === 'string' ? im : im && im.src), alt: str(im && im.alt) })).filter(im => im.src);
+      }
+      return o;
+    });
+  }
+  return out;
 });
 
 // --- товары с карточками ---

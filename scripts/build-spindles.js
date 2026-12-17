@@ -182,11 +182,39 @@ function specsRows(s, withBrand) {
   rows.push(`<tr><th>Модель</th><td>${esc(s.model)}</td></tr>`);
   if (SI.originRowHtml(s)) rows.push(SI.originRowHtml(s).trim());
   for (const [key, label] of SPINDLE_SPEC_LABELS) {
+    if (s.hideUnknownSpecs && s.specs[key] === 'уточнить') continue;
     const v = fmtVal(key, s.specs[key]);
     if (v != null) rows.push(`<tr><th>${label}</th><td>${v}</td></tr>`);
   }
+  for (const [k, v] of (s.extraSpecs || [])) rows.push(`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`);
   return rows.join('\n            ');
 }
+
+// Дополнительные разделы карточки шпинделя (поле sections): абзацы, список, таблица (с шапкой head), чертежи
+function spindleSectionsHtml(s) {
+  const out = [];
+  for (const sec of (s.sections || [])) {
+    const parts = ['<h2>' + esc(sec.title) + '</h2>'];
+    for (const t of (sec.paragraphs || [])) parts.push('<p>' + esc(t) + '</p>');
+    if (sec.items && sec.items.length) {
+      parts.push('<ul>\n' + sec.items.map(it => '            <li>' + esc(it) + '</li>').join('\n') + '\n        </ul>');
+    }
+    if (sec.table && sec.table.length) {
+      const grid = !!(sec.head && sec.head.length);
+      const head = grid ? '<tr>' + sec.head.map(h => '<th>' + esc(h) + '</th>').join('') + '</tr>\n            ' : '';
+      const body = sec.table.map(r => !grid && r.length === 2
+        ? '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'
+        : '<tr>' + r.map(c => '<td>' + esc(c) + '</td>').join('') + '</tr>').join('\n            ');
+      parts.push('<div style="overflow-x:auto"><table class="specs' + (grid ? ' specs-grid' : '') + '">\n            ' + head + body + '\n        </table></div>');
+    }
+    for (const im of (sec.images || [])) {
+      parts.push('<figure class="sec-img"><img src="' + esc(photoSrc(im.src, '../')) + '" alt="' + esc(im.alt || sec.title) + '" loading="lazy"></figure>');
+    }
+    out.push('    <section class="section"' + (sec.id ? ' id="' + esc(sec.id) + '"' : '') + '>\n        ' + parts.join('\n        ') + '\n    </section>');
+  }
+  return out.length ? '\n' + out.join('\n') : '';
+}
+
 
 function metaDescription(s) {
   // ключевые слова (электрошпиндель, мощность, охлаждение) берутся из данных карточки, см. scripts/feed-keywords.js
@@ -521,7 +549,7 @@ function detailPage(s) {
         .sku-line { margin: 4px 0 8px; color: #444; font-size: 0.95rem; }
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
-${hasGallery ? GALLERY_CSS : ''}    </style>
+${hasGallery ? GALLERY_CSS : ''}${(s.sections || []).length ? '        .specs-grid th, .specs-grid td { width: auto; white-space: nowrap; }\n        .sec-img { margin: 12px 0; text-align: center; }\n        .sec-img img { max-width: 100%; height: auto; border: 1px solid #eee; border-radius: 8px; }\n' : ''}    </style>
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
     <script type="application/ld+json">${JSON.stringify(crumbs)}</script>
 <!-- Yandex.Metrika counter -->
@@ -588,7 +616,7 @@ ${notes ? `
         <h2>Уточняется</h2>
         <p class="tbd">${clarify}. Напишите нам — сообщим актуальные данные.</p>
     </section>
-` : ''}${others ? `
+` : ''}${spindleSectionsHtml(s)}${others ? `
     <section class="section">
         <h2>Другие шпиндели${/другие/i.test(s.brand) ? "" : ": " + esc(s.brand)}</h2>
         <ul>
