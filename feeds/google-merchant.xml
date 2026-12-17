@@ -2699,11 +2699,6 @@
         <g:attribute_name>Команд в программе</g:attribute_name>
         <g:attribute_value>15</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -2740,11 +2735,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Размер</g:attribute_name>
         <g:attribute_value>247×127×63,5 мм</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -2920,11 +2910,6 @@
         <g:attribute_name>Передаточное число (1 ступень)</g:attribute_name>
         <g:attribute_value>от 1:4 до 1:10</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -2985,11 +2970,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Корпус</g:attribute_name>
         <g:attribute_value>HZIP25</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3145,11 +3125,6 @@
         <g:attribute_name>Частота импульсов</g:attribute_name>
         <g:attribute_value>до 200 кГц</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3189,11 +3164,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Защита</g:attribute_name>
         <g:attribute_value>от пыли и брызг</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3253,11 +3223,6 @@
         <g:attribute_name>Питание</g:attribute_name>
         <g:attribute_value>24 В DC</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3275,11 +3240,6 @@
         <g:attribute_name>Исполнение</g:attribute_name>
         <g:attribute_value>под заказ</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3296,11 +3256,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Направляющие</g:attribute_name>
         <g:attribute_value>одна линейная рельса</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3329,11 +3284,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Профиль</g:attribute_name>
         <g:attribute_value>закрытый</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3387,11 +3337,6 @@
         <g:attribute_name>Точность позиционирования</g:attribute_name>
         <g:attribute_value>0,03 мм</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3418,11 +3363,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Шаг</g:attribute_name>
         <g:attribute_value>1,8°</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3467,11 +3407,6 @@
         <g:attribute_name>Питание</g:attribute_name>
         <g:attribute_value>24 В DC</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3494,11 +3429,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Режимы</g:attribute_name>
         <g:attribute_value>авто, ручной, программа, настройки</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3527,11 +3457,6 @@
         <g:attribute_name>Исполнение</g:attribute_name>
         <g:attribute_value>под заказ</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3554,11 +3479,6 @@
         <g:attribute_name>Управление</g:attribute_name>
         <g:attribute_value>беспроводной пульт</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3575,11 +3495,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Маховик</g:attribute_name>
         <g:attribute_value>со шкалой</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3599,11 +3514,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модули</g:attribute_name>
         <g:attribute_value>H80B</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3633,11 +3543,6 @@
         <g:attribute_name>Тип</g:attribute_name>
         <g:attribute_value>цифровой DSP</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3666,11 +3571,6 @@
         <g:attribute_name>Питание</g:attribute_name>
         <g:attribute_value>DC 18–36 В</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3694,11 +3594,6 @@
         <g:attribute_name>Комплектация</g:attribute_name>
         <g:attribute_value>двигатель 57-56, основание, мембранная муфта, 2 опоры</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3715,11 +3610,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
         <g:attribute_value>жёсткая</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3758,11 +3648,6 @@
         <g:attribute_name>Кабели</g:attribute_name>
         <g:attribute_value>3 м в комплекте</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3780,11 +3665,6 @@
         <g:attribute_name>Двигатель на фото</g:attribute_name>
         <g:attribute_value>60HB58L8-35DB, 3,5 А, 1,6 Н·м</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3801,11 +3681,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Схемы</g:attribute_name>
         <g:attribute_value>крестовая, XYZ, портал</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3829,11 +3704,6 @@
         <g:attribute_name>Программирование</g:attribute_name>
         <g:attribute_value>через меню</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3850,11 +3720,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Контроллер</g:attribute_name>
         <g:attribute_value>одноосевой</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3884,11 +3749,6 @@
         <g:attribute_name>Модель на фото</g:attribute_name>
         <g:attribute_value>80PF005-80SV</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3905,11 +3765,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Исполнение</g:attribute_name>
         <g:attribute_value>возвратное</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3933,11 +3788,6 @@
         <g:attribute_name>Момент</g:attribute_name>
         <g:attribute_value>0,45 / 0,56 / 0,70 Н·м</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -3959,11 +3809,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Маховик</g:attribute_name>
         <g:attribute_value>с лазерной шкалой</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3988,11 +3833,6 @@
         <g:attribute_name>Тип</g:attribute_name>
         <g:attribute_value>электрический поворотный стол</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4014,11 +3854,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Защита</g:attribute_name>
         <g:attribute_value>сильфоны</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4048,11 +3883,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4079,11 +3909,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модель на фото</g:attribute_name>
         <g:attribute_value>57WKPX010</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4112,11 +3937,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Нагрузка (по данным продавца)</g:attribute_name>
         <g:attribute_value>от 200 кг</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4162,11 +3982,6 @@
         <g:attribute_name>Интерфейс</g:attribute_name>
         <g:attribute_value>USB</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4189,11 +4004,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4222,11 +4032,6 @@
         <g:attribute_name>Нагрузка</g:attribute_name>
         <g:attribute_value>горизонт. 300 кг, вертик. 100 кг</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4248,11 +4053,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Нагрузка</g:attribute_name>
         <g:attribute_value>горизонт. 100 кг, вертик. 50 кг</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4277,11 +4077,6 @@
         <g:attribute_name>Точность</g:attribute_name>
         <g:attribute_value>до 0,02 мм</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4301,11 +4096,6 @@
         <g:attribute_name>Маховики</g:attribute_name>
         <g:attribute_value>с лазерной шкалой (вариант)</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4322,11 +4112,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Двигатель</g:attribute_name>
         <g:attribute_value>шаговый 28</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4353,11 +4138,6 @@
         <g:attribute_name>Производитель микросхем</g:attribute_name>
         <g:attribute_value>Toshiba</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4381,11 +4161,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Комплектация</g:attribute_name>
         <g:attribute_value>концевые выключатели</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4425,11 +4200,6 @@
         <g:attribute_name>Микрошаг</g:attribute_name>
         <g:attribute_value>200–6400 шагов/об</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4446,11 +4216,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Оси</g:attribute_name>
         <g:attribute_value>1–4</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4484,11 +4249,6 @@
         <g:attribute_name>Энкодер</g:attribute_name>
         <g:attribute_value>абсолютный, 23 бита</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4507,11 +4267,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Управление</g:attribute_name>
         <g:attribute_value>без программирования</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4534,11 +4289,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Ширина</g:attribute_name>
         <g:attribute_value>80 мм</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4572,11 +4322,6 @@
         <g:attribute_name>Двигатели</g:attribute_name>
         <g:attribute_value>57 и 86, шаговые или серво</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4604,11 +4349,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Серии</g:attribute_name>
         <g:attribute_value>40, 60, 80</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4649,11 +4389,6 @@
         <g:attribute_name>Скорость</g:attribute_name>
         <g:attribute_value>до 1000 мм/с</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4687,11 +4422,6 @@
         <g:attribute_name>Экран</g:attribute_name>
         <g:attribute_value>сенсорный</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4709,11 +4439,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Точность маховика</g:attribute_name>
         <g:attribute_value>до 0,01 мм</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4752,11 +4477,6 @@
         <g:attribute_name>Входы</g:attribute_name>
         <g:attribute_value>7</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4779,11 +4499,6 @@
         <g:attribute_name>Двигатель на фото</g:attribute_name>
         <g:attribute_value>шаговый 1,2 Н·м</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4800,11 +4515,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модель</g:attribute_name>
         <g:attribute_value>H300BD</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4832,11 +4542,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Типоразмер</g:attribute_name>
         <g:attribute_value>110 мм</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4876,11 +4581,6 @@
         <g:attribute_name>Микрошаг</g:attribute_name>
         <g:attribute_value>до 25600 шагов/об</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4897,11 +4597,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Нагрузка</g:attribute_name>
         <g:attribute_value>горизонт. до 5 кг, вертик. до 1 кг</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4927,11 +4622,6 @@
         <g:attribute_name>Ход</g:attribute_name>
         <g:attribute_value>под заказ</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -4953,11 +4643,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4981,11 +4666,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5002,11 +4682,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Винт</g:attribute_name>
         <g:attribute_value>трапецеидальный, правая и левая резьба</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5051,11 +4726,6 @@
         <g:attribute_name>Кабель</g:attribute_name>
         <g:attribute_value>1 м</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5072,11 +4742,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Двигатель</g:attribute_name>
         <g:attribute_value>шаговый 28</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5110,11 +4775,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5143,11 +4803,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5175,11 +4830,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Маховик</g:attribute_name>
         <g:attribute_value>выносной</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5213,11 +4863,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5239,11 +4884,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5271,11 +4911,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5315,11 +4950,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5347,11 +4977,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5373,11 +4998,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5410,11 +5030,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5454,11 +5069,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5481,11 +5091,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5502,11 +5107,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5545,11 +5145,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5571,11 +5166,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5599,11 +5189,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5632,11 +5217,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5658,11 +5238,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5690,11 +5265,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5728,11 +5298,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5759,11 +5324,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5792,11 +5352,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5818,11 +5373,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5857,11 +5407,6 @@
         <g:attribute_name>Защита</g:attribute_name>
         <g:attribute_value>от пыли и брызг</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5883,11 +5428,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5918,11 +5458,6 @@
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -5944,11 +5479,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -5998,11 +5528,6 @@
         <g:attribute_name>Кабели</g:attribute_name>
         <g:attribute_value>3 м</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -6029,11 +5554,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Фланцы</g:attribute_name>
         <g:attribute_value>57, 60, 80, 86, 110, 130</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -6062,11 +5582,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Типоразмеры</g:attribute_name>
         <g:attribute_value>64, 90, 110</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -6100,11 +5615,6 @@
         <g:attribute_name>Двигатель на фото</g:attribute_name>
         <g:attribute_value>80BL50F110-445K, 48 В, 4500 об/мин</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -6126,11 +5636,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Выход</g:attribute_name>
         <g:attribute_value>двусторонний</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -6169,11 +5674,6 @@
         <g:attribute_name>Редуктор на фото</g:attribute_name>
         <g:attribute_value>1:5</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -6197,11 +5697,6 @@
         <g:attribute_name>Ширина</g:attribute_name>
         <g:attribute_value>80 мм</g:attribute_value>
       </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
-      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
@@ -6224,11 +5719,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Ширина</g:attribute_name>
         <g:attribute_value>80 мм</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель</g:attribute_name>
-        <g:attribute_value>HaiJie-Tech (Китай)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
