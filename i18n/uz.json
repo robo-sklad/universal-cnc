@@ -411,7 +411,8 @@
     "5 осей, ПО в комплекте": "5 oʻq, dasturiy taʼminot toʻplamda",
     "цирконий, воск, ПММА, композиты": "sirkoniy, mum, PMMA, kompozitlar",
     "4 оси, поворотная ось": "4 oʻq, aylanma oʻq",
-    "дерево, камень, акрил, мягкие металлы": "yogʻoch, tosh, akril, yumshoq metallar"
+    "дерево, камень, акрил, мягкие металлы": "yogʻoch, tosh, akril, yumshoq metallar",
+    "после покупки контроллера": "kontroller sotib olingandan keyin"
   },
   "units": {
     "об/мин": "ayl/min",
