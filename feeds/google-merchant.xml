@@ -3886,7 +3886,7 @@
     <item>
       <g:id>hj-609251943078</g:id>
       <title>Замкнутый шаговый двигатель 42: энкодер 1000 линий, драйвер</title>
-      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект замкнутого шагового привода 42: двигатель с энкодером и драйвер Hybrid Servo Drive. В серии двигатели с моментом 0,45, 0,56 и 0,70 Н·м (на фото 42EB60LC и 42EB68LC). Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект замкнутого шагового привода 42: двигатель с энкодером и драйвер Hybrid Servo Drive. В серии двигатели с моментом 0,45, 0,56 и 0,70 Н·м (на фото 42EB60LC и 42EB68LC). Доступны двигатели отдельно, комплекты с драйвером и отдельный драйвер. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-42-enkoder-1000-liniy-drayver.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/zamknutyy-shagovyy-dvigatel-42-enkoder-1000-liniy-drayver.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -4281,29 +4281,24 @@
     </item>
     <item>
       <g:id>hj-664030093371</g:id>
-      <title>Шаговый двигатель 57 с драйвером TB6600/DM420, комплект</title>
-      <description>Комплект: двухфазный шаговый двигатель 57 и драйвер TB6600 или DM420. На фото двигатель 57HB56L4-30DB: шаг 1,8°, ток 3,0 А, момент 1,2 Н·м. Драйвер питается от DC 9–42 В, микрошаг выставляется переключателями (200–6400 шагов на оборот). Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Шаговый двигатель 20/35/42/57 мм с драйвером DM420/TB6600, комплект</title>
+      <description>Комплект: шаговый двигатель и драйвер. Малые двигатели 20, 35 и 42 мм поставляются с драйвером DM420, двигатели 57 мм — с драйвером TB6600. Драйвер питается от DC 9–42 В, микрошаг выставляется переключателями (200–6400 шагов на оборот). Отдельно можно заказать драйвер DM422, драйвер TB6600 и кронштейн для двигателя 57. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/shagovyy-dvigatel-57-s-drayverom-tb6600-dm420-komplekt.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/shagovyy-dvigatel-57-s-drayverom-tb6600-dm420-komplekt.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>2430 RUB</g:price>
-      <g:mpn>TB6600, DM420</g:mpn>
+      <g:price>3420 RUB</g:price>
+      <g:mpn>DM420, TB6600</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модель</g:attribute_name>
-        <g:attribute_value>TB6600, DM420</g:attribute_value>
+        <g:attribute_value>DM420, TB6600</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Типоразмер</g:attribute_name>
-        <g:attribute_value>57 мм</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Двигатель на фото</g:attribute_name>
-        <g:attribute_value>57HB56L4-30DB, 3,0 А, 1,2 Н·м</g:attribute_value>
+        <g:attribute_value>20, 35, 42, 57 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -4314,6 +4309,11 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Микрошаг</g:attribute_name>
         <g:attribute_value>200–6400 шагов/об</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Момент</g:attribute_name>
+        <g:attribute_value>0,02–2,2 Н·м (зависит от исполнения)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4444,28 +4444,33 @@
     </item>
     <item>
       <g:id>hj-679782117827</g:id>
-      <title>Серводвигатель 60/80/110/130 с драйвером, 200–400 Вт</title>
-      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект: серводвигатель с постоянными магнитами и медной обмоткой, драйвер. Типоразмер и мощность на выбор. Подбор по сериям 40, 60 и 80. Кабели распаиваются бесплатно, помогаем с подключением. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Серводвигатель 40/60/80 мм с драйвером: 100 Вт – 1 кВт</title>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект: серводвигатель с постоянными магнитами и медной обмоткой, драйвер. Типоразмер и мощность на выбор. Подбор по сериям 40, 60 и 80. Кабели распаиваются бесплатно, помогаем с подключением. Кроме комплектов доступны отдельно драйвер и кабели. Комплекты с тормозом рассчитаны на вертикальную установку. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/servodvigatel-60-80-110-130-s-drayverom-200-400-vt.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/hj-679782117827-2.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>3960 RUB</g:price>
+      <g:price>3240 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Мощность</g:attribute_name>
-        <g:attribute_value>400 Вт</g:attribute_value>
+        <g:attribute_value>100 Вт – 1 кВт</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Типоразмер</g:attribute_name>
-        <g:attribute_value>60 мм</g:attribute_value>
+        <g:attribute_value>40, 60, 80 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Серии</g:attribute_name>
         <g:attribute_value>40, 60, 80</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тормоз</g:attribute_name>
+        <g:attribute_value>есть комплекты с тормозом (для вертикальной установки)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4664,24 +4669,24 @@
     </item>
     <item>
       <g:id>hj-696860341868</g:id>
-      <title>Комплект: шаговый двигатель 20/28/35/42/57 и драйвер DM442</title>
-      <description>Комплект: шаговый двигатель 20, 28, 42 или 57 и драйвер DM442. Драйвер питается от DC 9–42 В, ток до 4,2 А, микрошаг до 25600 шагов на оборот. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Комплект: шаговый двигатель 20/28/35/42/57 и драйвер DM442/DM542S</title>
+      <description>Комплект: шаговый двигатель 20, 28, 42 или 57 и драйвер DM442. Драйвер питается от DC 9–42 В, ток до 4,2 А, микрошаг до 25600 шагов на оборот. Отдельно можно заказать драйвер DM422, драйвер TB6600 и кронштейн для двигателя 57. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/komplekt-shagovyy-dvigatel-20-28-35-42-57-i-drayver-dm442.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/komplekt-shagovyy-dvigatel-20-28-35-42-57-i-drayver-dm442.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>1620 RUB</g:price>
-      <g:mpn>DM442</g:mpn>
+      <g:price>2520 RUB</g:price>
+      <g:mpn>DM442, DM542S</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модель</g:attribute_name>
-        <g:attribute_value>DM442</g:attribute_value>
+        <g:attribute_value>DM442, DM542S</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Типоразмер</g:attribute_name>
-        <g:attribute_value>42 мм</g:attribute_value>
+        <g:attribute_value>20, 28, 35, 42, 57 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -4697,6 +4702,11 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Микрошаг</g:attribute_name>
         <g:attribute_value>до 25600 шагов/об</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Момент</g:attribute_name>
+        <g:attribute_value>0,02–2,6 Н·м (зависит от исполнения)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
