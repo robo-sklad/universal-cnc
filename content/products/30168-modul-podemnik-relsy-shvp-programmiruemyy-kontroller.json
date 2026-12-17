@@ -28,5 +28,6 @@
   "supplierUrl": "https://item.taobao.com/item.htm?id=638413854556",
   "packageWeight": 20.0,
   "costPrice": 22296,
-  "descriptionSource": "фото товара и название карточки (страница Taobao недоступна без входа)"
+  "descriptionSource": "фото товара и название карточки (страница Taobao недоступна без входа)",
+  "hidden": true
 }
