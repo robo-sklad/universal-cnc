@@ -2703,8 +2703,8 @@
     </item>
     <item>
       <g:id>hj-558723052681</g:id>
-      <title>Блок питания Mean Well SE-600-24: 24 В, 600 Вт, 25 А</title>
-      <description>Оригинальный блок питания Mean Well SE-600-24: выход 24 В, ток до 25 А, мощность 600 Вт, пульсации не более 150 мВ. Охлаждение встроенным вентилятором, есть ограничение пускового тока. Вход 90–132 или 180–264 В переменного тока (выбирается переключателем), 47–63 Гц. Защита от короткого замыкания, перегрузки, перенапряжения и перегрева. Размер 247×127×63,5 мм. Подходит для приводов, шпинделей и автоматики. Другие модели — по запросу. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Блок питания: 24/36/48 В, 450–1500 Вт</title>
+      <description>Импульсный блок питания для приводов, шпинделей и автоматики. Выходное напряжение (24, 36 или 48 В) и мощность (450, 600, 1000 или 1500 Вт) выбираются на этой странице. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/blok-pitaniya-mean-well-se-600-24-24-v-450-1500-vt.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/mean-well-se-600-24-oficialnoe-foto.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2713,28 +2713,13 @@
       <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Питание</g:attribute_name>
-        <g:attribute_value>24 В</g:attribute_value>
+        <g:attribute_name>Выходное напряжение</g:attribute_name>
+        <g:attribute_value>24 / 36 / 48 В (на выбор)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Мощность</g:attribute_name>
-        <g:attribute_value>600 Вт</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Выходной ток</g:attribute_name>
-        <g:attribute_value>25 А</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Вход</g:attribute_name>
-        <g:attribute_value>90–132 / 180–264 В AC, переключатель</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Размер</g:attribute_name>
-        <g:attribute_value>247×127×63,5 мм</g:attribute_value>
+        <g:attribute_value>450 / 600 / 1000 / 1500 Вт (на выбор)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -2877,8 +2862,8 @@
     </item>
     <item>
       <g:id>hj-562811159965</g:id>
-      <title>Планетарный редуктор PX (соосный) для двигателей 57–130</title>
-      <description>Соосный планетарный редуктор серии PX для шаговых, серво- и бесколлекторных двигателей типоразмеров 57, 86, 110 и 130. Шестерни с твёрдой поверхностью зубьев, жёсткая передача уменьшает люфт и обеспечивает стабильное увеличение момента. Одноступенчатые редукторы имеют передаточные числа от 1:4 до 1:10, есть двухступенчатые исполнения. На фото модели 57PX004N, 57PX016N, 57PX064N, 86PX003N и 110PX004N. Гарантия производителя 2 года. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Планетарный редуктор: соосный и угловой, для двигателей 42–130</title>
+      <description>Планетарный редуктор серии PX для шаговых, серво- и бесколлекторных двигателей типоразмеров 42, 57, 60, 86, 110 и 130, в соосном или угловом исполнении. Шестерни с твёрдой поверхностью зубьев, жёсткая передача уменьшает люфт и обеспечивает стабильное увеличение момента. Соосные редукторы выпускаются с 1, 2 или 3 ступенями, угловые — с 1 или 2 ступенями. Передаточное число указано у каждого варианта; нужное значение выбирается при заказе. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/planetarnyy-reduktor-90-uglovoy-dlya-dvigateley-57-130.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/planetarnyy-reduktor-90-uglovoy-dlya-dvigateley-57130.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2887,8 +2872,18 @@
       <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Типоразмер</g:attribute_name>
-        <g:attribute_value>57 мм</g:attribute_value>
+        <g:attribute_name>Исполнение</g:attribute_name>
+        <g:attribute_value>соосное или угловое (90°)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Двигатели</g:attribute_name>
+        <g:attribute_value>42, 57, 60 (серво), 86, 110, 130</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число ступеней</g:attribute_name>
+        <g:attribute_value>1, 2 или 3 (зависит от исполнения)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -2899,16 +2894,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Компоновка</g:attribute_name>
-        <g:attribute_value>соосная</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Передаточное число (1 ступень)</g:attribute_name>
-        <g:attribute_value>от 1:4 до 1:10</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -3244,18 +3229,18 @@
     </item>
     <item>
       <g:id>hj-579633753816</g:id>
-      <title>Мини-модуль CB: ШВП, линейная рельса, шаговый двигатель</title>
-      <description>Компактный модуль CB: ШВП на одной линейной рельсе и шаговый двигатель. Из модулей собирается крестовый стол для небольших перемещений и подъёма. Длина хода и схема сборки согласуются при заказе. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Крестовый стол XY: ШВП, линейные рельсы, шаговые двигатели, ходы 50×50–400×400 мм</title>
+      <description>Крестовый стол XY из компактных модулей CB: ШВП, линейные рельсы и шаговые двигатели, для небольших перемещений по двум осям. Ходы по осям выбираются на этой странице: от 50×50 до 400×400 мм. Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/mini-modul-cb-shvp-lineynaya-relsa-shagovyy-dvigatel.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/hj-579633753816.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>1980 RUB</g:price>
+      <g:price>12600 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Линейные модули и рабочие столы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Направляющие</g:attribute_name>
-        <g:attribute_value>одна линейная рельса</g:attribute_value>
+        <g:attribute_name>Ходы по осям</g:attribute_name>
+        <g:attribute_value>от 50×50 до 400×400 мм (на выбор)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
