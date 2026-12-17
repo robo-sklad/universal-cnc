@@ -232,6 +232,7 @@ function copySku(sku, btn) {
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }`;
 
+const fmtRubNb = n => Number(n).toLocaleString('ru-RU').replace(/[ \u00a0]/g, '\u00a0') + '\u00a0₽';
 const fmtRub = n => Number(n).toLocaleString('ru-RU').replace(/\u00a0/g, ' ') + ' ₽';
 const defaultVariant = variants => {
   if (!Array.isArray(variants) || !variants.length) return null;
@@ -863,7 +864,7 @@ function optionsBlockHtml(m) {
             </div>`).join('\n            ');
   const extras = (o.extras || []).length ? `<div class="opt-group" data-opt-extras>
                 <div class="opt-name">Дополнительно</div>
-                <div class="opt-values">${o.extras.map(x => `<button type="button" class="opt-chip" data-opt-extra="${esc(x.id)}" aria-pressed="false">+ ${esc(x.label)}${x.price ? ` <span class="opt-plus">+${fmtRub(x.price)}</span>` : ''}</button>`).join('')}</div>
+                <div class="opt-values">${o.extras.map(x => `<button type="button" class="opt-chip" data-opt-extra="${esc(x.id)}" aria-pressed="false">+ ${esc(x.label)}${x.price ? ` <span class="opt-plus">+${fmtRubNb(x.price)}</span>` : ''}</button>`).join('')}</div>
             </div>` : '';
   return `<div class="tb-options" data-options data-base-id="${esc(m.id)}" data-sku="${esc(m.sku)}" data-title="${esc(m.title)}" data-price="${esc(m.price)}" data-img="${esc(m.img || '')}" data-url="products/${esc(m.slug)}.html" data-groups="${esc(JSON.stringify(o.groups.map(g => ({ key: g.key, name: g.name, values: g.values }))))}" data-extras="${esc(JSON.stringify(o.extras || []))}" data-prices="${esc(JSON.stringify(o.prices || null))}">
             ${groups}
@@ -882,7 +883,7 @@ const OPTIONS_JS = `function cncInitOptions() {
   var price = parseFloat(root.getAttribute('data-price'));
   var prices = JSON.parse(root.getAttribute('data-prices') || 'null');
   var priceEl = document.querySelector('[data-opt-price]');
-  function fmtP(n) { return Number(n).toLocaleString('ru-RU').replace(/\u00a0/g, ' ') + ' ₽'; }
+  function fmtP(n) { return Number(n).toLocaleString('ru-RU').replace(/[ \u00a0]/g, '\u00a0') + '\u00a0₽'; }
   function comboKey() { return groups.map(function (g) { return sel[g.key] ? sel[g.key].id : null; }); }
   // есть ли модификация, где группа gi имеет значение vid, совместимая с уже выбранными в других группах
   function possible(gi, vid) {
@@ -1175,8 +1176,8 @@ ${opts ? `    <nav class="breadcrumbs" aria-label="Навигация"><a href="
             ${m.short && m.short !== m.title ? `<p class="tb-short">${esc(m.short)}</p>` : ''}
             ${skuLine(m.sku)}
             <div class="tb-pricebox">
-                <div class="machine-price" data-opt-price data-from="от ${fmtRub(m.price)}">от ${fmtRub(m.price)}</div>
-                <div class="tb-price-note" data-opt-pricenote>${opts.prices && Math.max(...optPrices(m)) !== m.price ? `Цена зависит от модификации: от ${fmtRub(m.price).replace(' ₽', '')} до ${fmtRub(Math.max(...optPrices(m)))}.` : ''}</div>
+                <div class="machine-price" data-opt-price data-from="от ${fmtRubNb(m.price)}">от ${fmtRubNb(m.price)}</div>
+                <div class="tb-price-note" data-opt-pricenote>${opts.prices && Math.max(...optPrices(m)) !== m.price ? `Цена зависит от модификации: от ${fmtRubNb(m.price).replace('\u00a0₽', '')} до ${fmtRubNb(Math.max(...optPrices(m)))}.` : ''}</div>
                 <div class="tb-selected" data-selected aria-live="polite">Выберите модификацию</div>
             </div>
             ${optionsBlockHtml(m)}

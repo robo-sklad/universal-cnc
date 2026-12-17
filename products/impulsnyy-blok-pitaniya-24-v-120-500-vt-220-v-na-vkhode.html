@@ -128,8 +128,8 @@
             <p class="tb-short">Блок питания для приводов и контроллеров: вход 220 В, выход 24 В постоянного тока, мощность на выбор от 120 до 500 Вт.</p>
             <div class="sku-line">Артикул: <span class="sku-code">30109</span> <button type="button" class="sku-copy" onclick="copySku('30109', this)" title="Скопировать артикул">Копировать</button></div>
             <div class="tb-pricebox">
-                <div class="machine-price" data-opt-price data-from="от 1 890 ₽">от 1 890 ₽</div>
-                <div class="tb-price-note" data-opt-pricenote>Цена зависит от модификации: от 1 890 до 3 600 ₽.</div>
+                <div class="machine-price" data-opt-price data-from="от 1 890 ₽">от 1 890 ₽</div>
+                <div class="tb-price-note" data-opt-pricenote>Цена зависит от модификации: от 1 890 до 3 600 ₽.</div>
                 <div class="tb-selected" data-selected aria-live="polite">Выберите модификацию</div>
             </div>
             <div class="tb-options" data-options data-base-id="hj-558367255900" data-sku="30109" data-title="Импульсный блок питания 24 В, 120–500 Вт (220 В на входе)" data-price="1890" data-img="images/products/impulsnyy-blok-pitaniya-24-v-120500-vt-220-v-na-vhode.jpg" data-url="products/impulsnyy-blok-pitaniya-24-v-120-500-vt-220-v-na-vkhode.html" data-groups="[{&quot;key&quot;:&quot;v&quot;,&quot;name&quot;:&quot;Мощность&quot;,&quot;values&quot;:[{&quot;id&quot;:&quot;w120&quot;,&quot;label&quot;:&quot;120 Вт&quot;,&quot;summary&quot;:&quot;мощность 120 Вт&quot;},{&quot;id&quot;:&quot;w240&quot;,&quot;label&quot;:&quot;240 Вт&quot;,&quot;summary&quot;:&quot;мощность 240 Вт&quot;},{&quot;id&quot;:&quot;w360&quot;,&quot;label&quot;:&quot;360 Вт&quot;,&quot;summary&quot;:&quot;мощность 360 Вт&quot;},{&quot;id&quot;:&quot;w500&quot;,&quot;label&quot;:&quot;500 Вт&quot;,&quot;summary&quot;:&quot;мощность 500 Вт&quot;}]}]" data-extras="[]" data-prices="{&quot;w120&quot;:1890,&quot;w240&quot;:2340,&quot;w360&quot;:2970,&quot;w500&quot;:3600}">
@@ -216,7 +216,7 @@ function cncInitOptions() {
   var price = parseFloat(root.getAttribute('data-price'));
   var prices = JSON.parse(root.getAttribute('data-prices') || 'null');
   var priceEl = document.querySelector('[data-opt-price]');
-  function fmtP(n) { return Number(n).toLocaleString('ru-RU').replace(/ /g, ' ') + ' ₽'; }
+  function fmtP(n) { return Number(n).toLocaleString('ru-RU').replace(/[  ]/g, ' ') + ' ₽'; }
   function comboKey() { return groups.map(function (g) { return sel[g.key] ? sel[g.key].id : null; }); }
   // есть ли модификация, где группа gi имеет значение vid, совместимая с уже выбранными в других группах
   function possible(gi, vid) {
