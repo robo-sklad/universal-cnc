@@ -471,7 +471,9 @@
     "Серия S, S100-3, S100-3.5": "S seriyasi, S100-3, S100-3.5",
     "Серия S, S125-5.5, S125-7.5": "S seriyasi, S125-5.5, S125-7.5",
     "2 — см. таблицу исполнений": "2 — versiyalar jadvaliga qarang",
-    "8 — см. таблицу исполнений": "8 — versiyalar jadvaliga qarang"
+    "8 — см. таблицу исполнений": "8 — versiyalar jadvaliga qarang",
+    "178 В или 220 В": "178 V yoki 220 V",
+    "Исполнение": "Bajarilishi"
   },
   "units": {
     "об/мин": "ayl/min",
