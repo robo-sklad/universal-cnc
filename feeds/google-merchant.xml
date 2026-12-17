@@ -3730,23 +3730,23 @@
     </item>
     <item>
       <g:id>hj-599683909169</g:id>
-      <title>Серводвигатель 60/80/110/130 с драйвером: 200 Вт – 3,8 кВт</title>
-      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект: серводвигатель переменного тока с драйвером. Мощность от 200 Вт до 3,8 кВт. Драйвер питается от AC 220 В, 50–60 Гц. Кабели длиной 3 м входят в комплект. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Серводвигатель 60–130 мм с драйвером: 200 Вт – 3,8 кВт</title>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект: серводвигатель переменного тока с драйвером. Мощность от 200 Вт до 3,8 кВт. Драйвер питается от AC 220 В, 50–60 Гц. Кабели длиной 3 м входят в комплект. Типоразмер, мощность и обороты двигателя выбираются из списка; для двигателей можно заказать встроенный тормоз. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/servodvigatel-60-80-110-130-s-drayverom-200-vt-2-3-kvt.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/clean-30150-servodvigatel-60-80-110-130-s-drayverom-.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>10800 RUB</g:price>
+      <g:price>15300 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Мощность</g:attribute_name>
-        <g:attribute_value>200 Вт</g:attribute_value>
+        <g:attribute_value>200 Вт – 3,8 кВт</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Типоразмер</g:attribute_name>
-        <g:attribute_value>60 мм</g:attribute_value>
+        <g:attribute_value>60, 80, 90, 110, 130 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -3755,13 +3755,13 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Ряд мощностей на фото</g:attribute_name>
-        <g:attribute_value>200 Вт – 3,8 кВт</g:attribute_value>
+        <g:attribute_name>Кабели</g:attribute_name>
+        <g:attribute_value>3 м в комплекте</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Кабели</g:attribute_name>
-        <g:attribute_value>3 м в комплекте</g:attribute_value>
+        <g:attribute_name>Энкодер</g:attribute_name>
+        <g:attribute_value>оптический, 2500 линий</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -4866,7 +4866,7 @@
     <item>
       <g:id>hj-726817518815</g:id>
       <title>Серводвигатель 130, 850 Вт – 2,3 кВт, 220 В, с драйвером</title>
-      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект: серводвигатель переменного тока 130 с драйвером, питание 220 В. Гарантия производителя 2 года. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Комплект: серводвигатель переменного тока 130 с драйвером, питание 220 В. Гарантия производителя 2 года. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/servodvigatel-130-850-vt-2-3-kvt-220-v-s-drayverom.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/servodvigatel-130-850-vt-2-3-kvt-220-v-s-drayverom.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -4881,7 +4881,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Мощность</g:attribute_name>
-        <g:attribute_value>850 Вт</g:attribute_value>
+        <g:attribute_value>850 Вт – 2,3 кВт</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -4892,6 +4892,16 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Гарантия производителя</g:attribute_name>
         <g:attribute_value>2 года</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Энкодер</g:attribute_name>
+        <g:attribute_value>абсолютный однооборотный, 17 бит</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>двигатель, драйвер, силовой кабель и кабель энкодера по 3 м, сигнальный кабель 1,5 м</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -6942,12 +6952,12 @@
     <item>
       <g:id>hj-800377651102</g:id>
       <title>Линейный двигатель на ШВП: 20/28/35/42/57/86, ход 100–300 мм</title>
-      <description>Линейный привод со встроенной шарико-винтовой парой: гайка вращается вместе с ротором, вал выдвигается поступательно. ШВП даёт меньший люфт и выше КПД, чем трапецеидальный винт. Доступны винты 0601, 0802, 1204, 1605 и 1610 для типоразмеров от 20 до 86 мм. Ход 100–300 мм, шаг 1,8°, класс изоляции B. Подходит для точной подачи, дозаторов, юстировочных узлов и компактных осей. Цена указана за базовый вариант — двигатель 20×30 с ШВП 0601 и ходом 100 мм.</description>
+      <description>Линейный привод со встроенной шарико-винтовой парой: гайка вращается вместе с ротором, вал выдвигается поступательно. ШВП даёт меньший люфт и выше КПД, чем трапецеидальный винт. Доступны винты 0601, 0802, 1204, 1210, 1605, 1610, 2005 и 2010 для типоразмеров от 20 до 86 мм. Шаг 1,8°, класс изоляции B. Подходит для точной подачи, дозаторов, юстировочных узлов и компактных осей. Типоразмер двигателя и винт выбираются на этой странице — цена пересчитывается для выбранного исполнения. Точную длину хода в пределах диапазона и шаг винта уточняем при заказе.</description>
       <link>https://чпу-склад.рф/products/lineynyy-dvigatel-shvp-20-28-35-42-57-86.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/lineynyy-dvigatel-shvp-20-28-35-42-57-86.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>2940 RUB</g:price>
+      <g:price>3420 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -6957,12 +6967,12 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Винт</g:attribute_name>
-        <g:attribute_value>ШВП 0601 / 0802 / 1204 / 1605 / 1610</g:attribute_value>
+        <g:attribute_value>ШВП 0601 / 0802 / 1204 / 1210 / 1605 / 1610 / 2005 / 2010</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Ход</g:attribute_name>
-        <g:attribute_value>100–300 мм</g:attribute_value>
+        <g:attribute_value>до 300 мм (зависит от исполнения)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
