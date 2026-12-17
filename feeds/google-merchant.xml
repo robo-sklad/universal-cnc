@@ -2858,8 +2858,8 @@
     </item>
     <item>
       <g:id>hj-558723052681</g:id>
-      <title>Блок питания Mean Well SE-600-24: 24 В, 450–1500 Вт</title>
-      <description>Оригинальный блок питания Mean Well SE-600-24: выход 24 В, ток до 25 А, мощность 600 Вт, пульсации не более 150 мВ. Охлаждение встроенным вентилятором, есть ограничение пускового тока. Вход 90–132 или 180–264 В переменного тока (выбирается переключателем), 47–63 Гц. Защита от короткого замыкания, перегрузки, перенапряжения и перегрева. Размер 247×127×63,5 мм. Подходит для приводов, шпинделей и автоматики. На фото продавца показана серия на 24–48 В и 450–1500 Вт: другие модели — по запросу. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Блок питания Mean Well SE-600-24: 24 В, 600 Вт, 25 А</title>
+      <description>Оригинальный блок питания Mean Well SE-600-24: выход 24 В, ток до 25 А, мощность 600 Вт, пульсации не более 150 мВ. Охлаждение встроенным вентилятором, есть ограничение пускового тока. Вход 90–132 или 180–264 В переменного тока (выбирается переключателем), 47–63 Гц. Защита от короткого замыкания, перегрузки, перенапряжения и перегрева. Размер 247×127×63,5 мм. Подходит для приводов, шпинделей и автоматики. Другие модели — по запросу. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
       <link>https://чпу-склад.рф/products/blok-pitaniya-mean-well-se-600-24-24-v-450-1500-vt.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/mean-well-se-600-24-oficialnoe-foto.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -2875,11 +2875,6 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Мощность</g:attribute_name>
         <g:attribute_value>600 Вт</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Серия</g:attribute_name>
-        <g:attribute_value>выход 24–48 В, 450–1500 Вт</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -3746,29 +3741,24 @@
     </item>
     <item>
       <g:id>hj-587185850539</g:id>
-      <title>Контроллер ЧПУ CM40L (TC55V, HJ40D): 1–4 оси, программируемый</title>
+      <title>Контроллер ЧПУ HJ40L: 1–4 оси, программируемый</title>
       <description>Контроллер ЧПУ (блок управления станком). Программируемый контроллер движения HJ40L для шаговых и серводвигателей: от 1 до 4 осей, генератор импульсов, регулировка скорости. Цветной экран 3,5 дюйма, программирование с подсказками. 16 входов и 8 выходов, интерфейсы USB и RS485 (совместим с ПЛК). Дискретность 0,001 мм, диапазон координат ±99999,999 мм. Работает в автоматическом и ручном режимах, питание 24 В постоянного тока. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
       <link>https://чпу-склад.рф/products/kontroller-cm40l-tc55v-hj40d-1-4-osi-programmiruemyy.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/kontroller-cm40l-tc55v-hj40d-14-osi-programmiruemyy.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>5760 RUB</g:price>
-      <g:mpn>CM40L, TC55V, HJ40D</g:mpn>
+      <g:mpn>HJ40L</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модель</g:attribute_name>
-        <g:attribute_value>CM40L, TC55V, HJ40D</g:attribute_value>
+        <g:attribute_value>HJ40L</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Входы/выходы</g:attribute_name>
         <g:attribute_value>16 / 8</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Модель на фото</g:attribute_name>
-        <g:attribute_value>HJ40L</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
