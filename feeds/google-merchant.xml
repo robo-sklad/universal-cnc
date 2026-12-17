@@ -1922,6 +1922,314 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>laser-atomstack-a10-pro-v2</g:id>
+      <title>Диодный лазерный гравер ATOMSTACK A10 Pro V2, 10 Вт</title>
+      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. ATOMSTACK A10 Pro V2 — настольный диодный лазерный гравер с выходной мощностью излучения 10 Вт и рабочим полем около 400 × 365 мм. Он подходит для гравировки и резки дерева, фанеры, бамбука, картона, кожи и тёмного акрила, а также для маркировки анодированного алюминия и окрашенного металла. Рама собрана из алюминиевого профиля, каретки идут по направляющим на роликах, на осях стоят концевые выключатели — после включения гравер сам находит начало координат. Блок управления с кнопкой питания и аварийной остановкой встроен в переднюю балку. Фокус выставляется вручную по высоте лазерного модуля. Скорость перемещения — до 400 мм/с, точность гравировки 0,02 мм, пятно лазера 0,06 × 0,08 мм. Гравер подключается к компьютеру по USB или по Wi-Fi 2,4 ГГц и работает с LightBurn, LaserGRBL и фирменной программой AtomStack; задания можно запускать и с телефона через приложение. По данным производителя за несколько проходов модуль режет дерево толщиной до 12 мм и тёмный акрил до 10 мм. Габариты рамы — примерно 565 × 580 мм, вес — 6 кг, поэтому гравер легко ставится на верстак или стол. Для работы с лазером нужны защитные очки и проветривание помещения.</description>
+      <link>https://чпу-склад.рф/products/lazernyj-graver-atomstack-a10-pro-v2-10vt.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/atomstack-a10-pro-v2.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/atomstack-a10-pro-v2-razmery.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/atomstack-a10-pro-v2-portal.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/atomstack-a10-pro-v2-korpus.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>29900 RUB</g:price>
+      <g:brand>ATOMSTACK</g:brand>
+      <g:mpn>A10 Pro V2</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Лазерные граверы и маркеры</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>ATOMSTACK A10 Pro V2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходная мощность лазера</g:attribute_name>
+        <g:attribute_value>10 Вт (диодный)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина волны</g:attribute_name>
+        <g:attribute_value>455 ± 5 нм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>400 × 365 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальная скорость</g:attribute_name>
+        <g:attribute_value>400 мм/с</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Программы</g:attribute_name>
+        <g:attribute_value>LightBurn, AtomStack Studio</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес нетто</g:attribute_name>
+        <g:attribute_value>6 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Потребляемая мощность</g:attribute_name>
+        <g:attribute_value>50 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пятно лазера</g:attribute_name>
+        <g:attribute_value>0,06 × 0,08 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подключение</g:attribute_name>
+        <g:attribute_value>USB, Wi-Fi 2,4 ГГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты</g:attribute_name>
+        <g:attribute_value>565 × 580 × 193 мм</g:attribute_value>
+      </g:product_detail>
+    </item>
+    <item>
+      <g:id>laser-atomstack-a20-pro-v2</g:id>
+      <title>Диодный лазерный гравер ATOMSTACK A20 Pro V2, 20 Вт</title>
+      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. ATOMSTACK A20 Pro V2 — настольный диодный лазерный гравер с выходной мощностью излучения 20 Вт и рабочим полем 400 × 365 мм. Вдвое более мощный модуль, чем у A10, позволяет резать материал толще и за меньшее число проходов: дерево, фанеру, картон, кожу, тёмный акрил, а также наносить гравировку на окрашенный и анодированный металл, керамику и шифер. Рама из алюминиевого профиля с направляющими на роликах, на осях — концевые выключатели. В блок управления на передней балке встроены выключатель питания и кнопка аварийной остановки. Крестообразный указатель помогает точно выставить заготовку перед запуском. Гравер следит за безопасностью: при наклоне больше 15° срабатывает сигнал опрокидывания, датчик пламени останавливает работу при возгорании, а после остановки задание можно продолжить с того же места. Пятно лазера — 0,08 × 0,10 мм, точность гравировки — 0,02 мм, скорость — до 400 мм/с. Управление — по USB или Wi-Fi 2,4 ГГц из LightBurn, LaserGRBL, программы AtomStack для компьютера или с телефона через приложение. Поддерживаются JPG, PNG, BMP, SVG, PDF, DXF и G-код. Габариты рамы — примерно 565 × 580 мм, вес — 6 кг. Работать с гравером нужно в защитных очках и с вытяжкой.</description>
+      <link>https://чпу-склад.рф/products/lazernyj-graver-atomstack-a20-pro-v2-20vt.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/atomstack-a20-pro-v2.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/atomstack-a20-pro-v2-razmery.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/atomstack-a20-pro-v2-portal.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/atomstack-a20-pro-v2-korpus.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>48900 RUB</g:price>
+      <g:brand>ATOMSTACK</g:brand>
+      <g:mpn>A20 Pro V2</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Лазерные граверы и маркеры</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>ATOMSTACK A20 Pro V2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходная мощность лазера</g:attribute_name>
+        <g:attribute_value>20 Вт (диодный)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Потребляемая мощность</g:attribute_name>
+        <g:attribute_value>120 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина волны</g:attribute_name>
+        <g:attribute_value>455 ± 5 нм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>400 × 365 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальная скорость</g:attribute_name>
+        <g:attribute_value>400 мм/с</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пятно лазера</g:attribute_name>
+        <g:attribute_value>0,08 × 0,10 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подключение</g:attribute_name>
+        <g:attribute_value>USB, Wi-Fi 2,4 ГГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Программы</g:attribute_name>
+        <g:attribute_value>LightBurn, LaserGRBL, AtomStack</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес нетто</g:attribute_name>
+        <g:attribute_value>6 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты</g:attribute_name>
+        <g:attribute_value>565 × 580 × 193 мм</g:attribute_value>
+      </g:product_detail>
+    </item>
+    <item>
+      <g:id>controller-richauto-a11e</g:id>
+      <title>Автономный DSP-контроллер ЧПУ RichAuto A11E (3 оси, полный комплект)</title>
+      <description>Контроллер ЧПУ (блок управления станком). RichAuto A11E — автономная система управления для фрезерных и гравировальных станков с ЧПУ на 3 оси. Станок работает без компьютера: управляющая программа копируется на флешку, флешка вставляется в пульт, а дальше всё управление — привязка нуля, запуск, пауза и продолжение — идёт с кнопок пульта. Комплект состоит из ручного пульта с экраном 128 × 64 и клавиатурой, интерфейсной платы, которая ставится в электрошкаф станка, кабеля 50 pin между ними и USB-кабеля. К плате подключаются драйверы шаговых двигателей или сервоприводов по сигналам «импульс/направление», датчики нуля, концевики, датчик длины инструмента, аварийная кнопка и управление шпинделем с тремя ступенями скорости. Внутри — процессор DSP и 512 МБ памяти, частота импульсов до 1 МГц, минимальный шаг ввода 0,001 мм, линейная, круговая и сплайновая интерполяция. Контроллер помнит положение при отключении питания и умеет продолжить обработку с места остановки, поддерживает программные и аппаратные ограничения хода. A11E широко используется на фрезерных станках по дереву, пластику и рекламным материалам, а также на станках плазменной и газовой резки. Это удобная замена компьютера со стойкой ЧПУ в цеху: пульт на кабеле можно держать в руке рядом со станком.</description>
+      <link>https://чпу-склад.рф/products/kontroller-dsp-richauto-a11e.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/richauto-a11e-komplekt.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/richauto-a11e-pult.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/richauto-a11e-plata.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/richauto-a11e-ustanovka.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>35900 RUB</g:price>
+      <g:brand>RichAuto</g:brand>
+      <g:mpn>A11E</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>RichAuto A11E</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Количество осей</g:attribute_name>
+        <g:attribute_value>3</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Встроенная память</g:attribute_name>
+        <g:attribute_value>512 МБ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран</g:attribute_name>
+        <g:attribute_value>LCD 128 × 64</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Форматы файлов</g:attribute_name>
+        <g:attribute_value>G-код, PLT</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Загрузка файлов</g:attribute_name>
+        <g:attribute_value>USB-накопитель</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Двигатели</g:attribute_name>
+        <g:attribute_value>шаговые и серво (STEP/DIR)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплектация</g:attribute_name>
+        <g:attribute_value>пульт, интерфейсная плата, кабель 50 pin, USB-кабель</g:attribute_value>
+      </g:product_detail>
+    </item>
+    <item>
+      <g:id>controller-ddcs-v3-1</g:id>
+      <title>Автономный контроллер ЧПУ DDCS V3.1, 4 оси</title>
+      <description>Контроллер ЧПУ (блок управления станком). DDCS V3.1 от Digital Dream — автономный контроллер для фрезерных и гравировальных станков на 3 или 4 оси. Он заменяет компьютер с программой управления: G-код загружается с USB-флешки, а станок настраивается и управляется с кнопок на передней панели. Четвёртая ось позволяет подключить поворотную ось. На передней панели — цветной экран 5″ и 17 кнопок, на задней — основной разъём DB37 для драйверов и датчиков, разъём DB15 для электронного маховика (MPG), USB-порт для флешки и клеммы для внешних кнопок «Пуск», «Пауза» и аварийной остановки. Корпус рассчитан на установку в панель электрошкафа. Контроллер построен на процессоре ARM9 и ПЛИС, выдаёт импульсы до 500 кГц на ось и подходит как для шаговых драйверов, так и для сервоприводов. Есть 16 оптоизолированных входов (концевики, датчики нуля, датчик инструмента) и 3 выхода, шпиндель управляется сигналом 0–10 В. Концевые датчики нужны типа NPN. Для питания нужны два отдельных источника 24 В не менее 0,5 А: один для логики, другой для входов и выходов. Контроллер поддерживает продолжение обработки после остановки и работу с маховиком, параметры можно сохранять и переносить файлом настроек.</description>
+      <link>https://чпу-склад.рф/products/avtonomnyj-kontroller-ddcs-v3-1-4-osi.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ddcs-v3-1.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/ddcs-v3-1-sboku.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/ddcs-v3-1-razemy.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/ddcs-v3-1-komplekt.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>27900 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>DDCS V3.1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Количество осей</g:attribute_name>
+        <g:attribute_value>4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Формат файлов</g:attribute_name>
+        <g:attribute_value>G-код</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Импульсный выход</g:attribute_name>
+        <g:attribute_value>до 500 кГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Работа</g:attribute_name>
+        <g:attribute_value>автономно, без ПК</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран</g:attribute_name>
+        <g:attribute_value>TFT 5″, 480 × 272</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24 В</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>co2-ruida-rdc6445g</g:id>
+      <title>Контроллер Ruida RDC6445G для CO2-лазерных станков</title>
+      <description>Запчасти и комплектующие для CO2-лазерного станка. Ruida RDC6445G — система управления для CO2-лазерных станков резки и гравировки. Комплект состоит из панели оператора с цветным экраном 5″ и кнопками и основной платы, которая ставится в электрошкаф станка. Это один из самых распространённых контроллеров на лазерных станках, поэтому он подходит для замены вышедшей из строя системы или модернизации старого станка. Контроллер управляет 4 осями и двумя лазерными каналами с независимой регулировкой мощности, работает с CO2 стеклянными и RF-трубками и УФ-лазерами. Поддерживается станок с одной или двумя головами, синхронная работа двух голов, сегментная резка широких листов, подача материала по оси U и режим поворотного устройства для гравировки цилиндров. Файлы передаются по Ethernet или USB из RDWorks V8 (также контроллер поддерживает LightBurn) или запускаются с флешки без компьютера. Прямо на панели можно поменять параметры файла, посмотреть время обработки и траекторию, выставить фокус. После пропадания питания работу можно продолжить с места остановки. Питание — 24 В, 2 А, выходы на драйверы двигателей оптоизолированы (импульс/направление), есть вход защиты по воде и выход разрешения лазера. Размеры панели — 199,5 × 124,5 × 42,1 мм, платы — 180 × 116,6 × 33,1 мм. Дополнительно к контроллеру выпускаются беспроводной пульт и модуль Wi-Fi.</description>
+      <link>https://чпу-склад.рф/products/kontroller-ruida-rdc6445g.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ruida-rdc6445g.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/ruida-rdc6445g-panel.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/ruida-rdc6445g-plata.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>31500 RUB</g:price>
+      <g:brand>Ruida</g:brand>
+      <g:mpn>RDC6445G</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Запчасти для CO2-лазеров</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>RDC6445G</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Назначение</g:attribute_name>
+        <g:attribute_value>CO2-лазерные станки резки и гравировки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подключение</g:attribute_name>
+        <g:attribute_value>USB, Ethernet</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Программы</g:attribute_name>
+        <g:attribute_value>RDWorks, LightBurn</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран</g:attribute_name>
+        <g:attribute_value>5″, 854 × 480</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Встроенная память</g:attribute_name>
+        <g:attribute_value>128 МБ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24 В, 2 А</g:attribute_value>
+      </g:product_detail>
+    </item>
+    <item>
       <g:id>usluga-aktivacii-rtcp-ps070z301</g:id>
       <title>Активация RTCP для контроллера ЧПУ PS070Z301</title>
       <description>Услуга активации функций RTCP и 3+2 для автономного контроллера ЧПУ PS070Z301 на 3, 4 или 5 осей. Активация выполняется через продавца после покупки контроллера. Оформите услугу вместе с контроллером или после его покупки. В заказе укажите комплектацию контроллера (экран, маховик, карта памяти), чтобы услугу можно было сопоставить с нужной конфигурацией.</description>
