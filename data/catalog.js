@@ -14,65 +14,19 @@ var MACHINES = [
   { id: 'cnc-3040', sku: '10001', slug: 'cnc-3040', title: 'Станок ЧПУ 3040, 1500 Вт', short: 'Настольный фрезерно-гравировальный станок, рабочее поле 300×400×100 мм', price: 199000, cat: 'machines', img: 'equipment-data/cnc-3040/main.jpg', link: 'machines/cnc-3040.html', techLink: 'equipment/cnc-3040.html', description: [
       'Настольный фрезерно-гравировальный станок с ЧПУ. Рабочее поле 300×400×100 мм, шпиндель 1500 Вт с водяным охлаждением.',
       'Управление программой CNCV4 или OpenBuilds CONTROL. Подходит для мастерской и малого производства: дерево, фанера, акрил, ПВХ, алюминий и цветные металлы.'
-    ], specs: { workArea: '300 × 400 × 100 мм', spindlePower: '1500 Вт (водяное охлаждение)', rpm: 'до 24 000 об/мин', cooling: 'водяное', drive: 'ШВП (шарико-винтовая передача)', rails: 'профильные рельсы', control: 'программа CNCV4', materials: 'дерево, фанера, акрил, ПВХ, алюминий, цветные металлы', weightPacked: '≈ 52 кг' }, photos: [
-      'equipment-data/cnc-3040/main.jpg',
-      'equipment-data/cnc-3040/photo-2.jpg',
-      'equipment-data/cnc-3040/photo-3.jpg',
-      'equipment-data/cnc-3040/photo-4.jpg',
-      'equipment-data/cnc-3040/photo-5.jpg',
-      'equipment-data/cnc-3040/photo-6.jpg',
-      'equipment-data/cnc-3040/photo-7.jpg',
-      'equipment-data/cnc-3040/photo-8.jpg',
-      'equipment-data/cnc-3040/photo-9.jpg',
-      'equipment-data/cnc-3040/photo-10.jpg',
-      'equipment-data/cnc-3040/photo-11.jpg'
-    ], sections: [
-      { id: 'foto', title: 'Фотографии и узлы', paragraphs: [
-          'В галерее: общий вид станка, механика (профильные рельсы, шарико-винтовые передачи, Т-образный паз стола), привод оси Z, водоохлаждаемый шпиндель 80 мм, арматура и фиксаторы, схема подключения водяного насоса, мобильное устройство как пульт управления и примеры обработанных изделий. Фото — из карточек этого станка в магазине продавца на Ozon.'
-        ] },
-      { id: 'razmery-chertezhi', title: 'Размеры и чертежи', paragraphs: [
-          'Размеры по данным карточки станка на Ozon (модель 3040, шпиндель 1,5 кВт) и техническому паспорту линейки.'
-        ], table: [
-          [
-            'Рабочее поле (X × Y × Z)',
-            '300 × 400 × 100 мм'
-          ],
-          [
-            'Сечение рельс и ШВП (фото Ozon)',
-            'X — 25 мм, ШВП 1605; Y — 20 мм, ШВП 1605; Z — 15 мм, ШВП 1204'
-          ],
-          [
-            'Цанга шпинделя',
-            'ER11'
-          ],
-          [
-            'Вес с упаковкой',
-            '≈ 52 кг'
-          ]
-        ] },
-      { id: 'elektronika', title: 'Электроника и управление', items: [
-          { lead: 'Шпиндель:', text: '1500 Вт, водяное охлаждение, до 24 000 об/мин.' },
-          { lead: 'Управление:', text: 'программа CNCV4 или OpenBuilds CONTROL, подключение по USB.' },
-          { lead: 'Охлаждение:', text: 'водяной насос, устанавливается ниже уровня воды (схема в галерее).' }
-        ] }
-    ] },
-  { id: 'cnc-4060', sku: '10002', slug: 'cnc-4060', title: 'Станок ЧПУ 4060, 1500 Вт', short: 'Настольный фрезерно-гравировальный станок, рабочее поле 400×600×120 мм', price: 239000, cat: 'machines', img: 'equipment-data/cnc-4060/main.jpg', link: 'machines/cnc-4060.html', techLink: 'equipment/cnc-3040.html', description: [
+    ], specs: { workArea: '300 × 400 × 100 мм', spindlePower: '1500 Вт (водяное охлаждение)', rpm: 'до 24 000 об/мин', cooling: 'водяное', drive: 'ШВП (шарико-винтовая передача)', rails: 'профильные рельсы', control: 'программа CNCV4', materials: 'дерево, фанера, акрил, ПВХ, алюминий, цветные металлы', weightPacked: '≈ 52 кг' } },
+  { id: 'cnc-4060', sku: '10002', slug: 'cnc-4060', title: 'Станок ЧПУ 4060, 1500 Вт', short: 'Настольный фрезерно-гравировальный станок, рабочее поле 400×600×120 мм', price: 239000, cat: 'machines', img: 'equipment-data/cnc-4060/photo-3.jpg', link: 'machines/cnc-4060.html', techLink: 'equipment/cnc-3040.html', description: [
       'Настольный фрезерно-гравировальный станок с ЧПУ. Рабочее поле 400×600×120 мм, шпиндель 1500 Вт с водяным охлаждением.',
       'Управление программой CNCV4 или OpenBuilds CONTROL. Та же линейка, что и станок ЧПУ 3040, с увеличенным рабочим полем.'
     ], specs: { workArea: '400 × 600 × 120 мм', spindlePower: '1500 Вт (водяное охлаждение)', rpm: 'до 24 000 об/мин', cooling: 'водяное', drive: 'ШВП (шарико-винтовая передача)', rails: 'профильные рельсы, двойной привод портала', control: 'программа CNCV4', materials: 'дерево, фанера, акрил, ПВХ, алюминий, цветные металлы', weightPacked: '≈ 62 кг', machineDims: '840 × 650 × 500 мм' }, photos: [
-      'equipment-data/cnc-4060/main.jpg',
-      'equipment-data/cnc-4060/photo-2.jpg',
       'equipment-data/cnc-4060/photo-3.jpg',
+      'equipment-data/cnc-4060/photo-2.jpg',
       'equipment-data/cnc-4060/photo-4.jpg',
       'equipment-data/cnc-4060/photo-5.jpg',
-      'equipment-data/cnc-4060/photo-6.jpg',
-      'equipment-data/cnc-4060/photo-7.jpg',
-      'equipment-data/cnc-4060/photo-8.jpg',
-      'equipment-data/cnc-4060/photo-9.jpg',
-      'equipment-data/cnc-4060/photo-10.jpg'
+      'equipment-data/cnc-4060/photo-6.jpg'
     ], sections: [
       { id: 'foto', title: 'Фотографии и узлы', paragraphs: [
-          'В галерее: общий вид, преимущества конструкции, направляющие — рельсы, привод, ШВП, профиль Т-паз, двойной привод портала, водоохлаждаемый шпиндель 80 мм, схема водяного насоса, реальные фото узлов и таблица параметров модели 4060-15H. Фото — из карточек этого станка в магазине продавца на Ozon.'
+          'В галерее: общий вид станка, вид спереди со шпинделем и порталом, направляющие — рельсы, привод, ШВП и кабель-канал, водоохлаждаемый шпиндель 80 мм в зажиме, схема подключения водяного насоса. Рекламные надписи с фотографий убраны.'
         ] },
       { id: 'razmery-chertezhi', title: 'Размеры и чертежи', paragraphs: [
           'Размеры по карточке модели 4060-15H на Ozon и техническому паспорту линейки.'
@@ -127,7 +81,6 @@ var MACHINES = [
       'Управление — автономный контроллер Weihong / DSP, MACH3 или управляющий промышленный ПК с предустановленной системой ЧПУ (для Weihong входит в комплект). Полное техническое описание — в паспорте (PDF) ниже.'
     ], specs: { workArea: '600 × 900 × 130 мм', spindlePower: '2200 Вт (водяное охлаждение), цанга ER20', rpm: 'от 2 000 до 24 000 об/мин', cooling: 'водяное, две погружные помпы', drive: 'гибридные серводвигатели 3,0 Н·м с обратной связью + ШВП 2010', rails: 'квадратные линейные рельсы 20 мм, усиленные каретки', control: 'Weihong / DSP, MACH3 или промышленный ПК', materials: 'дерево, фанера, МДФ, акрил, ПВХ, алюминий, цветные металлы', weightPacked: '≈ 210 кг (с упаковкой)', machineDims: '1256 × 1048 × 758 мм', packageDims: '1380 × 1100 × 950 мм' }, photos: [
       'equipment-data/cnc-6090fx/main.jpg',
-      'equipment-data/cnc-6090fx/photo-2.jpg',
       'equipment-data/cnc-6090fx/photo-3.jpg',
       'equipment-data/cnc-6090fx/photo-4.jpg',
       'equipment-data/cnc-6090fx/photo-5.jpg',
@@ -217,7 +170,6 @@ var MACHINES = [
   { id: 'xhorse-xm100', sku: '10008', slug: 'xhorse-xm100', title: 'Пятиосевой станок Xhorse3D XM100', short: 'Настольный пятиосевой центр с RTCP и автосменой инструмента — в настольном классе таких единицы', priceOnRequest: true, cat: 'machines', img: 'equipment-data/xhorse-xm100/photo-1.jpg', photos: [
       'equipment-data/xhorse-xm100/photo-1.jpg',
       'equipment-data/xhorse-xm100/photo-2.jpg',
-      'equipment-data/xhorse-xm100/photo-3.jpg',
       'equipment-data/xhorse-xm100/photo-4.jpg',
       'equipment-data/xhorse-xm100/photo-5.jpg',
       'equipment-data/xhorse-xm100/photo-6.jpg',
@@ -289,8 +241,6 @@ var MACHINES = [
     ], specs: { control: 'RTCP, 5 осей, автосмена инструмента', cooling: 'водяное охлаждение шпинделя', materials: 'алюминий, латунь, медь, пластик, дерево', power: '220 В' } },
   { id: 'xhorse-wm100', sku: '10010', slug: 'xhorse-wm100', title: 'Пятиосевой станок Xhorse3D WM100', short: 'Пятиосевой настольный центр WM100 — водяное охлаждение и тот же формат «станок на верстак»', priceOnRequest: true, cat: 'machines', img: 'equipment-data/xhorse-wm100/photo-1.jpg', photos: [
       'equipment-data/xhorse-wm100/photo-1.jpg',
-      'equipment-data/xhorse-wm100/photo-2.jpg',
-      'equipment-data/xhorse-wm100/photo-3.jpg',
       'equipment-data/xhorse-wm100/photo-4.jpg',
       'equipment-data/xhorse-wm100/photo-5.jpg',
       'equipment-data/xhorse-wm100/photo-6.jpg',
@@ -381,13 +331,8 @@ var MACHINES = [
     ], specs: { control: 'RTCP, 3+2, 5 осей', power: '220 В' } },
   { id: 'zhuotian-t20', sku: '10014', slug: 'zhuotian-t20', title: 'Пятиосевой станок Zhuotian T20', short: 'Пять осей, сухая и мокрая обработка, магазин на 12 инструментов — зуботехника и мелкая ювелирка', priceOnRequest: true, cat: 'machines', img: 'equipment-data/zhuotian-t20/photo-1.jpg', photos: [
       'equipment-data/zhuotian-t20/photo-1.jpg',
-      'equipment-data/zhuotian-t20/photo-2.jpg',
-      'equipment-data/zhuotian-t20/photo-3.jpg',
-      'equipment-data/zhuotian-t20/photo-4.jpg',
-      'equipment-data/zhuotian-t20/photo-5.jpg',
       'equipment-data/zhuotian-t20/photo-6.jpg',
       'equipment-data/zhuotian-t20/photo-7.jpg',
-      'equipment-data/zhuotian-t20/photo-8.jpg',
       'equipment-data/zhuotian-t20/photo-9.jpg',
       'equipment-data/zhuotian-t20/photo-10.jpg',
       'equipment-data/zhuotian-t20/photo-11.jpg'
@@ -454,9 +399,6 @@ var MACHINES = [
     ], specs: { control: 'магазин на 8 инструментов', materials: 'алюминий, сталь, латунь, пластик', power: '220 В' } },
   { id: 'yunjia-p53', sku: '10016', slug: 'yunjia-p53', title: 'Пятиосевой фрезер Yunjia P53', short: 'Пятиосевой фрезер для циркония с лицензионным ПО и пылесосом в комплекте', priceOnRequest: true, cat: 'machines', img: 'equipment-data/yunjia-p53/photo-1.jpg', photos: [
       'equipment-data/yunjia-p53/photo-1.jpg',
-      'equipment-data/yunjia-p53/photo-2.jpg',
-      'equipment-data/yunjia-p53/photo-3.jpg',
-      'equipment-data/yunjia-p53/photo-4.jpg',
       'equipment-data/yunjia-p53/photo-5.jpg',
       'equipment-data/yunjia-p53/photo-6.jpg',
       'equipment-data/yunjia-p53/photo-7.jpg',
