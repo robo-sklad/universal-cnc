@@ -107,52 +107,155 @@
 10107;Станок;"Универсальный фрезерный станок Jinghui JONHV-8012, 3 кВт × 2 + 5,5 кВт × 1, три инструмента, вакуумный стол";universalnyy-frezernyy-stanok-jinghui-jonhv-8012-3-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-8012-3-kvt-2.html
 10108;Станок;"Универсальный фрезерный станок Jinghui JONHV-9015, 2,2 кВт × 2";universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt-2.html
 10109;Станок;"Универсальный фрезерный станок Jinghui JONHV-9015, 2,2 кВт × 2 (исполнение 2)";universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt-3;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt-3.html
-10200;Станок;Токарный станок CTMACH CT6125;ctmach-ct6125;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6125.html
-10201;Станок;Токарный станок CTMACH W20/W30;ctmach-w20-w30;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-w20-w30.html
-10202;Станок;Токарный станок CTMACH CT2520;ctmach-ct2520;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2520.html
-10203;Станок;Токарный станок CTMACH C25;ctmach-c25;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-c25.html
-10204;Станок;Токарный станок CTMACH CT2550ES;ctmach-ct2550es;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2550es.html
-10205;Станок;Токарный станок CTMACH CTC250/CTC250L;ctmach-ctc250-ctc250l;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc250-ctc250l.html
-10206;Станок;Токарный станок CTMACH CT2670E;ctmach-ct2670e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2670e.html
-10207;Станок;Токарный станок CTMACH 250×750;ctmach-250-750;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-250-750.html
-10208;Станок;Токарный станок CTMACH CT25;ctmach-ct25;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct25.html
-10209;Станок;Токарный станок CTMACH CTC280 (20″);ctmach-ctc280-20;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc280-20.html
-10210;Станок;Токарный станок CTMACH CTC280 (24″);ctmach-ctc280-24;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc280-24.html
-10211;Станок;Токарный станок CTMACH 280×700;ctmach-280-700;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-280-700.html
-10212;Станок;Токарный станок CTMACH CTC320;ctmach-ctc320;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc320.html
-10213;Станок;Токарный станок CTMACH CT6132;ctmach-ct6132;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6132.html
-10214;Станок;Токарный станок CTMACH CT3275;ctmach-ct3275;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3275.html
-10215;Станок;Токарный станок CTMACH C31;ctmach-c31;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-c31.html
-10216;Станок;Токарный станок CTMACH CT6132G;ctmach-ct6132g;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6132g.html
-10217;Станок;Токарный станок CTMACH 310×900;ctmach-310-900;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-310-900.html
-10218;Станок;Токарный станок CTMACH CT6133;ctmach-ct6133;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6133.html
-10219;Станок;Токарный станок CTMACH CT3090;ctmach-ct3090;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3090.html
-10220;Станок;Токарный станок CTMACH CQ6133;ctmach-cq6133;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-cq6133.html
-10221;Станок;Токарный станок CTMACH 330×700;ctmach-330-700;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-330-700.html
-10222;Станок;Токарный станок CTMACH CTC330;ctmach-ctc330;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc330.html
-10223;Станок;Токарный станок CTMACH CT3310;ctmach-ct3310;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3310.html
-10224;Станок;Токарный станок CTMACH CTC360;ctmach-ctc360;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc360.html
-10225;Станок;Токарный станок CTMACH CT3795E;ctmach-ct3795e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3795e.html
-10226;Станок;Токарный станок CTMACH CT3510;ctmach-ct3510;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3510.html
-10227;Станок;Токарный станок CTMACH CT3710;ctmach-ct3710;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3710.html
-10228;Станок;Токарный станок CTMACH CT6136;ctmach-ct6136;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6136.html
-10229;Станок;Токарный станок CTMACH CTC380;ctmach-ctc380;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc380.html
-10230;Станок;Токарный станок CTMACH CT6140;ctmach-ct6140;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6140.html
-10231;Станок;Токарный станок CTMACH CT6241;ctmach-ct6241;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6241.html
-10232;Станок;Токарный станок CTMACH CTW1060;ctmach-ctw1060;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctw1060.html
-10233;Станок;Токарный станок CTMACH CT6246;ctmach-ct6246;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6246.html
-10234;Станок;Токарный станок CTMACH CT6253;ctmach-ct6253;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6253.html
-10235;Станок;Токарный станок CTMACH CQ0618;ctmach-cq0618;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-cq0618.html
-10236;Станок;Токарный станок CTMACH 18C;ctmach-18c;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-18c.html
-10237;Станок;Токарный станок CTMACH WM210V/WM210VL;ctmach-wm210v-wm210vl;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-wm210v-wm210vl.html
-10238;Станок;Токарный станок CTMACH CT2140E;ctmach-ct2140e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2140e.html
-10239;Станок;Токарный станок CTMACH CT2140;ctmach-ct2140;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2140.html
-10240;Станок;Токарный станок CTMACH 210×500;ctmach-210-500;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-210-500.html
-10241;Станок;Токарный станок CTMACH T1000;ctmach-t1000;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-t1000.html
-10242;Станок;Токарный станок CTMACH C21;ctmach-c21;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-c21.html
-10243;Станок;Токарный станок CTMACH CT2550E;ctmach-ct2550e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2550e.html
-10244;Станок;Токарный станок CTMACH CTBD40;ctmach-ctbd40;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctbd40.html
-10245;Станок;Токарный станок CTMACH CT6236;ctmach-ct6236;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6236.html
+10693;Станок;Станок с ЧПУ CTMACH Black Box CNC;ctmach-black-box-cnc;https://чпу-склад.рф/machines/stanok-chpu-ctmach-black-box-cnc.html
+10694;Станок;Станок с ЧПУ CTMACH CTCNC21C;ctmach-ctcnc21c;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc21c.html
+10695;Станок;Станок с ЧПУ CTMACH CTCNC40C;ctmach-ctcnc40c;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc40c.html
+10696;Станок;Станок с ЧПУ CTMACH Black Box CNC (Siemens);ctmach-black-box-cnc-siemens;https://чпу-склад.рф/machines/stanok-chpu-ctmach-black-box-cnc-siemens.html
+10697;Станок;Токарный станок CTMACH CT6125;ctmach-ct6125;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6125.html
+10698;Станок;Токарный станок CTMACH W20/W30;ctmach-w20-w30;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-w20-w30.html
+10699;Станок;Токарный станок CTMACH CT2520;ctmach-ct2520;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2520.html
+10700;Станок;Токарный станок CTMACH C25;ctmach-c25;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-c25.html
+10701;Станок;Токарный станок CTMACH CT2550ES;ctmach-ct2550es;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2550es.html
+10702;Станок;Токарный станок CTMACH CTC250/CTC250L;ctmach-ctc250-ctc250l;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc250-ctc250l.html
+10703;Станок;Токарный станок CTMACH CT2670E;ctmach-ct2670e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2670e.html
+10704;Станок;Токарный станок CTMACH 250×750;ctmach-250-750;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-250-750.html
+10705;Станок;Токарный станок CTMACH CT25;ctmach-ct25;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct25.html
+10706;Станок;Токарный станок CTMACH CTC280 (20″);ctmach-ctc280-20;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc280-20.html
+10707;Станок;Токарный станок CTMACH CTC280 (24″);ctmach-ctc280-24;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc280-24.html
+10708;Станок;Токарный станок CTMACH 280×700;ctmach-280-700;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-280-700.html
+10709;Станок;Токарный станок CTMACH CTC320;ctmach-ctc320;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc320.html
+10710;Станок;Токарный станок CTMACH CT6132;ctmach-ct6132;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6132.html
+10711;Станок;Токарный станок CTMACH CT3275;ctmach-ct3275;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3275.html
+10712;Станок;Токарный станок CTMACH C31;ctmach-c31;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-c31.html
+10713;Станок;Токарный станок CTMACH CT6132G;ctmach-ct6132g;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6132g.html
+10714;Станок;Токарный станок CTMACH 310×900;ctmach-310-900;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-310-900.html
+10715;Станок;Токарный станок CTMACH CT6133;ctmach-ct6133;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6133.html
+10716;Станок;Токарный станок CTMACH CT3090;ctmach-ct3090;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3090.html
+10717;Станок;Токарный станок CTMACH CQ6133;ctmach-cq6133;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-cq6133.html
+10718;Станок;Токарный станок CTMACH 330×700;ctmach-330-700;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-330-700.html
+10719;Станок;Токарный станок CTMACH CTC330;ctmach-ctc330;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc330.html
+10720;Станок;Токарный станок CTMACH CT3310;ctmach-ct3310;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3310.html
+10721;Станок;Токарный станок CTMACH CTC360;ctmach-ctc360;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc360.html
+10722;Станок;Токарный станок CTMACH CT3795E;ctmach-ct3795e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3795e.html
+10723;Станок;Токарный станок CTMACH CT3510;ctmach-ct3510;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3510.html
+10724;Станок;Токарный станок CTMACH CT3710;ctmach-ct3710;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3710.html
+10725;Станок;Токарный станок CTMACH CT6136;ctmach-ct6136;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6136.html
+10726;Станок;Токарный станок CTMACH CTC380;ctmach-ctc380;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc380.html
+10727;Станок;Токарный станок CTMACH CT6140;ctmach-ct6140;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6140.html
+10728;Станок;Токарный станок CTMACH CT6241;ctmach-ct6241;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6241.html
+10729;Станок;Токарный станок CTMACH CTW1060;ctmach-ctw1060;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctw1060.html
+10730;Станок;Токарный станок CTMACH CT6246;ctmach-ct6246;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6246.html
+10731;Станок;Фрезерный станок CTMACH 18X;ctmach-18x;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-18x.html
+10732;Станок;Токарный станок CTMACH CT6253;ctmach-ct6253;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6253.html
+10733;Станок;Токарный станок CTMACH CQ0618;ctmach-cq0618;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-cq0618.html
+10734;Станок;Токарный станок CTMACH 18C;ctmach-18c;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-18c.html
+10735;Станок;Станок с ЧПУ CTMACH Black Box Mini CNC;ctmach-black-box-mini-cnc;https://чпу-склад.рф/machines/stanok-chpu-ctmach-black-box-mini-cnc.html
+10736;Станок;Токарный станок CTMACH WM210V/WM210VL;ctmach-wm210v-wm210vl;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-wm210v-wm210vl.html
+10737;Станок;Токарный станок CTMACH CT2140E;ctmach-ct2140e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2140e.html
+10738;Станок;Токарный станок CTMACH CT2140;ctmach-ct2140;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2140.html
+10739;Станок;Токарный станок CTMACH 210×500;ctmach-210-500;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-210-500.html
+10740;Станок;Токарный станок CTMACH T1000;ctmach-t1000;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-t1000.html
+10741;Станок;Токарный станок CTMACH C21;ctmach-c21;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-c21.html
+10742;Станок;Токарный станок CTMACH CT2550E;ctmach-ct2550e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2550e.html
+10743;Станок;Комбинированный токарно-фрезерный станок CTMACH CT125;ctmach-ct125;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct125.html
+10744;Станок;Комбинированный токарно-фрезерный станок CTMACH CT125E;ctmach-ct125e;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct125e.html
+10745;Станок;Фрезерный станок CTMACH CT1450A;ctmach-ct1450a;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ct1450a.html
+10746;Станок;Комбинированный токарно-фрезерный станок CTMACH CT2520 Combo;ctmach-ct2520-combo;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct2520-combo.html
+10747;Станок;Комбинированный токарно-фрезерный станок CTMACH CT2930;ctmach-ct2930;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct2930.html
+10748;Станок;Комбинированный токарно-фрезерный станок CTMACH CT300;ctmach-ct300;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct300.html
+10749;Станок;Комбинированный токарно-фрезерный станок CTMACH CT300-X;ctmach-ct300-x;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct300-x.html
+10750;Станок;Комбинированный токарно-фрезерный станок CTMACH CT300V;ctmach-ct300v;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct300v.html
+10751;Станок;Комбинированный токарно-фрезерный станок CTMACH CT3023;ctmach-ct3023;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct3023.html
+10752;Станок;Комбинированный токарно-фрезерный станок CTMACH CT3325;ctmach-ct3325;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct3325.html
+10753;Станок;Комбинированный токарно-фрезерный станок CTMACH CT3325L;ctmach-ct3325l;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct3325l.html
+10754;Станок;Комбинированный токарно-фрезерный станок CTMACH CT400;ctmach-ct400;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct400.html
+10755;Станок;Ленточнопильный станок CTMACH CT4028H;ctmach-ct4028h;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ct4028h.html
+10756;Станок;Ленточнопильный станок CTMACH CT4028S;ctmach-ct4028s;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ct4028s.html
+10757;Станок;Комбинированный токарно-фрезерный станок CTMACH CT500;ctmach-ct500;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct500.html
+10758;Станок;Сверлильный станок CTMACH CT50E;ctmach-ct50e;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ct50e.html
+10759;Станок;Комбинированный токарно-фрезерный станок CTMACH CT520;ctmach-ct520;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct520.html
+10760;Станок;Шлифовальный станок CTMACH CT6025B;ctmach-ct6025b;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ct6025b.html
+10761;Станок;Расточной станок CTMACH CT7220B;ctmach-ct7220b;https://чпу-склад.рф/machines/rastochnoy-stanok-ctmach-ct7220b.html
+10762;Станок;Комбинированный токарно-фрезерный станок CTMACH CT750;ctmach-ct750;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct750.html
+10763;Станок;Комбинированный токарно-фрезерный станок CTMACH CT800;ctmach-ct800;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct800.html
+10764;Станок;Шлифовальный станок CTMACH CT9120A;ctmach-ct9120a;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ct9120a.html
+10765;Станок;Комбинированный токарно-фрезерный станок CTMACH CT915;ctmach-ct915;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct915.html
+10766;Станок;Долбёжный станок CTMACH CTB5020;ctmach-ctb5020;https://чпу-склад.рф/machines/dolbezhniy-stanok-ctmach-ctb5020.html
+10767;Станок;Токарный станок CTMACH CTBD40;ctmach-ctbd40;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctbd40.html
+10768;Станок;Ленточнопильный станок CTMACH CTBS115;ctmach-ctbs115;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs115.html
+10769;Станок;Ленточнопильный станок CTMACH CTBS150;ctmach-ctbs150;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs150.html
+10770;Станок;Ленточнопильный станок CTMACH CTBS260G;ctmach-ctbs260g;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs260g.html
+10771;Станок;"Ленточнопильный станок CTMACH CTBS712N 1,1 кВт";ctmach-ctbs712n-1-1-kvt;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs712n-1-1-kvt.html
+10772;Станок;Ленточнопильный станок CTMACH CTBS712N 750 Вт;ctmach-ctbs712n-750-vt;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs712n-750-vt.html
+10773;Станок;Ленточнопильный станок CTMACH CTBS712R;ctmach-ctbs712r;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs712r.html
+10774;Станок;Станок с ЧПУ CTMACH CTCNC45;ctmach-ctcnc45;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc45.html
+10775;Станок;Станок с ЧПУ CTMACH CTCNC45 Combo;ctmach-ctcnc45-combo;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc45-combo.html
+10776;Станок;Станок с ЧПУ CTMACH CTCNC600X;ctmach-ctcnc600x;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc600x.html
+10777;Станок;Станок с ЧПУ CTMACH CTCNC70X;ctmach-ctcnc70x;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc70x.html
+10778;Станок;Станок с ЧПУ CTMACH CTCNC71X;ctmach-ctcnc71x;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc71x.html
+10779;Станок;Комбинированный токарно-фрезерный станок CTMACH CTCX30;ctmach-ctcx30;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ctcx30.html
+10780;Станок;Сверлильный станок CTMACH CTG16;ctmach-ctg16;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctg16.html
+10781;Станок;Фрезерный станок CTMACH CTGS20;ctmach-ctgs20;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctgs20.html
+10782;Станок;Фрезерный станок CTMACH CTGS35;ctmach-ctgs35;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctgs35.html
+10783;Станок;Шлифовальный станок CTMACH CTM115;ctmach-ctm115;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ctm115.html
+10784;Станок;Станок с ЧПУ CTMACH CK32L;ctmach-ck32l;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ck32l.html
+10785;Станок;Токарный станок CTMACH CT6236;ctmach-ct6236;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6236.html
+10786;Станок;Станок с ЧПУ CTMACH CTCNC36C;ctmach-ctcnc36c;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc36c.html
+10787;Станок;Шлифовальный станок CTMACH CTMY1224;ctmach-ctmy1224;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ctmy1224.html
+10788;Станок;Шлифовальный станок CTMACH CTMY3270;ctmach-ctmy3270;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ctmy3270.html
+10789;Станок;Шлифовальный станок CTMACH CTPRS76;ctmach-ctprs76;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ctprs76.html
+10790;Станок;Шлифовальный станок CTMACH CTS50;ctmach-cts50;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-cts50.html
+10791;Станок;Шлифовальный станок CTMACH CTS75;ctmach-cts75;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-cts75.html
+10792;Станок;Сверлильный станок CTMACH CTSK25;ctmach-ctsk25;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctsk25.html
+10793;Станок;Фрезерный станок CTMACH CTV21;ctmach-ctv21;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctv21.html
+10794;Станок;Фрезерный станок CTMACH CTV36;ctmach-ctv36;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctv36.html
+10795;Станок;Станок с ЧПУ CTMACH CTVMC420L;ctmach-ctvmc420l;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctvmc420l.html
+10796;Станок;Ленточнопильный станок CTMACH CTVS500;ctmach-ctvs500;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctvs500.html
+10797;Станок;Ленточнопильный станок CTMACH CTVS400;ctmach-ctvs400;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctvs400.html
+10798;Станок;Ленточнопильный станок CTMACH CTVS505;ctmach-ctvs505;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctvs505.html
+10799;Станок;Станок с ЧПУ CTMACH CTX28;ctmach-ctx28;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctx28.html
+10800;Станок;Фрезерный станок CTMACH CTX6325;ctmach-ctx6325;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctx6325.html
+10801;Станок;Сверлильный станок CTMACH CTYB32;ctmach-ctyb32;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctyb32.html
+10802;Станок;Сверлильный станок CTMACH CTYB40;ctmach-ctyb40;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctyb40.html
+10803;Станок;Сверлильный станок CTMACH CTZ12ZD;ctmach-ctz12zd;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz12zd.html
+10804;Станок;Сверлильный станок CTMACH CTZ16;ctmach-ctz16;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz16.html
+10805;Станок;Сверлильный станок CTMACH CTZ16Q;ctmach-ctz16q;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz16q.html
+10806;Станок;Сверлильный станок CTMACH CTZ25;ctmach-ctz25;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz25.html
+10807;Станок;Сверлильный станок CTMACH CTZ25;ctmach-ctz25-2;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz25-2.html
+10808;Станок;Сверлильный станок CTMACH CTZ30;ctmach-ctz30;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz30.html
+10809;Станок;Сверлильный станок CTMACH CTZ35;ctmach-ctz35;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz35.html
+10810;Станок;Сверлильный станок CTMACH CTZ45;ctmach-ctz45;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz45.html
+10811;Станок;Сверлильный станок CTMACH CTZ50;ctmach-ctz50;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz50.html
+10812;Станок;Сверлильный станок CTMACH CTZ5025;ctmach-ctz5025;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz5025.html
+10813;Станок;Фрезерный станок CTMACH CTZD45;ctmach-ctzd45;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzd45.html
+10814;Станок;Фрезерный станок CTMACH CTZD45V;ctmach-ctzd45v;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzd45v.html
+10815;Станок;Фрезерный станок CTMACH CTZX1200;ctmach-ctzx1200;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx1200.html
+10816;Станок;Фрезерный станок CTMACH CTZX25;ctmach-ctzx25;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx25.html
+10817;Станок;Фрезерный станок CTMACH CTZX32;ctmach-ctzx32;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx32.html
+10818;Станок;Фрезерный станок CTMACH CTZX32/R8;ctmach-ctzx32-r8;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx32-r8.html
+10819;Станок;Фрезерный станок CTMACH CTZX40;ctmach-ctzx40;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx40.html
+10820;Станок;Фрезерный станок CTMACH CTZX40H;ctmach-ctzx40h;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx40h.html
+10821;Станок;Фрезерный станок CTMACH CTZX45;ctmach-ctzx45;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx45.html
+10822;Станок;Фрезерный станок CTMACH CTZX45/R8;ctmach-ctzx45-r8;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx45-r8.html
+10823;Станок;Фрезерный станок CTMACH CTZX45V;ctmach-ctzx45v;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx45v.html
+10824;Станок;Фрезерный станок CTMACH CTZX50;ctmach-ctzx50;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx50.html
+10825;Станок;Фрезерный станок CTMACH CTZX7550;ctmach-ctzx7550;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx7550.html
+10826;Станок;Станок с ЧПУ CTMACH CTMACH;ctmach-ctmach;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctmach.html
+10827;Станок;Станок с ЧПУ CTMACH HUMBIRD CNC GSK;ctmach-humbird-cnc-gsk;https://чпу-склад.рф/machines/stanok-chpu-ctmach-humbird-cnc-gsk.html
+10828;Станок;Станок с ЧПУ CTMACH HUMBIRD CNC;ctmach-humbird-cnc;https://чпу-склад.рф/machines/stanok-chpu-ctmach-humbird-cnc.html
+10829;Станок;Станок с ЧПУ CTMACH HUMBIRD CNC Desktop;ctmach-humbird-cnc-desktop;https://чпу-склад.рф/machines/stanok-chpu-ctmach-humbird-cnc-desktop.html
+10830;Станок;Станок с ЧПУ CTMACH LITTLE WASP CNC;ctmach-little-wasp-cnc;https://чпу-склад.рф/machines/stanok-chpu-ctmach-little-wasp-cnc.html
+10831;Станок;Станок с ЧПУ CTMACH CTCNC21C/CTCNC22X;ctmach-ctcnc21c-ctcnc22x;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc21c-ctcnc22x.html
+10832;Станок;Станок с ЧПУ CTMACH Rubik's Cube CNC Mini;ctmach-rubik-s-cube-cnc-mini;https://чпу-склад.рф/machines/stanok-chpu-ctmach-rubik-s-cube-cnc-mini.html
+10833;Станок;Станок с ЧПУ CTMACH Rubik's Cube CNC Mini (tool magazine);ctmach-rubik-s-cube-cnc-mini-tool-magazine;https://чпу-склад.рф/machines/stanok-chpu-ctmach-rubik-s-cube-cnc-mini-tool-magazine.html
+10834;Станок;Фрезерный станок CTMACH WMD25V;ctmach-wmd25v;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-wmd25v.html
+10835;Станок;Фрезерный станок CTMACH WMD25V Plus;ctmach-wmd25v-plus;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-wmd25v-plus.html
+10836;Станок;Фрезерный станок CTMACH X25;ctmach-x25;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-x25.html
+10837;Станок;Фрезерный станок CTMACH X28;ctmach-x28;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-x28.html
+10838;Станок;Фрезерный станок CTMACH X30;ctmach-x30;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-x30.html
+10839;Станок;Фрезерный станок CTMACH X35;ctmach-x35;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-x35.html
+10840;Станок;Фрезерный станок CTMACH ZX13;ctmach-zx13;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-zx13.html
+10841;Станок;Фрезерный станок CTMACH ZX16;ctmach-zx16;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-zx16.html
 20001;Шпиндель;"Шпиндель Changsheng GDZ-80-1.5 80×213 1,5 кВт";cs-80-1.5-skf;https://чпу-склад.рф/spindles/changsheng-80-1-5kw-skf.html
 20002;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B 2.2 кВт;cs-80-2.2-7;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b.html
 20003;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение) 2.2 кВт;cs-80-2.2-skf;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b-skf.html
