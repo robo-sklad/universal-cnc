@@ -8914,7 +8914,7 @@ var MACHINES = [
     }
   ]
 },
-  { id: 'ctmach-ct2050', sku: '10110', slug: 'tokarno-vintorezniy-stanok-ctmach-ct2050', title: 'Настольный токарно-винторезный станок CTMACH CT2050', short: 'Настольный токарно-винторезный станок: обработка над станиной до 220 мм, расстояние между центрами 550 мм, 6 скоростей от 170 до 2 000 об/мин, двигатель 750 Вт', price: 299000, cat: 'machines', img: 'equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/main.jpg', photos: [
+  { id: 'ctmach-ct2050', sku: '10004', slug: 'tokarno-vintorezniy-stanok-ctmach-ct2050', title: 'Настольный токарно-винторезный станок CTMACH CT2050', short: 'Настольный токарно-винторезный станок: обработка над станиной до 220 мм, расстояние между центрами 550 мм, 6 скоростей от 170 до 2 000 об/мин, двигатель 750 Вт', price: 299000, cat: 'machines', img: 'equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/main.jpg', photos: [
       'equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/main.jpg',
       'equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/photo-2.jpg',
       'equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/photo-3.jpg',
