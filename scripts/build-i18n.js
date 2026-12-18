@@ -35,6 +35,7 @@ const { SPINDLES, SPINDLE_SPEC_LABELS, spindleTitle, spindleMainPhoto } = requir
 const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
 const { PRODUCTS } = require(path.join(ROOT, 'data', 'products.js'));
 const SI = require('./site-info.js');
+const { productSearchSlug } = require(path.join(ROOT, 'data', 'product-search.js'));
 const DICT = Object.fromEntries(LANGS.map(l => [l, JSON.parse(read(`i18n/${l}.json`))]));
 
 // --- словари: у всех языков одинаковый набор ключей ---
@@ -338,7 +339,7 @@ function marketplacePage(l) {
     // Цену в поисковую строку не кладём.
     const specText = (it.specs || []).filter(([lbl, k, v]) => !/^(цена|price)$/i.test(String(lbl || '')) && !/^\s*\d[\d\s]*\s*₽/.test(String(v || '')))
       .map(([lbl, k, v]) => [lbl, v].filter(Boolean).join(' ')).join(' ');
-    const search = [title, it.title, it.sku, it.id, it.cat, DICT[l].cats[it.cat] || '', specText, it.short || '', it.extraSearch || ''].filter(Boolean).join(' ');
+    const search = [title, it.title, it.sku, productSearchSlug(it.id), it.cat, DICT[l].cats[it.cat] || '', specText, it.short || '', it.extraSearch || ''].filter(Boolean).join(' ');
     return `<div class="product-card" data-cat="${esc(it.cat)}" data-search="${esc(search)}">
                 <div class="product-image">${link ? `<a href="${esc(link)}">${img}</a>` : img}</div>
                 <div class="product-info">
