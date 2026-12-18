@@ -1,0 +1,11 @@
+{
+ "comment": "Фото CTMACH: убран адрес сайта производителя (AHCTJX.COM / WWW.AHCTJX.COM). glyph — маска по глифам, flat — заливка однородной металлической таблички.",
+ "photos": [
+  {"file": "equipment-data/stanok-chpu-ctmach-black-box-cnc/main.jpg", "mode": "glyph", "boxes": [[596, 554, 140, 11]]},
+  {"file": "equipment-data/stanok-chpu-ctmach-black-box-cnc-siemens/main.jpg", "mode": "glyph", "boxes": [[489, 342, 66, 10], [467, 340, 22, 12]]},
+  {"file": "equipment-data/stanok-chpu-ctmach-humbird-cnc/main.jpg", "mode": "glyph", "boxes": [[345, 469, 60, 15]]},
+  {"file": "equipment-data/stanok-chpu-ctmach-humbird-cnc/photo-3.jpg", "mode": "glyph", "boxes": [[257, 462, 99, 9]]},
+  {"file": "equipment-data/frezerniy-stanok-ctmach-ctgs35/photo-3.jpg", "mode": "glyph", "boxes": [[557, 211, 79, 12]]},
+  {"file": "equipment-data/frezerniy-stanok-ctmach-ctzx32-r8/photo-3.jpg", "mode": "flat", "rect": [446, 624, 592, 650]}
+ ]
+}
