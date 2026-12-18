@@ -187,7 +187,7 @@
     "Подключение к ПК": "PC connection",
     "Программа": "Software",
     "Патрон": "Chuck",
-    "Высота центров": "Center height",
+    "Высота центров": "Centre height",
     "Двигатель": "Motor",
     "Передача": "Transmission",
     "Зажим": "Clamping range",
@@ -264,7 +264,21 @@
     "Расстояние между центрами": "Distance between centres",
     "Диаметр отверстия шпинделя": "Spindle bore diameter",
     "Конус шпинделя": "Spindle taper",
-    "Частота вращения шпинделя": "Spindle speed"
+    "Частота вращения шпинделя": "Spindle speed",
+    "Наибольший диаметр обработки над суппортом": "Max. swing over cross slide",
+    "Ход верхних салазок": "Top slide travel",
+    "Поперечный ход суппорта": "Cross slide travel",
+    "Конус пиноли задней бабки": "Tailstock taper",
+    "Ход пиноли задней бабки": "Tailstock quill travel",
+    "Метрическая резьба": "Metric threads",
+    "Дюймовая резьба": "Inch threads",
+    "Продольная подача": "Longitudinal feed",
+    "Поперечная подача": "Cross feed",
+    "Ширина станины": "Bed width",
+    "Габариты станка (Д×Ш×В)": "Machine dimensions (L×W×H)",
+    "Габариты упаковки": "Package dimensions",
+    "Масса нетто": "Net weight",
+    "Масса брутто": "Gross weight"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -629,7 +643,12 @@
     "Настольный токарно-винторезный станок CTMACH CT2050": "Benchtop metal lathe CTMACH CT2050",
     "от 170 до 2 000 об/мин, 6 ступеней": "from 170 to 2,000 rpm, 6 steps",
     "титан, нержавеющая сталь, сталь 45, чугун, алюминий, медь, цветные металлы, дерево, нейлон": "titanium, stainless steel, steel 45, cast iron, aluminium, copper, non-ferrous metals, wood, nylon",
-    "140 кг брутто (125 кг нетто)": "140 kg gross (125 kg net)"
+    "140 кг брутто (125 кг нетто)": "140 kg gross (125 kg net)",
+    "Токарный станок": "Lathe",
+    "над станиной": "over bed",
+    "между центрами": "between centers",
+    "видов": "types",
+    "уточняется": "to be confirmed"
   },
   "units": {
     "об/мин": "rpm",
@@ -650,6 +669,8 @@
     "л": "L",
     "В": "V",
     "А": "A",
-    "кН": "kN"
+    "кН": "kN",
+    "мм/об": "mm/rev",
+    "см": "cm"
   }
 }
