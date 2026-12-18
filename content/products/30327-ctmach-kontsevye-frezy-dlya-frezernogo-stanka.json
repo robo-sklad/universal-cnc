@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-kontsevye-frezy-dlya-frezernogo-stanka",
+  "sku": "30327",
+  "slug": "ctmach-kontsevye-frezy-dlya-frezernogo-stanka",
+  "cat": "ctmach-tooling",
+  "title": "Концевые фрезы для фрезерного станка",
+  "short": "Набор концевых фрез для фрезерного станка: обработка пазов, контуров и уступов",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Набор концевых фрез для фрезерного станка: обработка пазов, контуров и уступов.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-kontsevye-frezy-dlya-frezernogo-stanka/main.jpg",
+    "equipment-data/ctmach-kontsevye-frezy-dlya-frezernogo-stanka/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-kontsevye-frezy-dlya-frezernogo-stanka/main.jpg"
+}

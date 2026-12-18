@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-kromkoiskatel-dlya-frezernogo-stanka",
+  "sku": "30326",
+  "slug": "ctmach-kromkoiskatel-dlya-frezernogo-stanka",
+  "cat": "ctmach-tooling",
+  "title": "Кромкоискатель для фрезерного станка",
+  "short": "Кромкоискатель для точной привязки нуля детали по кромке заготовки",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Кромкоискатель для точной привязки нуля детали по кромке заготовки.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-kromkoiskatel-dlya-frezernogo-stanka/main.jpg",
+    "equipment-data/ctmach-kromkoiskatel-dlya-frezernogo-stanka/photo-2.jpg",
+    "equipment-data/ctmach-kromkoiskatel-dlya-frezernogo-stanka/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-kromkoiskatel-dlya-frezernogo-stanka/main.jpg"
+}

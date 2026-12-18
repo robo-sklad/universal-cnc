@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-rezets-dlya-svarnykh-shvov",
+  "sku": "30345",
+  "slug": "ctmach-rezets-dlya-svarnykh-shvov",
+  "cat": "ctmach-tooling",
+  "title": "Резец для сварных швов",
+  "short": "Токарный резец для обработки сварных швов и неровных поверхностей",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Токарный резец для обработки сварных швов и неровных поверхностей.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-rezets-dlya-svarnykh-shvov/main.jpg",
+    "equipment-data/ctmach-rezets-dlya-svarnykh-shvov/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-rezets-dlya-svarnykh-shvov/main.jpg"
+}

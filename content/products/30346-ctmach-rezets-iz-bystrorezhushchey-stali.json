@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-rezets-iz-bystrorezhushchey-stali",
+  "sku": "30346",
+  "slug": "ctmach-rezets-iz-bystrorezhushchey-stali",
+  "cat": "ctmach-tooling",
+  "title": "Резец из быстрорежущей стали",
+  "short": "Токарный резец из быстрорежущей стали (HSS) для чистовой и получистовой обработки",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Токарный резец из быстрорежущей стали (HSS) для чистовой и получистовой обработки.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-rezets-iz-bystrorezhushchey-stali/main.jpg",
+    "equipment-data/ctmach-rezets-iz-bystrorezhushchey-stali/photo-2.jpg",
+    "equipment-data/ctmach-rezets-iz-bystrorezhushchey-stali/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-rezets-iz-bystrorezhushchey-stali/main.jpg"
+}

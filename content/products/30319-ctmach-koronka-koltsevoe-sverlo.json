@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-koronka-koltsevoe-sverlo",
+  "sku": "30319",
+  "slug": "ctmach-koronka-koltsevoe-sverlo",
+  "cat": "ctmach-tooling",
+  "title": "Коронка (кольцевое сверло)",
+  "short": "Коронка для высверливания отверстий большого диаметра в листовом металле и дереве",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Коронка для высверливания отверстий большого диаметра в листовом металле и дереве.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-koronka-koltsevoe-sverlo/main.jpg",
+    "equipment-data/ctmach-koronka-koltsevoe-sverlo/photo-2.jpg",
+    "equipment-data/ctmach-koronka-koltsevoe-sverlo/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-koronka-koltsevoe-sverlo/main.jpg"
+}

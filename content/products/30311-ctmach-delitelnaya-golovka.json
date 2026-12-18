@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-delitelnaya-golovka",
+  "sku": "30311",
+  "slug": "ctmach-delitelnaya-golovka",
+  "cat": "ctmach-tooling",
+  "title": "Делительная головка",
+  "short": "Делительная головка для фрезерного станка: деление заготовки на равные части, обработка пазов и зубьев",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Делительная головка для фрезерного станка: деление заготовки на равные части, обработка пазов и зубьев.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-delitelnaya-golovka/main.jpg",
+    "equipment-data/ctmach-delitelnaya-golovka/photo-2.jpg",
+    "equipment-data/ctmach-delitelnaya-golovka/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-delitelnaya-golovka/main.jpg"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-tortsevaya-freza",
+  "sku": "30315",
+  "slug": "ctmach-tortsevaya-freza",
+  "cat": "ctmach-tooling",
+  "title": "Торцевая фреза",
+  "short": "Торцевая фреза для обработки плоскостей на фрезерном станке",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Торцевая фреза для обработки плоскостей на фрезерном станке.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-tortsevaya-freza/main.jpg",
+    "equipment-data/ctmach-tortsevaya-freza/photo-2.jpg",
+    "equipment-data/ctmach-tortsevaya-freza/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-tortsevaya-freza/main.jpg"
+}

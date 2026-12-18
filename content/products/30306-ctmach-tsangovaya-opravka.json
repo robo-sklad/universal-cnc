@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-tsangovaya-opravka",
+  "sku": "30306",
+  "slug": "ctmach-tsangovaya-opravka",
+  "cat": "ctmach-tooling",
+  "title": "Цанговая оправка",
+  "short": "Цанговая оправка для крепления инструмента с цилиндрическим хвостовиком",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Цанговая оправка для крепления инструмента с цилиндрическим хвостовиком.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-tsangovaya-opravka/main.jpg",
+    "equipment-data/ctmach-tsangovaya-opravka/photo-2.jpg",
+    "equipment-data/ctmach-tsangovaya-opravka/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-tsangovaya-opravka/main.jpg"
+}

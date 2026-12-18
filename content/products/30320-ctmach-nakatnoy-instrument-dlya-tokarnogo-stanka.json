@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-nakatnoy-instrument-dlya-tokarnogo-stanka",
+  "sku": "30320",
+  "slug": "ctmach-nakatnoy-instrument-dlya-tokarnogo-stanka",
+  "cat": "ctmach-tooling",
+  "title": "Накатной инструмент для токарного станка",
+  "short": "Накатка для токарного станка: нанесение рифления на цилиндрические поверхности",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Накатка для токарного станка: нанесение рифления на цилиндрические поверхности.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-nakatnoy-instrument-dlya-tokarnogo-stanka/main.jpg",
+    "equipment-data/ctmach-nakatnoy-instrument-dlya-tokarnogo-stanka/photo-2.jpg",
+    "equipment-data/ctmach-nakatnoy-instrument-dlya-tokarnogo-stanka/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-nakatnoy-instrument-dlya-tokarnogo-stanka/main.jpg"
+}

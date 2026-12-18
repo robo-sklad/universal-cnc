@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-led-svetilnik-dlya-stanka",
+  "sku": "30322",
+  "slug": "ctmach-led-svetilnik-dlya-stanka",
+  "cat": "ctmach-tooling",
+  "title": "LED-светильник для станка",
+  "short": "Светодиодный светильник для освещения зоны обработки",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Светодиодный светильник для освещения зоны обработки. Гибкая ножка, магнитное или болтовое крепление.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-led-svetilnik-dlya-stanka/main.jpg",
+    "equipment-data/ctmach-led-svetilnik-dlya-stanka/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-led-svetilnik-dlya-stanka/main.jpg"
+}

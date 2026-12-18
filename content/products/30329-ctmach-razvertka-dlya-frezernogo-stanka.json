@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-razvertka-dlya-frezernogo-stanka",
+  "sku": "30329",
+  "slug": "ctmach-razvertka-dlya-frezernogo-stanka",
+  "cat": "ctmach-tooling",
+  "title": "Развёртка для фрезерного станка",
+  "short": "Развёртка для чистовой обработки отверстий с точным допуском",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Развёртка для чистовой обработки отверстий с точным допуском.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-razvertka-dlya-frezernogo-stanka/main.jpg",
+    "equipment-data/ctmach-razvertka-dlya-frezernogo-stanka/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-razvertka-dlya-frezernogo-stanka/main.jpg"
+}

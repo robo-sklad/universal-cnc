@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-shtangentsirkul",
+  "sku": "30344",
+  "slug": "ctmach-shtangentsirkul",
+  "cat": "ctmach-tooling",
+  "title": "Штангенциркуль",
+  "short": "Штангенциркуль с нониусом для измерения наружных и внутренних размеров и глубины",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Штангенциркуль с нониусом для измерения наружных и внутренних размеров и глубины.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-shtangentsirkul/main.jpg",
+    "equipment-data/ctmach-shtangentsirkul/photo-2.jpg",
+    "equipment-data/ctmach-shtangentsirkul/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-shtangentsirkul/main.jpg"
+}

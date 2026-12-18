@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-spiralnoe-sverlo",
+  "sku": "30343",
+  "slug": "ctmach-spiralnoe-sverlo",
+  "cat": "ctmach-tooling",
+  "title": "Спиральное сверло",
+  "short": "Спиральное сверло из быстрорежущей стали для сверления металла",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Спиральное сверло из быстрорежущей стали для сверления металла.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-spiralnoe-sverlo/main.jpg",
+    "equipment-data/ctmach-spiralnoe-sverlo/photo-2.jpg",
+    "equipment-data/ctmach-spiralnoe-sverlo/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-spiralnoe-sverlo/main.jpg"
+}

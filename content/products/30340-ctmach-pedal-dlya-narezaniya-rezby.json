@@ -1,0 +1,18 @@
+{
+  "id": "ctmach-pedal-dlya-narezaniya-rezby",
+  "sku": "30340",
+  "slug": "ctmach-pedal-dlya-narezaniya-rezby",
+  "cat": "ctmach-tooling",
+  "title": "Педаль для нарезания резьбы",
+  "short": "Педальный выключатель для нарезания резьбы метчиком на станке",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Педальный выключатель для нарезания резьбы метчиком на станке.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-pedal-dlya-narezaniya-rezby/main.jpg"
+  ],
+  "img": "equipment-data/ctmach-pedal-dlya-narezaniya-rezby/main.jpg"
+}
