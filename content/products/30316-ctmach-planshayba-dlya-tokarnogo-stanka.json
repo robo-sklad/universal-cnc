@@ -1,0 +1,18 @@
+{
+  "id": "ctmach-planshayba-dlya-tokarnogo-stanka",
+  "sku": "30316",
+  "slug": "ctmach-planshayba-dlya-tokarnogo-stanka",
+  "cat": "ctmach-tooling",
+  "title": "Планшайба для токарного станка",
+  "short": "Планшайба для крепления несимметричных и крупных заготовок на токарном станке",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Планшайба для крепления несимметричных и крупных заготовок на токарном станке.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-planshayba-dlya-tokarnogo-stanka/main.jpg"
+  ],
+  "img": "equipment-data/ctmach-planshayba-dlya-tokarnogo-stanka/main.jpg"
+}

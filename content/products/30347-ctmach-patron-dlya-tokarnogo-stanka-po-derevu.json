@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-patron-dlya-tokarnogo-stanka-po-derevu",
+  "sku": "30347",
+  "slug": "ctmach-patron-dlya-tokarnogo-stanka-po-derevu",
+  "cat": "ctmach-tooling",
+  "title": "Патрон для токарного станка по дереву",
+  "short": "Патрон с кулачками для точения деревянных заготовок",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Патрон с кулачками для точения деревянных заготовок.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-patron-dlya-tokarnogo-stanka-po-derevu/main.jpg",
+    "equipment-data/ctmach-patron-dlya-tokarnogo-stanka-po-derevu/photo-2.jpg",
+    "equipment-data/ctmach-patron-dlya-tokarnogo-stanka-po-derevu/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-patron-dlya-tokarnogo-stanka-po-derevu/main.jpg"
+}

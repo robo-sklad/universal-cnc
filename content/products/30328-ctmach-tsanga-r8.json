@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-tsanga-r8",
+  "sku": "30328",
+  "slug": "ctmach-tsanga-r8",
+  "cat": "ctmach-tooling",
+  "title": "Цанга R8",
+  "short": "Цанга R8 для крепления инструмента в шпинделе фрезерного станка с конусом R8",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Цанга R8 для крепления инструмента в шпинделе фрезерного станка с конусом R8.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-tsanga-r8/main.jpg",
+    "equipment-data/ctmach-tsanga-r8/photo-2.jpg",
+    "equipment-data/ctmach-tsanga-r8/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-tsanga-r8/main.jpg"
+}

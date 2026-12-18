@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-perekhodnaya-vtulka-morze",
+  "sku": "30333",
+  "slug": "ctmach-perekhodnaya-vtulka-morze",
+  "cat": "ctmach-tooling",
+  "title": "Переходная втулка Морзе",
+  "short": "Переходная втулка Морзе для установки инструмента с меньшим конусом в большее гнездо",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Переходная втулка Морзе для установки инструмента с меньшим конусом в большее гнездо.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-perekhodnaya-vtulka-morze/main.jpg",
+    "equipment-data/ctmach-perekhodnaya-vtulka-morze/photo-2.jpg",
+    "equipment-data/ctmach-perekhodnaya-vtulka-morze/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-perekhodnaya-vtulka-morze/main.jpg"
+}

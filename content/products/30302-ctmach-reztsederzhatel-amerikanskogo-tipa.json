@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-reztsederzhatel-amerikanskogo-tipa",
+  "sku": "30302",
+  "slug": "ctmach-reztsederzhatel-amerikanskogo-tipa",
+  "cat": "ctmach-tooling",
+  "title": "Резцедержатель американского типа",
+  "short": "Резцедержатель американского типа для токарного станка",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Резцедержатель американского типа для токарного станка. Крепление резца болтами, установка на суппорт.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-reztsederzhatel-amerikanskogo-tipa/main.jpg",
+    "equipment-data/ctmach-reztsederzhatel-amerikanskogo-tipa/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-reztsederzhatel-amerikanskogo-tipa/main.jpg"
+}

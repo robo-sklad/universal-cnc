@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-lyunet-dlya-tokarnogo-stanka",
+  "sku": "30321",
+  "slug": "ctmach-lyunet-dlya-tokarnogo-stanka",
+  "cat": "ctmach-tooling",
+  "title": "Люнет для токарного станка",
+  "short": "Люнет для поддержки длинных заготовок при токарной обработке",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Люнет для поддержки длинных заготовок при токарной обработке.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-lyunet-dlya-tokarnogo-stanka/main.jpg",
+    "equipment-data/ctmach-lyunet-dlya-tokarnogo-stanka/photo-2.jpg",
+    "equipment-data/ctmach-lyunet-dlya-tokarnogo-stanka/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-lyunet-dlya-tokarnogo-stanka/main.jpg"
+}

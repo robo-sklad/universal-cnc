@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-magnitnaya-stoyka-s-indikatorom",
+  "sku": "30323",
+  "slug": "ctmach-magnitnaya-stoyka-s-indikatorom",
+  "cat": "ctmach-tooling",
+  "title": "Магнитная стойка с индикатором",
+  "short": "Магнитная стойка с индикатором часового типа для выставления деталей и проверки биения",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Магнитная стойка с индикатором часового типа для выставления деталей и проверки биения.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-magnitnaya-stoyka-s-indikatorom/main.jpg",
+    "equipment-data/ctmach-magnitnaya-stoyka-s-indikatorom/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-magnitnaya-stoyka-s-indikatorom/main.jpg"
+}

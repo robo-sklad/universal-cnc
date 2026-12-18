@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-sverlilnyy-patron",
+  "sku": "30312",
+  "slug": "ctmach-sverlilnyy-patron",
+  "cat": "ctmach-tooling",
+  "title": "Сверлильный патрон",
+  "short": "Сверлильный патрон с ключом для крепления свёрл с цилиндрическим хвостовиком",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Сверлильный патрон с ключом для крепления свёрл с цилиндрическим хвостовиком.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-sverlilnyy-patron/main.jpg",
+    "equipment-data/ctmach-sverlilnyy-patron/photo-2.jpg",
+    "equipment-data/ctmach-sverlilnyy-patron/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-sverlilnyy-patron/main.jpg"
+}

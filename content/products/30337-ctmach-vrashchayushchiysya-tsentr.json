@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-vrashchayushchiysya-tsentr",
+  "sku": "30337",
+  "slug": "ctmach-vrashchayushchiysya-tsentr",
+  "cat": "ctmach-tooling",
+  "title": "Вращающийся центр",
+  "short": "Вращающийся центр для установки заготовки в заднюю бабку токарного станка",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Вращающийся центр для установки заготовки в заднюю бабку токарного станка.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-vrashchayushchiysya-tsentr/main.jpg",
+    "equipment-data/ctmach-vrashchayushchiysya-tsentr/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-vrashchayushchiysya-tsentr/main.jpg"
+}

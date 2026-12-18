@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-modulnaya-freza-dlya-zubchatykh-koles",
+  "sku": "30318",
+  "slug": "ctmach-modulnaya-freza-dlya-zubchatykh-koles",
+  "cat": "ctmach-tooling",
+  "title": "Модульная фреза для зубчатых колёс",
+  "short": "Модульная фреза для нарезания зубьев цилиндрических колёс на фрезерном станке",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Модульная фреза для нарезания зубьев цилиндрических колёс на фрезерном станке.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-modulnaya-freza-dlya-zubchatykh-koles/main.jpg",
+    "equipment-data/ctmach-modulnaya-freza-dlya-zubchatykh-koles/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-modulnaya-freza-dlya-zubchatykh-koles/main.jpg"
+}

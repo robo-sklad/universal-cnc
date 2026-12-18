@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-rashpil",
+  "sku": "30336",
+  "slug": "ctmach-rashpil",
+  "cat": "ctmach-tooling",
+  "title": "Рашпиль",
+  "short": "Рашпиль для слесарной обработки дерева, пластмасс и мягких металлов",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Рашпиль для слесарной обработки дерева, пластмасс и мягких металлов.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-rashpil/main.jpg",
+    "equipment-data/ctmach-rashpil/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-rashpil/main.jpg"
+}

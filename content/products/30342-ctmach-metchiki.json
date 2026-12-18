@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-metchiki",
+  "sku": "30342",
+  "slug": "ctmach-metchiki",
+  "cat": "ctmach-tooling",
+  "title": "Метчики",
+  "short": "Метчики для нарезания метрической резьбы",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Метчики для нарезания метрической резьбы.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-metchiki/main.jpg",
+    "equipment-data/ctmach-metchiki/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-metchiki/main.jpg"
+}
