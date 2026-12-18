@@ -145,6 +145,40 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>ctmach-ct2050</g:id>
+      <title>Станок ЧПУ фрезерный undefined</title>
+      <description>Настольный токарно-винторезный станок для учебных мастерских, центров технического творчества, ремонтных участков и домашней мастерской. Наибольший диаметр обработки над станиной 220 мм, над суппортом 128 мм, расстояние между центрами 550 мм, сквозное отверстие шпинделя 20 мм. Шпиндель приводится от двигателя 750 Вт через 6-ступенчатую шестерённую коробку: 170, 300, 500, 750, 1400 и 2000 об/мин. Шестерённая передача даёт большой крутящий момент на низких ступенях и высокий КПД, поэтому станок уверенно работает по стали и чугуну, а на верхних ступенях чисто обрабатывает алюминий, медь и пластмассы. В комплекте трёхкулачковый патрон 125 мм с прямыми и обратными кулачками, четырёхпозиционный резцедержатель под резцы 10 × 10 мм, задняя бабка с пинолью MT2 и гитара сменных шестерён: станок нарезает 16 видов метрической и 17 видов дюймовой резьбы, а также ведёт продольную автоматическую подачу 0,05 мм/об. Обрабатываемые материалы: титан, нержавеющая сталь, сталь 45, чугун, алюминий, медь и другие цветные металлы, дерево, нейлон и другие мягкие материалы. Патрон закрыт кожухом с отключением питания при открывании, резцедержатель — прозрачным защитным экраном.</description>
+      <link>https://чпу-склад.рф/machines/tokarno-vintorezniy-stanok-ctmach-ct2050.html</link>
+      <g:image_link>https://чпу-склад.рф/equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/photo-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/photo-3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/photo-4.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/photo-5.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/photo-6.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/photo-7.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tokarno-vintorezniy-stanok-ctmach-ct2050/photo-8.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>299000 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Станки ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>750 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материалы</g:attribute_name>
+        <g:attribute_value>титан, нержавеющая сталь, сталь 45, чугун, алюминий, медь, цветные металлы, дерево, нейлон</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес в упаковке</g:attribute_name>
+        <g:attribute_value>140 кг брутто (125 кг нетто)</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>20001</g:id>
       <title>Шпиндель для ЧПУ Changsheng GDZ-80-1.5 1,5 кВт, водяное охлаждение, 80 мм, длина 213 мм, 220 В, ER16</title>
       <description>Электрошпиндель для ЧПУ 1,5 кВт (водяное охлаждение, корпус Ø80 мм, 220 В, цанга ER16, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель 1,5 кВт с водяным охлаждением для фрезерно-гравировальных станков по дереву. Корпус Ø80 мм, длина корпуса 210 мм, вылет вала 32 мм, цанга ER16.</description>

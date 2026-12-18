@@ -259,7 +259,12 @@
     "Общая ширина": "Umumiy kenglik",
     "Длина корпуса": "Korpus uzunligi",
     "Общая длина": "Umumiy uzunlik",
-    "Крепление патрона": "Patron mahkamlamasi"
+    "Крепление патрона": "Patron mahkamlamasi",
+    "Наибольший диаметр обработки над станиной": "Stanina ustida ishlov berish diametrining eng kattasi",
+    "Расстояние между центрами": "Markazlar orasidagi masofa",
+    "Диаметр отверстия шпинделя": "Shpindel teshigi diametri",
+    "Конус шпинделя": "Shpindel konusi",
+    "Частота вращения шпинделя": "Shpindelning aylanish chastotasi"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -620,7 +625,11 @@
     "3,5 кВт (возд.)": "3.5 kW (havoda sovutiladigan)",
     "Серводвигатель": "servo dvigateli",
     "шаговый привод": "stepper uzatmasi",
-    "5,5 кВт (вода)": "5,5 kW (suv sovutish)"
+    "5,5 кВт (вода)": "5,5 kW (suv sovutish)",
+    "Настольный токарно-винторезный станок CTMACH CT2050": "CTMACH CT2050 stol usti tokarlik-vint kesish stanogi",
+    "от 170 до 2 000 об/мин, 6 ступеней": "170 dan 2 000 ayl/min gacha, 6 pogʻona",
+    "титан, нержавеющая сталь, сталь 45, чугун, алюминий, медь, цветные металлы, дерево, нейлон": "titan, zanglamas poʻlat, 45 poʻlat, choʻyan, alyuminiy, mis, rangli metallar, yogʻoch, neylon",
+    "140 кг брутто (125 кг нетто)": "140 kg brutto (125 kg netto)"
   },
   "units": {
     "об/мин": "ayl/min",

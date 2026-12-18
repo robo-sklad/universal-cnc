@@ -781,7 +781,12 @@ function replaceBetween(text, start, end, inner, file) {
 
 const MACHINE_SPEC_LABELS = [
   ['workArea', 'Рабочее поле (XYZ)'],
+  ['swingOverBed', 'Наибольший диаметр обработки над станиной'],
+  ['centerDistance', 'Расстояние между центрами'],
+  ['spindleBore', 'Диаметр отверстия шпинделя'],
+  ['spindleTaper', 'Конус шпинделя'],
   ['spindlePower', 'Мощность шпинделя'],
+  ['spindleSpeeds', 'Частота вращения шпинделя'],
   ['rpm', 'Максимальные обороты'],
   ['precision', 'Точность'],
   ['feedRate', 'Скорость перемещения'],
