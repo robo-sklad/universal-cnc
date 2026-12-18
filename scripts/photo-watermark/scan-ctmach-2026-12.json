@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-18",
+ "scope": "equipment-data: 621 фото станков из 157 карточек (CTMACH и др.)",
+ "passes": [
+  {
+   "scale": 3.0,
+   "files": 621,
+   "hits": 4
+  },
+  {
+   "scale": 5.0,
+   "files": 157,
+   "hits": 3
+  }
+ ],
+ "hits": {
+  "equipment-data/frezerniy-stanok-ctmach-ctgs35/photo-3.jpg": {
+   "boxes": [
+    [
+     557,
+     211,
+     79,
+     12
+    ]
+   ],
+   "words": [
+    "AHCTJX.COM"
+   ]
+  },
+  "equipment-data/frezerniy-stanok-ctmach-ctzx32-r8/photo-3.jpg": {
+   "boxes": [
+    [
+     467,
+     629,
+     50,
+     11
+    ],
+    [
+     525,
+     631,
+     45,
+     6
+    ]
+   ],
+   "words": [
+    "AHCTJX.COM",
+    "CTMACH.CN"
+   ]
+  },
+  "equipment-data/stanok-chpu-ctmach-black-box-cnc/main.jpg": {
+   "boxes": [
+    [
+     596,
+     547,
+     140,
+     18
+    ],
+    [
+     596,
+     554,
+     140,
+     11
+    ]
+   ],
+   "words": [
+    "WWW.AHCTJX.COM",
+    "WWW.AHCTJX.COM"
+   ]
+  },
+  "equipment-data/stanok-chpu-ctmach-humbird-cnc/photo-3.jpg": {
+   "boxes": [
+    [
+     257,
+     462,
+     99,
+     9
+    ]
+   ],
+   "words": [
+    "WWW.AHCTJX.COM"
+   ]
+  },
+  "equipment-data/stanok-chpu-ctmach-black-box-cnc-siemens/main.jpg": {
+   "boxes": [
+    [
+     489,
+     342,
+     66,
+     10
+    ]
+   ],
+   "words": [
+    "WWW.AHCTIX.COM"
+   ]
+  },
+  "equipment-data/stanok-chpu-ctmach-humbird-cnc/main.jpg": {
+   "boxes": [
+    [
+     345,
+     469,
+     60,
+     15
+    ]
+   ],
+   "words": [
+    "AHCTIX.COM"
+   ]
+  }
+ }
+}
