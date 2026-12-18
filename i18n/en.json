@@ -237,7 +237,29 @@
     "Номинальная скорость": "Rated speed",
     "Расход охлаждающей жидкости": "Coolant flow rate",
     "Давление воздуха для смены инструмента": "Air pressure for tool change",
-    "Установка": "Mounting"
+    "Установка": "Mounting",
+    "Высота рельса": "Rail height",
+    "Высота сборки": "Assembly height",
+    "Ширина каретки": "Carriage width",
+    "Длина каретки": "Carriage length",
+    "Шаг отверстий рельса": "Rail mounting hole pitch",
+    "Крепёж рельса": "Rail fastener",
+    "Крепёж каретки": "Carriage fastener",
+    "Динамическая грузоподъёмность": "Dynamic load rating",
+    "Статическая грузоподъёмность": "Static load rating",
+    "Класс точности": "Accuracy class",
+    "Диаметр корпуса гайки": "Nut body diameter",
+    "Длина гайки": "Nut length",
+    "Опора BK12 (фиксированная)": "BK12 support (fixed)",
+    "Опора BF12 (плавающая)": "BF12 support (floating)",
+    "Подшипник BF12": "BF12 bearing",
+    "Диаметр патрона": "Chuck diameter",
+    "Сквозное отверстие": "Through hole",
+    "Ширина основания": "Base width",
+    "Общая ширина": "Overall width",
+    "Длина корпуса": "Body length",
+    "Общая длина": "Overall length",
+    "Крепление патрона": "Chuck mounting"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -474,7 +496,10 @@
     "8 — см. таблицу исполнений": "8 — see the versions table",
     "178 В или 220 В": "178 V or 220 V",
     "Исполнение": "Version",
-    "380 В, для обработки камня": "380 V, for stone processing"
+    "380 В, для обработки камня": "380 V, for stone processing",
+    "квадратные, без фланца": "square, no flange",
+    "самоцентрирующий": "self-centering",
+    "наружные 2–30 мм, внутренние 30–80 мм": "external 2–30 mm, internal 30–80 mm"
   },
   "units": {
     "об/мин": "rpm",
@@ -494,6 +519,7 @@
     "шт": "pcs",
     "л": "L",
     "В": "V",
-    "А": "A"
+    "А": "A",
+    "кН": "kN"
   }
 }
