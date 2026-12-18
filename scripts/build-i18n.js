@@ -88,11 +88,11 @@ const ITEMS = [
     short: m.short || m.desc || '',
     specs: MACHINE_LABELS.filter(([k]) => m.specs && m.specs[k]).map(([k, lbl]) => [lbl, k, m.specs[k]]) })),
   ...SPINDLES.map(s => ({ kind: 'spindles', id: s.id, sku: s.sku, slug: s.slug, cat: 'spindle', title: spindleTitle(s), price: s.price, priceUsd: s.priceUsd, priceOnRequest: !!s.priceOnRequest, img: spindleMainPhoto(s) || '',
-    choices: s.choices || null, short: s.short || '', extraSearch: [s.brand, s.model, s.name, s.slug, (s.description || []).join(' ')].filter(Boolean).join(' '),
+    choices: s.choices || null, short: s.short || '', extraSearch: [s.brand, s.model, s.name, productSearchSlug(s.slug), (s.description || []).join(' ')].filter(Boolean).join(' '),
     specs: [['Производитель', null, s.brand.replace(/\s*\(.*\)$/, '')], ['Модель', null, s.model.replace(/^Шпиндель\s+/i, '')],
       ...SPINDLE_SPEC_LABELS.filter(([k]) => s.specs[k] != null && s.specs[k] !== '' && !(s.hideUnknownSpecs && s.specs[k] === 'уточнить')).map(([k, lbl]) => [lbl, k, s.specs[k]]), ...(s.extraSpecs || []).map(([k, v]) => [k, null, v])] })),
   ...PRODUCTS.filter(p => !p.ruOnly).map(p => ({ kind: 'products', id: p.id, sku: p.sku, slug: p.slug, cat: p.cat, title: p.title, price: p.price, priceOnRequest: !!p.priceOnRequest, img: p.img || '',
-    short: p.short || p.desc || '', extraSearch: [p.slug, p.brand, p.model, p.name].filter(Boolean).join(' '),
+    short: p.short || p.desc || '', extraSearch: [productSearchSlug(p.slug), p.brand, p.model, p.name].filter(Boolean).join(' '),
     specs: (p.specs || []).map(([lbl, v]) => [lbl, null, v]) })),
   ...CATALOG.filter(c => !c.ruOnly).map(c => ({ kind: null, id: c.id, sku: c.sku, cat: c.cat, title: c.title, price: c.price, img: c.img || '', short: c.short || c.desc || '', specs: [] }))
 ];
