@@ -81,7 +81,7 @@ const specVal = (l, key, v) => {
 };
 
 // --- единый список товаров для языковых страниц ---
-const MACHINE_LABELS = [['workArea', 'Рабочее поле (XYZ)'], ['spindlePower', 'Мощность шпинделя'], ['rpm', 'Максимальные обороты'], ['cooling', 'Охлаждение шпинделя'], ['drive', 'Привод осей'], ['rails', 'Направляющие'], ['control', 'Управление'], ['materials', 'Обрабатываемые материалы'], ['weightPacked', 'Вес с упаковкой']];
+const MACHINE_LABELS = [['workArea', 'Рабочее поле (XYZ)'], ['swingOverBed', 'Наибольший диаметр обработки над станиной'], ['centerDistance', 'Расстояние между центрами'], ['spindleBore', 'Диаметр отверстия шпинделя'], ['spindleTaper', 'Конус шпинделя'], ['spindlePower', 'Мощность шпинделя'], ['spindleSpeeds', 'Частота вращения шпинделя'], ['rpm', 'Максимальные обороты'], ['cooling', 'Охлаждение шпинделя'], ['drive', 'Привод осей'], ['rails', 'Направляющие'], ['control', 'Управление'], ['materials', 'Обрабатываемые материалы'], ['weightPacked', 'Вес с упаковкой']];
 const ITEMS = [
   ...MACHINES.map(m => ({ kind: 'machines', id: m.id, sku: m.sku, slug: m.slug, cat: 'machines', title: m.title, price: m.price, priceOnRequest: !!m.priceOnRequest, img: m.img || '', techLink: m.techLink,
     short: m.short || m.desc || '',

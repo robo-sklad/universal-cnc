@@ -259,7 +259,12 @@
     "Общая ширина": "Overall width",
     "Длина корпуса": "Body length",
     "Общая длина": "Overall length",
-    "Крепление патрона": "Chuck mounting"
+    "Крепление патрона": "Chuck mounting",
+    "Наибольший диаметр обработки над станиной": "Max. machining diameter over bed",
+    "Расстояние между центрами": "Distance between centres",
+    "Диаметр отверстия шпинделя": "Spindle bore diameter",
+    "Конус шпинделя": "Spindle taper",
+    "Частота вращения шпинделя": "Spindle speed"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -620,7 +625,11 @@
     "3,5 кВт (возд.)": "3.5 kW (air-cooled)",
     "Серводвигатель": "servo motor",
     "шаговый привод": "stepper drive",
-    "5,5 кВт (вода)": "5.5 kW (water-cooled)"
+    "5,5 кВт (вода)": "5.5 kW (water-cooled)",
+    "Настольный токарно-винторезный станок CTMACH CT2050": "Benchtop metal lathe CTMACH CT2050",
+    "от 170 до 2 000 об/мин, 6 ступеней": "from 170 to 2,000 rpm, 6 steps",
+    "титан, нержавеющая сталь, сталь 45, чугун, алюминий, медь, цветные металлы, дерево, нейлон": "titanium, stainless steel, steel 45, cast iron, aluminium, copper, non-ferrous metals, wood, nylon",
+    "140 кг брутто (125 кг нетто)": "140 kg gross (125 kg net)"
   },
   "units": {
     "об/мин": "rpm",
