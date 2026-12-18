@@ -237,7 +237,29 @@
     "Номинальная скорость": "Nominal tezlik",
     "Расход охлаждающей жидкости": "Sovutish suyuqligining sarfi",
     "Давление воздуха для смены инструмента": "Asbobni almashtirish uchun havo bosimi",
-    "Установка": "Oʻrnatish"
+    "Установка": "Oʻrnatish",
+    "Высота рельса": "Rels balandligi",
+    "Высота сборки": "Yigʻma balandligi",
+    "Ширина каретки": "Karetka kengligi",
+    "Длина каретки": "Karetka uzunligi",
+    "Шаг отверстий рельса": "Rels teshiklari qadami",
+    "Крепёж рельса": "Rels mahkamlamasi",
+    "Крепёж каретки": "Karetka mahkamlamasi",
+    "Динамическая грузоподъёмность": "Dinamik yuk koʻtarish",
+    "Статическая грузоподъёмность": "Statik yuk koʻtarish",
+    "Класс точности": "Aniqlik sinfi",
+    "Диаметр корпуса гайки": "Gayka korpusi diametri",
+    "Длина гайки": "Gayka uzunligi",
+    "Опора BK12 (фиксированная)": "BK12 tayanchi (qotir)",
+    "Опора BF12 (плавающая)": "BF12 tayanchi (suzuvchi)",
+    "Подшипник BF12": "BF12 podshipnigi",
+    "Диаметр патрона": "Patron diametri",
+    "Сквозное отверстие": "Oʻtkazuvchi teshik",
+    "Ширина основания": "Asos kengligi",
+    "Общая ширина": "Umumiy kenglik",
+    "Длина корпуса": "Korpus uzunligi",
+    "Общая длина": "Umumiy uzunlik",
+    "Крепление патрона": "Patron mahkamlamasi"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -474,7 +496,10 @@
     "8 — см. таблицу исполнений": "8 — versiyalar jadvaliga qarang",
     "178 В или 220 В": "178 V yoki 220 V",
     "Исполнение": "Bajarilishi",
-    "380 В, для обработки камня": "380 V, tosh ishlov berish uchun"
+    "380 В, для обработки камня": "380 V, tosh ishlov berish uchun",
+    "квадратные, без фланца": "kvadrat, flanecsiz",
+    "самоцентрирующий": "oʻz-oʻzidan markazlanadigan",
+    "наружные 2–30 мм, внутренние 30–80 мм": "tashqi 2–30 mm, ichki 30–80 mm"
   },
   "units": {
     "об/мин": "ayl/min",
@@ -494,6 +519,7 @@
     "шт": "dona",
     "л": "l",
     "В": "V",
-    "А": "A"
+    "А": "A",
+    "кН": "kN"
   }
 }

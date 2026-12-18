@@ -2302,6 +2302,154 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>rotary-k11-100-3jaw</g:id>
+      <title>Поворотная ось с патроном K11-100 (3 кулачка), шаговый двигатель NEMA 23</title>
+      <description>Поворотная ось (4-я ось, ротационная ось) для станка ЧПУ. Поворотная ось ставится на фрезерный станок как четвёртая координата и крутит заготовку вокруг своей оси. На ней трёхкулачковый самоцентрирующий патрон K11-100 диаметром 100 мм: три кулачка сходятся вместе и сами ловят центр круглой детали. Сквозное отверстие патрона — 22 мм, через него можно пропустить пруток. Крутит патрон шаговый двигатель NEMA 23 с фланцем 57 мм через зубчатый ремень; редукция 6:1, ремень закрыт кожухом сбоку корпуса. Высота центров 65 мм, общая высота оси 115 мм, длина корпуса 80 мм, ширина основания 110 мм, общая ширина вместе с двигателем 167 мм. Редуктор 6:1 поднимает момент на патроне и делает угловой шаг мельче, чем шаг самого двигателя, поэтому ось держит заготовку при фрезеровании по окружности, а не только при делении. Прямыми кулачками патрон берёт 2–30 мм, обратными — 30–80 мм. Для балясин, ручек, ножек и других круглых деталей такой патрон удобнее четырёхкулачкового: центр не приходится ловить вручную. Основание крепится к столу пазами 8,5 мм с шагом 25 мм. Ось рассчитана на настольные фрезеры 3040, 4060 и 6040: её ставят вдоль или поперёк стола так, чтобы патрон не задевал портал. В контроллере координату настраивают отдельно и обязательно учитывают редукцию 6:1 в числе шагов на оборот патрона — иначе масштаб по окружности не сойдётся с моделью. Ось патрона выставляют параллельно оси станка. В поставке собранная ось: корпус с ременным редуктором, патрон K11-100 с кулачками и шаговый двигатель NEMA 23. Драйвер, блок питания и задняя бабка в комплект не входят. При установке затяните основание по пазам, сведите кулачки и проверьте, что они сходятся в одну точку. Длинную заготовку поддержите с другой стороны, чтобы не гнуть подшипники патрона консолью. Провода двигателя подключают к драйверу шагового привода парами обмоток; направление и редукцию 6:1 задают в настройках оси до первой гравировки.</description>
+      <link>https://чпу-склад.рф/products/povorotnaya-os-k11-100-3-kulachka.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/30030-k11-100-main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/30030-k11-100-angles.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/30030-k11-100-drawing.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>26900 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Поворотные оси (4-я ось)</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Патрон</g:attribute_name>
+        <g:attribute_value>K11-100, 3 кулачка, самоцентрирующий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр патрона</g:attribute_name>
+        <g:attribute_value>100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сквозное отверстие</g:attribute_name>
+        <g:attribute_value>22 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота центров</g:attribute_name>
+        <g:attribute_value>65 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Общая высота</g:attribute_name>
+        <g:attribute_value>115 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина корпуса</g:attribute_name>
+        <g:attribute_value>80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина основания</g:attribute_name>
+        <g:attribute_value>110 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Общая ширина</g:attribute_name>
+        <g:attribute_value>167 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Двигатель</g:attribute_name>
+        <g:attribute_value>шаговый NEMA 23 (57 мм)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Передача</g:attribute_name>
+        <g:attribute_value>ременной редуктор 6:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Зажим</g:attribute_name>
+        <g:attribute_value>прямой 2–30 мм, обратный 30–80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление патрона</g:attribute_name>
+        <g:attribute_value>3 × M8</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>rotary-k12-100-4jaw</g:id>
+      <title>Поворотная ось с патроном K12-100 (4 кулачка), шаговый двигатель NEMA 23</title>
+      <description>Поворотная ось (4-я ось, ротационная ось) для станка ЧПУ. Поворотная ось с патроном K12-100 работает как четвёртая координата фрезерного станка. Патрон четырёхкулачковый, самоцентрирующий, диаметром 100 мм: все четыре кулачка сходятся к центру одновременно, поэтому квадратный и прямоугольный брусок зажимается симметрично, без отдельной настройки каждого кулачка. Сквозное отверстие 22 мм. Патрон крутит шаговый двигатель NEMA 23 с фланцем 57 мм через зубчатый ремень с редукцией 6:1; ремень закрыт кожухом сбоку корпуса. По чертежу высота центров 65 мм, общая высота 115 мм, общая длина 217 мм, ширина основания 110 мм, общая ширина с двигателем 167 мм. Редукция 6:1 увеличивает момент на патроне и уменьшает угловой шаг. Наружные кулачки зажимают 2–30 мм, внутренние — 30–80 мм. Патрон удобен для гравировки по граням, фрезерования квадратных ножек и обработки с поворотом на 90°: заготовка опирается на плоскости кулачков, а не на одну окружность. К столу ось притягивается пазами основания шириной 8,5 мм с шагом 25 мм. По высоте центров 65 мм она встаёт на настольные станки 3040, 4060 и 6040 рядом с рабочей зоной, если патрон не встречает портал. В контроллере для оси задают число шагов на оборот с учётом редукции 6:1 и проверяют направление вращения. Ось патрона выставляют параллельно продольной оси станка: перекос даёт уход контура по длине заготовки при каждом повороте. В комплекте собранная ось с патроном K12-100, ременным редуктором и двигателем NEMA 23. Драйвер и задняя бабка не входят. Перед работой сведите кулачки к центру и убедитесь, что брусок сидит без перекоса торца. Длинную заготовку поддержите с противоположной стороны. Жгут проводов двигателя подключают к драйверу шагового привода парами обмоток. Редукцию 6:1 вносят в настройки оси сразу: без неё деление на четыре грани разъедется с программой.</description>
+      <link>https://чпу-склад.рф/products/povorotnaya-os-k12-100-4-kulachka.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/30031-k12-100-main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/30031-k12-100-angles.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/30031-k12-100-drawing.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>26900 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Поворотные оси (4-я ось)</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Патрон</g:attribute_name>
+        <g:attribute_value>K12-100, 4 кулачка, самоцентрирующий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр патрона</g:attribute_name>
+        <g:attribute_value>100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сквозное отверстие</g:attribute_name>
+        <g:attribute_value>22 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота центров</g:attribute_name>
+        <g:attribute_value>65 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Общая высота</g:attribute_name>
+        <g:attribute_value>115 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Общая длина</g:attribute_name>
+        <g:attribute_value>217 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина основания</g:attribute_name>
+        <g:attribute_value>110 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Общая ширина</g:attribute_name>
+        <g:attribute_value>167 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Двигатель</g:attribute_name>
+        <g:attribute_value>шаговый NEMA 23 (57 мм)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Передача</g:attribute_name>
+        <g:attribute_value>ременной редуктор 6:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Зажим</g:attribute_name>
+        <g:attribute_value>наружные 2–30 мм, внутренние 30–80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление патрона</g:attribute_name>
+        <g:attribute_value>3 × M8</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>co2-ruida-rdc6445g</g:id>
       <title>Контроллер Ruida RDC6445G для CO2-лазерных станков</title>
       <description>Запчасти и комплектующие для CO2-лазерного станка. Ruida RDC6445G — система управления для CO2-лазерных станков резки и гравировки. Комплект состоит из панели оператора с цветным экраном 5″ и кнопками и основной платы, которая ставится в электрошкаф станка. Это один из самых распространённых контроллеров на лазерных станках, поэтому он подходит для замены вышедшей из строя системы или модернизации старого станка. Контроллер управляет 4 осями и двумя лазерными каналами с независимой регулировкой мощности, работает с CO2 стеклянными и RF-трубками и УФ-лазерами. Поддерживается станок с одной или двумя головами, синхронная работа двух голов, сегментная резка широких листов, подача материала по оси U и режим поворотного устройства для гравировки цилиндров. Файлы передаются по Ethernet или USB из RDWorks V8 (также контроллер поддерживает LightBurn) или запускаются с флешки без компьютера. Прямо на панели можно поменять параметры файла, посмотреть время обработки и траекторию, выставить фокус. После пропадания питания работу можно продолжить с места остановки. Питание — 24 В, 2 А, выходы на драйверы двигателей оптоизолированы (импульс/направление), есть вход защиты по воде и выход разрешения лазера. Размеры панели — 199,5 × 124,5 × 42,1 мм, платы — 180 × 116,6 × 33,1 мм. Дополнительно к контроллеру выпускаются беспроводной пульт и модуль Wi-Fi.</description>
@@ -2355,6 +2503,155 @@
         <g:attribute_name>Питание</g:attribute_name>
         <g:attribute_value>24 В, 2 А</g:attribute_value>
       </g:product_detail>
+    </item>
+    <item>
+      <g:id>guides-hgr20-600-kit</g:id>
+      <title>Комплект линейных направляющих HGR20, 2 рельса × 600 мм + 4 каретки HGH20CA</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Комплект HGR20 закрывает одну ось станка с ЧПУ: два профильных рельса по 600 мм и четыре квадратные каретки HGH20CA без фланца. Каретка качения опирается на рельс шариками и держит нагрузку сверху, снизу и с боков, поэтому ось не уходит, как цилиндрический вал в опорах. Четыре каретки ставят парами — по две на каждый рельс, под плиту портала или под стол. Рельс шириной 20 мм и высотой 17,5 мм, высота сборки рельса с кареткой — 30 мм. Каретка HGH20CA имеет ширину 44 мм и длину 77,5 мм, сверху четыре отверстия M5 с межосевым расстоянием 32×36 мм. Динамическая грузоподъёмность каретки 27,1 кН, статическая 36,68 кН: запаса хватает настольному фрезеру, где решающим оказывается момент от фрезы, а не масса заготовки. Два рельса делят этот момент между собой и держат геометрию оси по всей длине 600 мм. Рельс крепится винтами M5×16. Шаг отверстий 60 мм, до первого отверстия от торца обычно 20 мм — так проще разметить основание. Каретки притягиваются к плите винтами M5. Комплект рассчитан на ось длиной около полуметра: рабочий ход короче 600 мм на длину каретки и отступы от торцов. Рельсы ставят на фрезерованную плоскость параллельно друг другу. Перекос зажимает каретки и оставляет след на детали. В поставке два рельса HGR20 по 600 мм и четыре каретки HGH20CA, отверстия рельса закрываются заглушками. Перед сборкой прогоните каждую каретку по рельсу: ход должен быть ровным, без заеданий и металлического хруста. Винты рельса затягивайте от середины к краям и только потом проверяйте параллельность индикатором. Каретку не снимайте с рельса без оправки — шарики выпадут из каналов. Перед пуском заложите смазку и обновляйте её по мере работы, стружку с рельса снимайте, а не втирайте кареткой.</description>
+      <link>https://чпу-склад.рф/products/komplekt-napravlyayushchih-hgr20-600mm.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/30037-hgr20-kit.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/30037-hgr20-rails.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/30037-hgh20ca-drawing.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>7500 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рельсы</g:attribute_name>
+        <g:attribute_value>HGR20, 2 шт × 600 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина рельса</g:attribute_name>
+        <g:attribute_value>20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота рельса</g:attribute_name>
+        <g:attribute_value>17,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Каретки</g:attribute_name>
+        <g:attribute_value>HGH20CA, 4 шт, квадратные, без фланца</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота сборки</g:attribute_name>
+        <g:attribute_value>30 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина каретки</g:attribute_name>
+        <g:attribute_value>44 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина каретки</g:attribute_name>
+        <g:attribute_value>77,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шаг отверстий рельса</g:attribute_name>
+        <g:attribute_value>60 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепёж рельса</g:attribute_name>
+        <g:attribute_value>M5 × 16 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепёж каретки</g:attribute_name>
+        <g:attribute_value>M5 × 6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая грузоподъёмность</g:attribute_name>
+        <g:attribute_value>27,1 кН</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая грузоподъёмность</g:attribute_name>
+        <g:attribute_value>36,68 кН</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ballscrew-sfu1605-600-kit</g:id>
+      <title>ШВП SFU1605, 600 мм, с гайкой и опорами BK12/BF12</title>
+      <description>ШВП (шарико-винтовая пара) для станка ЧПУ. Комплект SFU1605 — привод одной оси настольного станка: винт диаметром 16 мм с шагом 5 мм, общая длина 600 мм, шариковая гайка SFU1605-4 и опоры BK12 и BF12. Концы винта уже проточены под эти опоры. Со стороны фиксированной опоры BK12 посадочный диаметр 12 мм и резьба M12×1 под стопорную гайку, со стороны плавающей BF12 — шейка диаметром 10 мм. За один оборот винта гайка проходит 5 мм — удобный шаг для подачи фрезера. Класс точности C7 — обычный класс катаной ШВП: для настольного станка его хватает, если винт стоит соосно опорам и гайка не перекошена. Корпус гайки имеет диаметр 28 мм, фланец — 48 мм при толщине 10 мм, длина гайки 50 мм. На фланце шесть отверстий Ø5,5 мм по окружности Ø38 мм. Опоры снимают радиальную нагрузку с вала двигателя и задают ось винта. BK12 ставят со стороны двигателя: это фиксированная опора, посадка Ø12 мм, длина корпуса 25 мм, ширина 60 мм, высота до оси 43 мм, крепёж с шагом 46 мм. BF12 — плавающая опора на дальнем конце, посадка Ø10 мм, внутри подшипник 6000ZZ, длина корпуса 20 мм, ширина и высота оси те же. Плавающая опора не запирает винт вдоль оси, и тепловое удлинение не изгибает его. Гайку фланцем крепят к каретке на направляющих, ось винта выводят на одну линию с валом двигателя. В комплекте винт длиной 600 мм с обработанными концами, гайка SFU1605-4 и опоры BK12 и BF12. На фото набора также показаны стопорная гайка фиксированного конца и соединительная муфта под вал двигателя. Двигатель и направляющие в комплект не входят. Сначала закрепите обе опоры на одной оси, затяните стопорную гайку BK12 и только потом притяните фланец гайки: гайка должна проходить весь ход от руки, без тугих мест. Рабочий ход меньше общих 600 мм — часть длины занимают шейки, опоры и сама гайка. Винт смазывайте и закрывайте от стружки: шарики в гайке не прощают абразива.</description>
+      <link>https://чпу-склад.рф/products/shvp-sfu1605-600mm-opory-bk12-bf12.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/30038-sfu1605-kit.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/30038-sfu1605-drawing.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/30038-bk12-drawing.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/30038-bf12-drawing.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>3490 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр винта</g:attribute_name>
+        <g:attribute_value>16 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шаг</g:attribute_name>
+        <g:attribute_value>5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>600 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Класс точности</g:attribute_name>
+        <g:attribute_value>C7</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гайка</g:attribute_name>
+        <g:attribute_value>SFU1605-4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр корпуса гайки</g:attribute_name>
+        <g:attribute_value>28 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Фланец</g:attribute_name>
+        <g:attribute_value>Ø48 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина гайки</g:attribute_name>
+        <g:attribute_value>50 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Опора BK12 (фиксированная)</g:attribute_name>
+        <g:attribute_value>Ø12 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Опора BF12 (плавающая)</g:attribute_name>
+        <g:attribute_value>Ø10 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипник BF12</g:attribute_name>
+        <g:attribute_value>6000ZZ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Концы</g:attribute_name>
+        <g:attribute_value>обработаны под опоры</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>usluga-aktivacii-rtcp-ps070z301</g:id>
