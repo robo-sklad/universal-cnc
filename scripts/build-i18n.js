@@ -83,7 +83,7 @@ const specVal = (l, key, v) => {
 // --- единый список товаров для языковых страниц ---
 const MACHINE_LABELS = [['workArea', 'Рабочее поле (XYZ)'], ['spindlePower', 'Мощность шпинделя'], ['rpm', 'Максимальные обороты'], ['cooling', 'Охлаждение шпинделя'], ['drive', 'Привод осей'], ['rails', 'Направляющие'], ['control', 'Управление'], ['materials', 'Обрабатываемые материалы'], ['weightPacked', 'Вес с упаковкой']];
 const ITEMS = [
-  ...MACHINES.map(m => ({ kind: 'machines', id: m.id, sku: m.sku, slug: m.slug, cat: 'machines', title: m.title, price: m.price, priceOnRequest: !!m.priceOnRequest, img: m.img || '', techLink: m.techLink,
+  ...MACHINES.filter(m => !m.ruOnly).map(m => ({ kind: 'machines', id: m.id, sku: m.sku, slug: m.slug, cat: 'machines', title: m.title, price: m.price, priceOnRequest: !!m.priceOnRequest, img: m.img || '', techLink: m.techLink,
     short: m.short || m.desc || '',
     specs: MACHINE_LABELS.filter(([k]) => m.specs && m.specs[k]).map(([k, lbl]) => [lbl, k, m.specs[k]]) })),
   ...SPINDLES.map(s => ({ kind: 'spindles', id: s.id, sku: s.sku, slug: s.slug, cat: 'spindle', title: spindleTitle(s), price: s.price, priceUsd: s.priceUsd, priceOnRequest: !!s.priceOnRequest, img: spindleMainPhoto(s) || '',
