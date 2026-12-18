@@ -264,7 +264,21 @@
     "Расстояние между центрами": "Markazlar orasidagi masofa",
     "Диаметр отверстия шпинделя": "Shpindel teshigi diametri",
     "Конус шпинделя": "Shpindel konusi",
-    "Частота вращения шпинделя": "Shpindelning aylanish chastotasi"
+    "Частота вращения шпинделя": "Shpindelning aylanish chastotasi",
+    "Наибольший диаметр обработки над суппортом": "Suvport ustidagi ishlov berish diametri",
+    "Ход верхних салазок": "Yuqori salazkalar yurishi",
+    "Поперечный ход суппорта": "Suvportning koʻndalang yurishi",
+    "Конус пиноли задней бабки": "Orqa babka pinolining konusi",
+    "Ход пиноли задней бабки": "Orqa babka pinolining yurishi",
+    "Метрическая резьба": "Metrik rezba",
+    "Дюймовая резьба": "Dyuym rezba",
+    "Продольная подача": "Boʻylama uzatish",
+    "Поперечная подача": "Koʻndalang uzatish",
+    "Ширина станины": "Stanina kengligi",
+    "Габариты станка (Д×Ш×В)": "Stanok gabaritlari (U×K×B)",
+    "Габариты упаковки": "Qadoq gabaritlari",
+    "Масса нетто": "Sof ogʻirlik",
+    "Масса брутто": "Brutto ogʻirligi"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -629,7 +643,12 @@
     "Настольный токарно-винторезный станок CTMACH CT2050": "CTMACH CT2050 stol usti tokarlik-vint kesish stanogi",
     "от 170 до 2 000 об/мин, 6 ступеней": "170 dan 2 000 ayl/min gacha, 6 pogʻona",
     "титан, нержавеющая сталь, сталь 45, чугун, алюминий, медь, цветные металлы, дерево, нейлон": "titan, zanglamas poʻlat, 45 poʻlat, choʻyan, alyuminiy, mis, rangli metallar, yogʻoch, neylon",
-    "140 кг брутто (125 кг нетто)": "140 kg brutto (125 kg netto)"
+    "140 кг брутто (125 кг нетто)": "140 kg brutto (125 kg netto)",
+    "Токарный станок": "Tokarlik stanogi",
+    "над станиной": "stanina ustida",
+    "между центрами": "markazlar orasida",
+    "видов": "tur",
+    "уточняется": "aniqlanadi"
   },
   "units": {
     "об/мин": "ayl/min",
@@ -650,6 +669,8 @@
     "л": "l",
     "В": "V",
     "А": "A",
-    "кН": "kN"
+    "кН": "kN",
+    "мм/об": "mm/ayl",
+    "см": "sm"
   }
 }

@@ -780,6 +780,19 @@ function replaceBetween(text, start, end, inner, file) {
 
 
 const MACHINE_SPEC_LABELS = [
+  ['swingOverCrossSlide', 'Наибольший диаметр обработки над суппортом'],
+  ['centerHeight', 'Высота центров'],
+  ['topSlideTravel', 'Ход верхних салазок'],
+  ['crossSlideTravel', 'Поперечный ход суппорта'],
+  ['tailstockTaper', 'Конус пиноли задней бабки'],
+  ['tailstockTravel', 'Ход пиноли задней бабки'],
+  ['threadsMetric', 'Метрическая резьба'],
+  ['threadsInch', 'Дюймовая резьба'],
+  ['feedLongitudinal', 'Продольная подача'],
+  ['feedCross', 'Поперечная подача'],
+  ['bedWidth', 'Ширина станины'],
+  ['weightNet', 'Масса нетто'],
+  ['weightGross', 'Масса брутто'],
   ['workArea', 'Рабочее поле (XYZ)'],
   ['swingOverBed', 'Наибольший диаметр обработки над станиной'],
   ['centerDistance', 'Расстояние между центрами'],
