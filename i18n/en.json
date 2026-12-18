@@ -278,7 +278,37 @@
     "Габариты станка (Д×Ш×В)": "Machine dimensions (L×W×H)",
     "Габариты упаковки": "Package dimensions",
     "Масса нетто": "Net weight",
-    "Масса брутто": "Gross weight"
+    "Масса брутто": "Gross weight",
+    "Размер стола": "Table size",
+    "Перемещение стола (X/Y)": "Table travel (X/Y)",
+    "Перемещение по оси Z": "Z-axis travel",
+    "Ход шпинделя": "Spindle stroke",
+    "Поворот шпиндельной головы": "Head tilt",
+    "Макс. вылет шпинделя от колонны": "Max. spindle to column",
+    "Макс. расстояние шпиндель — стол": "Max. spindle to table",
+    "Фрезерование торцевой фрезой": "Face milling capacity",
+    "Фрезерование концевой фрезой": "End milling capacity",
+    "Макс. диаметр сверления": "Max. drilling diameter",
+    "Нарезание резьбы": "Tapping capacity",
+    "Паз стола (T-образный)": "Table T-slot",
+    "Перемещение по оси X": "X-axis travel",
+    "Перемещение по оси Y": "Y-axis travel",
+    "Точность позиционирования": "Positioning accuracy",
+    "Повторяемость": "Repeatability",
+    "Макс. нагрузка на стол": "Max. table load",
+    "Сечение заготовки": "Workpiece capacity",
+    "Вылет (глубина пропила)": "Throat depth",
+    "Размер полотна": "Blade size",
+    "Скорость полотна": "Blade speed",
+    "Рабочий стол": "Worktable",
+    "Угол наклона стола": "Table tilt angle",
+    "Размер шлифовального круга": "Grinding wheel size",
+    "Скорость круга": "Wheel speed",
+    "Размер ленты": "Belt size",
+    "Скорость ленты": "Belt speed",
+    "Макс. размер обработки": "Max. grinding size",
+    "Макс. длина обработки": "Max. grinding length",
+    "Диаметр колонны": "Column diameter"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -648,7 +678,17 @@
     "над станиной": "over bed",
     "между центрами": "between centers",
     "видов": "types",
-    "уточняется": "to be confirmed"
+    "уточняется": "to be confirmed",
+    "Фрезерный станок": "Milling machine",
+    "Станок с ЧПУ": "CNC machine",
+    "Токарно-фрезерный станок": "Lathe-mill",
+    "Сверлильный станок": "Drill press",
+    "сверление до": "drilling up to",
+    "Ленточнопильный станок": "Bandsaw",
+    "Шлифовальный станок": "Grinding machine",
+    "Долбёжный станок": "Slotting machine",
+    "Расточной станок": "Boring machine",
+    "Комбинированный токарно-фрезерный станок": "Combination lathe-mill"
   },
   "units": {
     "об/мин": "rpm",
@@ -671,6 +711,8 @@
     "А": "A",
     "кН": "kN",
     "мм/об": "mm/rev",
-    "см": "cm"
+    "см": "cm",
+    "м/мин": "m/min",
+    "фут/мин": "ft/min"
   }
 }

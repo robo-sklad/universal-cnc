@@ -278,7 +278,37 @@
     "Габариты станка (Д×Ш×В)": "Stanok gabaritlari (U×K×B)",
     "Габариты упаковки": "Qadoq gabaritlari",
     "Масса нетто": "Sof ogʻirlik",
-    "Масса брутто": "Brutto ogʻirligi"
+    "Масса брутто": "Brutto ogʻirligi",
+    "Размер стола": "Stol oʻlchami",
+    "Перемещение стола (X/Y)": "Stol yurishi (X/Y)",
+    "Перемещение по оси Z": "Z oʻqi boʻyicha yurish",
+    "Ход шпинделя": "Shpindel yurishi",
+    "Поворот шпиндельной головы": "Shpindel boshining burilishi",
+    "Макс. вылет шпинделя от колонны": "Shpindeldan kolonnagacha maks. masofa",
+    "Макс. расстояние шпиндель — стол": "Shpindel — stol maks. masofasi",
+    "Фрезерование торцевой фрезой": "Torsev freza bilan frezalash",
+    "Фрезерование концевой фрезой": "Kontsevoy freza bilan frezalash",
+    "Макс. диаметр сверления": "Burgʻilashning maks. diametri",
+    "Нарезание резьбы": "Rezba kesish",
+    "Паз стола (T-образный)": "Stolning T-shaklidagi ariqchasi",
+    "Перемещение по оси X": "X oʻqi boʻyicha yurish",
+    "Перемещение по оси Y": "Y oʻqi boʻyicha yurish",
+    "Точность позиционирования": "Pozitsiyalash aniqligi",
+    "Повторяемость": "Takrorlanuvchanlik",
+    "Макс. нагрузка на стол": "Stolga maks. yuklama",
+    "Сечение заготовки": "Ishlov beriladigan kesim",
+    "Вылет (глубина пропила)": "Kesish chuqurligi",
+    "Размер полотна": "Polotno oʻlchami",
+    "Скорость полотна": "Polotno tezligi",
+    "Рабочий стол": "Ish stoli",
+    "Угол наклона стола": "Stolning qiyshayish burchagi",
+    "Размер шлифовального круга": "Shliflash doirasining oʻlchami",
+    "Скорость круга": "Doira tezligi",
+    "Размер ленты": "Lenta oʻlchami",
+    "Скорость ленты": "Lenta tezligi",
+    "Макс. размер обработки": "Ishlov berishning maks. oʻlchami",
+    "Макс. длина обработки": "Ishlov berishning maks. uzunligi",
+    "Диаметр колонны": "Kolonnan diametri"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -648,7 +678,17 @@
     "над станиной": "stanina ustida",
     "между центрами": "markazlar orasida",
     "видов": "tur",
-    "уточняется": "aniqlanadi"
+    "уточняется": "aniqlanadi",
+    "Фрезерный станок": "Frezerlik stanogi",
+    "Станок с ЧПУ": "Raqamli boshqariladigan stanok",
+    "Токарно-фрезерный станок": "Tokarlik-frezerlik stanogi",
+    "Сверлильный станок": "Burgʻilash stanogi",
+    "сверление до": "burgʻilash",
+    "Ленточнопильный станок": "Lenta arrali stanok",
+    "Шлифовальный станок": "Shliflash stanogi",
+    "Долбёжный станок": "Oʻyiq ochish stanogi",
+    "Расточной станок": "Rastochka stanogi",
+    "Комбинированный токарно-фрезерный станок": "Kombinatsiyalashgan tokarlik-frezerlik stanogi"
   },
   "units": {
     "об/мин": "ayl/min",
@@ -671,6 +711,8 @@
     "А": "A",
     "кН": "kN",
     "мм/об": "mm/ayl",
-    "см": "sm"
+    "см": "sm",
+    "м/мин": "m/min",
+    "фут/мин": "fut/min"
   }
 }
