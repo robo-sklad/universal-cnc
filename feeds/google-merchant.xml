@@ -3931,19 +3931,19 @@
     </item>
     <item>
       <g:id>hj-593484053294</g:id>
-      <title>Драйвер DM542M: 4,2 А, микрошаг 128, для 57 и 86</title>
-      <description>Цифровой DSP-драйвер DM542M для двухфазных шаговых двигателей 57 и 86: ток до 4,2 А, микрошаг до 128. Управление импульсами STEP/DIR, ток и микрошаг выставляются переключателями на корпусе. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Драйвер шагового двигателя DM542N / DM556 (DM556 с RS485)</title>
+      <description>Цифровой DSP-драйвер для двухфазных шаговых двигателей. Доступны два исполнения: DM542N и DM556 с интерфейсом RS485. Управление импульсами STEP/DIR, ток и микрошаг выставляются переключателями на корпусе. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/drayver-dm542m-4-2-a-mikroshag-128-dlya-57-i-86.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/drayver-dm542m-4-2-a-mikroshag-128-dlya-57-i-86.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>2430 RUB</g:price>
-      <g:mpn>DM542M</g:mpn>
+      <g:mpn>DM542N, DM556</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модель</g:attribute_name>
-        <g:attribute_value>DM542M</g:attribute_value>
+        <g:attribute_value>DM542N, DM556</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -4137,24 +4137,24 @@
     </item>
     <item>
       <g:id>hj-606759014940</g:id>
-      <title>Планетарный редуктор PL60 / PL80 для шаговых и серво двигателей</title>
-      <description>Прецизионный планетарный редуктор для серво- и шаговых двигателей: низкий шум, высокая точность, работа на высоких оборотах. Подбор по сериям 60, 80 и 120 (на фото 80PF005-80SV). Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Планетарный редуктор PL40–PL160 для серво- и шаговых двигателей, одно- и двухступенчатый</title>
+      <description>Прецизионный планетарный редуктор для серво- и шаговых двигателей: низкий шум, высокая точность, работа на высоких оборотах. Есть исполнения PL40, PL60, PL80 и PL90 для серводвигателей, PL86 для шаговых двигателей, а также PL120 и PL160; каждое — одноступенчатое или двухступенчатое. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovykh-i-servo-dvigateley.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovyh-i-servo-dvigate.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>3240 RUB</g:price>
-      <g:mpn>PL60, PL80</g:mpn>
+      <g:mpn>PL40, PL60, PL80, PL86, PL90, PL120, PL160</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модель</g:attribute_name>
-        <g:attribute_value>PL60, PL80</g:attribute_value>
+        <g:attribute_value>PL40, PL60, PL80, PL86, PL90, PL120, PL160</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Серии</g:attribute_name>
-        <g:attribute_value>60, 80, 120</g:attribute_value>
+        <g:attribute_name>Ступени</g:attribute_name>
+        <g:attribute_value>одноступенчатый, двухступенчатый</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -4299,8 +4299,8 @@
     </item>
     <item>
       <g:id>hj-623652383928</g:id>
-      <title>Планетарный редуктор 90° для двигателей 57, 86, 110</title>
-      <description>Угловой планетарный редуктор: выход повёрнут на 90°, стальные шестерни. Подходит для шаговых и серводвигателей 57, 86, 110. Есть исполнение с полым выходом (на фото 57WKPX010), возможно изготовление под заказ. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <title>Планетарный редуктор 90° для двигателей 57, 60, 80/86, 110: 1–3 ступени</title>
+      <description>Угловой планетарный редуктор: выход повёрнут на 90°, стальные шестерни. Подходит для шаговых и серводвигателей 57, 60, 80/86 и 110. Для каждого типоразмера есть одно-, двух- и трёхступенчатое исполнение с разными передаточными отношениями. Есть исполнение с полым выходом (на фото 57WKPX010), возможно изготовление под заказ. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/planetarnyy-reduktor-90-dlya-dvigateley-57-86-110.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/planetarnyy-reduktor-90-dlya-dvigateley-57-86-110.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -4310,7 +4310,12 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Типоразмер</g:attribute_name>
-        <g:attribute_value>57 мм</g:attribute_value>
+        <g:attribute_value>57, 60, 80/86, 110 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ступени</g:attribute_name>
+        <g:attribute_value>1, 2 или 3</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -7167,15 +7172,15 @@
     </item>
     <item>
       <g:id>hj-744824512704</g:id>
-      <title>Контроллер автономный 3/4 оси для ЧПУ: шаговые и серво, с маховиком</title>
-      <description>Контроллер ЧПУ (блок управления станком). Автономный контроллер для станка: работает без компьютера, программы и настройки вводятся с панели. Управляет тремя или четырьмя осями с шаговыми или серводвигателями. Выходы импульсные, оптоизолированные; есть аналоговый выход 0–10 В для управления шпинделем или частотным преобразователем. Питание 18–32 В. Комплектуется блоком питания 120 Вт на 24 В и маховиком для ручной подводки. Цена указана за базовый вариант — трёхосевой контроллер без блока питания.</description>
+      <title>Контроллер автономный 3/4 оси для ЧПУ: шаговые и серво, с блоком питания или без</title>
+      <description>Контроллер ЧПУ (блок управления станком). Автономный контроллер для станка: работает без компьютера, программы и настройки вводятся с панели. Управляет тремя или четырьмя осями с шаговыми или серводвигателями. Выходы импульсные, оптоизолированные; есть аналоговый выход 0–10 В для управления шпинделем или частотным преобразователем. Питание 18–32 В. Контроллер можно заказать без блока питания или в комплекте с блоком питания 120 Вт на 24 В. Маховик для ручной подводки заказывается отдельно как дополнение. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
       <link>https://чпу-склад.рф/products/kontroller-avtonomnyy-3-4-osi-cnc-s-mahovikom.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/kontroller-avtonomnyy-3-4-osi-cnc-s-mahovikom.jpg</g:image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/kontroller-avtonomnyy-3-4-osi-cnc-s-mahovikom-2.jpg</g:additional_image_link>
       <g:additional_image_link>https://чпу-склад.рф/images/products/kontroller-avtonomnyy-3-4-osi-cnc-s-mahovikom-3.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
-      <g:price>3660 RUB</g:price>
+      <g:price>26100 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>

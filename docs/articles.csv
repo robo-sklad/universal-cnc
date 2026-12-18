@@ -182,7 +182,7 @@
 30142;Товары;"Реле 24 В, 2 канала, радиоуправление реверсивным ходом";hj-589647903886;https://чпу-склад.рф/products/rele-24-v-2-kanala-radiopupravlenie-reversivnym-khodom.html
 30143;Товары;"Ручной модуль: ШВП, рельса, маховик, крестовая схема";hj-591018219741;https://чпу-склад.рф/products/ruchnoy-modul-shvp-relsa-makhovik-krestovaya-skhema.html
 30144;Товары;Крестовый стол XY на ШВП с шаговыми двигателями;hj-592736344326;https://чпу-склад.рф/products/krestovyy-stol-xy-na-shvp-s-shagovymi-dvigatelyami.html
-30146;Товары;"Драйвер DM542M: 4,2 А, микрошаг 128, для 57 и 86";hj-593484053294;https://чпу-склад.рф/products/drayver-dm542m-4-2-a-mikroshag-128-dlya-57-i-86.html
+30146;Товары;Драйвер шагового двигателя DM542N / DM556 (DM556 с RS485);hj-593484053294;https://чпу-склад.рф/products/drayver-dm542m-4-2-a-mikroshag-128-dlya-57-i-86.html
 30147;Товары;"Драйвер DM430/DM442: 2 А, микрошаг 128, для 20–42";hj-593872987293;https://чпу-склад.рф/products/drayver-dm430-dm442-2-a-mikroshag-128-dlya-20-42.html
 30148;Товары;"Ременной модуль 45 мм: высокоскоростной, пылезащищённый, портальный";hj-594671135730;https://чпу-склад.рф/products/remennoy-modul-45-mm-vysokoskorostnoy-pylezashchishchennyy-portalnyy.html
 30149;Товары;"Муфта жёсткая (обжимная), алюминий, для валов ШВП и двигателя";hj-598845322813;https://чпу-склад.рф/products/mufta-zhestkaya-obzhimnaya-alyuminiy-dlya-valov-shvp-i-dvigatelya.html
@@ -191,14 +191,14 @@
 30152;Товары;"Ременной модуль: крестовый, XYZ-портал, для манипулятора";hj-604879565971;https://чпу-склад.рф/products/remennoy-modul-krestovyy-xyz-portal-dlya-manipulyatora.html
 30153;Товары;"Контроллер: одна ось, программируемый, для модулей и приводов";hj-605704877055;https://чпу-склад.рф/products/kontroller-odna-os-programmiruemyy-dlya-moduley-i-privodov.html
 30154;Товары;"Шкаф управления: 1–4 оси, готовый электрошкаф для модулей";hj-606005429941;https://чпу-склад.рф/products/shkaf-upravleniya-1-4-osi-gotovyy-elektroshkaf-dlya-moduley.html
-30155;Товары;Планетарный редуктор PL60 / PL80 для шаговых и серво двигателей;hj-606759014940;https://чпу-склад.рф/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovykh-i-servo-dvigateley.html
+30155;Товары;"Планетарный редуктор PL40–PL160 для серво- и шаговых двигателей, одно- и двухступенчатый";hj-606759014940;https://чпу-склад.рф/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovykh-i-servo-dvigateley.html
 30156;Товары;"Модуль: ШВП, две рельсы, возвратный ход, шаговый двигатель";hj-608511984519;https://чпу-склад.рф/products/modul-shvp-dve-relsy-vozvratnyy-khod-shagovyy-dvigatel.html
 30157;Товары;"Замкнутый шаговый двигатель 42: энкодер 1000 линий, драйвер";hj-609251943078;https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-42-enkoder-1000-liniy-drayver.html
 30158;Товары;"Ручной модуль: ШВП с правой и левой резьбой, маховик, крестовая схема";hj-611308758079;https://чпу-склад.рф/products/ruchnoy-modul-shvp-s-pravoy-i-levoy-rezboy-makhovik-krestovaya-skhema.html
 30159;Товары;Поворотный стол Y200RA60 с шаговым двигателем;hj-613718122169;https://чпу-склад.рф/products/povorotnyy-stol-y200ra60-s-shagovym-dvigatelem.html
 30160;Товары;"Модуль H150BDF: тяжёлый, ШВП, две рельсы, защита «меха»";hj-614016833321;https://чпу-склад.рф/products/modul-h150bdf-tyazhelyy-shvp-dve-relsy-zashchita-mekha.html
 30161;Товары;"Модуль с пылезащитой: ШВП, рельса, шаговый двигатель 57";hj-615284494589;https://чпу-склад.рф/products/modul-s-pylezashchitoy-shvp-relsa-shagovyy-dvigatel-57.html
-30162;Товары;"Планетарный редуктор 90° для двигателей 57, 86, 110";hj-623652383928;https://чпу-склад.рф/products/planetarnyy-reduktor-90-dlya-dvigateley-57-86-110.html
+30162;Товары;"Планетарный редуктор 90° для двигателей 57, 60, 80/86, 110: 1–3 ступени";hj-623652383928;https://чпу-склад.рф/products/planetarnyy-reduktor-90-dlya-dvigateley-57-86-110.html
 30163;Товары;"Модуль: ШВП, две рельсы, тяжёлый, пылезащита, рабочий стол";hj-630184657675;https://чпу-склад.рф/products/modul-shvp-dve-relsy-tyazhelyy-pylezashchita-rabochiy-stol.html
 30164;Товары;"Контроллер HJ35D (TC55): шаговые и серво, 1–4 оси, генератор импульсов";hj-632061297475;https://чпу-склад.рф/products/kontroller-hj35d-tc55-shagovye-i-servo-1-4-osi-generator-impulsov.html
 30165;Товары;"Модуль тяжёлый: полностью закрытый, ШВП, две рельсы";hj-634349629358;https://чпу-склад.рф/products/modul-tyazhelyy-polnostyu-zakrytyy-shvp-dve-relsy.html
@@ -287,7 +287,7 @@
 30253;Товары;"Кнопка LA38: Ø22 мм, самовозврат или фиксация, 1НО+1НЗ";hj-722056188002;https://чпу-склад.рф/products/knopka-la38-samovozvrat-ili-fiksaciya-22mm.html
 30254;Товары;"Модуль EMB: двухвальный ШВП, закрытый, ход 100–600 мм";hj-724751965380;https://чпу-склад.рф/products/modul-emb-dvuhvalovyy-shvp-polnozakrytyy.html
 30255;Товары;"Контроллер HJ65D: импульсный, с маховиком, 1–6 осей";hj-727843648948;https://чпу-склад.рф/products/kontroller-hj65d-impulsnyy-s-mahovikom-1-6-osey.html
-30256;Товары;"Контроллер автономный 3/4 оси для ЧПУ: шаговые и серво, с маховиком";hj-744824512704;https://чпу-склад.рф/products/kontroller-avtonomnyy-3-4-osi-cnc-s-mahovikom.html
+30256;Товары;"Контроллер автономный 3/4 оси для ЧПУ: шаговые и серво, с блоком питания или без";hj-744824512704;https://чпу-склад.рф/products/kontroller-avtonomnyy-3-4-osi-cnc-s-mahovikom.html
 30257;Товары;"Линейный двигатель на T-винте: 20/28/35/42/57/86, ход 100–300 мм";hj-799748348942;https://чпу-склад.рф/products/lineynyy-dvigatel-t-vint-20-28-35-42-57-86.html
 30258;Товары;"Линейный двигатель на ШВП: 20/28/35/42/57/86, ход 100–300 мм";hj-800377651102;https://чпу-склад.рф/products/lineynyy-dvigatel-shvp-20-28-35-42-57-86.html
 30259;Товары;"Контроллер TOPCNC M3C: сенсорный 7″, 1–6 осей, PLC-логика";hj-805515379841;https://чпу-склад.рф/products/kontroller-m3c-sensornyy-1-6-osey-plc.html
