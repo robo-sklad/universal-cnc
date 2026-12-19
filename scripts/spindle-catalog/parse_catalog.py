@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pymupdf
 
-CODE_RE = re.compile(r'\b([BCPSX]\d{2,3}-[\d.]+-[\d.]+K-\d+-\d/\d)')
+CODE_RE = re.compile(r'\b([BCPSX]\d{2,3}-[\d.]+-[\d.]+K-\d+-\d(?:/\d)?)')
 HZ_RPM_RE = re.compile(r'(\d+)Hz\n(\d+)RPM')
 
 

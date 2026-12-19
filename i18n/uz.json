@@ -308,7 +308,10 @@
     "Скорость ленты": "Lenta tezligi",
     "Макс. размер обработки": "Ishlov berishning maks. oʻlchami",
     "Макс. длина обработки": "Ishlov berishning maks. uzunligi",
-    "Диаметр колонны": "Kolonnan diametri"
+    "Диаметр колонны": "Kolonnan diametri",
+    "Особенности серии": "Seriya xususiyatlari",
+    "Контроль зажима": "Qisishni nazorat qilish",
+    "Исполнение": "Versiyasi"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -688,7 +691,22 @@
     "Шлифовальный станок": "Shliflash stanogi",
     "Долбёжный станок": "Oʻyiq ochish stanogi",
     "Расточной станок": "Rastochka stanogi",
-    "Комбинированный токарно-фрезерный станок": "Kombinatsiyalashgan tokarlik-frezerlik stanogi"
+    "Комбинированный токарно-фрезерный станок": "Kombinatsiyalashgan tokarlik-frezerlik stanogi",
+    "800 Гц (номинальная)": "800 Gs (nominal)",
+    "600 Гц (номинальная); максимальная 750 Гц (15 000 об/мин)": "600 Gs (nominal); maksimal 750 Gs (15 000 ayl/min)",
+    "Трёхфазный, 6-полюсный": "Uch fazali, 6 qutbli",
+    "Трёхфазный, 8-полюсный": "Uch fazali, 8 qutbli",
+    "Высокоточные керамические шариковые: 7010 — 2 шт., 7007 — 2 шт.": "Yuqori aniqlikdagi keramik sharikli: 7010 — 2 dona, 7007 — 2 dona",
+    "Высокоточные керамические шариковые: 7010 — 2 шт., 7008 — 2 шт.": "Yuqori aniqlikdagi keramik sharikli: 7010 — 2 dona, 7008 — 2 dona",
+    "Высокоточные керамические шариковые: 7010 — 3 шт., 7008 — 2 шт.": "Yuqori aniqlikdagi keramik sharikli: 7010 — 3 dona, 7008 — 2 dona",
+    "Датчик зажима и разжима инструмента": "Asbobni qisish va boʻshatish datchigi",
+    "Серия X, X125": "X seriyasi, X125",
+    "Серия X, X150": "X seriyasi, X150",
+    "Серия X, X170": "X seriyasi, X170",
+    "Базовая серия: угловые контактные подшипники класса P4, базовые функции пневматической смены инструмента": "Bazaviy seriya: P4 sinfidagi burchak kontaktli podshipniklar, pnevmatik asbob almashtirishning asosiy funksiyalari",
+    "Самая массовая серия: высокоточные гибридные подшипники": "Eng koʻp tarqalgan seriya: yuqori aniqlikdagi gibrid podshipniklar",
+    "Повышенная жёсткость и улучшенное охлаждение по сравнению с серией C": "C seriyasiga nisbatan yuqori qattiqlik va yaxshilangan sovutish",
+    "На базе серии P, смена инструмента HSK: для высокоскоростной и высокоточной обработки": "P seriyasi asosida, HSK asbob almashtirish: yuqori tezlikdagi va yuqori aniqlikdagi ishlov berish uchun"
   },
   "units": {
     "об/мин": "ayl/min",
