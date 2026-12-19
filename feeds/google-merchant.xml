@@ -9858,5 +9858,863 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>angle-connector-45</g:id>
+      <title>Угловой соединитель 45° для алюминиевого профиля 40, паз 8 мм</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Угловой соединитель 45° стыкует два алюминиевых профиля под углом 45°. В рамах из профиля чаще используют прямые углы, но для нагруженных узлов два таких соединителя ставят на концах отрезка и получают треугольную косынку между профилями, расположенными под 90°. Такая схема повышает жёсткость рамы на изгиб и кручение. Соединитель заходит в T-паз профиля и крепится стандартными винтами и T-гайками 40-й серии.</description>
+      <link>https://чпу-склад.рф/products/uglovoy-soedinitel-45-dlya-profilya-40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/uglovoy-soedinitel-45-dlya-profilya-40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>130 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>45-Angle-Connector-40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия профиля</g:attribute_name>
+        <g:attribute_value>40-я серия, паз 8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Угол соединения</g:attribute_name>
+        <g:attribute_value>45°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер A</g:attribute_name>
+        <g:attribute_value>40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер D</g:attribute_name>
+        <g:attribute_value>8,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер E</g:attribute_name>
+        <g:attribute_value>40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер F</g:attribute_name>
+        <g:attribute_value>45 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер G</g:attribute_name>
+        <g:attribute_value>7 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминиевый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>side-bracket-30-40</g:id>
+      <title>Боковой угловой кронштейн для алюминиевого профиля 30 и 40</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Боковой угловой кронштейн крепит профиль сбоку под требуемым углом. Две перпендикулярные площадки с отверстиями позволяют собрать соединение в любой комбинации: 30-й профиль с 30-м, 40-й с 40-м или 30-й с 40-м. Кронштейн удобен там, где нужен регулируемый угол или усиление бокового примыкания: в каркасах станков, ограждениях, рабочих столах и стендах.</description>
+      <link>https://чпу-склад.рф/products/bokovoy-uglovoy-kronshteyn-dlya-profilya-30-40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/bokovoy-uglovoy-kronshteyn-dlya-profilya-30-40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>70 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>Side-Bracket-30 / Side-Bracket-40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия профиля</g:attribute_name>
+        <g:attribute_value>30 / 40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты H × W × L</g:attribute_name>
+        <g:attribute_value>30 × 30 × 30 мм / 35 × 30 × 37 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,021 / 0,028 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминиевый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>corner-cube-connector</g:id>
+      <title>Угловой кубический соединитель 30×30 / 40×40, 2- и 3-ходовой</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кубический соединитель собирает жёсткий прямой угол из алюминиевого профиля. Корпус заходит в торец профиля и стягивается винтами, поэтому стык получается компактным и не выступает за габариты рамы. Двухходовая версия соединяет два профиля, трёхходовая — три профиля в одной вершине. После сборки отверстия закрываются пластиковыми заглушками, которые входят в комплект.</description>
+      <link>https://чпу-склад.рф/products/uglovoy-kubicheskiy-soedinitel-30-40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/uglovoy-kubicheskiy-soedinitel-30-40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>240 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>CUBE-3030-2W / CUBE-3030-3W / CUBE-4040-2W / CUBE-4040-3W</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение профиля</g:attribute_name>
+        <g:attribute_value>30 × 30 / 40 × 40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнение</g:attribute_name>
+        <g:attribute_value>2-ходовое / 3-ходовое</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер A</g:attribute_name>
+        <g:attribute_value>30 / 40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер C</g:attribute_name>
+        <g:attribute_value>15 / 20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,055 / 0,125 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>анодированный цинковый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>заглушки отверстий (2 или 3 шт.)</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>door-ball-latch</g:id>
+      <title>Защёлка дверная шаровая для профильных дверей и люков</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Защёлка удерживает дверцу или люк в закрытом положении без замка и ключа. Подпружиненный шарик входит в ответную часть, поэтому дверь открывается и закрывается одним движением. Две части защёлки крепятся винтами с противоположных сторон: одна на дверном полотне, вторая на раме или ответной планке. Подходит для защитных кожухов, шкафов управления и смотровых люков.</description>
+      <link>https://чпу-склад.рф/products/zashchelka-dvernaya-sharovaya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/zashchelka-dvernaya-sharovaya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>250 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>механическая шаровая защёлка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>запорная и ответная части</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>винтами с двух сторон</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>end-connection-plate</g:id>
+      <title>Торцевая соединительная пластина для профиля 80×80 и 40×80</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Пластина закрывает торец профиля и даёт ровную площадку для крепления регулируемой опоры, ролика, башмака или другого элемента. Центральное отверстие M12 предназначено для пятки опоры. Крепится к торцу профиля винтами через отверстия по краям. Используется в станинах, стойках, мобильных столах и каркасах, которым нужна регулировка по высоте.</description>
+      <link>https://чпу-склад.рф/products/tortsevaya-plastina-dlya-profilya-80-40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/tortsevaya-plastina-dlya-profilya-80-40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>110 RUB</g:price>
+      <g:mpn>END-PLATE-8080 / END-PLATE-8040</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>END-PLATE-8080 / END-PLATE-8040</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение профиля</g:attribute_name>
+        <g:attribute_value>80 × 80 / 40 × 80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер A</g:attribute_name>
+        <g:attribute_value>80 / 40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер B</g:attribute_name>
+        <g:attribute_value>— / 80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер G</g:attribute_name>
+        <g:attribute_value>40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Отверстие под опору</g:attribute_name>
+        <g:attribute_value>M12</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,18 / 0,07 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>hinge-bracket-30-40</g:id>
+      <title>Шарнирный кронштейн для алюминиевого профиля 30 и 40 (0–180°)</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Шарнирный кронштейн соединяет два отрезка профиля под изменяемым углом. Он нужен для складных столов, откидных крышек, регулируемых кронштейнов и рам, которые периодически меняют положение. Корпус из литого алюминия со стальной осью выдерживает средние нагрузки. Крепление идёт через T-паз профиля стандартными болтами и гайками, без дополнительной обработки.</description>
+      <link>https://чпу-склад.рф/products/sharnirnyy-kronshteyn-dlya-profilya-30-40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/sharnirnyy-kronshteyn-dlya-profilya-30-40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>280 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>Hinge-Bracket-3030 / Hinge-Bracket-4040</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия профиля</g:attribute_name>
+        <g:attribute_value>30 / 40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Угол поворота</g:attribute_name>
+        <g:attribute_value>от 0 до 180°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал корпуса</g:attribute_name>
+        <g:attribute_value>литой алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ось</g:attribute_name>
+        <g:attribute_value>стальная</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>T-болт и гайка в паз профиля</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>profile-hinges</g:id>
+      <title>Петли для алюминиевого профиля H-3030, H-4030, H-4040</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Петли дают простой механический шарнир для дверей, люков, защитных панелей и других подвижных элементов из модульного алюминиевого профиля. Накладное крепление не требует фрезеровки рамы. Три исполнения закрывают основные сочетания профилей: H-4040 для 40-й серии, H-3030 для 30-й серии и H-4030 для перехода между 30-й и 40-й серией.</description>
+      <link>https://чпу-склад.рф/products/petli-dlya-alyuminievogo-profilya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/petli-dlya-alyuminievogo-profilya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>180 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>H-3030 / H-4030 / H-4040</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>50 / 45 / 50 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_value>50 / 59,5 / 62 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер L1</g:attribute_name>
+        <g:attribute_value>30 / 35 / 40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер H1</g:attribute_name>
+        <g:attribute_value>30 / 23,5 / 30 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр оси D</g:attribute_name>
+        <g:attribute_value>6,8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,075 / 0,080 / 0,085 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>l-angle-bracket</g:id>
+      <title>L-образный уголок для алюминиевого профиля 30 и 40</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. L-образный уголок ставится внутри прямого стыка и стягивает два профиля под 90°. Он воспринимает часть нагрузки на изгиб и не даёт углу разойтись при работе станка. Уголок крепится винтами в T-паз профиля. Два установочных винта с внутренним шестигранником входят в комплект.</description>
+      <link>https://чпу-склад.рф/products/l-obraznyy-ugolok-dlya-profilya-30-40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/l-obraznyy-ugolok-dlya-profilya-30-40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>90 RUB</g:price>
+      <g:mpn>L-ANGLE-BRACKET-30 / L-ANGLE-BRACKET-40</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>L-ANGLE-BRACKET-30 / L-ANGLE-BRACKET-40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия профиля</g:attribute_name>
+        <g:attribute_value>30 / 40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер A</g:attribute_name>
+        <g:attribute_value>31 / 31,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер B</g:attribute_name>
+        <g:attribute_value>37 / 38 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер E</g:attribute_name>
+        <g:attribute_value>14,5 / 18,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер D</g:attribute_name>
+        <g:attribute_value>8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,035 / 0,045 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>2 установочных винта</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>magnetic-dro-m503</g:id>
+      <title>Магнитная система цифровой индикации M503 (1 ось, лента MS50)</title>
+      <description>M503 показывает положение подвижного упора, каретки или фартука прямо у рабочего места. Бесконтактная магнитная головка идёт вдоль ленты MS50, поэтому дисплей отслеживает фактическое перемещение оси, в том числе при ручной подаче. Блок индикации врезается в панель через вырез 90 × 42 мм и работает от источника питания 1,5 В. Дискретность переключается: 1 мм, 0,1 мм или 0,01 мм. Повторяемость — не хуже ±10 мкм.</description>
+      <link>https://чпу-склад.рф/products/magnitnaya-sistema-tsifrovoy-indikatsii-m503.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/magnitnaya-sistema-tsifrovoy-indikatsii-m503.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1240 RUB</g:price>
+      <g:mpn>M503 (блок индикации) / MS50 (магнитная лента)</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>M503 (блок индикации) / MS50 (магнитная лента)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число осей</g:attribute_name>
+        <g:attribute_value>1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дискретность</g:attribute_name>
+        <g:attribute_value>1 / 0,1 / 0,01 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Повторяемость</g:attribute_name>
+        <g:attribute_value>не хуже ±10 мкм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>1,5 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Потребляемый ток</g:attribute_name>
+        <g:attribute_value>не более 600 мкА</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Степень защиты</g:attribute_name>
+        <g:attribute_value>дисплей IP40, головка IP67</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вырез в панели</g:attribute_name>
+        <g:attribute_value>90 × 42 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальная скорость</g:attribute_name>
+        <g:attribute_value>3 м/с</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальная длина ленты</g:attribute_name>
+        <g:attribute_value>50 м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Точность ленты при 20 °C</g:attribute_name>
+        <g:attribute_value>не хуже ±0,03 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>plastic-handle</g:id>
+      <title>Ручка пластиковая для алюминиевого профиля PH-120 / PH-180</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Ручка из армированного нейлона ставится на дверцы, люки и панели из алюминиевого профиля. Материал не корродирует, не проводит ток и удобно лежит в руке. Крепление двумя винтами через отверстия в основании. Ручка подходит для защитных кожухов станков, шкафов, рабочих столов и другого оборудования.</description>
+      <link>https://чпу-склад.рф/products/ruchka-plastikovaya-dlya-profilya-ph-120-180.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ruchka-plastikovaya-dlya-profilya-ph-120-180.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>100 RUB</g:price>
+      <g:mpn>PH-120 / PH-180</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>PH-120 / PH-180</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина ручки l1</g:attribute_name>
+        <g:attribute_value>120 / 180 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Межцентровое расстояние l2</g:attribute_name>
+        <g:attribute_value>140 / 200 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота h1</g:attribute_name>
+        <g:attribute_value>40 / 50 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина b</g:attribute_name>
+        <g:attribute_value>24 / 28 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>армированный нейлон</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,045 / 0,090 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>plastic-handle-heavy</g:id>
+      <title>Ручка пластиковая усиленная PH-160H / PH-180H</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Усиленная ручка рассчитана на тяжёлые дверцы, кожухи и панели, которые открывают часто и с усилием. Армированный нейлон выдерживает ударные нагрузки и не оставляет следов на руках. Корпус крепится винтами M8. Для профиля 40-й серии расстояние между отверстиями составляет 20,3 мм, подходят винты M8×16 или M8×18; для 30-й серии — 17,5 мм и M8×16.</description>
+      <link>https://чпу-склад.рф/products/ruchka-plastikovaya-usilennaya-ph-160h-180h.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ruchka-plastikovaya-usilennaya-ph-160h-180h.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>200 RUB</g:price>
+      <g:mpn>PH-160H / PH-180H</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>PH-160H / PH-180H</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_value>160 ± 1 / 180 ± 1 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Общая длина L1</g:attribute_name>
+        <g:attribute_value>183 / 204 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Межцентровое расстояние A</g:attribute_name>
+        <g:attribute_value>135 / 155 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>48 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина b</g:attribute_name>
+        <g:attribute_value>30 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>армированный нейлон</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,11 / 0,20 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>right-angle-bracket</g:id>
+      <title>Прямой угловой кронштейн для алюминиевого профиля 30, 40 и 80</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Прямой угловой кронштейн стягивает два профиля под 90°. Анодированное покрытие защищает деталь от коррозии и сохраняет аккуратный внешний вид рамы. Кронштейн ставится снаружи угла и крепится винтами в T-паз. Для тяжёлых конструкций используют несколько кронштейнов или дополнительное усиление.</description>
+      <link>https://чпу-склад.рф/products/pryamoy-uglovoy-kronshteyn-dlya-profilya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pryamoy-uglovoy-kronshteyn-dlya-profilya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>70 RUB</g:price>
+      <g:mpn>RA-BRACKET-3030 / RA-BRACKET-4040 / RA-BRACKET-8080</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>RA-BRACKET-3030 / RA-BRACKET-4040 / RA-BRACKET-8080</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия профиля</g:attribute_name>
+        <g:attribute_value>30 / 40 / 80</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>35 / 40 / — мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер A</g:attribute_name>
+        <g:attribute_value>28 / 35 / 78 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер G</g:attribute_name>
+        <g:attribute_value>7 / 9,8 / 78,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,025 / 0,030 / 0,170 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>анодированный алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>self-adhesive-ruler</g:id>
+      <title>Линейка самоклеящаяся металлическая 3 и 5 м (правая, левая, центральный ноль)</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Линейка клеится на рабочий стол, упор или направляющую и даёт постоянную шкалу в точке измерения. Не нужно каждый раз искать рулетку: размер читается прямо у линии реза или упора. Стальная лента толщиной 0,2 мм с прочным клеевым слоем подходит для деревообрабатывающих и металлообрабатывающих станков, верстаков и сборочных столов.</description>
+      <link>https://чпу-склад.рф/products/lineyka-samokleyashchayasya-metallicheskaya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/lineyka-samokleyashchayasya-metallicheskaya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>360 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>SAM-Ruler-Right / Left / Center</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>3,0 / 5,0 м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина ленты</g:attribute_name>
+        <g:attribute_value>12,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина</g:attribute_name>
+        <g:attribute_value>0,2 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие</g:attribute_name>
+        <g:attribute_value>металлическое</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Направление отсчёта</g:attribute_name>
+        <g:attribute_value>справа налево, слева направо, от центра</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>spring-bracket</g:id>
+      <title>Пружинный кронштейн для алюминиевого профиля 30 и 40</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Пружинный кронштейн прижимает ответный профиль сбоку под 90°. Он заходит в паз и фиксируется технологическим винтом, поэтому монтаж занимает минимум времени. Отверстие A служит для зажимного винта, отверстие B — резьбовое, для крепления бокового профиля. Деталь удобна для лёгких рам, панелей и внутренних перегородок.</description>
+      <link>https://чпу-склад.рф/products/pruzhinnyy-kronshteyn-dlya-profilya-30-40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pruzhinnyy-kronshteyn-dlya-profilya-30-40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>20 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>Spring-Bracket-30 / Spring-Bracket-40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия профиля</g:attribute_name>
+        <g:attribute_value>30 / 40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_value>27,5 / 36,6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>8,5 / 10,0 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина T</g:attribute_name>
+        <g:attribute_value>1,5 / 2,0 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина W</g:attribute_name>
+        <g:attribute_value>10,5 / 17,2 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>t-slot-mesh-clip</g:id>
+      <title>Клипса для сетки в T-паз профиля 30, 40, 45</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Клипса фиксирует стальную сетку в T-паз алюминиевого профиля. Она прижимает край сетки винтом и не даёт полотну вибрировать, поэтому подходит для защитных ограждений станков и кожухов. Корпус из цинкового сплава с никелевым или цинковым покрытием устойчив к коррозии. Встроенная резьба M5 и стопорный винт упрощают монтаж.</description>
+      <link>https://чпу-склад.рф/products/klipsa-dlya-setki-v-t-paz-profilya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/klipsa-dlya-setki-v-t-paz-profilya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>30 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>цинковый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие</g:attribute_name>
+        <g:attribute_value>никелевое или цинковое</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия профиля</g:attribute_name>
+        <g:attribute_value>30 / 40 / 45</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина сетки</g:attribute_name>
+        <g:attribute_value>от 3 до 4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>стопорный винт</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>universal-corner-joint</g:id>
+      <title>Универсальный угловой соединитель для профиля 30 и 40</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Универсальный соединитель собирает прямой угол из профиля 30-й и 40-й серии в любом сочетании: 30+30, 30+40 и 40+40. Одна деталь заменяет несколько типоразмеров уголков. Корпус стягивает профили винтами M6 и остаётся внутри угла. Четыре крепёжных винта входят в комплект.</description>
+      <link>https://чпу-склад.рф/products/universalnyy-uglovoy-soedinitel-30-40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/universalnyy-uglovoy-soedinitel-30-40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>180 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>Universal Corner Joint</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение профиля</g:attribute_name>
+        <g:attribute_value>30-я и 40-я серия</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер A</g:attribute_name>
+        <g:attribute_value>63,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер B</g:attribute_name>
+        <g:attribute_value>16 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба C</g:attribute_name>
+        <g:attribute_value>M6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба D</g:attribute_name>
+        <g:attribute_value>M6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер E</g:attribute_name>
+        <g:attribute_value>8,1 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,045 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>4 крепёжных винта</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>whistle-connector</g:id>
+      <title>Соединитель «свисток» для алюминиевого профиля 30 и 40</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Соединитель «свисток» крепит профиль сбоку и даёт жёсткую опору в месте примыкания. Цилиндрический корпус заходит в отверстие ответной детали и стягивается винтом через паз. Анодированный цинковый сплав устойчив к коррозии. Для 40-й серии расстояние между крепёжными точками 27,09 мм и подходит винт M8×25, для 30-й — 26,59 мм и M6×25.</description>
+      <link>https://чпу-склад.рф/products/soedinitel-svistok-dlya-profilya-30-40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/soedinitel-svistok-dlya-profilya-30-40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>30 RUB</g:price>
+      <g:mpn>WHISTLE-30 / WHISTLE-40</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>WHISTLE-30 / WHISTLE-40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия профиля</g:attribute_name>
+        <g:attribute_value>30 / 40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр B</g:attribute_name>
+        <g:attribute_value>14 / 18 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>12,2 / 15,4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_value>23 / 28,4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>анодированный цинковый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,008 / 0,015 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>profile-180x20</g:id>
+      <title>Профиль алюминиевый 180×20, паз 8 мм, длина 1 м</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Профиль 180×20 мм — плоская широкая балка для порталов, консольных узлов и несущих рам. Большая ширина при малой высоте даёт жёсткость в поперечном направлении и удобную площадку для крепления рельсов и кареток. Профиль прессован из сплава 6060-T5 и анодирован на 15 мкм. Масса — 4,20 кг на метр. Отрезка в размер выполняется по запросу.</description>
+      <link>https://чпу-склад.рф/products/profil-alyuminievyy-180x20.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/profil-alyuminievyy-180x20.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>3750 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение</g:attribute_name>
+        <g:attribute_value>180 × 20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия / паз</g:attribute_name>
+        <g:attribute_value>40-я серия, паз 8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминиевый сплав 6060-T5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие</g:attribute_name>
+        <g:attribute_value>прозрачное анодирование, 15 мкм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>4,20 кг/м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>1000 мм, резка в размер — по запросу</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
