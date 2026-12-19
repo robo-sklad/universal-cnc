@@ -232,6 +232,7 @@ const NAV = p => `<header>
             <ul>
                 <li><a href="${p}index.html">Главная</a></li>
                 <li><a href="${p}marketplace.html" class="nav-catalog active">Товары</a></li>
+                <li><a href="${p}calculator.html">Калькулятор</a></li>
                 <li><a href="${p}program.html">Программы</a></li>
                 <li><a href="${p}cart.html">Корзина <span id="headerCartCount" style="background:#dc3545;color:white;border-radius:10px;padding:1px 6px;font-size:0.75rem;">0</span></a></li>
                 <li><a href="${p}obuchenie/">Обучение</a></li>
@@ -674,6 +675,7 @@ ${NAV('../')}
             ${choicesOf(s) ? choicesBlockHtml(s, x => x) + '\n            ' : ''}<div class="spindle-actions">
                 <button class="btn btn-primary"${choicesOf(s) ? ` data-sp-cart data-base-id="${esc(s.id)}" data-id="${esc(s.id)}" onclick="addChoiceToCart(this)"` : ` onclick="addToCart('${esc(s.id)}')"`}>${s.price ? 'В корзину' : 'Запросить цену (в корзину)'}</button>
                 <a class="btn btn-secondary" href="mailto:stepmotoren@yandex.ru?subject=${mailSubj}">Задать вопрос</a>
+                <a class="btn btn-secondary" href="../calculator.html?sku=${encodeURIComponent(s.sku)}#sovmestimost" title="Подобрать частотник к этому шпинделю">Проверить совместимость</a>
             </div>
             <p style="font-size:0.85rem;color:#666;">Цены и наличие уточняйте у менеджера: stepmotoren@yandex.ru</p>
         </div>

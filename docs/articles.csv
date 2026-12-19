@@ -240,7 +240,7 @@
 10823;Станок;Фрезерный станок CTMACH CTZX45V;ctmach-ctzx45v;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx45v.html
 10824;Станок;Фрезерный станок CTMACH CTZX50;ctmach-ctzx50;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx50.html
 10825;Станок;Фрезерный станок CTMACH CTZX7550;ctmach-ctzx7550;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx7550.html
-10826;Станок;Станок с ЧПУ CTMACH CTMACH;ctmach-ctmach;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctmach.html
+10826;Станок;Станок с ЧПУ CTMACH HTC3650;ctmach-ctmach;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctmach.html
 10827;Станок;Станок с ЧПУ CTMACH HUMBIRD CNC GSK;ctmach-humbird-cnc-gsk;https://чпу-склад.рф/machines/stanok-chpu-ctmach-humbird-cnc-gsk.html
 10828;Станок;Станок с ЧПУ CTMACH HUMBIRD CNC;ctmach-humbird-cnc;https://чпу-склад.рф/machines/stanok-chpu-ctmach-humbird-cnc.html
 10829;Станок;Станок с ЧПУ CTMACH HUMBIRD CNC Desktop;ctmach-humbird-cnc-desktop;https://чпу-склад.рф/machines/stanok-chpu-ctmach-humbird-cnc-desktop.html
@@ -595,3 +595,240 @@
 30347;Товары;Патрон для токарного станка по дереву;ctmach-patron-dlya-tokarnogo-stanka-po-derevu;https://чпу-склад.рф/products/ctmach-patron-dlya-tokarnogo-stanka-po-derevu.html
 30348;Товары;Резец для точения дерева со сменной пластиной;ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy;https://чпу-склад.рф/products/ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy.html
 30349;Товары;Резец для точения дерева;ctmach-rezets-dlya-tocheniya-dereva;https://чпу-склад.рф/products/ctmach-rezets-dlya-tocheniya-dereva.html
+30350;Товары;"Профиль алюминиевый 2020, паз 6 мм, длина 1 м";profil-2020-1m;https://чпу-склад.рф/products/profil-alyuminievyy-2020-paz-6-mm-1-m.html
+30351;Товары;"Профиль алюминиевый 4040, паз 8 мм, длина 1 м";profil-4040-1m;https://чпу-склад.рф/products/profil-alyuminievyy-4040-paz-8-mm-1-m.html
+30352;Товары;"Крепёж для профиля: T-гайка M5 и винт M5×10, 20 комплектов";t-gayka-m5-20;https://чпу-склад.рф/products/krepezh-dlya-profilya-t-gayka-m5-vint-20-komplektov.html
+30353;Товары;"Опора регулируемая антивибрационная M12, 4 шт";opora-m12-4;https://чпу-склад.рф/products/opora-reguliruemaya-antivibratsionnaya-m12-4-sht.html
+30354;Товары;"Кабельный канал разрезной 25×45 мм, 1 м";kabel-kanal-25x45;https://чпу-склад.рф/products/kabelnyy-kanal-razreznoy-25x45-1-m.html
+30355;Товары;"Кабель экранированный 4×0,5 мм², отрез 10 м";kabel-ekran-4x05;https://чпу-склад.рф/products/kabel-ekranirovannyy-4x0-5-mm2-otrez-10-m.html
+30356;Товары;"Профиль алюминиевый 30×60, паз 8 мм, длина 1 м";profil-3060-1m;https://чпу-склад.рф/products/profil-alyuminievyy-3060-paz-8-mm-1-m.html
+30357;Товары;"Профиль алюминиевый 40×80, паз 8 мм, длина 1 м";profil-4080-1m;https://чпу-склад.рф/products/profil-alyuminievyy-4080-paz-8-mm-1-m.html
+30358;Товары;"Профиль алюминиевый 80×80, паз 8 мм, длина 1 м";profil-8080-1m;https://чпу-склад.рф/products/profil-alyuminievyy-8080-paz-8-mm-1-m.html
+30359;Товары;"Профиль алюминиевый 80×120, паз 8 мм, длина 1 м";profil-80120-1m;https://чпу-склад.рф/products/profil-alyuminievyy-80120-paz-8-mm-1-m.html
+30360;Товары;"Линейный модуль оси Z с защитным кожухом (ШВП SFU2005, рельсы HGR15)";z-axis-cover-2005;https://чпу-склад.рф/products/lineynyy-modul-osi-z-s-kozhuhom-sfu2005-hgr15.html
+30361;Товары;"Гибкий кабелеукладчик (энергоцепь) открытый серии DH, длина 1 м";drag-chain-dh-1m;https://чпу-склад.рф/products/gibkiy-kabeleukladchik-otkrytyy-dh-1-m.html
+30362;Товары;"Гибкий кабелеукладчик (энергоцепь) полузакрытый серии SC, длина 1 м";drag-chain-sc-1m;https://чпу-склад.рф/products/gibkiy-kabeleukladchik-poluzakrytyy-sc-1-m.html
+30363;Товары;"Электрическая станция централизованной смазки ELOP-1.5 (1,5 л, 220 В)";elop-1-5-oil-pump;https://чпу-склад.рф/products/elektricheskaya-stantsiya-smazki-elop-1-5-220v.html
+30364;Товары;"Ручной насос централизованной смазки Y8 (0,5 л, 15 кгс/см²)";hand-lubrication-pump-y8;https://чпу-склад.рф/products/ruchnoy-nasos-smazki-y8-0-5-l.html
+30365;Товары;"Объёмный распределитель смазки VOD (на 2–6 выходов, 0,3 мл)";volumetric-oil-distributor-vod;https://чпу-склад.рф/products/obemnyy-raspredelitel-smazki-vod.html
+30366;Товары;Промышленный чиллер охлаждения шпинделя S&A TEYU CW-3000 / CW-5000 / CW-5200;chiller-teyu-cw-series;https://чпу-склад.рф/products/chiller-ohlazhdeniya-shpindelya-teyu-cw-3000-5000-5200.html
+30367;Товары;Электротехнический монтажный шкаф металлический с монтажной панелью;electric-enclosures-ip65;https://чпу-склад.рф/products/elektrotehnicheskiy-shkaf-montazhnyy-ip65.html
+30368;Товары;"Напольный шкаф управления ЧПУ (сталь RAL 7035, панель 730×530 мм)";cnc-controller-enclosures;https://чпу-склад.рф/products/napolnyy-shkaf-upravleniya-chpu-ral7035.html
+30369;Товары;Автоматический датчик высоты инструмента ЧПУ MY20-20-2 (4-проводной NC);cnc-tool-setter-my20;https://чпу-склад.рф/products/avtomaticheskiy-datchik-vysoty-instrumenta-my20-20-2.html
+30370;Товары;Прецизионные станочные фрезерные тиски PMMV (губки 100–200 мм);precision-milling-vise-pmmv;https://чпу-склад.рф/products/pretsizionnye-frezernye-tiski-pmmv.html
+30371;Товары;"Угловой соединитель 45° для алюминиевого профиля 40, паз 8 мм";angle-connector-45;https://чпу-склад.рф/products/uglovoy-soedinitel-45-dlya-profilya-40.html
+30372;Товары;Боковой угловой кронштейн для алюминиевого профиля 30 и 40;side-bracket-30-40;https://чпу-склад.рф/products/bokovoy-uglovoy-kronshteyn-dlya-profilya-30-40.html
+30373;Товары;"Угловой кубический соединитель 30×30 / 40×40, 2- и 3-ходовой";corner-cube-connector;https://чпу-склад.рф/products/uglovoy-kubicheskiy-soedinitel-30-40.html
+30374;Товары;Защёлка дверная шаровая для профильных дверей и люков;door-ball-latch;https://чпу-склад.рф/products/zashchelka-dvernaya-sharovaya.html
+30375;Товары;Торцевая соединительная пластина для профиля 80×80 и 40×80;end-connection-plate;https://чпу-склад.рф/products/tortsevaya-plastina-dlya-profilya-80-40.html
+30376;Товары;Шарнирный кронштейн для алюминиевого профиля 30 и 40 (0–180°);hinge-bracket-30-40;https://чпу-склад.рф/products/sharnirnyy-kronshteyn-dlya-profilya-30-40.html
+30377;Товары;"Петли для алюминиевого профиля H-3030, H-4030, H-4040";profile-hinges;https://чпу-склад.рф/products/petli-dlya-alyuminievogo-profilya.html
+30378;Товары;L-образный уголок для алюминиевого профиля 30 и 40;l-angle-bracket;https://чпу-склад.рф/products/l-obraznyy-ugolok-dlya-profilya-30-40.html
+30379;Товары;"Магнитная система цифровой индикации M503 (1 ось, лента MS50)";magnetic-dro-m503;https://чпу-склад.рф/products/magnitnaya-sistema-tsifrovoy-indikatsii-m503.html
+30380;Товары;Ручка пластиковая для алюминиевого профиля PH-120 / PH-180;plastic-handle;https://чпу-склад.рф/products/ruchka-plastikovaya-dlya-profilya-ph-120-180.html
+30381;Товары;Ручка пластиковая усиленная PH-160H / PH-180H;plastic-handle-heavy;https://чпу-склад.рф/products/ruchka-plastikovaya-usilennaya-ph-160h-180h.html
+30382;Товары;"Прямой угловой кронштейн для алюминиевого профиля 30, 40 и 80";right-angle-bracket;https://чпу-склад.рф/products/pryamoy-uglovoy-kronshteyn-dlya-profilya.html
+30383;Товары;"Линейка самоклеящаяся металлическая 3 и 5 м (правая, левая, центральный ноль)";self-adhesive-ruler;https://чпу-склад.рф/products/lineyka-samokleyashchayasya-metallicheskaya.html
+30384;Товары;Пружинный кронштейн для алюминиевого профиля 30 и 40;spring-bracket;https://чпу-склад.рф/products/pruzhinnyy-kronshteyn-dlya-profilya-30-40.html
+30385;Товары;"Клипса для сетки в T-паз профиля 30, 40, 45";t-slot-mesh-clip;https://чпу-склад.рф/products/klipsa-dlya-setki-v-t-paz-profilya.html
+30386;Товары;Универсальный угловой соединитель для профиля 30 и 40;universal-corner-joint;https://чпу-склад.рф/products/universalnyy-uglovoy-soedinitel-30-40.html
+30387;Товары;Соединитель «свисток» для алюминиевого профиля 30 и 40;whistle-connector;https://чпу-склад.рф/products/soedinitel-svistok-dlya-profilya-30-40.html
+30388;Товары;"Профиль алюминиевый 180×20, паз 8 мм, длина 1 м";profile-180x20;https://чпу-склад.рф/products/profil-alyuminievyy-180x20.html
+30389;Товары;"Профиль алюминиевый 30×30, паз 8 мм, длина 1 м";profil-alyuminievyy-30x30-paz-8-mm-1-m;https://чпу-склад.рф/products/profil-alyuminievyy-30x30-paz-8-mm-1-m.html
+30390;Товары;"Полоса алюминиевая 200×20 / 200×25, EN AW-6082 T6511, 1 м";polosa-alyuminievaya-200x20-200x25;https://чпу-склад.рф/products/polosa-alyuminievaya-200x20-200x25.html
+30391;Товары;"Профиль X-оси ЧПУ 200×96, 1 м";profil-x-osi-chpu-200x96;https://чпу-склад.рф/products/profil-x-osi-chpu-200x96.html
+30392;Товары;"Профиль X-оси усиленный 235×125, 1 м";profil-x-osi-usilennyy-235x125;https://чпу-склад.рф/products/profil-x-osi-usilennyy-235x125.html
+30393;Товары;"Профиль Y-оси ЧПУ 215×126, 1 м";profil-y-osi-chpu-215x126;https://чпу-склад.рф/products/profil-y-osi-chpu-215x126.html
+30394;Товары;Соединитель профиля линейный (удлинение) 30/40;soedinitel-profilya-lineynyy-30-40;https://чпу-склад.рф/products/soedinitel-profilya-lineynyy-30-40.html
+30395;Товары;"Винт с плоской головкой и шестигранником M6, INOX";vint-s-ploskoy-golovkoy-m6-inox;https://чпу-склад.рф/products/vint-s-ploskoy-golovkoy-m6-inox.html
+30396;Товары;Болт T-образный с молотковой головкой 30/40;bolt-t-obraznyy-molotkovyy-30-40;https://чпу-склад.рф/products/bolt-t-obraznyy-molotkovyy-30-40.html
+30397;Товары;Гайка T-образная с молотковой головкой 30/40;gayka-t-obraznaya-molotkovaya-30-40;https://чпу-склад.рф/products/gayka-t-obraznaya-molotkovaya-30-40.html
+30398;Товары;Винт со скруглённой головкой и шестигранником M6/M8;vint-so-skruglennoy-golovkoy-m6-m8;https://чпу-склад.рф/products/vint-so-skruglennoy-golovkoy-m6-m8.html
+30399;Товары;"Винт со скруглённой головкой INOX A2, M6/M8";vint-so-skruglennoy-golovkoy-inox-a2;https://чпу-склад.рф/products/vint-so-skruglennoy-golovkoy-inox-a2.html
+30400;Товары;Втулка самозарезная с внутренней резьбой M4–M8;vtulka-samoreznaya-rezbovaya-m4-m8;https://чпу-склад.рф/products/vtulka-samoreznaya-rezbovaya-m4-m8.html
+30401;Товары;"Винт с цилиндрической головкой и шестигранником, сталь 8.8";vint-s-tsilindricheskoy-golovkoy-8-8;https://чпу-склад.рф/products/vint-s-tsilindricheskoy-golovkoy-8-8.html
+30402;Товары;"Винт с цилиндрической головкой INOX A2, M4–M8";vint-s-tsilindricheskoy-golovkoy-inox-a2;https://чпу-склад.рф/products/vint-s-tsilindricheskoy-golovkoy-inox-a2.html
+30403;Товары;Гайка T-образная пружинная 20/30/40;gayka-t-obraznaya-pruzhinnaya-20-30-40;https://чпу-склад.рф/products/gayka-t-obraznaya-pruzhinnaya-20-30-40.html
+30404;Товары;Гайка T-образная для профиля 20/30/40/45;gayka-t-obraznaya-20-30-40-45;https://чпу-склад.рф/products/gayka-t-obraznaya-20-30-40-45.html
+30405;Товары;Опора регулируемая антивибрационная ALF;opora-reguliruemaya-antivibratsionnaya-alf;https://чпу-склад.рф/products/opora-reguliruemaya-antivibratsionnaya-alf.html
+30406;Товары;Колесо опорное с регулировкой высоты GD-60/80/100;koleso-opornoe-s-regulirovkoy-vysoty;https://чпу-склад.рф/products/koleso-opornoe-s-regulirovkoy-vysoty.html
+30407;Товары;"Опора регулируемая нержавеющая SS-80, M12–M16";opora-reguliruemaya-nerzhaveyushchaya-ss-80;https://чпу-склад.рф/products/opora-reguliruemaya-nerzhaveyushchaya-ss-80.html
+30408;Товары;"Комплект подшипников 7001AC / 7002AC / 7203AC, P5";komplekt-podshipnikov-7001ac-7002ac-7203ac;https://чпу-склад.рф/products/komplekt-podshipnikov-7001ac-7002ac-7203ac.html
+30409;Товары;Опора ШВП BF 10–25 (поддерживающая);opora-shvp-bf-10-25;https://чпу-склад.рф/products/opora-shvp-bf-10-25.html
+30410;Товары;Опора ШВП BK 10–25 (фиксирующая);opora-shvp-bk-10-25;https://чпу-склад.рф/products/opora-shvp-bk-10-25.html
+30411;Товары;"Опора ШВП FF 10–20 (поддерживающая, фланцевая)";opora-shvp-ff-10-20;https://чпу-склад.рф/products/opora-shvp-ff-10-20.html
+30412;Товары;"Опора ШВП FK 10–20 (фиксирующая, фланцевая)";opora-shvp-fk-10-20;https://чпу-склад.рф/products/opora-shvp-fk-10-20.html
+30413;Товары;Кронштейн RBK с опорой и посадкой под двигатель 57/86;kronshteyn-rbk-s-oporoy-i-posadkoy-pod-dvigatel;https://чпу-склад.рф/products/kronshteyn-rbk-s-oporoy-i-posadkoy-pod-dvigatel.html
+30414;Товары;Гайка ШВП SFNU / SFA;gayka-shvp-sfnu-sfa;https://чпу-склад.рф/products/gayka-shvp-sfnu-sfa.html
+30415;Товары;"Винт ШВП SCR / SSR, 16–25 мм";vint-shvp-scr-ssr-16-25;https://чпу-склад.рф/products/vint-shvp-scr-ssr-16-25.html
+30416;Товары;"Гайка ШВП DFNU сдвоенная, 16–25 мм";gayka-shvp-dfnu-sdvoennaya;https://чпу-склад.рф/products/gayka-shvp-dfnu-sdvoennaya.html
+30417;Товары;"Гайка ШВП DFU сдвоенная, 16–25 мм";gayka-shvp-dfu-sdvoennaya;https://чпу-склад.рф/products/gayka-shvp-dfu-sdvoennaya.html
+30418;Товары;"Подшипник линейный LM12LUU / LM16LUU / LM20LUU, удлинённый";podshipnik-lineynyy-lm-luu;https://чпу-склад.рф/products/podshipnik-lineynyy-lm-luu.html
+30419;Товары;Подшипник линейный LM12UU–LM25UU;podshipnik-lineynyy-lm-uu;https://чпу-склад.рф/products/podshipnik-lineynyy-lm-uu.html
+30420;Товары;"Подшипник линейный фланцевый LMF12LUU–LMF25LUU, удлинённый";podshipnik-lineynyy-flantsevyy-lmf-luu;https://чпу-склад.рф/products/podshipnik-lineynyy-flantsevyy-lmf-luu.html
+30421;Товары;Подшипник линейный фланцевый LMF12UU–LMF25UU;podshipnik-lineynyy-flantsevyy-lmf-uu;https://чпу-склад.рф/products/podshipnik-lineynyy-flantsevyy-lmf-uu.html
+30422;Товары;"Подшипник линейный фланцевый LMK12LUU–LMK25LUU, удлинённый";podshipnik-lineynyy-flantsevyy-lmk-luu;https://чпу-склад.рф/products/podshipnik-lineynyy-flantsevyy-lmk-luu.html
+30423;Товары;Подшипник линейный фланцевый LMK12UU–LMK25UU;podshipnik-lineynyy-flantsevyy-lmk-uu;https://чпу-склад.рф/products/podshipnik-lineynyy-flantsevyy-lmk-uu.html
+30424;Товары;Подшипник линейный SBR16LUU–SBR25LUU на опору;podshipnik-lineynyy-sbr-luu;https://чпу-склад.рф/products/podshipnik-lineynyy-sbr-luu.html
+30425;Товары;Подшипник линейный открытый SBR16UU–SBR25UU;podshipnik-lineynyy-sbr-uu;https://чпу-склад.рф/products/podshipnik-lineynyy-sbr-uu.html
+30426;Товары;"Подшипник линейный закрытый SCS16LUU–SCS25LUU, удлинённый";podshipnik-lineynyy-scs-luu;https://чпу-склад.рф/products/podshipnik-lineynyy-scs-luu.html
+30427;Товары;Подшипник линейный закрытый SCS12UU–SCS25UU;podshipnik-lineynyy-scs-uu;https://чпу-склад.рф/products/podshipnik-lineynyy-scs-uu.html
+30428;Товары;Подшипник линейный TBR16UU–TBR25UU на опору;podshipnik-lineynyy-tbr-uu;https://чпу-склад.рф/products/podshipnik-lineynyy-tbr-uu.html
+30429;Товары;"Каретка линейная GHH15CA–GHH30CA, квадратная";lineynyy-blok-ghh-ca;https://чпу-склад.рф/products/lineynyy-blok-ghh-ca.html
+30430;Товары;"Рельс линейный GHR15–GHR30, за метр";napravlyayushchaya-ghr;https://чпу-склад.рф/products/napravlyayushchaya-ghr.html
+30431;Товары;"Каретка линейная GHW15CC–GHW30CC, широкая";lineynyy-blok-ghw-cc;https://чпу-склад.рф/products/lineynyy-blok-ghw-cc.html
+30432;Товары;"Каретка линейная HGH15CA–HGH30CA, квадратная";lineynyy-blok-hgh-ca;https://чпу-склад.рф/products/lineynyy-blok-hgh-ca.html
+30433;Товары;"Каретка линейная HGW15CC–HGW30CC, широкая";lineynyy-blok-hgw-cc;https://чпу-склад.рф/products/lineynyy-blok-hgw-cc.html
+30434;Товары;Зажим пневматический GH20QK–GH30QB для рельса;pnevmaticheskiy-zazhim-gh-qk-qb;https://чпу-склад.рф/products/pnevmaticheskiy-zazhim-gh-qk-qb.html
+30435;Товары;"Вал линейный хромированный WCS12–WCS25, g6, за метр";val-lineynyy-khromirovannyy-wcs;https://чпу-склад.рф/products/val-lineynyy-khromirovannyy-wcs.html
+30436;Товары;Опора вала CLTAM-16–CLTAM-25;opora-vala-cltam;https://чпу-склад.рф/products/opora-vala-cltam.html
+30437;Товары;Ограничитель положения вала LSPL-12–LSPL-25;ogranichitel-polozheniya-vala-lspl;https://чпу-склад.рф/products/ogranichitel-polozheniya-vala-lspl.html
+30438;Товары;"Рельс линейный SBR16A–SBR25A на опоре, за метр";napravlyayushchaya-sbr-a;https://чпу-склад.рф/products/napravlyayushchaya-sbr-a.html
+30439;Товары;Соединитель валов крестовой CROSS-16–CROSS-25;krestovoy-soedinitel-valov;https://чпу-склад.рф/products/krestovoy-soedinitel-valov.html
+30440;Товары;Опора вала SHF12A–SHF30A;opora-vala-shf;https://чпу-склад.рф/products/opora-vala-shf.html
+30441;Товары;Опора вала SK-12–SK-30;opora-vala-sk;https://чпу-склад.рф/products/opora-vala-sk.html
+30442;Товары;"Опора вала SHFL-16–SHFL-25, удлинённая";opora-vala-shfl;https://чпу-склад.рф/products/opora-vala-shfl.html
+30443;Товары;"Шестерня косозубая HG-1.5-30-45, вал 14–22 мм";helical-gear-hg;https://чпу-склад.рф/products/helical-gear-hg.html
+30444;Товары;Редуктор планетарный косозубый DN60–DN90;gelikoidalnyy-reduktor-dn;https://чпу-склад.рф/products/gelikoidalnyy-reduktor-dn.html
+30445;Товары;"Редуктор планетарный PEH90, 7:1 и 10:1";planetarnyy-reduktor-peh90;https://чпу-склад.рф/products/planetarnyy-reduktor-peh90.html
+30446;Товары;"Передача реечная: редуктор 5:1, рейка 960 мм, шаблон";rechnaya-peredacha-shesterenka;https://чпу-склад.рф/products/rechnaya-peredacha-shesterenka.html
+30447;Товары;Редуктор планетарный прямой PF60–PF90;reduktor-pryamoy-pf;https://чпу-склад.рф/products/reduktor-pryamoy-pf.html
+30448;Товары;Редуктор планетарный прямой PL60–PL90;reduktor-pryamoy-pl;https://чпу-склад.рф/products/reduktor-pryamoy-pl.html
+30449;Товары;Редуктор планетарный угловой PLR60–PLR90;reduktor-uglovoy-plr;https://чпу-склад.рф/products/reduktor-uglovoy-plr.html
+30450;Товары;"Трубогиб ручной CT-369FHA, 5–10 мм";trubogib-ruchnoy-ct-369fha;https://чпу-склад.рф/products/trubogib-ruchnoy-ct-369fha.html
+30451;Товары;"Трубка высокого давления для смазки, 4×2,5 и 6×4";trubka-vysokogo-davleniya;https://чпу-склад.рф/products/trubka-vysokogo-davleniya.html
+30452;Товары;Кисточка-лубрикатор для цепи;kistochka-dlya-smazki;https://чпу-склад.рф/products/kistochka-dlya-smazki.html
+30453;Товары;Переходник делителя масла M08×1 и M10×1;perekhodnik-delitelya-masla;https://чпу-склад.рф/products/perekhodnik-delitelya-masla.html
+30454;Товары;Уголок и прямой штуцер для подачи масла PL/PD;ugolok-podachi-masla;https://чпу-склад.рф/products/ugolok-podachi-masla.html
+30455;Товары;"Фитинги для маслопровода PA, PB, PT";fittingi-dlya-masloprovoda;https://чпу-склад.рф/products/fittingi-dlya-masloprovoda.html
+30456;Товары;Заглушка маслопровода PS-8Z и PS-10Z;zaglushka-masloprovoda;https://чпу-склад.рф/products/zaglushka-masloprovoda.html
+30457;Товары;Делитель масла A-04–A-07 на 4–7 каналов;delitel-masla;https://чпу-склад.рф/products/delitel-masla.html
+30458;Товары;Тройник маслопровода TD3-10 и TD4-10;troynik-masloprovoda;https://чпу-склад.рф/products/troynik-masloprovoda.html
+30459;Товары;"Дозатор масла DPC-3, 1 точка";dozator-masla-dpc-3;https://чпу-склад.рф/products/dozator-masla-dpc-3.html
+30460;Товары;Пружинная защита трубки TSG-6 и колпачок TSGC-6;pruzhinnaya-zashchita-trubki;https://чпу-склад.рф/products/pruzhinnaya-zashchita-trubki.html
+30461;Товары;"Труборез 3–16 мм, роликовый";truborez-3-16;https://чпу-склад.рф/products/truborez-3-16.html
+30462;Товары;"Ролик 2GT натяжной, гладкий и зубчатый";rolik-2gt;https://чпу-склад.рф/products/rolik-2gt.html
+30463;Товары;"Муфта жёсткая для 3D-принтера, 5–8 и 8–8";mufta-zhestkaya-3d;https://чпу-склад.рф/products/mufta-zhestkaya-3d.html
+30464;Товары;"Держатель NEMA17 плоский, анодированный";derzhatel-nema17-ploskiy;https://чпу-склад.рф/products/derzhatel-nema17-ploskiy.html
+30465;Товары;"Ремень GT2 замкнутый, 200–852 мм";remen-gt2-zamknutyy;https://чпу-склад.рф/products/remen-gt2-zamknutyy.html
+30466;Товары;"Шкив GT2, отверстие 5–8 мм, 16–40 зубьев";shkiv-gt2;https://чпу-склад.рф/products/shkiv-gt2.html
+30467;Товары;Шаговый двигатель MKS SERVO42C с энкодером;mks-servo42c;https://чпу-склад.рф/products/mks-servo42c.html
+30468;Товары;"Муфта жёсткая простая, 5–5, 5–8 и 8–8";mufta-prostaya-3d;https://чпу-склад.рф/products/mufta-prostaya-3d.html
+30469;Товары;"Опора винта T8 регулируемая, верхняя";opora-vinta-t8-reguliruemaya;https://чпу-склад.рф/products/opora-vinta-t8-reguliruemaya.html
+30470;Товары;Винт T8 и гайка T8-2 для 3D-принтера;vint-t8-gayka;https://чпу-склад.рф/products/vint-t8-gayka.html
+30471;Товары;"Кольцо вала T8, стопорное";koltso-vinta-t8;https://чпу-склад.рф/products/koltso-vinta-t8.html
+30472;Товары;"Ремень GT2-6 мм открытый, за метр";remen-gt2-otkrytyy;https://чпу-склад.рф/products/remen-gt2-otkrytyy.html
+30473;Товары;"Держатель NEMA17 для оси Z, усиленный";derzhatel-nema17-z;https://чпу-склад.рф/products/derzhatel-nema17-z.html
+30474;Товары;"Сервопривод AC CZ, 0,4–2,6 кВт";servo-cz;https://чпу-склад.рф/products/servo-cz.html
+30475;Товары;"Сервопривод Maxsine EP5, 0,75–1,57 кВт";servo-maxsine-ep5;https://чпу-склад.рф/products/servo-maxsine-ep5.html
+30476;Товары;"Сервопривод PMSM AC, 750 и 1000 Вт";servo-pmsm-sd100;https://чпу-склад.рф/products/servo-pmsm-sd100.html
+30477;Товары;"Кабель LPT DB25, 1,5–5 м";kabel-lpt-db25;https://чпу-склад.рф/products/kabel-lpt-db25.html
+30478;Товары;"Плата развязки Mach3 5 осей, LPT";plata-mach3-5axis;https://чпу-склад.рф/products/plata-mach3-5axis.html
+30479;Товары;"Контроллер NVEM Ethernet для Mach3, 3–6 осей";kontroller-nvem-ethernet;https://чпу-склад.рф/products/kontroller-nvem-ethernet.html
+30480;Товары;"Контроллер USB Mach3, 4 оси";kontroller-usb-mach3-4axis;https://чпу-склад.рф/products/kontroller-usb-mach3-4axis.html
+30481;Товары;"Маховик MPG OSBAO-80, 4 и 6 импульсов";mpg-makhovik;https://чпу-склад.рф/products/mpg-makhovik.html
+30482;Товары;"Пульт MPG6AA, 4 оси, аварийный стоп";mpg6aa-pult;https://чпу-склад.рф/products/mpg6aa-pult.html
+30483;Товары;Пылесборник для шпинделя DC-75–DC-100;pylesbornik-dc;https://чпу-склад.рф/products/pylesbornik-dc.html
+30484;Товары;"Щётка пылесборника, 100 см";shchetka-pylesbornika;https://чпу-склад.рф/products/shchetka-pylesbornika.html
+30485;Товары;Пылесборник V1 для шпинделя 70–100 мм;pylesbornik-v1;https://чпу-склад.рф/products/pylesbornik-v1.html
+30486;Товары;"Цанга ER LC, ER11–ER32";canga-er-lc;https://чпу-склад.рф/products/canga-er-lc.html
+30487;Товары;"Шланг охлаждения шпинделя POE, 8×5 мм";shlang-okhlazhdeniya-shpindelya;https://чпу-склад.рф/products/shlang-okhlazhdeniya-shpindelya.html
+30488;Товары;Кронштейн шпинделя 80 и 100 мм;kronshteyn-shpindelya;https://чпу-склад.рф/products/kronshteyn-shpindelya.html
+30489;Товары;"Шпиндель ATC 3,0 кВт BT30, 220/380 В";shpindel-atc-30;https://чпу-склад.рф/products/shpindel-atc-30.html
+30490;Товары;"Частотный преобразователь Folinn H110, 2,2–11 кВт";chastotnik-folinn-h110;https://чпу-склад.рф/products/chastotnik-folinn-h110.html
+30491;Товары;"Шпиндель GDL60-30-24Z, 6 кВт, ISO30";shpindel-gdl60-6kw;https://чпу-склад.рф/products/shpindel-gdl60-6kw.html
+30492;Товары;"Шпиндель GDL70-24Z-9, 9 кВт, ISO30";shpindel-gdl70-9kw;https://чпу-склад.рф/products/shpindel-gdl70-9kw.html
+30493;Товары;"Шпиндель GDL80 ATC, 1,5 и 2,2 кВт, ISO20";shpindel-gdl80-atc;https://чпу-склад.рф/products/shpindel-gdl80-atc.html
+30494;Товары;"Шпиндель GDZ-ATC 4,5 кВт, ISO30, 220/380 В";shpindel-gdz-atc-45;https://чпу-склад.рф/products/shpindel-gdz-atc-45.html
+30495;Товары;"Шпиндель GDZ80x73, 2,2 кВт, ER20, воздушный";shpindel-gdz80-22-vozdushnyy;https://чпу-склад.рф/products/shpindel-gdz80-22-vozdushnyy.html
+30496;Товары;"Шпиндель водоохлаждаемый 2,2 кВт, ER20";shpindel-vodyanoy-22;https://чпу-склад.рф/products/shpindel-vodyanoy-22.html
+30497;Товары;Контроллер одноосевой HF020;kontroller-hf020;https://чпу-склад.рф/products/kontroller-hf020.html
+30498;Товары;Устройство ЧПУ NW-980TDca для токарного станка;ustroystvo-chpu-nw980tdca;https://чпу-склад.рф/products/ustroystvo-chpu-nw980tdca.html
+30499;Товары;Устройство ЧПУ NW-990MDca для фрезерного станка;ustroystvo-chpu-nw990mdca;https://чпу-склад.рф/products/ustroystvo-chpu-nw990mdca.html
+30500;Товары;Устройство ЧПУ NW-990TDca для токарного станка;ustroystvo-chpu-nw990tdca;https://чпу-склад.рф/products/ustroystvo-chpu-nw990tdca.html
+30501;Товары;Контроллер одноосевой ZK-SMC01;kontroller-zk-smc01;https://чпу-склад.рф/products/kontroller-zk-smc01.html
+30502;Товары;"Муфта энкодера E69-C06B, 6×6 мм";mufta-enkodera-e69;https://чпу-склад.рф/products/mufta-enkodera-e69.html
+30503;Товары;"Муфта кулачковая HB, 25–40 мм";mufta-hb;https://чпу-склад.рф/products/mufta-hb.html
+30504;Товары;"Муфта упругая KS19-24-06-06D, 6×6 мм";mufta-ks19;https://чпу-склад.рф/products/mufta-ks19.html
+30505;Товары;"Энкодер GTS06 оптический, 100 импульсов";enkoder-gts06-100;https://чпу-склад.рф/products/enkoder-gts06-100.html
+30506;Товары;"Энкодер GTS06 оптический, 360 импульсов";enkoder-gts06-360;https://чпу-склад.рф/products/enkoder-gts06-360.html
+30507;Товары;"Энкодер GTS06 оптический, 400 импульсов";enkoder-gts06-400;https://чпу-склад.рф/products/enkoder-gts06-400.html
+30508;Товары;"Частотный преобразователь Cumark ES580, 4 кВт";chastotnik-cumark-es580;https://чпу-склад.рф/products/chastotnik-cumark-es580.html
+30509;Товары;"Частотный преобразователь EDS800, 0,2–1,5 кВт";chastotnik-eds800;https://чпу-склад.рф/products/chastotnik-eds800.html
+30510;Товары;"Частотный преобразователь EN600, векторный";chastotnik-en600;https://чпу-склад.рф/products/chastotnik-en600.html
+30511;Товары;Кронштейн Motor Cube для NEMA23 и NEMA34;kronshteyn-motor-cube;https://чпу-склад.рф/products/kronshteyn-motor-cube.html
+30512;Товары;"Держатель NEMA23, стальной";derzhatel-nema23;https://чпу-склад.рф/products/derzhatel-nema23.html
+30513;Товары;Двигатель шаговый интегрированный HBT57C;dvigatel-hbt57c;https://чпу-склад.рф/products/dvigatel-hbt57c.html
+30514;Товары;"Сервошаговый комплект 2,5 Н·м, HBS57";servo-shagovyy-25nm;https://чпу-склад.рф/products/servo-shagovyy-25nm.html
+30515;Товары;"Сервошаговый комплект 5,0–12,5 Н·м, ZDM-2HA865";servo-shagovyy-5-125nm;https://чпу-склад.рф/products/servo-shagovyy-5-125nm.html
+30516;Товары;Шаговые двигатели NEMA17–NEMA34;shagovye-dvigateli;https://чпу-склад.рф/products/shagovye-dvigateli.html
+30517;Товары;Драйвер шагового двигателя DM860H;drayver-dm860h;https://чпу-склад.рф/products/drayver-dm860h.html
+30518;Товары;Регулятор оборотов PWM для DC-двигателя;regulyator-pwm-dc;https://чпу-склад.рф/products/regulyator-pwm-dc.html
+30519;Товары;"Концевые выключатели AZ, боковое крепление";kontsevye-vyklyuchateli-az;https://чпу-склад.рф/products/kontsevye-vyklyuchateli-az.html
+30520;Товары;Оптодатчик щелевой EE-SX670-WR;optodatchik-ee-sx670;https://чпу-склад.рф/products/optodatchik-ee-sx670.html
+30521;Товары;"Педальный выключатель F-1, 15 А";pedal-f1;https://чпу-склад.рф/products/pedal-f1.html
+30522;Товары;Педальный выключатель FSC-1 с защитой;pedal-fsc1;https://чпу-склад.рф/products/pedal-fsc1.html
+30523;Товары;Педальный выключатель FTC-1 с защитой;pedal-ftc1;https://чпу-склад.рф/products/pedal-ftc1.html
+30524;Товары;"Датчик индуктивный LJ12A3-4-Z, M12";datchik-lj12a3;https://чпу-склад.рф/products/datchik-lj12a3.html
+30525;Товары;"Концевые выключатели LSA, металлический корпус";kontsevye-lsa;https://чпу-склад.рф/products/kontsevye-lsa.html
+30526;Товары;"Датчик индуктивный SN04, 4 мм";datchik-sn04;https://чпу-склад.рф/products/datchik-sn04.html
+30527;Товары;Концевые выключатели WLCA и WLD;kontsevye-wlca-wld;https://чпу-склад.рф/products/kontsevye-wlca-wld.html
+30528;Товары;Концевые выключатели YBLX-ME;kontsevye-yblx-me;https://чпу-склад.рф/products/kontsevye-yblx-me.html
+30529;Товары;3D-щуп TP06-V6 для нахождения кромки;3d-naydenie-tp06;https://чпу-склад.рф/products/3d-naydenie-tp06.html
+30530;Товары;"Модуль реле 5 В, 2–8 каналов";modul-rele;https://чпу-склад.рф/products/modul-rele.html
+30531;Товары;Твердотельное реле SSR-25DA / SSR-40DA;tverdotelnoe-rele-ssr;https://чпу-склад.рф/products/tverdotelnoe-rele-ssr.html
+30532;Товары;Держатель SSR на DIN-рейку 35 мм;derzhatel-ssr;https://чпу-склад.рф/products/derzhatel-ssr.html
+30533;Товары;"Радиатор для SSR-реле, 20 А";radiator-ssr-20a;https://чпу-склад.рф/products/radiator-ssr-20a.html
+30534;Товары;"Модуль реле TKG2R на DIN-рейку, PNP/NPN";rele-tkg2r-din;https://чпу-склад.рф/products/rele-tkg2r-din.html
+30535;Товары;Термопара K-типа с резьбой M6;termopara-k;https://чпу-склад.рф/products/termopara-k.html
+30536;Товары;"Кабель питания 4×1,5 и 4×2,5 мм²";kabel-pitaniya;https://чпу-склад.рф/products/kabel-pitaniya.html
+30537;Товары;"Провод одножильный 0,5 мм², за метр";provod-odnozhilnyy;https://чпу-склад.рф/products/provod-odnozhilnyy.html
+30538;Товары;"Кабель шагового двигателя, за метр";kabel-shagovogo;https://чпу-склад.рф/products/kabel-shagovogo.html
+30539;Товары;"Разъём авиационный GX16, пара";razem-gx16;https://чпу-склад.рф/products/razem-gx16.html
+30540;Товары;Клещи для снятия изоляции автоматические;stripper-avtomat;https://чпу-склад.рф/products/stripper-avtomat.html
+30541;Товары;Осциллограф FNIRSI DSO-TC3;ositsillograf-fnirsi-dso-tc3;https://чпу-склад.рф/products/ositsillograf-fnirsi-dso-tc3.html
+30542;Товары;Пробойник гидравлический SYK;gidravlicheskiy-probivnik;https://чпу-склад.рф/products/gidravlicheskiy-probivnik.html
+30543;Товары;Кусачки PLATO 170 для выводов;kusachki-plato-170;https://чпу-склад.рф/products/kusachki-plato-170.html
+30544;Товары;Кусачки ProsKit PM-396F;kusachki-proskit-pm396f;https://чпу-склад.рф/products/kusachki-proskit-pm396f.html
+30545;Товары;"Клещи обжимные TOOZO, храповые";obzhimnye-kleshchi-toozo;https://чпу-склад.рф/products/obzhimnye-kleshchi-toozo.html
+30546;Товары;Клещи обжимные саморегулирующиеся LSC8;kleshchi-lsc8;https://чпу-склад.рф/products/kleshchi-lsc8.html
+30547;Товары;"Вентилятор с фильтром для шкафа, 220 В";ventilyator-shkafa;https://чпу-склад.рф/products/ventilyator-shkafa.html
+30548;Товары;"Лазерный модуль: точка, линия, перекрестие";lazer-liniya;https://чпу-склад.рф/products/lazer-liniya.html
+30549;Товары;"Лабораторный блок питания K, регулируемый";blok-pitaniya-k;https://чпу-склад.рф/products/blok-pitaniya-k.html
+30550;Товары;"Блок питания APS-10A-60V, 600 Вт";blok-pitaniya-aps;https://чпу-склад.рф/products/blok-pitaniya-aps.html
+30551;Товары;Блок питания MDR-60/20 на DIN-рейку;blok-pitaniya-mdr;https://чпу-склад.рф/products/blok-pitaniya-mdr.html
+30552;Товары;"Блок питания SW, 12–48 В";blok-pitaniya-sw;https://чпу-склад.рф/products/blok-pitaniya-sw.html
+30553;Товары;"Трансформатор тороидальный 1000 Вт, 60 В";transformator-toroidalnyy;https://чпу-склад.рф/products/transformator-toroidalnyy.html
+30554;Товары;"Лампа станочная LED, IP67";lampa-stanochnaya-led;https://чпу-склад.рф/products/lampa-stanochnaya-led.html
+30555;Товары;"Насос мембранный BS6500, 12 В";nasos-membrannyy-bs6500;https://чпу-склад.рф/products/nasos-membrannyy-bs6500.html
+30556;Товары;"Насос погружной YB-3000, 75 Вт";nasos-pogruzhnoi-yb3000;https://чпу-склад.рф/products/nasos-pogruzhnoi-yb3000.html
+30557;Товары;Распылитель СОЖ BPV-3000;okhlazhdenie-tumanom;https://чпу-склад.рф/products/okhlazhdenie-tumanom.html
+30558;Товары;"Фреза WCT для глубокой резьбы, D6";fresa-wct-glubokaya;https://чпу-склад.рф/products/fresa-wct-glubokaya.html
+30559;Товары;Гайка прижимная для станочного крепления;gayka-przhimnaya;https://чпу-склад.рф/products/gayka-przhimnaya.html
+30560;Товары;Планка прижимная станочная;planka-przhimnaya;https://чпу-склад.рф/products/planka-przhimnaya.html
+30561;Товары;Штанга прижимная с резьбой;shtanga-przhimnaya;https://чпу-склад.рф/products/shtanga-przhimnaya.html
+30562;Товары;Гайка Т-образная станочная;gayka-t-obraznaya;https://чпу-склад.рф/products/gayka-t-obraznaya.html
+30563;Товары;Прижим пластиковый для заготовки;prizhim-plastik;https://чпу-склад.рф/products/prizhim-plastik.html
+30564;Товары;"Набор прижимов для Т-паза, 58 предметов";nabor-przhimov-t-paz;https://чпу-склад.рф/products/nabor-przhimov-t-paz.html
+30565;Товары;"Фреза концевая твердосплавная LS, D6";fresa-ls-tverdosplav;https://чпу-склад.рф/products/fresa-ls-tverdosplav.html
+30566;Товары;Фреза концевая HSSAL;fresa-hssal;https://чпу-склад.рф/products/fresa-hssal.html
+30567;Товары;"Параллели шлифованные для тисков, 18 шт.";paralleli-precision;https://чпу-склад.рф/products/paralleli-precision.html
+30568;Товары;"Сверла ступенчатые, наборы";sverla-stupenchatye;https://чпу-склад.рф/products/sverla-stupenchatye.html
+30569;Товары;Оправка BT40 ER20/ER32;opravka-bt40-er;https://чпу-склад.рф/products/opravka-bt40-er.html
+30570;Товары;Устройство затяжки оправок BT40;ustroystvo-zatyazhki-bt40;https://чпу-склад.рф/products/ustroystvo-zatyazhki-bt40.html
+30571;Товары;Патрон сверлильный BT40 APU;pattron-bt40-apu;https://чпу-склад.рф/products/pattron-bt40-apu.html
+30572;Товары;Оправка NBT30-ER32 с цангой;opravka-nbt30-er32;https://чпу-склад.рф/products/opravka-nbt30-er32.html
+30573;Товары;Поводковый болт (pull stud) BT30/BT40;hvostovik-povodkovyy;https://чпу-склад.рф/products/hvostovik-povodkovyy.html
+30574;Товары;Держатель плазмотрона с защитой от удара;derzhatel-plazmennyy-antipovrezhdenie;https://чпу-склад.рф/products/derzhatel-plazmennyy-antipovrezhdenie.html
+30575;Товары;Подъёмник плазмотрона для оси Z;podemnik-plazmotrona;https://чпу-склад.рф/products/podemnik-plazmotrona.html
+30576;Товары;Станок плазменной резки ЧПУ с THC;stanok-plazmennoy-rezki;https://чпу-склад.рф/products/stanok-plazmennoy-rezki.html
+30577;Товары;Резак плазменный LGK IGBT;rezak-plazmennyy-lgk;https://чпу-склад.рф/products/rezak-plazmennyy-lgk.html
+30578;Товары;Плазмотрон P80 и расходники;plazmotron-p80;https://чпу-склад.рф/products/plazmotron-p80.html
+30579;Товары;Плазмотрон YK100 и расходники;plazmotron-yk100;https://чпу-склад.рф/products/plazmotron-yk100.html
+30580;Товары;Сопло газовой резки G02/G03;soplo-gazovoy-rezki;https://чпу-склад.рф/products/soplo-gazovoy-rezki.html
+30581;Товары;Горелка газовой резки прямая;gorelka-gazovoy-rezki;https://чпу-склад.рф/products/gorelka-gazovoy-rezki.html
+30582;Товары;Пульт для плазменного ЧПУ F1510/F1520;pult-plazmennogo-chpu;https://чпу-склад.рф/products/pult-plazmennogo-chpu.html
+30583;Товары;Контроллер плазменного ЧПУ F2100B;kontroller-f2100b;https://чпу-склад.рф/products/kontroller-f2100b.html
+30584;Товары;Контроллер высоты плазмотрона HP105;thc-hp105;https://чпу-склад.рф/products/thc-hp105.html
+30585;Товары;"Устройство цифровой индикации ES-19, 1 ось";ustroystvo-otscheta-es19;https://чпу-склад.рф/products/ustroystvo-otscheta-es19.html
+30586;Товары;Считывающая головка линейной шкалы;golovka-shkaly;https://чпу-склад.рф/products/golovka-shkaly.html

@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькуляторы и подборщики ЧПУ — режимы резания, рама, механика, совместимость | ЧПУ-склад</title>
+    <meta name="description" content="Интерактивные калькуляторы и подборщики ЧПУ: режимы резания, импульсы на мм, питание, совместимость шпинделя с оснасткой, расчёт рамы из алюминиевого профиля и подбор рельсов с ШВП.">
+    <meta name="keywords" content="калькулятор режимов резания, калькулятор чпу, импульсы на мм, подбор шпинделя и частотника, расчёт рамы из алюминиевого профиля, подбор рельсов и ШВП">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://чпу-склад.рф/calculator.html">
+    <meta property="og:title" content="Калькуляторы и подборщики ЧПУ — режимы, рама, рельсы, совместимость | ЧПУ-склад">
+    <meta property="og:description" content="Режимы резания, импульсы на мм, питание, совместимость шпинделя с оснасткой, расчёт рамы из профиля 2020/4040 и подбор линейной механики с живыми ценами из каталога.">
+    <meta property="og:url" content="https://чпу-склад.рф/calculator.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <link rel="stylesheet" href="style.css?v=1f6d6a9c">
+    <style>
+        .calc-lead { max-width: 820px; margin: 0 auto 24px; color: #444; line-height: 1.6; }
+        .calc-chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 0 0 32px; padding: 0 10px; }
+        .calc-chips a { padding: 10px 18px; background: #f8f9fa; border: 2px solid #0066cc; color: #0066cc; border-radius: 30px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+        .calc-chips a:hover { background: #0066cc; color: #fff; }
+        .calc-card { background: #fff; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); padding: 24px; margin: 0 0 28px; }
+        .calc-card h2 { margin: 0 0 6px; font-size: 1.35rem; color: #1a1a1a; }
+        .calc-card .calc-sub { color: #666; font-size: 0.92rem; margin: 0 0 18px; line-height: 1.5; }
+        .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px 18px; margin-bottom: 18px; }
+        .calc-field { display: flex; flex-direction: column; gap: 6px; }
+        .calc-field label { font-size: 0.85rem; color: #555; font-weight: 600; }
+        .calc-field input, .calc-field select { padding: 9px 11px; border: 1px solid #ccd; border-radius: 8px; font-size: 0.95rem; background: #fff; color: #1a1a1a; }
+        .calc-field input:focus, .calc-field select:focus { outline: 2px solid #0066cc33; border-color: #0066cc; }
+        .calc-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; background: #f6f9ff; border: 1px solid #dce8fb; border-radius: 10px; padding: 16px; }
+        .calc-out div span { display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: #6b7a90; margin-bottom: 4px; }
+        .calc-out div strong { font-size: 1.15rem; color: #0b3d91; }
+        .calc-note { font-size: 0.85rem; color: #666; margin: 14px 0 0; line-height: 1.55; }
+        .calc-note code { background: #f1f3f6; padding: 1px 6px; border-radius: 5px; font-size: 0.85em; }
+        .calc-warn { margin: 12px 0 0; padding: 10px 14px; border-left: 3px solid #e0a800; background: #fffbea; color: #6b5200; font-size: 0.88rem; border-radius: 0 8px 8px 0; display: none; }
+        .calc-warn.is-on { display: block; }
+        .calc-cta { margin: 18px 0 0; font-size: 0.92rem; }
+        .calc-cta a { color: #0066cc; }
+        .compat-verdict { margin: 16px 0 0; padding: 12px 16px; border-radius: 10px; font-weight: 600; }
+        .compat-verdict.ok { background: #eaf7ee; color: #1c6b35; border: 1px solid #bfe3ca; }
+        .compat-verdict.warn { background: #fff8e6; color: #7a5b00; border: 1px solid #f0dcae; }
+        .compat-verdict.fail { background: #fdeceb; color: #8b2318; border: 1px solid #f3c6c1; }
+        .compat-list { list-style: none; margin: 12px 0 0; padding: 0; font-size: 0.9rem; }
+        .compat-list li { padding: 8px 0 8px 26px; position: relative; border-bottom: 1px solid #f0f2f6; line-height: 1.5; color: #333; }
+        .compat-list li:last-child { border-bottom: none; }
+        .compat-list li::before { position: absolute; left: 0; top: 8px; font-weight: 700; }
+        .compat-list li.ok::before { content: '✓'; color: #1c8b45; }
+        .compat-list li.warn::before { content: '!'; color: #c79000; }
+        .compat-list li.fail::before { content: '✕'; color: #c0392b; }
+        .compat-sub { margin: 26px 0 0; padding-top: 20px; border-top: 1px dashed #e3e8ef; font-size: 1.05rem; font-weight: 600; color: #1a1a1a; }
+        table.calc-ref { width: 100%; border-collapse: collapse; margin: 14px 0 0; font-size: 0.88rem; }
+        table.calc-ref th, table.calc-ref td { padding: 8px 10px; border-bottom: 1px solid #eef1f5; text-align: left; }
+        table.calc-ref th { background: #f7f9fc; color: #445; font-weight: 600; }
+        .calc-rec-title { margin: 18px 0 8px; font-size: 0.96rem; font-weight: 600; color: #1a1a1a; }
+        .calc-rec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 10px; }
+        .calc-rec-card { display: flex; flex-direction: column; justify-content: space-between; gap: 8px; padding: 14px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; text-decoration: none; color: inherit; transition: border-color 0.15s, box-shadow 0.15s; }
+        .calc-rec-card:hover { border-color: #0066cc; box-shadow: 0 3px 10px rgba(0,102,204,0.1); }
+        .calc-rec-tag { font-size: 0.75rem; font-weight: 600; color: #0b3d91; background: #eef4ff; padding: 2px 8px; border-radius: 99px; align-self: flex-start; }
+        .calc-rec-name { font-size: 0.9rem; font-weight: 600; color: #1a1a1a; line-height: 1.35; }
+        .calc-rec-meta { font-size: 0.82rem; color: #556; line-height: 1.4; }
+        .calc-rec-foot { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding-top: 8px; border-top: 1px solid #f0f2f6; margin-top: auto; }
+        .calc-rec-price { font-size: 0.95rem; font-weight: 700; color: #0b3d91; }
+        .calc-rec-link { font-size: 0.82rem; color: #0066cc; font-weight: 600; }
+        .calc-kit { margin-top: 18px; padding: 16px; background: #f9fbff; border: 1px solid #dce8fb; border-radius: 10px; }
+        .calc-kit h4 { margin: 0 0 6px; font-size: 1rem; color: #1a1a1a; }
+    </style>
+</head>
+<body>
+<header>
+    <div class="nav-container has-lang">
+        <div class="logo">
+            <a href="./" style="display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;"><img src="logo.jpg" alt="ЧПУ-склад"> ЧПУ-склад</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="./">Главная</a></li>
+                <li><a href="marketplace.html" class="nav-catalog">Товары</a></li>
+                <li><a href="calculator.html" class="active">Калькулятор</a></li>
+                <li><a href="program.html">Программы</a></li>
+                <li><a href="cart.html">Корзина</a></li>
+                <li><a href="obuchenie/">Обучение</a></li>
+            </ul>
+        </nav>
+        <!-- LANG:START (генерируется scripts/build-i18n.js) --><div class="lang-switch"><details><summary title="Язык / Language">🌐 Русский</summary><ul><li><a href="calculator.html" hreflang="ru" lang="ru" aria-current="true" onclick="try{localStorage.setItem('siteLang','ru')}catch(e){}">Русский</a></li><li><a href="en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('siteLang','en')}catch(e){}">English</a></li><li><a href="kk/" hreflang="kk" lang="kk" onclick="try{localStorage.setItem('siteLang','kk')}catch(e){}">Қазақша</a></li><li><a href="uz/" hreflang="uz" lang="uz" onclick="try{localStorage.setItem('siteLang','uz')}catch(e){}">O‘zbekcha</a></li><li><a href="hy/" hreflang="hy" lang="hy" onclick="try{localStorage.setItem('siteLang','hy')}catch(e){}">Հայերեն</a></li><li><a href="ka/" hreflang="ka" lang="ka" onclick="try{localStorage.setItem('siteLang','ka')}catch(e){}">ქართული</a></li><li><a href="ky/" hreflang="ky" lang="ky" onclick="try{localStorage.setItem('siteLang','ky')}catch(e){}">Кыргызча</a></li></ul></details></div><!-- LANG:END -->
+    </div>
+</header>
+
+<main>
+    <h1 style="text-align: center; margin: 40px 0 14px;">Калькуляторы ЧПУ</h1>
+    <p class="calc-lead" style="margin-top:-6px">Шесть инструментов для расчёта и подбора комплектующих ЧПУ: режимы резания, импульсы на миллиметр, питание приводов, проверка совместимости шпинделя с оснасткой, расчёт рамы из алюминиевого профиля и подбор линейной механики под длину оси. Формулы открыты, а цены и ссылки подтягиваются напрямую из каталога.</p>
+
+    <div class="calc-chips">
+        <a href="#rezhimy">Режимы резания</a>
+        <a href="#impulsy">Импульсы и перемещение</a>
+        <a href="#pitanie">Питание и ток</a>
+        <a href="#sovmestimost">Совместимость и оснастка</a>
+        <a href="#rama">Рама из профиля</a>
+        <a href="#mehanika">Рельсы и ШВП</a>
+    </div>
+
+    <section class="calc-card" id="rezhimy">
+        <h2>Режимы резания: обороты и подача</h2>
+        <p class="calc-sub">Считает обороты шпинделя по скорости резания и минутную подачу по нагрузке на зуб. Значения Vc и fz — ориентировочные для твёрдосплавного инструмента.</p>
+        <div class="calc-grid">
+            <div class="calc-field">
+                <label for="m-material">Материал</label>
+                <select id="m-material">
+                    <option value="wood">Дерево, фанера, МДФ</option>
+                    <option value="acrylic">Акрил, ПВХ, композит</option>
+                    <option value="alu">Алюминий</option>
+                    <option value="brass">Латунь, бронза</option>
+                    <option value="steel">Сталь мягкая</option>
+                    <option value="stone">Искусственный камень</option>
+                </select>
+            </div>
+            <div class="calc-field">
+                <label for="m-d">Диаметр фрезы, мм</label>
+                <input id="m-d" type="number" min="0.5" max="32" step="0.5" value="6">
+            </div>
+            <div class="calc-field">
+                <label for="m-z">Зубьев на фрезе</label>
+                <input id="m-z" type="number" min="1" max="12" step="1" value="2">
+            </div>
+            <div class="calc-field">
+                <label for="m-max">Максимум шпинделя, об/мин</label>
+                <input id="m-max" type="number" min="1000" max="60000" step="1000" value="24000">
+            </div>
+        </div>
+        <div class="calc-out">
+            <div><span>Обороты</span><strong id="m-n">—</strong></div>
+            <div><span>Подача</span><strong id="m-f">—</strong></div>
+            <div><span>Подача на зуб</span><strong id="m-fz">—</strong></div>
+        </div>
+        <p class="calc-warn" id="m-warn"></p>
+        <p class="calc-note">Формулы: <code>n = 1000 · Vc / (π · D)</code> и <code>F = n · z · fz</code>. Если расчётные обороты выше максимума шпинделя, подача пересчитывается от максимума — иначе фреза будет работать с недогрузкой, а станок — зря греться.</p>
+        <table class="calc-ref">
+            <thead><tr><th>Материал</th><th>Vc, м/мин</th><th>fz, мм на зуб</th></tr></thead>
+            <tbody>
+                <tr><td>Дерево, фанера, МДФ</td><td>120–250</td><td>0,06–0,15</td></tr>
+                <tr><td>Акрил, ПВХ, композит</td><td>150–300</td><td>0,05–0,12</td></tr>
+                <tr><td>Алюминий</td><td>150–400</td><td>0,02–0,06</td></tr>
+                <tr><td>Латунь, бронза</td><td>100–200</td><td>0,02–0,05</td></tr>
+                <tr><td>Сталь мягкая</td><td>60–120</td><td>0,01–0,03</td></tr>
+                <tr><td>Искусственный камень</td><td>100–200</td><td>0,03–0,08</td></tr>
+            </tbody>
+        </table>
+        <p class="calc-note">Таблица — отправная точка, а не паспорт. Точные Vc и fz даёт производитель фрезы под свой инструмент и покрытие. На мягком станке берите нижнюю границу подачи: вибрация съедает стойкость быстрее, чем скорость. Сталь на настольном станке — только малые сечения и с охлаждением.</p>
+        <p class="calc-cta">Нужны фрезы под этот расчёт — <a href="marketplace.html?cat=tools">инструмент в каталоге</a>.</p>
+    </section>
+
+    <section class="calc-card" id="impulsy">
+        <h2>Импульсы и перемещение</h2>
+        <p class="calc-sub">Переводит шаги двигателя в миллиметры по оси: сколько импульсов нужно на миллиметр, какое перемещение даёт один импульс и какую подачу даёт частота STEP.</p>
+        <div class="calc-grid">
+            <div class="calc-field">
+                <label for="i-type">Передача</label>
+                <select id="i-type">
+                    <option value="screw">ШВП (шаг винта)</option>
+                    <option value="rack">Рейка (модуль и шестерня)</option>
+                    <option value="belt">Ремень (шаг и шкив)</option>
+                </select>
+            </div>
+            <div class="calc-field" id="f-screw">
+                <label for="i-lead">Шаг винта, мм</label>
+                <input id="i-lead" type="number" min="1" max="50" step="0.5" value="5">
+            </div>
+            <div class="calc-field" id="f-rack" style="display:none">
+                <label for="i-module">Модуль рейки, мм</label>
+                <input id="i-module" type="number" min="0.5" max="6" step="0.5" value="1.5">
+            </div>
+            <div class="calc-field" id="f-rack2" style="display:none">
+                <label for="i-teeth-rack">Зубьев на шестерне</label>
+                <input id="i-teeth-rack" type="number" min="8" max="60" step="1" value="20">
+            </div>
+            <div class="calc-field" id="f-belt" style="display:none">
+                <label for="i-pitch">Шаг ремня, мм (GT2 — 2)</label>
+                <input id="i-pitch" type="number" min="1" max="10" step="0.5" value="2">
+            </div>
+            <div class="calc-field" id="f-belt2" style="display:none">
+                <label for="i-teeth-belt">Зубьев на шкиве</label>
+                <input id="i-teeth-belt" type="number" min="8" max="80" step="1" value="20">
+            </div>
+            <div class="calc-field">
+                <label for="i-reducer">Редуктор, i</label>
+                <input id="i-reducer" type="number" min="0.1" max="100" step="0.1" value="1">
+            </div>
+            <div class="calc-field">
+                <label for="i-step">Шаг двигателя</label>
+                <select id="i-step">
+                    <option value="200">1,8° — 200 шагов/об</option>
+                    <option value="400">0,9° — 400 шагов/об</option>
+                </select>
+            </div>
+            <div class="calc-field">
+                <label for="i-micro">Микрошаг</label>
+                <select id="i-micro">
+                    <option>1</option><option>2</option><option>4</option><option selected>8</option>
+                    <option>16</option><option>32</option><option>64</option>
+                </select>
+            </div>
+            <div class="calc-field">
+                <label for="i-freq">Частота STEP, кГц</label>
+                <input id="i-freq" type="number" min="1" max="500" step="1" value="50">
+            </div>
+        </div>
+        <div class="calc-out">
+            <div><span>Импульсов на мм</span><strong id="i-per-mm">—</strong></div>
+            <div><span>Перемещение на импульс</span><strong id="i-per-imp">—</strong></div>
+            <div><span>Подача при STEP</span><strong id="i-feed">—</strong></div>
+        </div>
+        <p class="calc-note">Формулы: <code>имп/об = шагов · микрошаг</code>, <code>имп/мм = имп/об · i / перемещение за оборот</code>. Перемещение за оборот: для ШВП — шаг винта, для рейки — <code>π · m · z</code>, для ремня — <code>шаг · зубьев</code>.</p>
+        <p class="calc-note">Микрошаг повышает плавность, но не точность: реальная точность упирается в люфт гайки и редуктора. Для дерева и пластика хватает 8–16, для алюминия с чистовыми проходами ставят 16–32. Слишком большой микрошаг при слабом контроллере даёт пропуски на высокой частоте.</p>
+        <p class="calc-cta">ШВП, рельсы и опоры — <a href="marketplace.html?cat=mechanics">механика в каталоге</a>.</p>
+    </section>
+
+    <section class="calc-card" id="pitanie">
+        <h2>Питание и ток</h2>
+        <p class="calc-sub">Оценивает, какой блок питания нужен под шаговые двигатели. Драйверы с ШИМ не потребляют полный ток фазы постоянно, поэтому запас считается не «в лоб».</p>
+        <div class="calc-grid">
+            <div class="calc-field">
+                <label for="p-n">Двигателей</label>
+                <input id="p-n" type="number" min="1" max="12" step="1" value="3">
+            </div>
+            <div class="calc-field">
+                <label for="p-i">Ток фазы, А</label>
+                <input id="p-i" type="number" min="0.2" max="10" step="0.1" value="2.8">
+            </div>
+            <div class="calc-field">
+                <label for="p-u">Напряжение БП, В</label>
+                <select id="p-u">
+                    <option>24</option><option>36</option><option selected>48</option>
+                </select>
+            </div>
+        </div>
+        <div class="calc-out">
+            <div><span>Суммарный ток фаз</span><strong id="p-sum">—</strong></div>
+            <div><span>Рекомендуемый ток БП</span><strong id="p-rec">—</strong></div>
+            <div><span>Мощность БП</span><strong id="p-w">—</strong></div>
+        </div>
+        <p class="calc-note">Формулы: <code>I_БП ≈ 0,7 · Σ I_фаз</code> и <code>P = I_БП · U</code>. Коэффициент 0,7 — практика для шаговых приводов: двигатель потребляет полный ток только на части периода, но при разгоне и удержании пики суммируются. Если двигатели работают одновременно и на пределе — берите запас 30 % сверху.</p>
+        <p class="calc-note">Напряжение важнее тока: 48 В даёт заметно большую скорость без пропусков, чем 24 В при том же двигателе, если драйвер рассчитан на 48 В. Не превышайте паспортное напряжение драйвера — это самый частый способ его сжечь.</p>
+        <p class="calc-cta">Блоки питания и драйверы — <a href="marketplace.html?cat=power">питание и электроника в каталоге</a>.</p>
+    </section>
+
+    <section class="calc-card" id="sovmestimost">
+        <h2>Проверка совместимости</h2>
+        <p class="calc-sub">Две пары, где ошибка на один параметр стоит денег: шпиндель с частотником и шаговый двигатель с драйвером. Выберите шпиндель из каталога — поля заполнятся сами, — или введите свои цифры.</p>
+
+        <h3 class="compat-sub" style="margin-top:0;padding-top:0;border-top:none">Шпиндель и частотник</h3>
+        <div class="calc-grid">
+            <div class="calc-field">
+                <label for="s-model">Шпиндель из каталога</label>
+                <select id="s-model"><option value="">— свои параметры —</option></select>
+            </div>
+            <div class="calc-field">
+                <label for="s-power">Мощность шпинделя, кВт</label>
+                <input id="s-power" type="number" min="0.1" max="30" step="0.1" value="2.2">
+            </div>
+            <div class="calc-field">
+                <label for="s-volt">Напряжение шпинделя, В</label>
+                <select id="s-volt"><option>220</option><option>380</option></select>
+            </div>
+            <div class="calc-field">
+                <label for="s-amp">Ток шпинделя, А</label>
+                <input id="s-amp" type="number" min="0.5" max="60" step="0.5" value="8">
+            </div>
+            <div class="calc-field">
+                <label for="s-freq">Макс. частота шпинделя, Гц</label>
+                <input id="s-freq" type="number" min="100" max="2000" step="100" value="400">
+            </div>
+            <div class="calc-field">
+                <label for="v-power">Мощность частотника, кВт</label>
+                <input id="v-power" type="number" min="0.1" max="40" step="0.1" value="2.2">
+            </div>
+            <div class="calc-field">
+                <label for="v-amp">Выходной ток частотника, А</label>
+                <input id="v-amp" type="number" min="1" max="80" step="0.5" value="10">
+            </div>
+            <div class="calc-field">
+                <label for="v-volt">Выход частотника, В</label>
+                <select id="v-volt"><option>220</option><option>380</option></select>
+            </div>
+            <div class="calc-field">
+                <label for="v-freq">Макс. частота частотника, Гц</label>
+                <input id="v-freq" type="number" min="100" max="2000" step="100" value="400">
+            </div>
+        </div>
+        <p class="calc-note" id="s-hint" style="display:none;margin-top:-4px"></p>
+        <ul class="compat-list" id="s-list"></ul>
+        <p class="compat-verdict" id="s-verdict"></p>
+
+        <div class="calc-kit" id="s-kit" style="display:none">
+            <h4>Подходящая оснастка из каталога</h4>
+            <p class="calc-note" id="s-kit-summary" style="margin:0 0 10px"></p>
+            <div class="calc-rec-grid" id="s-kit-cards"></div>
+            <p class="calc-note" id="s-kit-extra" style="margin-top:10px"></p>
+        </div>
+
+        <h3 class="compat-sub">Двигатель и драйвер</h3>
+        <div class="calc-grid">
+            <div class="calc-field">
+                <label for="d-amp">Ток фазы двигателя, А</label>
+                <input id="d-amp" type="number" min="0.2" max="12" step="0.1" value="2.8">
+            </div>
+            <div class="calc-field">
+                <label for="d-driver">Макс. ток драйвера, А</label>
+                <input id="d-driver" type="number" min="0.5" max="12" step="0.1" value="4">
+            </div>
+            <div class="calc-field">
+                <label for="d-supply">Напряжение питания, В</label>
+                <input id="d-supply" type="number" min="12" max="110" step="1" value="36">
+            </div>
+            <div class="calc-field">
+                <label for="d-maxv">Макс. напряжение драйвера, В</label>
+                <input id="d-maxv" type="number" min="12" max="110" step="1" value="42">
+            </div>
+        </div>
+        <ul class="compat-list" id="d-list"></ul>
+        <p class="compat-verdict" id="d-verdict"></p>
+
+        <p class="calc-note">Проверка идёт по паспортным правилам: мощность и выходной ток частотника не ниже шпинделя, напряжение выхода совпадает с напряжением шпинделя, верхняя частота не ниже рабочей. Драйверу нужен ток не ниже тока фазы двигателя, а напряжение питания — не выше паспортного. Если пара не сходится, напишите — подберём замену из того, что есть на складе.</p>
+    </section>
+
+    <section class="calc-card" id="rama">
+        <h2>Калькулятор рамы из алюминиевого профиля</h2>
+        <p class="calc-sub">Рассчитает метраж конструкционного профиля с запасом на рез, количество хлыстов по 1 м, потребность в крепеже и опорах — с ориентировочной стоимостью по актуальным ценам каталога.</p>
+        <div class="calc-grid">
+            <div class="calc-field">
+                <label for="fr-x">Длина рамы X, мм</label>
+                <input id="fr-x" type="number" min="200" max="3000" step="50" value="800">
+            </div>
+            <div class="calc-field">
+                <label for="fr-y">Ширина рамы Y, мм</label>
+                <input id="fr-y" type="number" min="200" max="3000" step="50" value="600">
+            </div>
+            <div class="calc-field">
+                <label for="fr-profile">Тип профиля</label>
+                <select id="fr-profile">
+                    <option value="2020">Профиль 2020, паз 6 мм (лёгкие рамы и корпуса)</option>
+                    <option value="4040" selected>Профиль 4040, паз 8 мм (станина и портал ЧПУ)</option>
+                </select>
+            </div>
+            <div class="calc-field">
+                <label for="fr-cross">Поперечин внутри рамы, шт</label>
+                <input id="fr-cross" type="number" min="0" max="10" step="1" value="2">
+            </div>
+            <div class="calc-field">
+                <label for="fr-feet">Антивибрационные опоры M12</label>
+                <select id="fr-feet">
+                    <option value="1" selected>Да, добавить комплект (4 шт)</option>
+                    <option value="0">Нет, без опор</option>
+                </select>
+            </div>
+        </div>
+        <div class="calc-out">
+            <div><span>Профиль (с запасом 10%)</span><strong id="fr-len">—</strong></div>
+            <div><span>Хлыстов по 1 м</span><strong id="fr-sticks">—</strong></div>
+            <div><span>Крепёж (T-гайки + винты)</span><strong id="fr-fasteners">—</strong></div>
+            <div><span>Ориентировочная сумма</span><strong id="fr-total">—</strong></div>
+        </div>
+        <p class="calc-warn" id="fr-warn"></p>
+        <p class="calc-rec-title">Комплектующие для этой рамы в каталоге</p>
+        <div class="calc-rec-grid" id="fr-cards"></div>
+        <p class="calc-note">Формулы: <code>L = (2·X + 2·Y + N_поперечин·Y) · 1,10</code>, количество хлыстов — округление вверх до целого метра. По крепежу заложено <code>4</code> комплекта T-гайка+винт на каждый стык (<code>4</code> угла + <code>2</code> стыка на каждую поперечину), фасовка — по <code>20</code> комплектов в упаковке. Комплект T-гаек M5 (арт. 30352) рассчитан на паз 6 мм (серия 2020).</p>
+    </section>
+
+    <section class="calc-card" id="mehanika">
+        <h2>Подбор линейной механики: рельсы и ШВП</h2>
+        <p class="calc-sub">Помогает определить минимальную длину рельсов под рабочий ход оси, подобрать типоразмер направляющих и шаг ШВП, а также проверить требуемые обороты двигателя на холостых перемещениях.</p>
+        <div class="calc-grid">
+            <div class="calc-field">
+                <label for="lin-stroke">Рабочий ход оси, мм</label>
+                <input id="lin-stroke" type="number" min="100" max="2500" step="50" value="400">
+            </div>
+            <div class="calc-field">
+                <label for="lin-load">Материал и нагрузка</label>
+                <select id="lin-load">
+                    <option value="hobby">Хобби, дерево, фанера, пластик</option>
+                    <option value="alu" selected>Алюминий и цветные металлы</option>
+                    <option value="heavy">Тяжёлая фрезеровка, жёсткий портал</option>
+                </select>
+            </div>
+            <div class="calc-field">
+                <label for="lin-speed">Скорость холостых ходов, мм/мин</label>
+                <input id="lin-speed" type="number" min="500" max="15000" step="500" value="4000">
+            </div>
+        </div>
+        <div class="calc-out">
+            <div><span>Длина рельсов (мин.)</span><strong id="lin-rail-len">—</strong></div>
+            <div><span>Рельсы и ШВП</span><strong id="lin-spec">—</strong></div>
+            <div><span>Обороты двигателя</span><strong id="lin-rpm">—</strong></div>
+            <div><span>Рекомендуемый привод</span><strong id="lin-drive">—</strong></div>
+        </div>
+        <p class="calc-warn" id="lin-warn"></p>
+        <p class="calc-rec-title">Подходящие позиции из каталога</p>
+        <div class="calc-rec-grid" id="lin-cards"></div>
+        <p class="calc-note">Формулы: <code>L_рельса = ход + база_кареток + запас</code> (для хобби <code>+180 мм</code>, для алюминия <code>+240 мм</code>, для тяжёлой фрезеровки <code>+300 мм</code>) и <code>n = V_холостая / шаг_ШВП</code>. Если расчётная длина выше типового комплекта 600 мм, подберём направляющие и винты нужной длины под заказ.</p>
+    </section>
+
+    <p class="calc-note" style="text-align:center; max-width:820px; margin: 0 auto 40px;">Калькуляторы считают по формулам, которые используют при наладке станков. Они не заменяют паспорт станка и каталог инструмента. Если результат расходится с практикой — напишите, разберём: <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a>.</p>
+</main>
+
+<footer>
+    <p>© 2026 ЧПУ-склад • Все права защищены</p>
+    <p>Поддержка: <a href="tel:+79619910176">+7 961 991 01 76</a> (WhatsApp) | <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a></p>
+    <p><a href="payment-nonresident.html">Оплата и доставка для нерезидентов</a></p>
+    <p><a href="vozvrat.html">Возврат</a></p>
+    <p><a href="obuchenie/">Обучение операторов ЧПУ</a></p>
+    <!-- REQUISITES:START (генерируется scripts/site-info.js) -->
+    <p>ИП Рудаков Александр Александрович • ИНН 222211348021 • ОГРНИП 317222500084360</p>
+    <p>Алтайский край, г. Барнаул, проспект Комсомольский, 80 • Тел.: <a href="tel:+79635377977">+7 963 537-79-77</a>, <a href="tel:+79619910176">+7 961 991-01-76</a></p>
+    <p><a href="o-kompanii.html">О компании и реквизиты</a></p>
+    <!-- REQUISITES:END -->
+</footer>
+
+<script>
+(function () {
+  var CUT = {
+    wood:    { vc: [120, 250], fz: [0.06, 0.15] },
+    acrylic: { vc: [150, 300], fz: [0.05, 0.12] },
+    alu:     { vc: [150, 400], fz: [0.02, 0.06] },
+    brass:   { vc: [100, 200], fz: [0.02, 0.05] },
+    steel:   { vc: [60, 120],  fz: [0.01, 0.03] },
+    stone:   { vc: [100, 200], fz: [0.03, 0.08] }
+  };
+
+  function num(id) { var el = document.getElementById(id); return el ? parseFloat(String(el.value).replace(',', '.')) : NaN; }
+  function fmt(v, d) { return v.toLocaleString('ru-RU', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); }
+
+  function cutting() {
+    var mat = CUT[document.getElementById('m-material').value];
+    var d = num('m-d'), z = num('m-z'), max = num('m-max');
+    var outN = document.getElementById('m-n'), outF = document.getElementById('m-f'),
+        outFz = document.getElementById('m-fz'), warn = document.getElementById('m-warn');
+    if (!mat || !(d > 0) || !(z > 0) || !(max > 0)) {
+      outN.textContent = outF.textContent = outFz.textContent = '—';
+      warn.className = 'calc-warn';
+      return;
+    }
+    var nLo = 1000 * mat.vc[0] / (Math.PI * d);
+    var nHi = 1000 * mat.vc[1] / (Math.PI * d);
+    var capped = nHi > max;
+    var nLoUse = Math.min(nLo, max), nHiUse = Math.min(nHi, max);
+    var fLo = nLoUse * z * mat.fz[0], fHi = nHiUse * z * mat.fz[1];
+    outN.textContent = fmt(Math.round(nLoUse)) + ' – ' + fmt(Math.round(nHiUse)) + ' об/мин';
+    outF.textContent = fmt(Math.round(fLo)) + ' – ' + fmt(Math.round(fHi)) + ' мм/мин';
+    outFz.textContent = String(mat.fz[0]).replace('.', ',') + ' – ' + String(mat.fz[1]).replace('.', ',') + ' мм';
+    if (capped) {
+      warn.textContent = 'Расчётные обороты выше максимума шпинделя (' + fmt(max) + ' об/мин). Подача посчитана от максимума: ' +
+        fmt(Math.round(max)) + ' об/мин × ' + z + ' зуб. × fz. Так фреза не будет перегружена, но режим станет консервативнее — при первой возможности возьмите фрезу меньшего диаметра.';
+      warn.className = 'calc-warn is-on';
+    } else {
+      warn.className = 'calc-warn';
+    }
+  }
+
+  function travelPerRev() {
+    var t = document.getElementById('i-type').value;
+    if (t === 'screw') return num('i-lead');
+    if (t === 'rack') return Math.PI * num('i-module') * num('i-teeth-rack');
+    return num('i-pitch') * num('i-teeth-belt');
+  }
+
+  function impulses() {
+    var t = document.getElementById('i-type').value;
+    document.getElementById('f-screw').style.display = t === 'screw' ? '' : 'none';
+    document.getElementById('f-rack').style.display = t === 'rack' ? '' : 'none';
+    document.getElementById('f-rack2').style.display = t === 'rack' ? '' : 'none';
+    document.getElementById('f-belt').style.display = t === 'belt' ? '' : 'none';
+    document.getElementById('f-belt2').style.display = t === 'belt' ? '' : 'none';
+
+    var steps = num('i-step'), micro = num('i-micro'), red = num('i-reducer'),
+        freq = num('i-freq'), travel = travelPerRev();
+    var oPerMm = document.getElementById('i-per-mm'),
+        oPerImp = document.getElementById('i-per-imp'),
+        oFeed = document.getElementById('i-feed');
+    if (!(steps > 0) || !(micro > 0) || !(red > 0) || !(travel > 0)) {
+      oPerMm.textContent = oPerImp.textContent = oFeed.textContent = '—';
+      return;
+    }
+    var perRev = steps * micro;
+    var perMm = perRev * red / travel;
+    var perImp = 1 / perMm;
+    var feed = freq * 1000 * perImp * 60;
+    oPerMm.textContent = fmt(perMm, perMm < 100 ? 2 : 0);
+    oPerImp.textContent = (perImp < 0.01 ? perImp.toFixed(5) : perImp.toFixed(4)).replace('.', ',') + ' мм';
+    oFeed.textContent = fmt(Math.round(feed)) + ' мм/мин';
+  }
+
+  function power() {
+    var n = num('p-n'), i = num('p-i'), u = num('p-u');
+    var sum = document.getElementById('p-sum'),
+        rec = document.getElementById('p-rec'),
+        w = document.getElementById('p-w');
+    if (!(n > 0) || !(i > 0) || !(u > 0)) {
+      sum.textContent = rec.textContent = w.textContent = '—';
+      return;
+    }
+    var total = n * i;
+    var recA = total * 0.7;
+    sum.textContent = fmt(total, 1) + ' А';
+    rec.textContent = fmt(recA, 1) + ' А';
+    w.textContent = fmt(Math.round(recA * u)) + ' Вт';
+  }
+
+  function bind(ids, fn) {
+    ids.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) { el.addEventListener('input', fn); el.addEventListener('change', fn); }
+    });
+  }
+
+  bind(['m-material', 'm-d', 'm-z', 'm-max'], cutting);
+  bind(['i-type', 'i-lead', 'i-module', 'i-teeth-rack', 'i-pitch', 'i-teeth-belt', 'i-reducer', 'i-step', 'i-micro', 'i-freq'], impulses);
+  bind(['p-n', 'p-i', 'p-u'], power);
+  cutting(); impulses(); power();
+})();
+</script>
+<script src="data/spindles.js?v=2b881ad0"></script>
+<script src="data/products.js?v=b76cc563"></script>
+<script>
+(function () {
+  function val(id) { var e = document.getElementById(id); return e ? parseFloat(String(e.value).replace(',', '.')) : NaN; }
+  function put(id, v) { var e = document.getElementById(id); if (e) e.value = v; }
+  function fmt(v, d) { return v.toLocaleString('ru-RU', { maximumFractionDigits: d || 0 }); }
+  function fromText(s) { var m = String(s || '').replace(',', '.').match(/\d+(?:\.\d+)?/); return m ? parseFloat(m[0]) : NaN; }
+
+  var sel = document.getElementById('s-model');
+  var LIST = typeof SPINDLES !== 'undefined' ? SPINDLES : [];
+  LIST.forEach(function (s) {
+    var o = document.createElement('option');
+    o.value = s.id;
+    o.textContent = String(s.model || s.name || '').replace(/\s+/g, ' ') + (s.specs && s.specs.power ? ' — ' + s.specs.power : '');
+    sel.appendChild(o);
+  });
+
+  sel.addEventListener('change', function () {
+    var s = LIST.filter(function (x) { return x.id === sel.value; })[0];
+    if (!s) {
+      document.getElementById('s-hint').style.display = 'none';
+      renderSpindleKit(null);
+      return;
+    }
+    var sp = s.specs || {};
+    var p = fromText(sp.power), a = fromText(sp.current), f = fromText(sp.frequency);
+    var voltTxt = String(sp.voltage || '');
+    put('s-power', p || '');
+    put('s-amp', a || '');
+    put('s-freq', f || '');
+    put('s-volt', /380/.test(voltTxt) ? 380 : 220);
+
+    var missing = [];
+    if (!p) missing.push('мощность');
+    if (!a) missing.push('ток');
+    if (!f) missing.push('частоту');
+    var notes = [];
+    if (missing.length) notes.push('В карточке шпинделя не указан(а) ' + missing.join(', ') + ' — введите вручную.');
+    if (/220/.test(voltTxt) && /380/.test(voltTxt)) notes.push('Шпиндель на 220 или 380 В: выберите напряжение, от которого будете питать.');
+    var hint = document.getElementById('s-hint');
+    hint.textContent = notes.join(' ');
+    hint.style.display = notes.length ? 'block' : 'none';
+
+    checkSpindle();
+    renderSpindleKit(s);
+  });
+
+  function addRow(list, kind, text) {
+    var li = document.createElement('li');
+    li.className = kind;
+    li.textContent = text;
+    list.appendChild(li);
+  }
+
+  function setVerdict(el, rows) {
+    var bad = rows.some(function (r) { return r.k === 'fail'; });
+    var soft = rows.some(function (r) { return r.k === 'warn'; });
+    el.className = 'compat-verdict ' + (bad ? 'fail' : soft ? 'warn' : 'ok');
+    el.textContent = bad ? 'Не подходит — смотрите красные пункты.'
+      : soft ? 'Подходит с оговоркой — прочитайте жёлтые пункты.'
+      : 'Подходит.';
+  }
+
+  function checkSpindle() {
+    var list = document.getElementById('s-list'), out = document.getElementById('s-verdict');
+    list.innerHTML = '';
+    var sp = val('s-power'), sv = parseFloat(document.getElementById('s-volt').value),
+        sa = val('s-amp'), sf = val('s-freq'),
+        vp = val('v-power'), va = val('v-amp'), vv = parseFloat(document.getElementById('v-volt').value),
+        vf = val('v-freq');
+    if (!(sp > 0 && sa > 0 && sf > 0 && vp > 0 && va > 0 && vf > 0)) {
+      out.className = 'compat-verdict';
+      out.textContent = 'Заполните все параметры шпинделя и частотника — незаполненные поля не проверяются.';
+      return;
+    }
+    var rows = [];
+    if (vp >= sp) {
+      rows.push({ k: 'ok', t: 'Мощность: частотник ' + fmt(vp, 1) + ' кВт против шпинделя ' + fmt(sp, 1) + ' кВт — с запасом.' });
+    } else if (vp >= sp * 0.9) {
+      rows.push({ k: 'warn', t: 'Мощность на границе: частотник ' + fmt(vp, 1) + ' кВт, шпиндель ' + fmt(sp, 1) + ' кВт. Под полной нагрузкой шпиндель может не выйти на номинал и будет греться.' });
+    } else {
+      rows.push({ k: 'fail', t: 'Мощность: частотник ' + fmt(vp, 1) + ' кВт слабее шпинделя ' + fmt(sp, 1) + ' кВт. Под нагрузкой он его не раскрутит.' });
+    }
+    if (vp > sp * 2.2) {
+      rows.push({ k: 'warn', t: 'Частотник сильно мощнее шпинделя (' + fmt(vp, 1) + ' против ' + fmt(sp, 1) + ' кВт). Работать будет, но ток в настройках всё равно выставляется под шпиндель, иначе защита не сработает.' });
+    }
+    if (va >= sa) {
+      rows.push({ k: 'ok', t: 'Ток: выход ' + fmt(va, 1) + ' А перекрывает ' + fmt(sa, 1) + ' А шпинделя.' });
+    } else {
+      rows.push({ k: 'fail', t: 'Ток: выход частотника ' + fmt(va, 1) + ' А меньше тока шпинделя ' + fmt(sa, 1) + ' А — перегрузка и срабатывание защиты.' });
+    }
+    if (sv === vv) {
+      rows.push({ k: 'ok', t: 'Напряжение: выход ' + fmt(vv) + ' В совпадает с напряжением шпинделя.' });
+    } else {
+      rows.push({
+        k: 'fail',
+        t: 'Напряжение: шпиндель ' + fmt(sv) + ' В, выход частотника ' + fmt(vv) + ' В. ' +
+          (sv > vv ? 'Шпиндель 380 В от частотника 220 В не выйдет на номинал.' : 'На шпиндель 220 В нельзя подавать 380 В — сгорит обмотка.')
+      });
+    }
+    if (vf >= sf) {
+      rows.push({ k: 'ok', t: 'Частота: до ' + fmt(vf) + ' Гц, шпинделю нужно ' + fmt(sf) + ' Гц.' });
+    } else {
+      rows.push({ k: 'warn', t: 'Частота: частотник даёт до ' + fmt(vf) + ' Гц, шпиндель рассчитан на ' + fmt(sf) + ' Гц. Паспортные обороты будут недоступны.' });
+    }
+    rows.forEach(function (r) { addRow(list, r.k, r.t); });
+    setVerdict(out, rows);
+  }
+
+  function checkDriver() {
+    var list = document.getElementById('d-list'), out = document.getElementById('d-verdict');
+    list.innerHTML = '';
+    var ma = val('d-amp'), da = val('d-driver'), su = val('d-supply'), mv = val('d-maxv');
+    if (!(ma > 0 && da > 0 && su > 0 && mv > 0)) {
+      out.className = 'compat-verdict';
+      out.textContent = '';
+      return;
+    }
+    var rows = [];
+    if (da >= ma) {
+      rows.push({ k: 'ok', t: 'Ток: драйвер ' + fmt(da, 1) + ' А, двигатель ' + fmt(ma, 1) + ' А — запас есть.' });
+    } else {
+      rows.push({ k: 'fail', t: 'Ток: драйвер ' + fmt(da, 1) + ' А меньше тока фазы ' + fmt(ma, 1) + ' А. Момент упадёт пропорционально, на разгоне будут пропуски.' });
+    }
+    if (da > ma * 1.6) {
+      rows.push({ k: 'warn', t: 'Запас по току больше 60 %. Ток на драйвере всё равно выставляется под двигатель, а лишний запас только греет обмотки.' });
+    }
+    if (su <= mv) {
+      rows.push({ k: 'ok', t: 'Напряжение: питание ' + fmt(su) + ' В при паспортных ' + fmt(mv) + ' В.' });
+    } else {
+      rows.push({ k: 'fail', t: 'Напряжение: питание ' + fmt(su) + ' В выше паспортного ' + fmt(mv) + ' В — драйвер выйдет из строя.' });
+    }
+    if (su >= 24) {
+      rows.push({ k: 'ok', t: 'Питание ' + fmt(su) + ' В даёт нормальную скорость на разгоне.' });
+    } else {
+      rows.push({ k: 'warn', t: 'Питание ' + fmt(su) + ' В низкое: скорость и момент на разгоне ограничены. Для 24-вольтовых двигателей это норма, для 48-вольтовых мало.' });
+    }
+    rows.forEach(function (r) { addRow(list, r.k, r.t); });
+    setVerdict(out, rows);
+  }
+
+  ['s-power', 's-volt', 's-amp', 's-freq', 'v-power', 'v-amp', 'v-volt', 'v-freq'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('input', checkSpindle); el.addEventListener('change', checkSpindle); }
+  });
+  ['d-amp', 'd-driver', 'd-supply', 'd-maxv'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('input', checkDriver); el.addEventListener('change', checkDriver); }
+  });
+
+  checkSpindle();
+  checkDriver();
+
+  var LIVE_PRODUCTS = (typeof PRODUCTS !== 'undefined' ? PRODUCTS : []).filter(function (p) {
+    return p && !p.hidden && p.slug && (p.price > 0 || p.priceOnRequest);
+  });
+  var PROD_BY_SKU = {};
+  LIVE_PRODUCTS.forEach(function (p) { PROD_BY_SKU[String(p.sku)] = p; });
+
+  function getProd(sku) { return PROD_BY_SKU[String(sku)] || null; }
+
+  function formatPrice(p) {
+    if (!p) return '—';
+    return p.price > 0 ? fmt(p.price) + ' ₽' : 'Цена по запросу';
+  }
+
+  function makeCard(p, tag, meta) {
+    var a = document.createElement('a');
+    a.className = 'calc-rec-card';
+    a.href = 'products/' + p.slug + '.html';
+
+    var t = document.createElement('span');
+    t.className = 'calc-rec-tag';
+    t.textContent = tag;
+    a.appendChild(t);
+
+    var n = document.createElement('div');
+    n.className = 'calc-rec-name';
+    n.textContent = p.title;
+    a.appendChild(n);
+
+    if (meta) {
+      var m = document.createElement('div');
+      m.className = 'calc-rec-meta';
+      m.textContent = meta;
+      a.appendChild(m);
+    }
+
+    var foot = document.createElement('div');
+    foot.className = 'calc-rec-foot';
+    var pr = document.createElement('span');
+    pr.className = 'calc-rec-price';
+    pr.textContent = formatPrice(p);
+    var lnk = document.createElement('span');
+    lnk.className = 'calc-rec-link';
+    lnk.textContent = 'Открыть →';
+    foot.appendChild(pr);
+    foot.appendChild(lnk);
+    a.appendChild(foot);
+    return a;
+  }
+
+  function renderSpindleKit(s) {
+    var box = document.getElementById('s-kit');
+    var sumEl = document.getElementById('s-kit-summary');
+    var cardsEl = document.getElementById('s-kit-cards');
+    var extraEl = document.getElementById('s-kit-extra');
+    if (!box || !cardsEl) return;
+    if (!s) {
+      box.style.display = 'none';
+      cardsEl.innerHTML = '';
+      return;
+    }
+
+    var sp = s.specs || {};
+    var collet = String(sp.collet || '').toUpperCase().trim();
+    var sizeStr = String(sp.size || '');
+    var diamMatch = sizeStr.match(/(d+)s*[×xх]/i);
+    var diam = diamMatch ? diamMatch[1] : '';
+    var pwr = fromText(sp.power);
+    var voltTxt = String(sp.voltage || '');
+
+    var parts = [];
+    if (sp.power) parts.push(sp.power);
+    if (collet && collet !== 'УТОЧНИТЬ') parts.push('цанга ' + collet);
+    if (diam) parts.push('корпус Ø' + diam + ' мм');
+    sumEl.textContent = 'Подобрано к шпинделю ' + (s.model || s.name) + (parts.length ? ' (' + parts.join(', ') + ')' : '') + ':';
+
+    cardsEl.innerHTML = '';
+    var added = {};
+    function pushItem(p, tag, meta) {
+      if (!p || added[p.sku]) return;
+      added[p.sku] = true;
+      cardsEl.appendChild(makeCard(p, tag, meta));
+    }
+
+    // 1. Цанги под патрон шпинделя (только реальные совпадения)
+    var hasExactCollet = false;
+    if (/^ERd+/.test(collet)) {
+      var colRe = new RegExp('\b' + collet + '\b', 'i');
+      var colMatches = LIVE_PRODUCTS.filter(function (p) {
+        return /цанг/i.test(p.title) && colRe.test(p.title + ' ' + (p.short || ''));
+      });
+      if (colMatches.length) {
+        hasExactCollet = true;
+        pushItem(colMatches[0], 'Цанги ' + collet, 'Точное совпадение с патроном выбранного шпинделя');
+      }
+    }
+
+    // 2. Кронштейн шпинделя по диаметру (если появится в открытом каталоге)
+    var hasClamp = false;
+    if (diam) {
+      var clampRe = new RegExp('(хомут|кронштейн).*' + diam, 'i');
+      var clampMatches = LIVE_PRODUCTS.filter(function (p) {
+        return /шпиндел/i.test(p.title + ' ' + (p.short || '')) && clampRe.test(p.title + ' ' + (p.short || ''));
+      });
+      if (clampMatches.length) {
+        hasClamp = true;
+        pushItem(clampMatches[0], 'Кронштейн Ø' + diam + ' мм', 'Крепление под диаметр корпуса шпинделя');
+      }
+    }
+
+    // 3. Частотный преобразователь (если появится в открытом каталоге)
+    var hasVfd = false;
+    var vfdMatches = LIVE_PRODUCTS.filter(function (p) {
+      return /частотн|инвертор|преобразователь частоты/i.test(p.title);
+    });
+    if (vfdMatches.length) {
+      hasVfd = true;
+      pushItem(vfdMatches[0], 'Частотный преобразователь', 'Подбор из открытого каталога');
+    }
+
+    // 4. Экранированный кабель (30355) и кабельный канал (30354)
+    var pCable = getProd('30355');
+    if (pCable) pushItem(pCable, 'Сигнальный кабель', 'Экранированный 4×0,5 мм² для цепей управления частотником и датчиков рядом с силовыми линиями');
+    var pChannel = getProd('30354');
+    if (pChannel) pushItem(pChannel, 'Укладка кабеля', 'Разрезной ПВХ-канал 25×45 мм для прокладки проводки в шкафу и вдоль станины');
+
+    var notes = [];
+    if (!hasExactCollet && /^ERd+/.test(collet)) {
+      notes.push('Набор цанг ' + collet + ' привезём под заказ.');
+    }
+    if (!hasClamp && diam) {
+      notes.push('Кронштейн под корпус Ø' + diam + ' мм подберём по запросу.');
+    }
+    if (!hasVfd && pwr > 0) {
+      notes.push('Частотный преобразователь от ' + fmt(pwr, 1) + ' кВт' + (/380/.test(voltTxt) ? ' (380 В)' : ' (220 В)') + ' укомплектуем к шпинделю по запросу.');
+    }
+    extraEl.textContent = notes.join(' ');
+    extraEl.style.display = notes.length ? 'block' : 'none';
+    box.style.display = 'block';
+  }
+
+  // --- Калькулятор рамы из алюминиевого профиля ---
+  function calcFrame() {
+    var x = val('fr-x'), y = val('fr-y');
+    var prof = document.getElementById('fr-profile').value;
+    var cross = Math.max(0, Math.round(val('fr-cross') || 0));
+    var needFeet = document.getElementById('fr-feet').value === '1';
+
+    var outLen = document.getElementById('fr-len');
+    var outSticks = document.getElementById('fr-sticks');
+    var outFast = document.getElementById('fr-fasteners');
+    var outTotal = document.getElementById('fr-total');
+    var warnEl = document.getElementById('fr-warn');
+    var cardsEl = document.getElementById('fr-cards');
+
+    if (!(x > 0) || !(y > 0)) {
+      outLen.textContent = outSticks.textContent = outFast.textContent = outTotal.textContent = '—';
+      warnEl.className = 'calc-warn';
+      cardsEl.innerHTML = '';
+      return;
+    }
+
+    var netMeters = (2 * x + 2 * y + cross * y) / 1000;
+    var cutMeters = netMeters * 1.1;
+    var sticks = Math.ceil(cutMeters);
+    var joints = 4 + 2 * cross;
+    var fasteners = joints * 4;
+    var fastenerPacks = Math.ceil(fasteners / 20);
+
+    var pProfile = getProd(prof === '2020' ? '30350' : '30351');
+    var pFast = getProd('30352');
+    var pFeet = getProd('30353');
+
+    var total = 0;
+    if (pProfile && pProfile.price > 0) total += sticks * pProfile.price;
+    if (prof === '2020' && pFast && pFast.price > 0) total += fastenerPacks * pFast.price;
+    if (needFeet && pFeet && pFeet.price > 0) total += pFeet.price;
+
+    outLen.textContent = fmt(cutMeters, 2) + ' м (чистыми ' + fmt(netMeters, 2) + ' м)';
+    outSticks.textContent = fmt(sticks) + ' шт. × 1 м';
+    outFast.textContent = fmt(fasteners) + ' компл. (' + fmt(fastenerPacks) + ' уп. по 20)';
+    outTotal.textContent = total > 0 ? '≈ ' + fmt(total) + ' ₽' : 'Уточнить';
+
+    if (prof === '4040') {
+      warnEl.textContent = 'Внимание по крепежу: профиль 4040 имеет паз 8 мм (40-я серия). Комплект T-гаек M5 (арт. 30352) в каталоге рассчитан на паз 6 мм (серия 2020), поэтому в ориентировочную сумму для 4040 включены профиль и опоры, а крепёж под паз 8 мм подберём к заказу.';
+      warnEl.className = 'calc-warn is-on';
+    } else {
+      warnEl.className = 'calc-warn';
+    }
+
+    cardsEl.innerHTML = '';
+    if (pProfile) {
+      var profSum = pProfile.price > 0 ? ' • ' + fmt(sticks) + ' шт. = ' + fmt(sticks * pProfile.price) + ' ₽' : '';
+      cardsEl.appendChild(makeCard(pProfile, 'Профиль ' + prof + ' × ' + sticks + ' м', 'Рекомендуемое количество хлыстов по 1 м' + profSum));
+    }
+    if (pFast) {
+      var fastMeta = prof === '2020'
+        ? 'Нужно ' + fmt(fastenerPacks) + ' уп. (20 компл./уп.)' + (pFast.price > 0 ? ' = ' + fmt(fastenerPacks * pFast.price) + ' ₽' : '')
+        : 'Подходит для профиля 2020 (паз 6 мм); для 4040 нужны гайки паза 8 мм';
+      cardsEl.appendChild(makeCard(pFast, prof === '2020' ? 'Крепёж × ' + fastenerPacks + ' уп.' : 'Крепёж (паз 6 мм)', fastMeta));
+    }
+    if (needFeet && pFeet) {
+      cardsEl.appendChild(makeCard(pFeet, 'Опоры M12 × 1 компл.', 'Комплект 4 шт для выставления станины по уровню'));
+    }
+  }
+
+  // --- Подбор линейной механики (рельсы + ШВП) ---
+  function calcLinear() {
+    var stroke = val('lin-stroke');
+    var load = document.getElementById('lin-load').value;
+    var speed = val('lin-speed');
+
+    var outLen = document.getElementById('lin-rail-len');
+    var outSpec = document.getElementById('lin-spec');
+    var outRpm = document.getElementById('lin-rpm');
+    var outDrive = document.getElementById('lin-drive');
+    var warnEl = document.getElementById('lin-warn');
+    var cardsEl = document.getElementById('lin-cards');
+
+    if (!(stroke > 0) || !(speed > 0)) {
+      outLen.textContent = outSpec.textContent = outRpm.textContent = outDrive.textContent = '—';
+      warnEl.className = 'calc-warn';
+      cardsEl.innerHTML = '';
+      return;
+    }
+
+    var extra = load === 'hobby' ? 180 : load === 'alu' ? 240 : 300;
+    var minRail = stroke + extra;
+    var orderRail = Math.ceil(minRail / 50) * 50;
+
+    var railSize, screwCode, lead;
+    if (load === 'hobby') {
+      railSize = stroke <= 600 ? 'HGR15 / HGR20' : 'HGR20';
+      if (speed >= 5000 || stroke > 700) { screwCode = 'SFU1610'; lead = 10; }
+      else { screwCode = 'SFU1605'; lead = 5; }
+    } else if (load === 'alu') {
+      railSize = 'HGR20';
+      if (stroke > 1000) { screwCode = 'SFU2005'; lead = 5; }
+      else if (speed >= 5000 || stroke > 700) { screwCode = 'SFU1610'; lead = 10; }
+      else { screwCode = 'SFU1605'; lead = 5; }
+    } else {
+      railSize = stroke > 1200 ? 'HGR20 / HGR25' : 'HGR20';
+      if (speed >= 6000) { screwCode = 'SFU2010'; lead = 10; }
+      else { screwCode = 'SFU2005'; lead = 5; }
+    }
+
+    var rpm = Math.round(speed / lead);
+    var driveText = load === 'hobby' && rpm <= 800
+      ? 'Шаговый 57 или замкнутый HBS57'
+      : (load === 'heavy' || rpm > 1000)
+        ? 'Замкнутый HBS86H или сервопривод'
+        : 'Замкнутый шаговый HBS60 (3–4,5 Н·м)';
+
+    outLen.textContent = 'от ' + fmt(orderRail) + ' мм (ход ' + fmt(stroke) + ' + ' + extra + ' мм)';
+    outSpec.textContent = railSize + ' + ' + screwCode + ' (шаг ' + lead + ' мм)';
+    outRpm.textContent = fmt(rpm) + ' об/мин';
+    outDrive.textContent = driveText;
+
+    var warns = [];
+    if (rpm > 800) {
+      warns.push('Требуемые ' + fmt(rpm) + ' об/мин высоки для обычного шагового двигателя (выше 800 об/мин резко падает момент) — выбирайте ШВП с шагом 10 мм, замкнутый шаговый (HBS) или серводвигатель.');
+    }
+    if (orderRail > 1200 && /16/.test(screwCode)) {
+      warns.push('При длине оси более 1200 мм винт Ø16 мм может вибрировать на высоких оборотах — рассмотрите винт Ø20 мм (SFU2005/2010) или зубчатую рейку.');
+    }
+    if (warns.length) {
+      warnEl.textContent = warns.join(' ');
+      warnEl.className = 'calc-warn is-on';
+    } else {
+      warnEl.className = 'calc-warn';
+    }
+
+    cardsEl.innerHTML = '';
+    var pRails = getProd('30037');
+    var pScrew = getProd('30038');
+    var pCoupling = getProd('30149');
+    var pBracket = getProd('30141');
+
+    if (pRails) {
+      var railNote = orderRail <= 600
+        ? 'Готовый комплект 600 мм подходит под расчётную длину оси'
+        : 'Базовый комплект 600 мм в наличии; длину ' + fmt(orderRail) + ' мм соберём под заказ';
+      cardsEl.appendChild(makeCard(pRails, 'Направляющие HGR20', railNote));
+    }
+    if (pScrew) {
+      var screwNote = orderRail <= 600 && screwCode === 'SFU1605'
+        ? 'Готовый комплект 600 мм с гайкой и опорами BK12/BF12'
+        : 'Базовый комплект SFU1605 600 мм; типоразмер ' + screwCode + ' длиной ' + fmt(orderRail) + ' мм — под заказ';
+      cardsEl.appendChild(makeCard(pScrew, 'ШВП + опоры BK12/BF12', screwNote));
+    }
+    if (pCoupling) {
+      cardsEl.appendChild(makeCard(pCoupling, 'Муфта вала', 'Соединение вала двигателя с хвостовиком ШВП без люфта'));
+    }
+    if (pBracket) {
+      cardsEl.appendChild(makeCard(pBracket, 'Крепление двигателя', 'Фланцевый кронштейн под двигатели NEMA 42/57/86/130'));
+    }
+
+    var driveSkus = load === 'hobby' && rpm <= 800
+      ? ['30123', '30110']
+      : (load === 'heavy' || rpm > 1000)
+        ? ['30130', '30150']
+        : ['30105', '30106'];
+
+    driveSkus.forEach(function (sku) {
+      var dp = getProd(sku);
+      if (dp) cardsEl.appendChild(makeCard(dp, 'Привод под нагрузку', dp.short || ''));
+    });
+  }
+
+  ['fr-x', 'fr-y', 'fr-profile', 'fr-cross', 'fr-feet'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('input', calcFrame); el.addEventListener('change', calcFrame); }
+  });
+  ['lin-stroke', 'lin-load', 'lin-speed'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('input', calcLinear); el.addEventListener('change', calcLinear); }
+  });
+
+  calcFrame();
+  calcLinear();
+
+    // ?sku=20001 — открыть проверку совместимости с шпинделем из карточки
+  var wantSku = new URLSearchParams(location.search).get('sku');
+  if (wantSku) {
+    var hit = LIST.filter(function (x) { return String(x.sku) === String(wantSku).trim(); })[0];
+    if (hit) {
+      sel.value = hit.id;
+      sel.dispatchEvent(new Event('change'));
+    }
+    var box = document.getElementById('sovmestimost');
+    if (box) setTimeout(function () { box.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50);
+  }
+})();
+</script>
+</body>
+</html>
