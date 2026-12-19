@@ -16120,5 +16120,591 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>radiator-ssr-20a</g:id>
+      <title>Радиатор для SSR-реле, 20 А</title>
+      <description>Радиатор отводит тепло от SSR-реле. Без него реле перегревается и выходит из строя. Подходит для однофазных реле до 20 А. Крепится на панель или рейку.</description>
+      <link>https://чпу-склад.рф/products/radiator-ssr-20a.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/radiator-ssr-20a.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>180 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>радиатор для SSR</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>до 20 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминиевый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтаж</g:attribute_name>
+        <g:attribute_value>на панель или DIN-рейку</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>rele-tkg2r-din</g:id>
+      <title>Модуль реле TKG2R на DIN-рейку, PNP/NPN</title>
+      <description>TKG2R ставится на DIN-рейку и принимает сигналы контроллера. Каждый канал можно переключить в PNP или NPN. Модуль подходит для шкафов ЧПУ и интерфейсов PLC.</description>
+      <link>https://чпу-склад.рф/products/rele-tkg2r-din.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/rele-tkg2r-din.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>930 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>релейный модуль TKG2R</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Каналы</g:attribute_name>
+        <g:attribute_value>2 / 4 / 6 / 8</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Режим</g:attribute_name>
+        <g:attribute_value>PNP и NPN</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтаж</g:attribute_name>
+        <g:attribute_value>DIN-рейка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Совместимость</g:attribute_name>
+        <g:attribute_value>PLC, Mach3, LinuxCNC</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>termopara-k</g:id>
+      <title>Термопара K-типа с резьбой M6</title>
+      <description>Термопара K-типа измеряет температуру в широком диапазоне. Резьба M6 вкручивается в корпус узла. Подходит для контроля нагрева шпинделя, подшипников и двигателя.</description>
+      <link>https://чпу-склад.рф/products/termopara-k.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/termopara-k.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>210 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>термопара K</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>1 / 2 / 3 / 4 м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диапазон</g:attribute_name>
+        <g:attribute_value>широкий, никелевый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kabel-pitaniya</g:id>
+      <title>Кабель питания 4×1,5 и 4×2,5 мм²</title>
+      <description>Кабель передаёт питание на двигатель, шпиндель или шкаф. Медные жилы рассчитаны на напряжение до 500 В. Цена за метр. Количество в заказе равно длине одного непрерывного отрезка.</description>
+      <link>https://чпу-склад.рф/products/kabel-pitaniya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kabel-pitaniya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>160 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>силовой кабель</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение</g:attribute_name>
+        <g:attribute_value>4×1,5 / 4×2,5 мм²</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>до 500 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Продажа</g:attribute_name>
+        <g:attribute_value>за метр</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>provod-odnozhilnyy</g:id>
+      <title>Провод одножильный 0,5 мм², за метр</title>
+      <description>Провод для разводки сигналов и питания в шкафу. Гибкая жила удобна для клемм и разъёмов. Цена за метр. Количество в заказе равно длине одного непрерывного отрезка.</description>
+      <link>https://чпу-склад.рф/products/provod-odnozhilnyy.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/provod-odnozhilnyy.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>20 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>одножильный монтажный провод</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение</g:attribute_name>
+        <g:attribute_value>0,5 мм²</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цвета</g:attribute_name>
+        <g:attribute_value>красный / синий / зелёный / жёлтый</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Продажа</g:attribute_name>
+        <g:attribute_value>за метр</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kabel-shagovogo</g:id>
+      <title>Кабель шагового двигателя, за метр</title>
+      <description>Кабель выдерживает многократные изгибы в кабельной цепи станка или 3D-принтера. Четыре жилы соответствуют обмоткам шагового двигателя. Цена за метр.</description>
+      <link>https://чпу-склад.рф/products/kabel-shagovogo.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kabel-shagovogo.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>80 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>кабель шагового двигателя</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение</g:attribute_name>
+        <g:attribute_value>4×0,5 / 4×0,75 мм²</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Гибкость</g:attribute_name>
+        <g:attribute_value>для кабельной цепи</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Продажа</g:attribute_name>
+        <g:attribute_value>за метр</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>razem-gx16</g:id>
+      <title>Разъём авиационный GX16, пара</title>
+      <description>GX16 соединяет кабель и панель. Металлический корпус защищает контакты и фиксирует разъём. Подходит для питания и сигналов. Продаётся парой: вилка и розетка.</description>
+      <link>https://чпу-склад.рф/products/razem-gx16.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/razem-gx16.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>80 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>разъём GX16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контакты</g:attribute_name>
+        <g:attribute_value>2 / 3 / 4 / 5 / 6 / 7 / 8 / 9 / 10</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>вилка и розетка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>металл</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>stripper-avtomat</g:id>
+      <title>Клещи для снятия изоляции автоматические</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Клещи сами зажимают провод и снимают изоляцию без повреждения жилы. Усилие меньше, чем у обычных. Три функции в одном инструменте экономят место на верстаке.</description>
+      <link>https://чпу-склад.рф/products/stripper-avtomat.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/stripper-avtomat.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>800 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>автоматические клещи для изоляции</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>закалённая сталь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Функции</g:attribute_name>
+        <g:attribute_value>снятие изоляции, обрезка, обжим</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ositsillograf-fnirsi-dso-tc3</g:id>
+      <title>Осциллограф FNIRSI DSO-TC3</title>
+      <description>Фреза для фрезерного станка с ЧПУ. DSO-TC3 показывает форму сигнала и проверяет компоненты. В одном приборе осциллограф, тестер и генератор. Пригодится для настройки драйверов, энкодеров и ШИМ.</description>
+      <link>https://чпу-склад.рф/products/ositsillograf-fnirsi-dso-tc3.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ositsillograf-fnirsi-dso-tc3.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>6180 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>цифровой осциллограф DSO-TC3</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дисплей</g:attribute_name>
+        <g:attribute_value>2,4″ цветной TFT</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Функции</g:attribute_name>
+        <g:attribute_value>осциллограф, тестер, генератор, мультиметр</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>встроенный литиевый аккумулятор</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>gidravlicheskiy-probivnik</g:id>
+      <title>Пробойник гидравлический SYK</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Пробойник продавливает отверстие в листе гидравликой. Усилие руки заменяется давлением масла. Подходит для монтажа кнопок, разъёмов и кабельных вводов в шкафах.</description>
+      <link>https://чпу-склад.рф/products/gidravlicheskiy-probivnik.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/gidravlicheskiy-probivnik.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>470 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>гидравлический пробойник SYK</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина металла</g:attribute_name>
+        <g:attribute_value>до 4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод</g:attribute_name>
+        <g:attribute_value>ручной гидравлический</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплекты</g:attribute_name>
+        <g:attribute_value>SYK-8, SYK-15, матрицы 22 и 27,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kusachki-plato-170</g:id>
+      <title>Кусачки PLATO 170 для выводов</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Узкая головка проходит между деталями на плотной плате. Режущие кромки закалены. Срез почти заподлицо, чтобы не оставить острых выводов.</description>
+      <link>https://чпу-склад.рф/products/kusachki-plato-170.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kusachki-plato-170.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>190 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>кусачки PLATO 170</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Головка</g:attribute_name>
+        <g:attribute_value>узкая</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальный вывод</g:attribute_name>
+        <g:attribute_value>18 AWG / 1 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ручки</g:attribute_name>
+        <g:attribute_value>нескользящие</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kusachki-proskit-pm396f</g:id>
+      <title>Кусачки ProsKit PM-396F</title>
+      <description>Фреза для фрезерного станка с ЧПУ. PM-396F режет проволоку и выводы. Нержавеющая сталь не ржавеет в мастерской. Пружина раскрывает губки, поэтому рука меньше устаёт.</description>
+      <link>https://чпу-склад.рф/products/kusachki-proskit-pm396f.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kusachki-proskit-pm396f.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>720 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>кусачки ProsKit PM-396F</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>нержавеющая сталь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ручки</g:attribute_name>
+        <g:attribute_value>нескользящие</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пружина</g:attribute_name>
+        <g:attribute_value>самораскрытие</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>obzhimnye-kleshchi-toozo</g:id>
+      <title>Клещи обжимные TOOZO, храповые</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Клещи обжимают наконечник трапециевидным профилем. Храповик не даёт раскрыть инструмент до полного обжима. Подходят для изолированных и неизолированных наконечников.</description>
+      <link>https://чпу-склад.рф/products/obzhimnye-kleshchi-toozo.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/obzhimnye-kleshchi-toozo.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1070 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>обжимные клещи TOOZO</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение</g:attribute_name>
+        <g:attribute_value>0,25–6,0 мм²</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Профиль</g:attribute_name>
+        <g:attribute_value>трапеция</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Храповик</g:attribute_name>
+        <g:attribute_value>есть</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kleshchi-lsc8</g:id>
+      <title>Клещи обжимные саморегулирующиеся LSC8</title>
+      <description>Фреза для фрезерного станка с ЧПУ. LSC8 сам подстраивается под сечение наконечника. Не нужно менять матрицу. Даёт квадратный или шестигранный обжим.</description>
+      <link>https://чпу-склад.рф/products/kleshchi-lsc8.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kleshchi-lsc8.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1290 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>саморегулирующиеся клещи LSC8</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение</g:attribute_name>
+        <g:attribute_value>0,5–10 мм²</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Профиль</g:attribute_name>
+        <g:attribute_value>квадрат и шестигранник</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Настройка</g:attribute_name>
+        <g:attribute_value>автоматическая</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ventilyator-shkafa</g:id>
+      <title>Вентилятор с фильтром для шкафа, 220 В</title>
+      <description>Комплект прогоняет воздух через шкаф и задерживает пыль. Шариковый подшипник рассчитан на долгую работу. Фильтр меняется без разборки вентилятора.</description>
+      <link>https://чпу-склад.рф/products/ventilyator-shkafa.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ventilyator-shkafa.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>290 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>вентилятор с фильтром для шкафа</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>220 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипник</g:attribute_name>
+        <g:attribute_value>шариковый</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>TZ802B / TZ803B / TZ804B</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Фильтр</g:attribute_name>
+        <g:attribute_value>сменный</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>lazer-liniya</g:id>
+      <title>Лазерный модуль: точка, линия, перекрестие</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Лазер показывает линию реза или центр детали. Фокус регулируется под расстояние до заготовки. Подходит для гравировки, плазменной резки и сверления.</description>
+      <link>https://чпу-склад.рф/products/lazer-liniya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/lazer-liniya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1460 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>лазерный модуль позиционирования</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Проекция</g:attribute_name>
+        <g:attribute_value>точка / линия / перекрестие</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Фокусировка</g:attribute_name>
+        <g:attribute_value>регулируемая</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>12–24 В</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>blok-pitaniya-k</g:id>
+      <title>Лабораторный блок питания K, регулируемый</title>
+      <description>Блок питает драйверы, платы и двигатели при наладке. Напряжение и ток задаются ручками. Режим стабилизации тока защищает нагрузку от перегрузки.</description>
+      <link>https://чпу-склад.рф/products/blok-pitaniya-k.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/blok-pitaniya-k.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>5140 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>регулируемый блок питания K</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Режимы</g:attribute_name>
+        <g:attribute_value>стабилизация напряжения и тока</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>от перегрузки и короткого замыкания</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>K305D / K3010D / K603D / K605D / K1003D</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>blok-pitaniya-aps</g:id>
+      <title>Блок питания APS-10A-60V, 600 Вт</title>
+      <description>APS-10A-60V даёт до 60 В и 10 А. Импульсная схема держит высокий КПД и мало греется. Подходит для драйверов, шпинделей и зарядки.</description>
+      <link>https://чпу-склад.рф/products/blok-pitaniya-aps.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/blok-pitaniya-aps.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>3700 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>регулируемый блок питания APS</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>0–60 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>10 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>600 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>220 / 110 В</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
