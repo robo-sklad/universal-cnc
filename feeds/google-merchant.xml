@@ -13350,5 +13350,676 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>truborez-3-16</g:id>
+      <title>Труборез 3–16 мм, роликовый</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Труборез делает ровный рез без стружки и заусенцев. Трубка зажимается между роликами, а режущий диск подаётся винтом. Инструмент подходит для монтажа пневматики, гидравлики и систем смазки, где нужен чистый торец под фитинг.</description>
+      <link>https://чпу-склад.рф/products/truborez-3-16.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/truborez-3-16.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>280 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>роликовый труборез</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр труб</g:attribute_name>
+        <g:attribute_value>3–16 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминиевый корпус, стальной ролик</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>медь, латунь, пластик, тонкостенная сталь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>rolik-2gt</g:id>
+      <title>Ролик 2GT натяжной, гладкий и зубчатый</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Ролик задаёт натяжение ремня и не даёт ему соскочить. Гладкий ставится с обратной стороны ремня, зубчатый — со стороны зубьев. Ролики 2GT используют в 3D-принтерах, лазерных станках и лёгких осях на ременной передаче.</description>
+      <link>https://чпу-склад.рф/products/rolik-2gt.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/rolik-2gt.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>90 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>натяжной ролик 2GT</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Профиль</g:attribute_name>
+        <g:attribute_value>GT2, шаг 2 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Посадка</g:attribute_name>
+        <g:attribute_value>3 мм / 4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнение</g:attribute_name>
+        <g:attribute_value>гладкий / зубчатый</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий, подшипник</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>mufta-zhestkaya-3d</g:id>
+      <title>Муфта жёсткая для 3D-принтера, 5–8 и 8–8</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Муфта передаёт вращение от вала шагового двигателя на винт подачи. Жёсткая конструкция не вносит люфта, но требует точной соосности. Её ставят в 3D-принтерах и компактных осях Z, где вал двигателя и винт стоят на одной линии.</description>
+      <link>https://чпу-склад.рф/products/mufta-zhestkaya-3d.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/mufta-zhestkaya-3d.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>240 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>жёсткая муфта</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Отверстия</g:attribute_name>
+        <g:attribute_value>5–8 мм / 8–8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>derzhatel-nema17-ploskiy</g:id>
+      <title>Держатель NEMA17 плоский, анодированный</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Держатель фиксирует NEMA17 на плите или профиле. Плоская форма экономит место и оставляет доступ к валу. Анодированное покрытие защищает алюминий от царапин и коррозии.</description>
+      <link>https://чпу-склад.рф/products/derzhatel-nema17-ploskiy.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/derzhatel-nema17-ploskiy.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>130 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>плоский держатель NEMA17</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий, твёрдое анодирование</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>четыре винта M3</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина</g:attribute_name>
+        <g:attribute_value>6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>remen-gt2-zamknutyy</g:id>
+      <title>Ремень GT2 замкнутый, 200–852 мм</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Ремень GT2 передаёт вращение от шкива на каретку. Круглый профиль зуба снижает люфт при реверсе. Замкнутый ремень ставится на шкивы без натяжителя и подходит для компактных осей.</description>
+      <link>https://чпу-склад.рф/products/remen-gt2-zamknutyy.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/remen-gt2-zamknutyy.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>190 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>замкнутый ремень GT2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шаг</g:attribute_name>
+        <g:attribute_value>2 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина</g:attribute_name>
+        <g:attribute_value>6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длины</g:attribute_name>
+        <g:attribute_value>200 / 300 / 400 / 852 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Профиль</g:attribute_name>
+        <g:attribute_value>круглый зуб, малый люфт</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shkiv-gt2</g:id>
+      <title>Шкив GT2, отверстие 5–8 мм, 16–40 зубьев</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Шкив задаёт скорость и точность ременной передачи. Чем больше зубьев, тем выше скорость при том же обороте двигателя. Шкивы GT2 применяют в 3D-принтерах, лазерных станках и осях с ременной тягой.</description>
+      <link>https://чпу-склад.рф/products/shkiv-gt2.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shkiv-gt2.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>90 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шкив GT2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шаг</g:attribute_name>
+        <g:attribute_value>2 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число зубьев</g:attribute_name>
+        <g:attribute_value>16 / 20 / 36 / 40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Отверстие</g:attribute_name>
+        <g:attribute_value>5 / 6,35 / 8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>mks-servo42c</g:id>
+      <title>Шаговый двигатель MKS SERVO42C с энкодером</title>
+      <description>SERVO42C объединяет шаговый двигатель, драйвер и энкодер в одном корпусе. Обратная связь не даёт пропускать шаги под нагрузкой. Двигатель подходит для 3D-принтеров, лазерных станков и небольших осей, где нужна тихая и точная работа.</description>
+      <link>https://чпу-склад.рф/products/mks-servo42c.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/mks-servo42c.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2140 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>замкнутый шаговый двигатель MKS SERVO42C</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типоразмер</g:attribute_name>
+        <g:attribute_value>NEMA17</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>7–28 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>до 3000 мА, регулируется</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дробление</g:attribute_name>
+        <g:attribute_value>1–256</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>STEP/DIR, USART, OLED-дисплей</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>mufta-prostaya-3d</g:id>
+      <title>Муфта жёсткая простая, 5–5, 5–8 и 8–8</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Простая муфта соединяет два вала без люфта. Цельный корпус дешевле разъёмных моделей, но требует точной соосности. Её ставят на оси Z 3D-принтеров и небольшие винтовые передачи.</description>
+      <link>https://чпу-склад.рф/products/mufta-prostaya-3d.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/mufta-prostaya-3d.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>90 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>жёсткая муфта, цельная</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Отверстия</g:attribute_name>
+        <g:attribute_value>5–5 / 5–8 / 8–8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>винты M3</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>opora-vinta-t8-reguliruemaya</g:id>
+      <title>Опора винта T8 регулируемая, верхняя</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Опора фиксирует верхний конец винта T8 и уменьшает его биение. Подшипник можно сдвигать, чтобы выставить винт по оси. Деталь ставят на 3D-принтеры и небольшие ЧПУ с рамой из алюминиевого профиля.</description>
+      <link>https://чпу-склад.рф/products/opora-vinta-t8-reguliruemaya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/opora-vinta-t8-reguliruemaya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>430 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>регулируемая опора винта T8</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Винт</g:attribute_name>
+        <g:attribute_value>T8, диаметр 8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>на профиль 20×20 или плиту</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Регулировка</g:attribute_name>
+        <g:attribute_value>смещение подшипника в двух плоскостях</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>vint-t8-gayka</g:id>
+      <title>Винт T8 и гайка T8-2 для 3D-принтера</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Винт T8 преобразует вращение двигателя в точное линейное перемещение. Трапецеидальная резьба держит нагрузку лучше обычной метрической. Гайка T8-2 продаётся отдельно. Винт подходит для оси Z 3D-принтера и небольших подач.</description>
+      <link>https://чпу-склад.рф/products/vint-t8-gayka.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/vint-t8-gayka.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>90 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>винт T8 трапецеидальный + гайка T8-2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шаг</g:attribute_name>
+        <g:attribute_value>2 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал винта</g:attribute_name>
+        <g:attribute_value>нержавеющая сталь 304</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал гайки</g:attribute_name>
+        <g:attribute_value>латунь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длины</g:attribute_name>
+        <g:attribute_value>250 / 300 / 400 / 500 / 700 / 800 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>koltso-vinta-t8</g:id>
+      <title>Кольцо вала T8, стопорное</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кольцо фиксирует подшипник или втулку на валу. Его ставят с двух сторон, чтобы узел не смещался по оси. Деталь подходит для винтов T8 и валов 8 мм в 3D-принтерах и малых станках.</description>
+      <link>https://чпу-склад.рф/products/koltso-vinta-t8.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/koltso-vinta-t8.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>90 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>стопорное кольцо вала T8</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>стопорный винт</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>remen-gt2-otkrytyy</g:id>
+      <title>Ремень GT2-6 мм открытый, за метр</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Открытый ремень отрезается под нужную длину и зажимается в каретке. Он подходит для осей с длинным ходом. Стальной корд не даёт ремню растягиваться, а круглый зуб снижает люфт.</description>
+      <link>https://чпу-склад.рф/products/remen-gt2-otkrytyy.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/remen-gt2-otkrytyy.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>140 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>открытый ремень GT2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шаг</g:attribute_name>
+        <g:attribute_value>2 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина</g:attribute_name>
+        <g:attribute_value>6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>полиуретан, стальной корд</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цена</g:attribute_name>
+        <g:attribute_value>за 1 метр</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>derzhatel-nema17-z</g:id>
+      <title>Держатель NEMA17 для оси Z, усиленный</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кронштейн крепит NEMA17 к профилю рамы и задаёт положение вала для винта Z. Усиленная форма снижает вибрацию двигателя. В комплекте есть крепёж, поэтому двигатель можно поставить без дополнительных деталей.</description>
+      <link>https://чпу-склад.рф/products/derzhatel-nema17-z.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/derzhatel-nema17-z.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>540 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>держатель NEMA17 для оси Z</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Профиль</g:attribute_name>
+        <g:attribute_value>40×20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>кронштейн, винты, T-гайки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Совместимость</g:attribute_name>
+        <g:attribute_value>Ender 3 V2 и аналогичные 3D-принтеры</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>servo-cz</g:id>
+      <title>Сервопривод AC CZ, 0,4–2,6 кВт</title>
+      <description>Сервопривод (серводвигатель с драйвером) для станка ЧПУ. CZ — полностью цифровой сервопривод с векторным управлением. Комплект включает драйвер, двигатель, кабели и разъёмы. Серводвигатель держит момент под нагрузкой и точно позиционируется, поэтому его ставят на подачи, поворотные оси и автоматику.</description>
+      <link>https://чпу-склад.рф/products/servo-cz.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/servo-cz.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>27500 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>комплект сервопривода CZ + двигатель AMS</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>220 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>0,40 / 0,75 / 1,00 / 1,50 / 2,00 / 2,60 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Скорость</g:attribute_name>
+        <g:attribute_value>2500–3000 об/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Момент</g:attribute_name>
+        <g:attribute_value>1,27–10,0 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>драйвер, двигатель, кабели 3 м, разъёмы</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>servo-maxsine-ep5</g:id>
+      <title>Сервопривод Maxsine EP5, 0,75–1,57 кВт</title>
+      <description>Сервопривод (серводвигатель с драйвером) для станка ЧПУ. Maxsine EP5 — сервокомплект для точных осей. Абсолютный энкодер 23 бит даёт 8 388 608 положений на оборот. Драйвер подавляет резонансы и быстро успокаивает ось после остановки. Комплект совместим с распространёнными ЧПУ-контроллерами.</description>
+      <link>https://чпу-склад.рф/products/servo-maxsine-ep5.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/servo-maxsine-ep5.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>32100 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>комплект сервопривода Maxsine EP5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>0,75 / 1,0 / 1,57 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Энкодер</g:attribute_name>
+        <g:attribute_value>абсолютный, 23 бит</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Полоса скорости</g:attribute_name>
+        <g:attribute_value>до 3 кГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>STEP/DIR, RS-485 Modbus RTU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>драйвер, двигатель, кабели 5 м</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>servo-pmsm-sd100</g:id>
+      <title>Сервопривод PMSM AC, 750 и 1000 Вт</title>
+      <description>Сервопривод (серводвигатель с драйвером) для станка ЧПУ. PMSM — синхронный серводвигатель с постоянными магнитами. Драйвер SD100 управляет моментом, скоростью и положением. Комплект ставят на подачи, поворотные столы и автоматические механизмы, где нужна высокая точность.</description>
+      <link>https://чпу-склад.рф/products/servo-pmsm-sd100.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/servo-pmsm-sd100.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>16200 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>сервопривод PMSM + драйвер SD100</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>750 / 1000 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>220 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Момент</g:attribute_name>
+        <g:attribute_value>2,4 / 3,8 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Скорость</g:attribute_name>
+        <g:attribute_value>3000 / 2500 об/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>IP65</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kabel-lpt-db25</g:id>
+      <title>Кабель LPT DB25, 1,5–5 м</title>
+      <description>Контроллер ЧПУ (блок управления станком). Кабель соединяет компьютер с LPT-контроллером станка. Экранирование защищает сигналы STEP/DIR от помех. Длина влияет на стабильность: для короткой стойки берите 1,5 м, для большой — 3 или 5 м.</description>
+      <link>https://чпу-склад.рф/products/kabel-lpt-db25.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kabel-lpt-db25.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>380 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>кабель LPT DB25</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Разъёмы</g:attribute_name>
+        <g:attribute_value>DB25 папа-мама</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длины</g:attribute_name>
+        <g:attribute_value>1,5 / 3,0 / 5,0 м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экранирование</g:attribute_name>
+        <g:attribute_value>есть</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>Mach3, LPT-контроллеры, принтеры</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>plata-mach3-5axis</g:id>
+      <title>Плата развязки Mach3 5 осей, LPT</title>
+      <description>Плата управления станком ЧПУ (контроллер, интерфейс для Mach3). Плата принимает сигналы LPT и раздаёт их на драйверы шаговых двигателей. Опторазвязка защищает компьютер от помех и просадок. На плате есть выходы реле и входы концевых датчиков, что упрощает сборку станка.</description>
+      <link>https://чпу-склад.рф/products/plata-mach3-5axis.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/plata-mach3-5axis.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>520 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>плата развязки Mach3, 5 осей</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вход</g:attribute_name>
+        <g:attribute_value>LPT DB25</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходы</g:attribute_name>
+        <g:attribute_value>STEP/DIR для 5 драйверов</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>5 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Совместимость</g:attribute_name>
+        <g:attribute_value>M542, DM542, MA860H, DM860 и аналоги</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
