@@ -5,8 +5,8 @@
   "cat": "mechanics",
   "title": "Профиль алюминиевый 2020, паз 6 мм, длина 1 м",
   "short": "Конструкционный профиль 20×20 мм для рам, корпусов и ограждений. Сплав 6063-T5, анодирование, паз 6 мм с четырёх сторон.",
-  "price": 0,
-  "priceOnRequest": true,
+  "price": 840,
+  "photos": ["images/products/profil-alyuminievyy-2020-paz-6-mm-1-m.jpg"],
   "ruOnly": true,
   "specs": [
     { "name": "Сечение", "value": "20 × 20 мм" },

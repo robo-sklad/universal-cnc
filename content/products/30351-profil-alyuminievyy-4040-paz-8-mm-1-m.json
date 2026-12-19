@@ -5,8 +5,8 @@
   "cat": "mechanics",
   "title": "Профиль алюминиевый 4040, паз 8 мм, длина 1 м",
   "short": "Несущий профиль 40×40 мм для портала, станины и тяжёлых рам. Сплав 6063-T5, анодирование, паз 8 мм с четырёх сторон.",
-  "price": 0,
-  "priceOnRequest": true,
+  "price": 1490,
+  "photos": ["images/products/profil-alyuminievyy-4040-paz-8-mm-1-m.jpg"],
   "ruOnly": true,
   "specs": [
     { "name": "Сечение", "value": "40 × 40 мм" },

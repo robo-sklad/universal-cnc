@@ -8908,5 +8908,212 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>profil-2020-1m</g:id>
+      <title>Профиль алюминиевый 2020, паз 6 мм, длина 1 м</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Профиль 20-й серии для лёгких конструкций: корпус пульта, ограждение рабочей зоны, каркас датчиков, стол под ноутбук у станка. Паз 6 мм с четырёх сторон: крепёж ставится в любой паз, деталь можно развернуть при сборке и не подгонять под сторону.</description>
+      <link>https://чпу-склад.рф/products/profil-alyuminievyy-2020-paz-6-mm-1-m.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/profil-alyuminievyy-2020-paz-6-mm-1-m.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>840 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение</g:attribute_name>
+        <g:attribute_value>20 × 20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Паз</g:attribute_name>
+        <g:attribute_value>6 мм, с четырёх сторон</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминиевый сплав 6063-T5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие</g:attribute_name>
+        <g:attribute_value>анодирование, серебристое</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>1000 мм, отрез по размеру — по запросу</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>profil-4040-1m</g:id>
+      <title>Профиль алюминиевый 4040, паз 8 мм, длина 1 м</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Профиль 40-й серии — несущий элемент: портал лёгкого станка, станина, стол, на который опирается заготовка. Паз 8 мм держит крепёж M6 и M8, поэтому к нему крепятся рельсы, опоры и поворотные узлы без переходных пластин.</description>
+      <link>https://чпу-склад.рф/products/profil-alyuminievyy-4040-paz-8-mm-1-m.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/profil-alyuminievyy-4040-paz-8-mm-1-m.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1490 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение</g:attribute_name>
+        <g:attribute_value>40 × 40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Паз</g:attribute_name>
+        <g:attribute_value>8 мм, с четырёх сторон</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминиевый сплав 6063-T5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие</g:attribute_name>
+        <g:attribute_value>анодирование, серебристое</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>1000 мм, отрез по размеру — по запросу</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>t-gayka-m5-20</g:id>
+      <title>Крепёж для профиля: T-гайка M5 и винт M5×10, 20 комплектов</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. T-гайка вставляется в паз профиля и позволяет крепить деталь в любом месте по длине, а не только в торец. Комплект рассчитан на сборку: гайка и винт подобраны по длине, чтобы винт не упирался в дно паза.</description>
+      <link>https://чпу-склад.рф/products/krepezh-dlya-profilya-t-gayka-m5-vint-20-komplektov.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/krepezh-dlya-profilya-t-gayka-m5-vint-20-komplektov.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>690 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Паз</g:attribute_name>
+        <g:attribute_value>6 мм, 20-я серия</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Винт</g:attribute_name>
+        <g:attribute_value>M5 × 10 мм, полукруглая головка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>сталь, цинковое покрытие</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>В упаковке</g:attribute_name>
+        <g:attribute_value>20 комплектов (гайка + винт)</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>opora-m12-4</g:id>
+      <title>Опора регулируемая антивибрационная M12, 4 шт</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Станок на колёсах катится, но при фрезеровке «гуляет»: жёсткость резания зависит от того, насколько плотно станина стоит на полу. Опоры решают это без переделки станины. Опоры выставляются по уровню и снимают нагрузку с колёс, поэтому колёса не расплющиваются и станок не уезжает от вибрации.</description>
+      <link>https://чпу-склад.рф/products/opora-reguliruemaya-antivibratsionnaya-m12-4-sht.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/opora-reguliruemaya-antivibratsionnaya-m12-4-sht.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1290 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M12</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Регулировка</g:attribute_name>
+        <g:attribute_value>по высоте, гайкой</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подошва</g:attribute_name>
+        <g:attribute_value>нескользящая, эластомер</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>В комплекте</g:attribute_name>
+        <g:attribute_value>4 опоры</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kabel-kanal-25x45</g:id>
+      <title>Кабельный канал разрезной 25×45 мм, 1 м</title>
+      <description>Кабели на подвижном портале рвутся не от изгиба, а от трения о стружку и края профиля. Канал убирает трение и держит пучок в одном месте. Крышка открывается по всей длине: добавить провод или заменить концевик можно, не разбирая жгут.</description>
+      <link>https://чпу-склад.рф/products/kabelnyy-kanal-razreznoy-25x45-1-m.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kabelnyy-kanal-razreznoy-25x45-1-m.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>820 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение</g:attribute_name>
+        <g:attribute_value>25 × 45 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>разрезной, с открывающейся крышкой</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>ПВХ, серый</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>1000 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kabel-ekran-4x05</g:id>
+      <title>Кабель экранированный 4×0,5 мм², отрез 10 м</title>
+      <description>Сигнальные линии рядом с кабелем шпинделя ловят наводки: шаги теряются, концевик срабатывает ложно. Экран забирает наводку на себя. Четыре жилы закрывают типовой набор: STEP, DIR, ENA и общий, либо питание и сигнал индуктивного датчика.</description>
+      <link>https://чпу-склад.рф/products/kabel-ekranirovannyy-4x0-5-mm2-otrez-10-m.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kabel-ekranirovannyy-4x0-5-mm2-otrez-10-m.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1090 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Жилы</g:attribute_name>
+        <g:attribute_value>4 × 0,5 мм²</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Экран</g:attribute_name>
+        <g:attribute_value>оплётка, с дренажным проводом</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оболочка</g:attribute_name>
+        <g:attribute_value>ПВХ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Отрез</g:attribute_name>
+        <g:attribute_value>10 м</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>

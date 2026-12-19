@@ -5,8 +5,8 @@
   "cat": "power",
   "title": "Кабель экранированный 4×0,5 мм², отрез 10 м",
   "short": "Сигнальный кабель с оплёткой для STEP/DIR, энкодеров и концевиков рядом с силовыми линиями.",
-  "price": 0,
-  "priceOnRequest": true,
+  "price": 1090,
+  "photos": ["images/products/kabel-ekranirovannyy-4x0-5-mm2-otrez-10-m.jpg"],
   "ruOnly": true,
   "specs": [
     { "name": "Жилы", "value": "4 × 0,5 мм²" },

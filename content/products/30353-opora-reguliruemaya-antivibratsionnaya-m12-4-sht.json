@@ -5,8 +5,8 @@
   "cat": "mechanics",
   "title": "Опора регулируемая антивибрационная M12, 4 шт",
   "short": "Опоры под станину станка: выставление по уровню и разгрузка колёс. Резьба M12, нескользящая подошва, комплект 4 шт.",
-  "price": 0,
-  "priceOnRequest": true,
+  "price": 1290,
+  "photos": ["images/products/opora-reguliruemaya-antivibratsionnaya-m12-4-sht.jpg"],
   "ruOnly": true,
   "specs": [
     { "name": "Резьба", "value": "M12" },

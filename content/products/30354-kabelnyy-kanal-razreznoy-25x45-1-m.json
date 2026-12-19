@@ -5,8 +5,8 @@
   "cat": "power",
   "title": "Кабельный канал разрезной 25×45 мм, 1 м",
   "short": "ПВХ-канал с открывающейся крышкой для укладки кабелей на подвижном портале и вдоль станины.",
-  "price": 0,
-  "priceOnRequest": true,
+  "price": 820,
+  "photos": ["images/products/kabelnyy-kanal-razreznoy-25x45-1-m.jpg"],
   "ruOnly": true,
   "specs": [
     { "name": "Сечение", "value": "25 × 45 мм" },
