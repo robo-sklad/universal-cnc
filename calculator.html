@@ -36,6 +36,18 @@
         .calc-warn.is-on { display: block; }
         .calc-cta { margin: 18px 0 0; font-size: 0.92rem; }
         .calc-cta a { color: #0066cc; }
+        .compat-verdict { margin: 16px 0 0; padding: 12px 16px; border-radius: 10px; font-weight: 600; }
+        .compat-verdict.ok { background: #eaf7ee; color: #1c6b35; border: 1px solid #bfe3ca; }
+        .compat-verdict.warn { background: #fff8e6; color: #7a5b00; border: 1px solid #f0dcae; }
+        .compat-verdict.fail { background: #fdeceb; color: #8b2318; border: 1px solid #f3c6c1; }
+        .compat-list { list-style: none; margin: 12px 0 0; padding: 0; font-size: 0.9rem; }
+        .compat-list li { padding: 8px 0 8px 26px; position: relative; border-bottom: 1px solid #f0f2f6; line-height: 1.5; color: #333; }
+        .compat-list li:last-child { border-bottom: none; }
+        .compat-list li::before { position: absolute; left: 0; top: 8px; font-weight: 700; }
+        .compat-list li.ok::before { content: '✓'; color: #1c8b45; }
+        .compat-list li.warn::before { content: '!'; color: #c79000; }
+        .compat-list li.fail::before { content: '✕'; color: #c0392b; }
+        .compat-sub { margin: 26px 0 0; padding-top: 20px; border-top: 1px dashed #e3e8ef; font-size: 1.05rem; font-weight: 600; color: #1a1a1a; }
         table.calc-ref { width: 100%; border-collapse: collapse; margin: 14px 0 0; font-size: 0.88rem; }
         table.calc-ref th, table.calc-ref td { padding: 8px 10px; border-bottom: 1px solid #eef1f5; text-align: left; }
         table.calc-ref th { background: #f7f9fc; color: #445; font-weight: 600; }
@@ -63,12 +75,13 @@
 
 <main>
     <h1 style="text-align: center; margin: 40px 0 14px;">Калькуляторы ЧПУ</h1>
-    <p class="calc-lead">Три расчёта, которые чаще всего нужны перед покупкой или наладкой станка: обороты и подача под материал, импульсы на миллиметр с учётом передачи, питание под двигатели. Формулы написаны рядом с каждым полем — результат можно перепроверить на бумаге.</p>
+    <p class="calc-lead" style="margin-top:-6px">Четыре расчёта: обороты и подача под материал, импульсы на миллиметр с учётом передачи, питание под двигатели и проверка совместимости шпинделя с частотником, двигателя с драйвером. Формулы и правила написаны рядом с каждым полем — результат можно перепроверить на бумаге.</p>
 
     <div class="calc-chips">
         <a href="#rezhimy">Режимы резания</a>
         <a href="#impulsy">Импульсы и перемещение</a>
         <a href="#pitanie">Питание и ток</a>
+        <a href="#sovmestimost">Совместимость</a>
     </div>
 
     <section class="calc-card" id="rezhimy">
@@ -215,6 +228,78 @@
         <p class="calc-cta">Блоки питания и драйверы — <a href="marketplace.html?cat=power">питание и электроника в каталоге</a>.</p>
     </section>
 
+    <section class="calc-card" id="sovmestimost">
+        <h2>Проверка совместимости</h2>
+        <p class="calc-sub">Две пары, где ошибка на один параметр стоит денег: шпиндель с частотником и шаговый двигатель с драйвером. Выберите шпиндель из каталога — поля заполнятся сами, — или введите свои цифры.</p>
+
+        <h3 class="compat-sub" style="margin-top:0;padding-top:0;border-top:none">Шпиндель и частотник</h3>
+        <div class="calc-grid">
+            <div class="calc-field">
+                <label for="s-model">Шпиндель из каталога</label>
+                <select id="s-model"><option value="">— свои параметры —</option></select>
+            </div>
+            <div class="calc-field">
+                <label for="s-power">Мощность шпинделя, кВт</label>
+                <input id="s-power" type="number" min="0.1" max="30" step="0.1" value="2.2">
+            </div>
+            <div class="calc-field">
+                <label for="s-volt">Напряжение шпинделя, В</label>
+                <select id="s-volt"><option>220</option><option>380</option></select>
+            </div>
+            <div class="calc-field">
+                <label for="s-amp">Ток шпинделя, А</label>
+                <input id="s-amp" type="number" min="0.5" max="60" step="0.5" value="8">
+            </div>
+            <div class="calc-field">
+                <label for="s-freq">Макс. частота шпинделя, Гц</label>
+                <input id="s-freq" type="number" min="100" max="2000" step="100" value="400">
+            </div>
+            <div class="calc-field">
+                <label for="v-power">Мощность частотника, кВт</label>
+                <input id="v-power" type="number" min="0.1" max="40" step="0.1" value="2.2">
+            </div>
+            <div class="calc-field">
+                <label for="v-amp">Выходной ток частотника, А</label>
+                <input id="v-amp" type="number" min="1" max="80" step="0.5" value="10">
+            </div>
+            <div class="calc-field">
+                <label for="v-volt">Выход частотника, В</label>
+                <select id="v-volt"><option>220</option><option>380</option></select>
+            </div>
+            <div class="calc-field">
+                <label for="v-freq">Макс. частота частотника, Гц</label>
+                <input id="v-freq" type="number" min="100" max="2000" step="100" value="400">
+            </div>
+        </div>
+        <p class="calc-note" id="s-hint" style="display:none;margin-top:-4px"></p>
+        <ul class="compat-list" id="s-list"></ul>
+        <p class="compat-verdict" id="s-verdict"></p>
+
+        <h3 class="compat-sub">Двигатель и драйвер</h3>
+        <div class="calc-grid">
+            <div class="calc-field">
+                <label for="d-amp">Ток фазы двигателя, А</label>
+                <input id="d-amp" type="number" min="0.2" max="12" step="0.1" value="2.8">
+            </div>
+            <div class="calc-field">
+                <label for="d-driver">Макс. ток драйвера, А</label>
+                <input id="d-driver" type="number" min="0.5" max="12" step="0.1" value="4">
+            </div>
+            <div class="calc-field">
+                <label for="d-supply">Напряжение питания, В</label>
+                <input id="d-supply" type="number" min="12" max="110" step="1" value="36">
+            </div>
+            <div class="calc-field">
+                <label for="d-maxv">Макс. напряжение драйвера, В</label>
+                <input id="d-maxv" type="number" min="12" max="110" step="1" value="42">
+            </div>
+        </div>
+        <ul class="compat-list" id="d-list"></ul>
+        <p class="compat-verdict" id="d-verdict"></p>
+
+        <p class="calc-note">Проверка идёт по паспортным правилам: мощность и выходной ток частотника не ниже шпинделя, напряжение выхода совпадает с напряжением шпинделя, верхняя частота не ниже рабочей. Драйверу нужен ток не ниже тока фазы двигателя, а напряжение питания — не выше паспортного. Если пара не сходится, напишите — подберём замену из того, что есть на складе.</p>
+    </section>
+
     <p class="calc-note" style="text-align:center; max-width:820px; margin: 0 auto 40px;">Калькуляторы считают по формулам, которые используют при наладке станков. Они не заменяют паспорт станка и каталог инструмента. Если результат расходится с практикой — напишите, разберём: <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a>.</p>
 </main>
 
@@ -332,6 +417,158 @@
   bind(['i-type', 'i-lead', 'i-module', 'i-teeth-rack', 'i-pitch', 'i-teeth-belt', 'i-reducer', 'i-step', 'i-micro', 'i-freq'], impulses);
   bind(['p-n', 'p-i', 'p-u'], power);
   cutting(); impulses(); power();
+})();
+</script>
+<script src="data/spindles.js?v=4727810b"></script>
+<script>
+(function () {
+  function val(id) { var e = document.getElementById(id); return e ? parseFloat(String(e.value).replace(',', '.')) : NaN; }
+  function put(id, v) { var e = document.getElementById(id); if (e) e.value = v; }
+  function fmt(v, d) { return v.toLocaleString('ru-RU', { maximumFractionDigits: d || 0 }); }
+  function fromText(s) { var m = String(s || '').replace(',', '.').match(/\d+(?:\.\d+)?/); return m ? parseFloat(m[0]) : NaN; }
+
+  var sel = document.getElementById('s-model');
+  var LIST = typeof SPINDLES !== 'undefined' ? SPINDLES : [];
+  LIST.forEach(function (s) {
+    var o = document.createElement('option');
+    o.value = s.id;
+    o.textContent = String(s.model || s.name || '').replace(/\s+/g, ' ') + (s.specs && s.specs.power ? ' — ' + s.specs.power : '');
+    sel.appendChild(o);
+  });
+
+  sel.addEventListener('change', function () {
+    var s = LIST.filter(function (x) { return x.id === sel.value; })[0];
+    if (!s) {
+      document.getElementById('s-hint').style.display = 'none';
+      return;
+    }
+    var sp = s.specs || {};
+    var p = fromText(sp.power), a = fromText(sp.current), f = fromText(sp.frequency);
+    var voltTxt = String(sp.voltage || '');
+    put('s-power', p || '');
+    put('s-amp', a || '');
+    put('s-freq', f || '');
+    put('s-volt', /380/.test(voltTxt) ? 380 : 220);
+
+    var missing = [];
+    if (!p) missing.push('мощность');
+    if (!a) missing.push('ток');
+    if (!f) missing.push('частоту');
+    var notes = [];
+    if (missing.length) notes.push('В карточке шпинделя не указан(а) ' + missing.join(', ') + ' — введите вручную.');
+    if (/220/.test(voltTxt) && /380/.test(voltTxt)) notes.push('Шпиндель на 220 или 380 В: выберите напряжение, от которого будете питать.');
+    var hint = document.getElementById('s-hint');
+    hint.textContent = notes.join(' ');
+    hint.style.display = notes.length ? 'block' : 'none';
+
+    checkSpindle();
+  });
+
+  function addRow(list, kind, text) {
+    var li = document.createElement('li');
+    li.className = kind;
+    li.textContent = text;
+    list.appendChild(li);
+  }
+
+  function setVerdict(el, rows) {
+    var bad = rows.some(function (r) { return r.k === 'fail'; });
+    var soft = rows.some(function (r) { return r.k === 'warn'; });
+    el.className = 'compat-verdict ' + (bad ? 'fail' : soft ? 'warn' : 'ok');
+    el.textContent = bad ? 'Не подходит — смотрите красные пункты.'
+      : soft ? 'Подходит с оговоркой — прочитайте жёлтые пункты.'
+      : 'Подходит.';
+  }
+
+  function checkSpindle() {
+    var list = document.getElementById('s-list'), out = document.getElementById('s-verdict');
+    list.innerHTML = '';
+    var sp = val('s-power'), sv = parseFloat(document.getElementById('s-volt').value),
+        sa = val('s-amp'), sf = val('s-freq'),
+        vp = val('v-power'), va = val('v-amp'), vv = parseFloat(document.getElementById('v-volt').value),
+        vf = val('v-freq');
+    if (!(sp > 0 && sa > 0 && sf > 0 && vp > 0 && va > 0 && vf > 0)) {
+      out.className = 'compat-verdict';
+      out.textContent = 'Заполните все параметры шпинделя и частотника — незаполненные поля не проверяются.';
+      return;
+    }
+    var rows = [];
+    if (vp >= sp) {
+      rows.push({ k: 'ok', t: 'Мощность: частотник ' + fmt(vp, 1) + ' кВт против шпинделя ' + fmt(sp, 1) + ' кВт — с запасом.' });
+    } else if (vp >= sp * 0.9) {
+      rows.push({ k: 'warn', t: 'Мощность на границе: частотник ' + fmt(vp, 1) + ' кВт, шпиндель ' + fmt(sp, 1) + ' кВт. Под полной нагрузкой шпиндель может не выйти на номинал и будет греться.' });
+    } else {
+      rows.push({ k: 'fail', t: 'Мощность: частотник ' + fmt(vp, 1) + ' кВт слабее шпинделя ' + fmt(sp, 1) + ' кВт. Под нагрузкой он его не раскрутит.' });
+    }
+    if (vp > sp * 2.2) {
+      rows.push({ k: 'warn', t: 'Частотник сильно мощнее шпинделя (' + fmt(vp, 1) + ' против ' + fmt(sp, 1) + ' кВт). Работать будет, но ток в настройках всё равно выставляется под шпиндель, иначе защита не сработает.' });
+    }
+    if (va >= sa) {
+      rows.push({ k: 'ok', t: 'Ток: выход ' + fmt(va, 1) + ' А перекрывает ' + fmt(sa, 1) + ' А шпинделя.' });
+    } else {
+      rows.push({ k: 'fail', t: 'Ток: выход частотника ' + fmt(va, 1) + ' А меньше тока шпинделя ' + fmt(sa, 1) + ' А — перегрузка и срабатывание защиты.' });
+    }
+    if (sv === vv) {
+      rows.push({ k: 'ok', t: 'Напряжение: выход ' + fmt(vv) + ' В совпадает с напряжением шпинделя.' });
+    } else {
+      rows.push({
+        k: 'fail',
+        t: 'Напряжение: шпиндель ' + fmt(sv) + ' В, выход частотника ' + fmt(vv) + ' В. ' +
+          (sv > vv ? 'Шпиндель 380 В от частотника 220 В не выйдет на номинал.' : 'На шпиндель 220 В нельзя подавать 380 В — сгорит обмотка.')
+      });
+    }
+    if (vf >= sf) {
+      rows.push({ k: 'ok', t: 'Частота: до ' + fmt(vf) + ' Гц, шпинделю нужно ' + fmt(sf) + ' Гц.' });
+    } else {
+      rows.push({ k: 'warn', t: 'Частота: частотник даёт до ' + fmt(vf) + ' Гц, шпиндель рассчитан на ' + fmt(sf) + ' Гц. Паспортные обороты будут недоступны.' });
+    }
+    rows.forEach(function (r) { addRow(list, r.k, r.t); });
+    setVerdict(out, rows);
+  }
+
+  function checkDriver() {
+    var list = document.getElementById('d-list'), out = document.getElementById('d-verdict');
+    list.innerHTML = '';
+    var ma = val('d-amp'), da = val('d-driver'), su = val('d-supply'), mv = val('d-maxv');
+    if (!(ma > 0 && da > 0 && su > 0 && mv > 0)) {
+      out.className = 'compat-verdict';
+      out.textContent = '';
+      return;
+    }
+    var rows = [];
+    if (da >= ma) {
+      rows.push({ k: 'ok', t: 'Ток: драйвер ' + fmt(da, 1) + ' А, двигатель ' + fmt(ma, 1) + ' А — запас есть.' });
+    } else {
+      rows.push({ k: 'fail', t: 'Ток: драйвер ' + fmt(da, 1) + ' А меньше тока фазы ' + fmt(ma, 1) + ' А. Момент упадёт пропорционально, на разгоне будут пропуски.' });
+    }
+    if (da > ma * 1.6) {
+      rows.push({ k: 'warn', t: 'Запас по току больше 60 %. Ток на драйвере всё равно выставляется под двигатель, а лишний запас только греет обмотки.' });
+    }
+    if (su <= mv) {
+      rows.push({ k: 'ok', t: 'Напряжение: питание ' + fmt(su) + ' В при паспортных ' + fmt(mv) + ' В.' });
+    } else {
+      rows.push({ k: 'fail', t: 'Напряжение: питание ' + fmt(su) + ' В выше паспортного ' + fmt(mv) + ' В — драйвер выйдет из строя.' });
+    }
+    if (su >= 24) {
+      rows.push({ k: 'ok', t: 'Питание ' + fmt(su) + ' В даёт нормальную скорость на разгоне.' });
+    } else {
+      rows.push({ k: 'warn', t: 'Питание ' + fmt(su) + ' В низкое: скорость и момент на разгоне ограничены. Для 24-вольтовых двигателей это норма, для 48-вольтовых мало.' });
+    }
+    rows.forEach(function (r) { addRow(list, r.k, r.t); });
+    setVerdict(out, rows);
+  }
+
+  ['s-power', 's-volt', 's-amp', 's-freq', 'v-power', 'v-amp', 'v-volt', 'v-freq'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('input', checkSpindle); el.addEventListener('change', checkSpindle); }
+  });
+  ['d-amp', 'd-driver', 'd-supply', 'd-maxv'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('input', checkDriver); el.addEventListener('change', checkDriver); }
+  });
+
+  checkSpindle();
+  checkDriver();
 })();
 </script>
 </body>
