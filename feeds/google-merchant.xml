@@ -14763,5 +14763,731 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>kontroller-hf020</g:id>
+      <title>Контроллер ЧПУ одноосевой HF020</title>
+      <description>Контроллер ЧПУ (блок управления станком). HF020 задаёт перемещения одной оси без компьютера. В память закладываются скорость, расстояние, пауза и число циклов. Контроллер подходит для подач, отрезных, сверлильных и упаковочных механизмов, где нужен повторяемый цикл.</description>
+      <link>https://чпу-склад.рф/products/kontroller-hf020.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontroller-hf020.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2350 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>одноосевой контроллер HF020</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>STEP/DIR</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>5–24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Режимы</g:attribute_name>
+        <g:attribute_value>несколько встроенных программ движения</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ustroystvo-chpu-nw980tdca</g:id>
+      <title>Устройство ЧПУ NW-980TDca для токарного станка</title>
+      <description>Контроллер ЧПУ (блок управления станком). NW-980TDca — компактная стойка для токарного станка. Она читает G-код и управляет двумя осями и шпинделем. Поддерживает резьбонарезание, компенсацию инструмента и ручной маховик. Подходит для серийной и единичной обработки.</description>
+      <link>https://чпу-склад.рф/products/ustroystvo-chpu-nw980tdca.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ustroystvo-chpu-nw980tdca.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>53500 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>токарное ЧПУ NW-980TDca</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дискретность</g:attribute_name>
+        <g:attribute_value>0,001 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальная подача G00</g:attribute_name>
+        <g:attribute_value>30 м/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Интерполяция</g:attribute_name>
+        <g:attribute_value>линейная, круговая, резьба</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Язык</g:attribute_name>
+        <g:attribute_value>G-код</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ustroystvo-chpu-nw990mdca</g:id>
+      <title>Устройство ЧПУ NW-990MDca для фрезерного станка</title>
+      <description>Контроллер ЧПУ (блок управления станком). NW-990MDca — фрезерная стойка для профессиональных станков. Она управляет осями, шпинделем и магазином инструмента. Поддержка PLC и макросов позволяет автоматизировать смену инструмента и вспомогательные механизмы.</description>
+      <link>https://чпу-склад.рф/products/ustroystvo-chpu-nw990mdca.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ustroystvo-chpu-nw990mdca.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>62700 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>фрезерное ЧПУ NW-990MDca</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>2 / 3 / 4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Интерполяция</g:attribute_name>
+        <g:attribute_value>2 мс, высокоскоростная</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>2 аналоговых выхода</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Поддержка</g:attribute_name>
+        <g:attribute_value>ATC, PLC, макросы</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ustroystvo-chpu-nw990tdca</g:id>
+      <title>Устройство ЧПУ NW-990TDca для токарного станка</title>
+      <description>Контроллер ЧПУ (блок управления станком). NW-990TDca — токарная стойка с расширенными функциями. Поддерживает резьбу, компенсацию инструмента и магазин инструмента. Стойка подходит для токарных центров и станков с приводным инструментом.</description>
+      <link>https://чпу-склад.рф/products/ustroystvo-chpu-nw990tdca.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ustroystvo-chpu-nw990tdca.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>62700 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>токарное ЧПУ NW-990TDca</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>2 / 3 / 4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Интерполяция</g:attribute_name>
+        <g:attribute_value>2 мс, высокоскоростная</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>2 аналоговых выхода</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Поддержка</g:attribute_name>
+        <g:attribute_value>ATC, PLC, макросы</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kontroller-zk-smc01</g:id>
+      <title>Контроллер ЧПУ одноосевой ZK-SMC01</title>
+      <description>Контроллер ЧПУ (блок управления станком). ZK-SMC01 — миниатюрный контроллер для повторяющихся перемещений одной оси. Параметры задаются кнопками и сохраняются. Поддерживает ускорение, задержки и счётчик циклов. Подходит для сверлильных, отрезных и подающих узлов.</description>
+      <link>https://чпу-склад.рф/products/kontroller-zk-smc01.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontroller-zk-smc01.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1660 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>одноосевой контроллер ZK-SMC01</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>DC 5–30 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Скорость</g:attribute_name>
+        <g:attribute_value>0,1–999 об/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Импульсы</g:attribute_name>
+        <g:attribute_value>до 9 999 999 вперёд и назад</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дробление</g:attribute_name>
+        <g:attribute_value>1–128</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>mufta-enkodera-e69</g:id>
+      <title>Муфта энкодера E69-C06B, 6×6 мм</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Муфта соединяет вал энкодера с валом двигателя или винта. Гибкий элемент компенсирует небольшие перекосы. Нейлон со стекловолокном держит нагрузку и не вносит люфта при малом моменте.</description>
+      <link>https://чпу-склад.рф/products/mufta-enkodera-e69.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/mufta-enkodera-e69.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>110 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>гибкая муфта E69-C06B</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Отверстия</g:attribute_name>
+        <g:attribute_value>6 × 6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>нейлон со стекловолокном</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>стопорные винты M3</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальные обороты</g:attribute_name>
+        <g:attribute_value>6000 об/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>4 г</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>mufta-hb</g:id>
+      <title>Муфта кулачковая HB, 25–40 мм</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. HB состоит из двух алюминиевых полумуфт и упругой вставки. Вставка гасит вибрацию и компенсирует перекос. Кулачковая муфта передаёт момент без люфта и подходит для приводов с реверсом.</description>
+      <link>https://чпу-склад.рф/products/mufta-hb.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/mufta-hb.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>500 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>кулачковая муфта HB</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>HB-2534 / HB-3042 / HB-3550 / HB-4055</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий, полиуретановая вставка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Компенсация</g:attribute_name>
+        <g:attribute_value>угловое и параллельное смещение</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>mufta-ks19</g:id>
+      <title>Муфта упругая KS19-24-06-06D, 6×6 мм</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. KS19 передаёт вращение через винтовую пружину. Она гасит вибрацию и компенсирует небольшие смещения валов. Муфта подходит для энкодеров, малых винтов и лёгких приводов.</description>
+      <link>https://чпу-склад.рф/products/mufta-ks19.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/mufta-ks19.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>240 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>упругая муфта KS19-24-06-06D</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Отверстия</g:attribute_name>
+        <g:attribute_value>6 × 6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Номинальный момент</g:attribute_name>
+        <g:attribute_value>1,6 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальный момент</g:attribute_name>
+        <g:attribute_value>3,0 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>19 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>24,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>до 15000</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>enkoder-gts06-100</g:id>
+      <title>Энкодер GTS06 оптический, 100 импульсов</title>
+      <description>Контроллер ЧПУ (блок управления станком). Энкодер измеряет угол поворота вала и выдаёт импульсы A/B. Контроллер считает их и определяет положение или скорость. Модель с большим числом импульсов даёт более точное позиционирование. Push-pull выход устойчив к помехам.</description>
+      <link>https://чпу-склад.рф/products/enkoder-gts06-100.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/enkoder-gts06-100.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1900 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>инкрементальный оптический энкодер GTS06</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Импульсов на оборот</g:attribute_name>
+        <g:attribute_value>100</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Квадратурных импульсов</g:attribute_name>
+        <g:attribute_value>400</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вал</g:attribute_name>
+        <g:attribute_value>6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>38 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>AB, push-pull</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>5–24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>до 3000</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>enkoder-gts06-360</g:id>
+      <title>Энкодер GTS06 оптический, 360 импульсов</title>
+      <description>Контроллер ЧПУ (блок управления станком). Энкодер измеряет угол поворота вала и выдаёт импульсы A/B. Контроллер считает их и определяет положение или скорость. Модель с большим числом импульсов даёт более точное позиционирование. Push-pull выход устойчив к помехам.</description>
+      <link>https://чпу-склад.рф/products/enkoder-gts06-360.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/enkoder-gts06-360.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1900 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>инкрементальный оптический энкодер GTS06</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Импульсов на оборот</g:attribute_name>
+        <g:attribute_value>360</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Квадратурных импульсов</g:attribute_name>
+        <g:attribute_value>1440</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вал</g:attribute_name>
+        <g:attribute_value>6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>38 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>AB, push-pull</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>5–24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>до 3000</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>enkoder-gts06-400</g:id>
+      <title>Энкодер GTS06 оптический, 400 импульсов</title>
+      <description>Контроллер ЧПУ (блок управления станком). Энкодер измеряет угол поворота вала и выдаёт импульсы A/B. Контроллер считает их и определяет положение или скорость. Модель с большим числом импульсов даёт более точное позиционирование. Push-pull выход устойчив к помехам.</description>
+      <link>https://чпу-склад.рф/products/enkoder-gts06-400.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/enkoder-gts06-400.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1900 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>инкрементальный оптический энкодер GTS06</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Импульсов на оборот</g:attribute_name>
+        <g:attribute_value>400</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Квадратурных импульсов</g:attribute_name>
+        <g:attribute_value>1600</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вал</g:attribute_name>
+        <g:attribute_value>6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>38 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>AB, push-pull</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>5–24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>до 3000</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>chastotnik-cumark-es580</g:id>
+      <title>Частотный преобразователь (частотник) Cumark ES580 для шпинделя ЧПУ, 4 кВт</title>
+      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. ES580 — высокопроизводительный векторный преобразователь для шпинделей и промышленных приводов. Диапазон до 1000 Гц. Векторное управление держит момент на низких оборотах и обеспечивает плавный разгон.</description>
+      <link>https://чпу-склад.рф/products/chastotnik-cumark-es580.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/chastotnik-cumark-es580.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>29000 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Частотные преобразователи</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>векторный преобразователь Cumark ES580</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>4,0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220 / 380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>0–1000 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>векторное, без датчика</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>chastotnik-eds800</g:id>
+      <title>Частотный преобразователь (частотник) EDS800 для шпинделя ЧПУ, 0,2–1,5 кВт</title>
+      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. EDS800 — компактный преобразователь для небольших двигателей и шпинделей. Занимает мало места в шкафу. Подходит для вентиляторов, насосов, конвейеров и лёгких станков.</description>
+      <link>https://чпу-склад.рф/products/chastotnik-eds800.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/chastotnik-eds800.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>9100 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Частотные преобразователи</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>мини-преобразователь EDS800</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>0,2–1,5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220 В (1 фаза) / 380 В (3 фазы)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>до 400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>векторное</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>chastotnik-en600</g:id>
+      <title>Частотный преобразователь (частотник) EN600 для шпинделя ЧПУ, векторный</title>
+      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. EN600 — преобразователь с потоковым векторным управлением. Он держит момент и точно регулирует скорость. Серия подходит для шпинделей, насосов, вентиляторов и конвейеров.</description>
+      <link>https://чпу-склад.рф/products/chastotnik-en600.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/chastotnik-en600.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>14900 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Частотные преобразователи</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>преобразователь EN600 Flux Vector</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность 220 В</g:attribute_name>
+        <g:attribute_value>0,4–3,7 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность 380 В</g:attribute_name>
+        <g:attribute_value>0,75–55 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>векторное с обратной связью и без</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>до 400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kronshteyn-motor-cube</g:id>
+      <title>Кронштейн Motor Cube для NEMA23 и NEMA34</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Куб охватывает двигатель с четырёх сторон и крепит его к плите. Усиленная конструкция снижает вибрацию. Подходит для NEMA23 и NEMA34 в осях с ремнём или винтом.</description>
+      <link>https://чпу-склад.рф/products/kronshteyn-motor-cube.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kronshteyn-motor-cube.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>780 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>кронштейн Motor Cube</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типоразмер</g:attribute_name>
+        <g:attribute_value>NEMA23 / NEMA34</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий, усиленный</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>четыре винта</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>derzhatel-nema23</g:id>
+      <title>Держатель NEMA23, стальной</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кронштейн крепит NEMA23 к плите или профилю. Два паза позволяют регулировать положение двигателя. Сталь с покрытием держит нагрузку и не деформируется при затяжке.</description>
+      <link>https://чпу-склад.рф/products/derzhatel-nema23.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/derzhatel-nema23.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>190 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>держатель NEMA23</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>сталь с покрытием</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>два паза под винты</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>dvigatel-hbt57c</g:id>
+      <title>Двигатель шаговый интегрированный HBT57C</title>
+      <description>HBT57C объединяет двигатель, драйвер и энкодер. Проводка проще, чем у отдельного драйвера, а обратная связь не даёт пропускать шаги. Двигатель подходит для 3D-принтеров, лазерных станков и небольших осей.</description>
+      <link>https://чпу-склад.рф/products/dvigatel-hbt57c.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/dvigatel-hbt57c.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1860 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>интегрированный замкнутый двигатель HBT57C</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типоразмер</g:attribute_name>
+        <g:attribute_value>NEMA23, 57 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>HBT5756C / HBT5776C / HBT57100C / HBT57112C</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>STEP/DIR, встроенный DSP-драйвер</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обратная связь</g:attribute_name>
+        <g:attribute_value>энкодер</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24–48 В</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>servo-shagovyy-25nm</g:id>
+      <title>Сервошаговый комплект 2,5 Н·м, HBS57</title>
+      <description>HBS57 управляет замкнутым шаговым двигателем. Энкодер сообщает о пропуске шагов, и драйвер корректирует положение. Комплект даёт момент 2,5 Н·м и работает тише обычного шагового привода.</description>
+      <link>https://чпу-склад.рф/products/servo-shagovyy-25nm.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/servo-shagovyy-25nm.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>6780 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>сервошаговый комплект HBS57 + NEMA23</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Момент</g:attribute_name>
+        <g:attribute_value>2,5 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>16–70 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>до 4 А, пик 7 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>до 300 кГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обратная связь</g:attribute_name>
+        <g:attribute_value>энкодер 1000 линий</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
