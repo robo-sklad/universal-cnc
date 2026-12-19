@@ -12628,5 +12628,727 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>helical-gear-hg</g:id>
+      <title>Шестерня косозубая HG-1.5-30-45, вал 14–22 мм</title>
+      <description>Шестерня HG передаёт вращение от вала двигателя или редуктора на косозубую рейку. Косой зуб входит в зацепление постепенно, поэтому передача работает тише и плавнее прямозубой. Шестерня садится на вал с лыской или на шпоночный вал и фиксируется винтом. Перед установкой проверьте совпадение модуля и угла зуба с рейкой.</description>
+      <link>https://чпу-склад.рф/products/helical-gear-hg.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/helical-gear-hg.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>830 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>косозубая шестерня HG</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модуль</g:attribute_name>
+        <g:attribute_value>1,5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число зубьев</g:attribute_name>
+        <g:attribute_value>30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Угол зуба</g:attribute_name>
+        <g:attribute_value>45°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Посадочный диаметр</g:attribute_name>
+        <g:attribute_value>14 / 16 / 20 / 22 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>сталь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Совместимость</g:attribute_name>
+        <g:attribute_value>редуктор PEH90, зубчатая рейка модуль 1,5</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>gelikoidalnyy-reduktor-dn</g:id>
+      <title>Редуктор планетарный косозубый DN60–DN90</title>
+      <description>DN — премиальный планетарный редуктор с косозубым зацеплением. Несколько зубьев находятся в контакте одновременно, поэтому передача получается плавной, тихой и жёсткой. Редуктор ставится между двигателем и осью станка. Он подходит для фрезерных порталов, поворотных осей и подач, где важен малый люфт.</description>
+      <link>https://чпу-склад.рф/products/gelikoidalnyy-reduktor-dn.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/gelikoidalnyy-reduktor-dn.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>6500 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>косозубый планетарный редуктор DN</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типоразмер</g:attribute_name>
+        <g:attribute_value>DN60 / DN90</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Передаточное число</g:attribute_name>
+        <g:attribute_value>3:1 / 5:1 / 7:1 / 10:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Люфт</g:attribute_name>
+        <g:attribute_value>не более 5 угловых минут</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>КПД</g:attribute_name>
+        <g:attribute_value>не менее 96%</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Номинальный момент</g:attribute_name>
+        <g:attribute_value>40–160 Н·м в зависимости от передачи</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>IP65</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>planetarnyy-reduktor-peh90</g:id>
+      <title>Редуктор планетарный PEH90, 7:1 и 10:1</title>
+      <description>PEH90 — планетарный редуктор с косозубым зацеплением и предварительной приработкой. Он даёт высокий момент при компактном корпусе и работает тише прямозубых моделей. Редуктор ставят на оси с NEMA34, где нужен малый люфт и повышенная жёсткость: на фрезерных порталах, поворотных столах и тяжёлых подачах.</description>
+      <link>https://чпу-склад.рф/products/planetarnyy-reduktor-peh90.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/planetarnyy-reduktor-peh90.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>13400 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>планетарный редуктор PEH90</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Передаточное число</g:attribute_name>
+        <g:attribute_value>7:1 / 10:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Номинальный момент</g:attribute_name>
+        <g:attribute_value>140 / 100 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальный момент</g:attribute_name>
+        <g:attribute_value>420 / 300 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Люфт</g:attribute_name>
+        <g:attribute_value>не более 3 угловых минут</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Фланец</g:attribute_name>
+        <g:attribute_value>NEMA34</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вал</g:attribute_name>
+        <g:attribute_value>вход 14 мм, выход 22 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>rechnaya-peredacha-shesterenka</g:id>
+      <title>Передача реечная: редуктор 5:1, рейка 960 мм, шаблон</title>
+      <description>Реечная передача превращает вращение двигателя в прямолинейное движение. Косой зуб рейки обеспечивает плавный и тихий ход на высокой скорости. В комплект входят редуктор, рейка и шаблон для сверления отверстий. Рейку можно стыковать в линию для длинного хода.</description>
+      <link>https://чпу-склад.рф/products/rechnaya-peredacha-shesterenka.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/rechnaya-peredacha-shesterenka.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>940 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>реечная передача с косозубой рейкой</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Передаточное число редуктора</g:attribute_name>
+        <g:attribute_value>5:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модуль рейки</g:attribute_name>
+        <g:attribute_value>1,5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина рейки</g:attribute_name>
+        <g:attribute_value>960 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сечение рейки</g:attribute_name>
+        <g:attribute_value>20 × 20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число зубьев шестерни</g:attribute_name>
+        <g:attribute_value>23</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Люфт</g:attribute_name>
+        <g:attribute_value>без свободного хода, регулируется натяжением</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>reduktor-pryamoy-pf</g:id>
+      <title>Редуктор планетарный прямой PF60–PF90</title>
+      <description>PF — компактный одноступенчатый редуктор с прямым зубом. Он передаёт момент от шагового или серводвигателя на ось станка без ремня и люфта. Редуктор подходит для подач, поворотных узлов и лёгких порталов, где нужна простая и недорогая планетарная передача.</description>
+      <link>https://чпу-склад.рф/products/reduktor-pryamoy-pf.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/reduktor-pryamoy-pf.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2690 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>прямой планетарный редуктор PF, 1 ступень</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типоразмер</g:attribute_name>
+        <g:attribute_value>PF60 / PF90</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Передаточное число</g:attribute_name>
+        <g:attribute_value>3:1 / 5:1 / 7:1 / 10:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Люфт</g:attribute_name>
+        <g:attribute_value>не более 14 / 10 угловых минут</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>КПД</g:attribute_name>
+        <g:attribute_value>не менее 96%</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>IP65</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>0,98 / 3,12 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>reduktor-pryamoy-pl</g:id>
+      <title>Редуктор планетарный прямой PL60–PL90</title>
+      <description>PL — планетарный редуктор с усиленным выходным узлом. Он держит больший радиальный и осевой момент, чем базовая серия PF. Редуктор ставят на оси с повышенной нагрузкой: подъёмные механизмы, тяжёлые каретки и порталы с большим вылетом.</description>
+      <link>https://чпу-склад.рф/products/reduktor-pryamoy-pl.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/reduktor-pryamoy-pl.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2690 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>прямой планетарный редуктор PL, 1 ступень</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типоразмер</g:attribute_name>
+        <g:attribute_value>PL60 / PL90</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Передаточное число</g:attribute_name>
+        <g:attribute_value>3:1 / 5:1 / 7:1 / 10:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Люфт</g:attribute_name>
+        <g:attribute_value>не более 14 / 10 угловых минут</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>КПД</g:attribute_name>
+        <g:attribute_value>не менее 96%</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>IP65</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>0,98 / 3,12 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>reduktor-uglovoy-plr</g:id>
+      <title>Редуктор планетарный угловой PLR60–PLR90</title>
+      <description>PLR разворачивает привод на 90°. Это позволяет поставить двигатель вдоль станины и сэкономить место по высоте или ширине. Угловая передача применяется в компактных порталах, поворотных головах и осях, где прямой редуктор не помещается.</description>
+      <link>https://чпу-склад.рф/products/reduktor-uglovoy-plr.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/reduktor-uglovoy-plr.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>9500 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>угловой планетарный редуктор PLR, 90°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типоразмер</g:attribute_name>
+        <g:attribute_value>PLR60 / PLR90</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Передаточное число</g:attribute_name>
+        <g:attribute_value>3:1 / 5:1 / 7:1 / 10:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Люфт</g:attribute_name>
+        <g:attribute_value>не более 16 / 12 угловых минут</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>КПД</g:attribute_name>
+        <g:attribute_value>не менее 96%</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>IP65</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>1,70 / 4,60 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>trubogib-ruchnoy-ct-369fha</g:id>
+      <title>Трубогиб ручной CT-369FHA, 5–10 мм</title>
+      <description>Фреза для фрезерного станка с ЧПУ. CT-369FHA гнёт трубку вокруг сменного ролика. Набор роликов рассчитан на диаметры 5, 6, 8 и 10 мм. Трубогиб удобен для монтажа пневматики, гидравлики и систем смазки, где нужны аккуратные изгибы без заломов.</description>
+      <link>https://чпу-склад.рф/products/trubogib-ruchnoy-ct-369fha.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/trubogib-ruchnoy-ct-369fha.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>810 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>ручной трубогиб CT-369FHA</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр труб</g:attribute_name>
+        <g:attribute_value>5 / 6 / 8 / 10 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Угол гибки</g:attribute_name>
+        <g:attribute_value>до 180°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>сталь, алюминиевый корпус</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>медные и алюминиевые трубки, тормозные и топливные магистрали</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>trubka-vysokogo-davleniya</g:id>
+      <title>Трубка высокого давления для смазки, 4×2,5 и 6×4</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Трубка соединяет насос, распределители и точки смазки. Нейлоновая версия подходит для подвижных узлов, медная и алюминиевая — для стационарных магистралей. Медную трубку можно отжигать и гнуть по месту. Нейлоновая легче и не корродирует, но хуже держит высокую температуру.</description>
+      <link>https://чпу-склад.рф/products/trubka-vysokogo-davleniya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/trubka-vysokogo-davleniya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>70 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>трубка высокого давления для смазки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размеры</g:attribute_name>
+        <g:attribute_value>4×2,5 мм / 6×4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>нейлон / медь / алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее давление</g:attribute_name>
+        <g:attribute_value>до 10 МПа</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цена</g:attribute_name>
+        <g:attribute_value>за 1 метр</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kistochka-dlya-smazki</g:id>
+      <title>Кисточка-лубрикатор для цепи</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кисточка-лубрикатор подаёт масло прямо на цепь. Фитиль распределяет смазку по звеньям и снижает расход масла. Устройство ставят на цепные передачи, где ручная смазка неудобна: приводы конвейеров, станков и транспортёров.</description>
+      <link>https://чпу-склад.рф/products/kistochka-dlya-smazki.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kistochka-dlya-smazki.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>350 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>кисточка-лубрикатор</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подача масла</g:attribute_name>
+        <g:attribute_value>регулируемая, через фитиль</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>на цепной привод или кронштейн</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>цепные передачи, конвейеры, приводы станков</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>perekhodnik-delitelya-masla</g:id>
+      <title>Переходник делителя масла M08×1 и M10×1</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Переходник соединяет два блока системы смазки с разной резьбой. Он вворачивается в корпус делителя и уплотняется по резьбе. Деталь нужна при сборке многоканальных систем, где делители и дозаторы стоят в разных местах.</description>
+      <link>https://чпу-склад.рф/products/perekhodnik-delitelya-masla.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/perekhodnik-delitelya-masla.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>170 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>переходник делителя масла</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M08×1 / M10×1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>латунь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>соединение делителей, дозаторов и распределителей</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ugolok-podachi-masla</g:id>
+      <title>Уголок и прямой штуцер для подачи масла PL/PD</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Штуцер соединяет трубку смазки с отверстием в подшипнике, каретке или направляющей. Угловой PL разворачивает линию на 90°, прямой PD идёт по оси. В комплект входят корпус, гайка и цанга. Для монтажа нужна трубка соответствующего диаметра.</description>
+      <link>https://чпу-склад.рф/products/ugolok-podachi-masla.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ugolok-podachi-masla.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>120 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>штуцер подачи масла PL (угловой) / PD (прямой)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>PL404 / PL406 / PL410 / PL608 / PD404 / PD406 / PD410</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Трубка</g:attribute_name>
+        <g:attribute_value>4 или 6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>латунь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>корпус, накидная гайка PA, цанга PB</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>fittingi-dlya-masloprovoda</g:id>
+      <title>Фитинги для маслопровода PA, PB, PT</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. PA — накидная гайка, PB — цанга, PT — тройник. Вместе они собирают герметичное соединение трубки с распределителем или штуцером. Фитинги рассчитаны на нейлоновую и медную трубку 4 или 6 мм.</description>
+      <link>https://чпу-склад.рф/products/fittingi-dlya-masloprovoda.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/fittingi-dlya-masloprovoda.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>20 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>фитинги для системы смазки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>PA-4 / PA-6 / PB-4 / PB-6 / PT-4×2,5 / PT-6×4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Трубка</g:attribute_name>
+        <g:attribute_value>4 или 6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>латунь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>zaglushka-masloprovoda</g:id>
+      <title>Заглушка маслопровода PS-8Z и PS-10Z</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Заглушка закрывает выход делителя или дозатора, который не используется. Это позволяет собрать систему с запасом каналов. Деталь уплотняется по резьбе и выдерживает давление линии смазки.</description>
+      <link>https://чпу-склад.рф/products/zaglushka-masloprovoda.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/zaglushka-masloprovoda.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>60 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>заглушка маслопровода PS</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M8×1 / M10×1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>латунь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>закрытие неиспользуемых выходов</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>delitel-masla</g:id>
+      <title>Делитель масла A-04–A-07 на 4–7 каналов</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Делитель распределяет масло от главной линии на несколько потребителей. Каждый выход можно подключить к дозатору или напрямую к точке смазки. Блок ставят в системах, где нужно питать несколько узлов станка от одного насоса.</description>
+      <link>https://чпу-склад.рф/products/delitel-masla.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/delitel-masla.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>250 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>делитель масла A-04…A-07</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число выходов</g:attribute_name>
+        <g:attribute_value>4 / 5 / 6 / 7</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M8×1 или M10×1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>разделение потока на группы потребителей</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>troynik-masloprovoda</g:id>
+      <title>Тройник маслопровода TD3-10 и TD4-10</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. TD разделяет главную линию смазки на несколько направлений. Модель TD3-10 даёт три выхода, TD4-10 — четыре. Тройник ставят рядом с группой потребителей, чтобы не тянуть отдельную трубку от насоса к каждой точке.</description>
+      <link>https://чпу-склад.рф/products/troynik-masloprovoda.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/troynik-masloprovoda.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>180 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>тройник-распределитель TD</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число каналов</g:attribute_name>
+        <g:attribute_value>3 / 4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M10×1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>латунь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>разделение главной линии на удалённые потребители</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>dozator-masla-dpc-3</g:id>
+      <title>Дозатор масла DPC-3, 1 точка</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. DPC-3 подаёт заданную порцию масла в одну точку. Его ставят перед подшипником, направляющей или парой трения. Дозатор работает от импульса давления в общей линии. Количество масла зависит от типоразмера и настройки системы.</description>
+      <link>https://чпу-склад.рф/products/dozator-masla-dpc-3.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/dozator-masla-dpc-3.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>140 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>дозирующий блок DPC-3</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число точек</g:attribute_name>
+        <g:attribute_value>1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Трубка</g:attribute_name>
+        <g:attribute_value>4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подключение</g:attribute_name>
+        <g:attribute_value>цанговое или быстроразъёмное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>латунь / алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>pruzhinnaya-zashchita-trubki</g:id>
+      <title>Пружинная защита трубки TSG-6 и колпачок TSGC-6</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Пружина надевается на шланг и принимает на себя трение и сжатие. Шланг внутри остаётся гибким, но не перетирается о края. Колпачок TSGC-6 закрывает торец пружины и не даёт ей распускаться.</description>
+      <link>https://чпу-склад.рф/products/pruzhinnaya-zashchita-trubki.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pruzhinnaya-zashchita-trubki.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>20 RUB</g:price>
+      <g:mpn>TSG-6 / TSGC-6</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>пружинная защита трубки TSG</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>TSG-6 / TSGC-6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>нержавеющая сталь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Наружный диаметр</g:attribute_name>
+        <g:attribute_value>6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>защита шлангов и кабелей от истирания</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
