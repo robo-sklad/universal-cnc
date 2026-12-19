@@ -675,6 +675,7 @@ ${NAV('../')}
             ${choicesOf(s) ? choicesBlockHtml(s, x => x) + '\n            ' : ''}<div class="spindle-actions">
                 <button class="btn btn-primary"${choicesOf(s) ? ` data-sp-cart data-base-id="${esc(s.id)}" data-id="${esc(s.id)}" onclick="addChoiceToCart(this)"` : ` onclick="addToCart('${esc(s.id)}')"`}>${s.price ? 'В корзину' : 'Запросить цену (в корзину)'}</button>
                 <a class="btn btn-secondary" href="mailto:stepmotoren@yandex.ru?subject=${mailSubj}">Задать вопрос</a>
+                <a class="btn btn-secondary" href="../calculator.html?sku=${encodeURIComponent(s.sku)}#sovmestimost" title="Подобрать частотник к этому шпинделю">Проверить совместимость</a>
             </div>
             <p style="font-size:0.85rem;color:#666;">Цены и наличие уточняйте у менеджера: stepmotoren@yandex.ru</p>
         </div>

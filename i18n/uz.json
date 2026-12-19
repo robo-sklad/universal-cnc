@@ -706,7 +706,20 @@
     "Базовая серия: угловые контактные подшипники класса P4, базовые функции пневматической смены инструмента": "Bazaviy seriya: P4 sinfidagi burchak kontaktli podshipniklar, pnevmatik asbob almashtirishning asosiy funksiyalari",
     "Самая массовая серия: высокоточные гибридные подшипники": "Eng koʻp tarqalgan seriya: yuqori aniqlikdagi gibrid podshipniklar",
     "Повышенная жёсткость и улучшенное охлаждение по сравнению с серией C": "C seriyasiga nisbatan yuqori qattiqlik va yaxshilangan sovutish",
-    "На базе серии P, смена инструмента HSK: для высокоскоростной и высокоточной обработки": "P seriyasi asosida, HSK asbob almashtirish: yuqori tezlikdagi va yuqori aniqlikdagi ishlov berish uchun"
+    "На базе серии P, смена инструмента HSK: для высокоскоростной и высокоточной обработки": "P seriyasi asosida, HSK asbob almashtirish: yuqori tezlikdagi va yuqori aniqlikdagi ishlov berish uchun",
+    "0–1850 об/мин (бесступенчатая регулировка)": "0–1850 ayl/daq (pog‘onasiz rostlash)",
+    "1440–2850 об/мин (по исполнению)": "1440–2850 ayl/daq (versiyaga qarab)",
+    "2,2 кВт (серводвигатель шпинделя)": "2,2 kVt (shpindel servodvigateli)",
+    "3,7 кВт (серводвигатель шпинделя)": "3,7 kVt (shpindel servodvigateli)",
+    "4 вида, 1/2–48 ниток на дюйм": "4 tur, 1/2–48 TPI",
+    "8–44 ниток на дюйм": "8–44 TPI",
+    "950–2700 кг (по исполнению)": "950–2700 kg (versiyaga qarab)",
+    "бесступенчатая регулировка": "pog‘onasiz rostlash",
+    "бесступенчатая регулировка через редуктор": "reduktor orqali pog‘onasiz rostlash",
+    "бесступенчатая регулировка, 3 диапазона": "pog‘onasiz rostlash, 3 diapazon",
+    "от 180 × 460 до 400 × 800 мм (по исполнению)": "180 × 460 dan 400 × 800 mm gacha (versiyaga qarab)",
+    "1,5–5,5 кВт (по исполнению)": "1,5–5,5 kVt (versiyaga qarab)",
+    "26 / 49 / 68 м/мин": "26 / 49 / 68 m/daq"
   },
   "units": {
     "об/мин": "ayl/min",

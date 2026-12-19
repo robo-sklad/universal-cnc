@@ -706,7 +706,20 @@
     "Базовая серия: угловые контактные подшипники класса P4, базовые функции пневматической смены инструмента": "Basic series: P4 angular contact bearings, basic functions of pneumatic tool change",
     "Самая массовая серия: высокоточные гибридные подшипники": "The most widely used series: high-precision hybrid bearings",
     "Повышенная жёсткость и улучшенное охлаждение по сравнению с серией C": "Higher rigidity and improved cooling compared to series C",
-    "На базе серии P, смена инструмента HSK: для высокоскоростной и высокоточной обработки": "Based on series P with HSK tool change: for high-speed and high-precision machining"
+    "На базе серии P, смена инструмента HSK: для высокоскоростной и высокоточной обработки": "Based on series P with HSK tool change: for high-speed and high-precision machining",
+    "0–1850 об/мин (бесступенчатая регулировка)": "0–1850 rpm (stepless)",
+    "1440–2850 об/мин (по исполнению)": "1440–2850 rpm (depending on version)",
+    "2,2 кВт (серводвигатель шпинделя)": "2.2 kW (spindle servo motor)",
+    "3,7 кВт (серводвигатель шпинделя)": "3.7 kW (spindle servo motor)",
+    "4 вида, 1/2–48 ниток на дюйм": "4 types, 1/2–48 TPI",
+    "8–44 ниток на дюйм": "8–44 TPI",
+    "950–2700 кг (по исполнению)": "950–2700 kg (depending on version)",
+    "бесступенчатая регулировка": "stepless",
+    "бесступенчатая регулировка через редуктор": "stepless, via gearbox",
+    "бесступенчатая регулировка, 3 диапазона": "stepless, 3 ranges",
+    "от 180 × 460 до 400 × 800 мм (по исполнению)": "from 180 × 460 to 400 × 800 mm (depending on version)",
+    "1,5–5,5 кВт (по исполнению)": "1.5–5.5 kW (depending on version)",
+    "26 / 49 / 68 м/мин": "26 / 49 / 68 m/min"
   },
   "units": {
     "об/мин": "rpm",
