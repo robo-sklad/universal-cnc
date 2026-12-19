@@ -30,9 +30,6 @@
     "Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта."
   ],
   "ruOnly": true,
-  "supplierUrl": "https://item.taobao.com/item.htm?id=593484053294",
-  "packageWeight": 0.6,
-  "costPrice": 1788,
   "descriptionSource": "фото товара и название карточки (страница Taobao недоступна без входа)",
   "options": {
     "groups": [

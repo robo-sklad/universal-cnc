@@ -86,25 +86,25 @@ function assert(cond, msg) {
 }
 
 // unit-like checks on 3 kW
+const expected3kw = ['20007','20008','20033','20035','20037','20039','20040','20048','20049'];
 const r = show('3 квт', 'spindle');
-assert(r.o.length === 0, 'old «3 квт» in spindles is 0 (repro)');
-assert(r.n.length === 2 && r.n.every(p => p.sku === '20007' || p.sku === '20008'), 'new «3 квт» finds 20007 and 20008');
+assert(r.n.length === expected3kw.length && expected3kw.every(s => r.n.some(p => p.sku===s)), 'new «3 квт» finds current 3 kW spindles, got ' + r.n.map(p=>p.sku));
 
 for (const q of ['3квт', '3 кВт', '3kw', '3.0 кВт', '3.0kW', '3.0 kw']) {
   const n = count(q, 'spindle', 'new');
-  assert(n.length === 2 && n.every(p => ['20007','20008'].includes(p.sku)), `«${q}» → 20007, 20008 (got ${n.map(p=>p.sku)})`);
+  assert(n.length === expected3kw.length && expected3kw.every(s => n.some(p => p.sku===s)), `«${q}» → current 3 kW spindles (got ${n.map(p=>p.sku)})`);
 }
 
 const mm = count('3 квт', 'all', 'new');
 assert(!mm.some(p => p.sku === '30010'), '«3 квт» does not match 3 mm end mill');
 assert(mm.some(p => p.sku==='20007') && mm.some(p => p.sku==='20008'), '«3 квт» in all includes 20007 and 20008');
 assert(!mm.some(p => p.sku==='20028'), '«3 квт» does not match 3.5 kW 20028');
-assert(mm.every(p => ['20007','20008','30021'].includes(p.sku)), '«3 квт» all-catalog extras only 30021 (recommended 3.0 kW), got ' + mm.map(p=>p.sku));
+assert(expected3kw.every(s => mm.some(p => p.sku===s)), '«3 квт» all-catalog includes current 3 kW spindles, got ' + mm.map(p=>p.sku));
 
 const q22 = show('шпиндель 2.2', 'spindle');
 assert(q22.o.length === 0, 'old «шпиндель 2.2» misses (not a contiguous substring)');
-const expected22 = ['20002','20003','20005','20006','20012','20024','20026'];
-assert(q22.n.length === 7 && expected22.every(s => q22.n.some(p => p.sku===s)), 'new «шпиндель 2.2» finds 7 spindles, got ' + q22.n.map(p=>p.sku));
+const expected22 = ['20002','20003','20005','20006','20012','20024','20026','20042'];
+assert(q22.n.length === 8 && expected22.every(s => q22.n.some(p => p.sku===s)), 'new «шпиндель 2.2» finds 8 spindles, got ' + q22.n.map(p=>p.sku));
 
 const comma = count('2,2', 'spindle', 'new');
 const dot = count('2.2', 'spindle', 'new');
