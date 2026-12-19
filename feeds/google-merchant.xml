@@ -12156,5 +12156,477 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>lineynyy-blok-ghh-ca</g:id>
+      <title>Каретка линейная GHH15CA–GHH30CA, квадратная</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Каретка GHH-CA — квадратный корпус с четырёхрядной циркуляцией шариков. Она работает в паре с рельсом GHR и воспринимает нагрузку в радиальном, обратном и боковых направлениях. Серия подходит для порталов и осей, где нужна высокая жёсткость при компактных габаритах каретки.</description>
+      <link>https://чпу-склад.рф/products/lineynyy-blok-ghh-ca.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/lineynyy-blok-ghh-ca.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1150 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>квадратная каретка GHH..CA</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>15 / 20 / 25 / 30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>28 / 30 / 40 / 45 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина W</g:attribute_name>
+        <g:attribute_value>34 / 44 / 48 / 60 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_value>59,5 / 74,5 / 82 / 96 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес каретки</g:attribute_name>
+        <g:attribute_value>0,19 / 0,33 / 0,53 / 0,92 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка</g:attribute_name>
+        <g:attribute_value>до 47,77 кН</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>napravlyayushchaya-ghr</g:id>
+      <title>Рельс линейный GHR15–GHR30, за метр</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Рельс GHR — закалённая профильная направляющая с круговыми дорожками качения. Он задаёт прямолинейность оси и держит нагрузку от каретки. Рельс продаётся метражом. Под резку можно заказать обработку концов и отверстий под крепёж.</description>
+      <link>https://чпу-склад.рф/products/napravlyayushchaya-ghr.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/napravlyayushchaya-ghr.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2510 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>профильный рельс GHR</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>15 / 20 / 25 / 30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина рельса WR</g:attribute_name>
+        <g:attribute_value>15 / 20 / 23 / 28 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота рельса HR</g:attribute_name>
+        <g:attribute_value>15 / 17,5 / 22 / 26 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шаг отверстий P</g:attribute_name>
+        <g:attribute_value>60 / 60 / 60 / 80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепёж</g:attribute_name>
+        <g:attribute_value>M4×16 / M5×16 / M6×20 / M8×25</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>1,42 / 2,2 / 3,25 / 4,49 кг/м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цена</g:attribute_name>
+        <g:attribute_value>за 1 метр; резка и обработка концов — по запросу</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>lineynyy-blok-ghw-cc</g:id>
+      <title>Каретка линейная GHW15CC–GHW30CC, широкая</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. GHW-CC — широкая каретка с фланцем. Увеличенная база крепления повышает устойчивость к опрокидыванию и удобна для порталов с одной направляющей. Каретка совместима с рельсом GHR того же размера и подходит для станков, где нужно разместить крепёж вне оси рельса.</description>
+      <link>https://чпу-склад.рф/products/lineynyy-blok-ghw-cc.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/lineynyy-blok-ghw-cc.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1220 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>широкая каретка GHW..CC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>15 / 20 / 25 / 30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>24 / 30 / 36 / 42 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина W</g:attribute_name>
+        <g:attribute_value>47 / 63 / 70 / 90 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_value>59,5 / 74,5 / 82 / 96 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес каретки</g:attribute_name>
+        <g:attribute_value>0,18 / 0,41 / 0,58 / 1,05 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка</g:attribute_name>
+        <g:attribute_value>до 47,77 кН</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>lineynyy-blok-hgh-ca</g:id>
+      <title>Каретка линейная HGH15CA–HGH30CA, квадратная</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. HGH-CA — квадратная каретка с четырёхрядной циркуляцией шариков и равной грузоподъёмностью в четырёх направлениях. Корпус самоустанавливается и компенсирует небольшие погрешности монтажа. Серия применяется в фрезерных порталах, лазерных станках и промышленных осях с высокой нагрузкой.</description>
+      <link>https://чпу-склад.рф/products/lineynyy-blok-hgh-ca.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/lineynyy-blok-hgh-ca.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>980 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>квадратная каретка HGH..CA</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>15 / 20 / 25 / 30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>28 / 30 / 40 / 45 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина W</g:attribute_name>
+        <g:attribute_value>34 / 44 / 48 / 60 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_value>61,4 / 77,5 / 84 / 97,4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>11,38 / 17,75 / 26,48 / 38,74 кН</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка Co</g:attribute_name>
+        <g:attribute_value>16,97 / 27,76 / 36,49 / 52,19 кН</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>lineynyy-blok-hgw-cc</g:id>
+      <title>Каретка линейная HGW15CC–HGW30CC, широкая</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. HGW-CC — широкая каретка с фланцем для рельсов HG. Она держит высокую нагрузку и момент, поэтому её ставят на порталы с одной направляющей. Корпус совместим с рельсами соответствующего размера и допускает монтаж крепежа по бокам от оси качения.</description>
+      <link>https://чпу-склад.рф/products/lineynyy-blok-hgw-cc.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/lineynyy-blok-hgw-cc.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1070 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>широкая каретка HGW..CC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер</g:attribute_name>
+        <g:attribute_value>15 / 20 / 25 / 30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>24 / 30 / 36 / 42 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина W</g:attribute_name>
+        <g:attribute_value>47 / 63 / 70 / 90 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_value>61,4 / 77,5 / 84 / 97,4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>11,38 / 17,75 / 26,48 / 38,74 кН</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка Co</g:attribute_name>
+        <g:attribute_value>16,97 / 27,76 / 36,49 / 52,19 кН</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>pnevmaticheskiy-zazhim-gh-qk-qb</g:id>
+      <title>Зажим пневматический GH20QK–GH30QB для рельса</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Зажим ставится на рельс GHR и фиксирует каретку в нужной точке. QK разжимается без давления и зажимается при подаче воздуха, QB работает наоборот — зажат пружиной и отпускает под давлением. Узел используют для фиксации вертикальных осей, парковки портала и удержания тяжёлой каретки при потере давления.</description>
+      <link>https://чпу-склад.рф/products/pnevmaticheskiy-zazhim-gh-qk-qb.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pnevmaticheskiy-zazhim-gh-qk-qb.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>10200 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>пневматический зажим QK / QB</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер рельса</g:attribute_name>
+        <g:attribute_value>20 / 25 / 30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>QK</g:attribute_name>
+        <g:attribute_value>нормально открытый: без воздуха отпущен, под давлением зажат</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>QB</g:attribute_name>
+        <g:attribute_value>нормально закрытый: пружина зажимает, воздух отпускает</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Усилие удержания QK</g:attribute_name>
+        <g:attribute_value>1000 / 1200 / 1750 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Усилие удержания QB</g:attribute_name>
+        <g:attribute_value>600 / 750 / 1050 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Расход воздуха</g:attribute_name>
+        <g:attribute_value>0,018–0,036 л/цикл</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>opora-vala-cltam</g:id>
+      <title>Опора вала CLTAM-16–CLTAM-25</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. CLTAM фиксирует круглый вал на плите. Разъёмный зажим затягивается винтом и охватывает вал без люфта. Широкая база и боковое крепление дают жёсткую опору для направляющих осей и валов ШВП.</description>
+      <link>https://чпу-склад.рф/products/opora-vala-cltam.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/opora-vala-cltam.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>370 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>опора вала CLTAM, разъёмная</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_value>16 / 20 / 25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>боковое, два винта в основании</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ogranichitel-polozheniya-vala-lspl</g:id>
+      <title>Ограничитель положения вала LSPL-12–LSPL-25</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. LSPL — кольцо-стопор, которое задаёт механический упор на валу. Его ставят перед подшипником или кареткой, чтобы ограничить ход. Анодированный корпус не царапает вал, а стопорный винт удерживает кольцо на месте.</description>
+      <link>https://чпу-склад.рф/products/ogranichitel-polozheniya-vala-lspl.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ogranichitel-polozheniya-vala-lspl.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>160 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>ограничитель положения LSPL</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_value>12 / 16 / 20 / 25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>анодированный алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Фиксация</g:attribute_name>
+        <g:attribute_value>стопорный винт</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>napravlyayushchaya-sbr-a</g:id>
+      <title>Рельс линейный SBR16A–SBR25A на опоре, за метр</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. SBR-A — готовый узел: стальной вал запрессован в алюминиевый профиль с отверстиями для крепления. Он задаёт прямую и не требует отдельных опор. Рельс продаётся метражом и работает с открытыми подшипниками SBR-UU.</description>
+      <link>https://чпу-склад.рф/products/napravlyayushchaya-sbr-a.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/napravlyayushchaya-sbr-a.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1710 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>рельс SBR-A на алюминиевой опоре</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_value>16 / 20 / 25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина W</g:attribute_name>
+        <g:attribute_value>45 / 48 / 50 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>45 / 50 / 60 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка</g:attribute_name>
+        <g:attribute_value>770 / 860 / 980 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка</g:attribute_name>
+        <g:attribute_value>1170 / 1370 / 1560 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес рельса</g:attribute_name>
+        <g:attribute_value>2,55 / 3,50 / 5,30 кг/м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цена</g:attribute_name>
+        <g:attribute_value>за 1 метр; резка — по запросу</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>krestovoy-soedinitel-valov</g:id>
+      <title>Соединитель валов крестовой CROSS-16–CROSS-25</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. CROSS соединяет два круглых вала под прямым углом. Разъёмные зажимы охватывают вал по окружности и не требуют фрезерования лыски. Деталь используют в рамах, каркасах и узлах, где нужно собрать пространственную конструкцию из валов.</description>
+      <link>https://чпу-склад.рф/products/krestovoy-soedinitel-valov.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/krestovoy-soedinitel-valov.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>300 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>крестовой соединитель валов CROSS</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметры</g:attribute_name>
+        <g:attribute_value>16 / 20 / 25 мм; смешанные 16×20, 16×25, 20×25</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>анодированный алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Угол</g:attribute_name>
+        <g:attribute_value>90°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>зажимные винты</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>opora-vala-shfl</g:id>
+      <title>Опора вала SHFL-16–SHFL-25, удлинённая</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. SHFL — удлинённая версия опоры SHF. Большая база даёт больше точек крепления и лучше держит вал при боковой нагрузке. Опору ставят на плиты и профили, где нужна повышенная устойчивость направляющей.</description>
+      <link>https://чпу-склад.рф/products/opora-vala-shfl.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/opora-vala-shfl.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>470 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>опора вала SHFL, удлинённая</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_value>16 / 20 / 25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>два винта через удлинённый фланец</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
