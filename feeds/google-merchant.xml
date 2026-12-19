@@ -15489,5 +15489,636 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>servo-shagovyy-5-125nm</g:id>
+      <title>Сервошаговый комплект 5,0–12,5 Н·м, ZDM-2HA865</title>
+      <description>Комплект объединяет замкнутый шаговый двигатель и драйвер ZDM-2HA865. Энкодер сообщает о пропуске шагов, и драйвер корректирует положение. В комплект входят двигатель, энкодер и кабели. Версия с тормозом держит вертикальную ось при выключении.</description>
+      <link>https://чпу-склад.рф/products/servo-shagovyy-5-125nm.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/servo-shagovyy-5-125nm.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>4510 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>сервошаговый комплект ZDM-2HA865</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Момент</g:attribute_name>
+        <g:attribute_value>5,0 / 8,5 / 12,5 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Драйвер</g:attribute_name>
+        <g:attribute_value>ZDM-2HA865, DSP, замкнутый</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>двигатель, энкодер, кабели</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тормоз</g:attribute_name>
+        <g:attribute_value>есть версия 12,5 Н·м с тормозом</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shagovye-dvigateli</g:id>
+      <title>Шаговые двигатели NEMA17–NEMA34</title>
+      <description>Шаговый двигатель поворачивает вал на фиксированный угол за импульс. Угол 1,8° даёт 200 шагов на оборот. Чем длиннее двигатель, тем выше момент. NEMA17 подходит для 3D-принтеров, NEMA23 — для станков, NEMA34 — для тяжёлых осей.</description>
+      <link>https://чпу-склад.рф/products/shagovye-dvigateli.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shagovye-dvigateli.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>720 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шаговый двигатель</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типоразмер</g:attribute_name>
+        <g:attribute_value>NEMA17 / NEMA23 / NEMA34</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Момент</g:attribute_name>
+        <g:attribute_value>от 0,26 до 13 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Угол шага</g:attribute_name>
+        <g:attribute_value>1,8°</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>drayver-dm860h</g:id>
+      <title>Драйвер шагового двигателя DM860H</title>
+      <description>DM860H — цифровой драйвер для мощных шаговых двигателей. DSP сглаживает ток и снижает резонанс на средних скоростях. Автоподбор параметров двигателя упрощает настройку. Защита отключает выход при перегреве.</description>
+      <link>https://чпу-склад.рф/products/drayver-dm860h.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/drayver-dm860h.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2350 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Шаговые двигатели и драйверы</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шаговый драйвер DM860H</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>2,4–7,2 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24–80 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дробление</g:attribute_name>
+        <g:attribute_value>до 256</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>DSP, STEP/DIR</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>от перегрева и перегрузки</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>regulyator-pwm-dc</g:id>
+      <title>Регулятор оборотов PWM для DC-двигателя</title>
+      <description>Регулятор меняет скважность ШИМ и тем самым скорость двигателя. Переключатель даёт реверс и нейтраль. Подходит для двигателей постоянного тока, диммеров и нагревателей.</description>
+      <link>https://чпу-склад.рф/products/regulyator-pwm-dc.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/regulyator-pwm-dc.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>620 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>PWM-регулятор DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>10 / 20 / 40 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>DC 10–60 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>потенциометр, реверс</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дисплей</g:attribute_name>
+        <g:attribute_value>есть, кроме PWM-DCC-20-60</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kontsevye-vyklyuchateli-az</g:id>
+      <title>Концевые выключатели AZ, боковое крепление</title>
+      <description>AZ фиксирует крайнее положение оси и отключает движение. Компактный корпус ставится сбоку механизма. Рычаг с роликом срабатывает от кулачка или упора.</description>
+      <link>https://чпу-склад.рф/products/kontsevye-vyklyuchateli-az.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontsevye-vyklyuchateli-az.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>200 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>концевой выключатель AZ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтаж</g:attribute_name>
+        <g:attribute_value>боковой</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод</g:attribute_name>
+        <g:attribute_value>рычаг с роликом</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контакты</g:attribute_name>
+        <g:attribute_value>1NO+1NC</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>optodatchik-ee-sx670</g:id>
+      <title>Оптодатчик щелевой EE-SX670-WR</title>
+      <description>Датчик срабатывает, когда флажок перекрывает щель. Бесконтактная работа не даёт дребезга и износа. Подходит для концевых упоров, определения нуля и контроля положения.</description>
+      <link>https://чпу-склад.рф/products/optodatchik-ee-sx670.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/optodatchik-ee-sx670.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>370 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>щелевой оптодатчик EE-SX670-WR</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>EE-SX670 / 671 / 672 / 673 / 674</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>NPN</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>5–24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтаж</g:attribute_name>
+        <g:attribute_value>щелевой, флажок</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>pedal-f1</g:id>
+      <title>Педальный выключатель F-1, 15 А</title>
+      <description>Педаль освобождает руки оператора при сверлении, гибке и сборке. Нажатие замыкает контакт, отпускание размыкает. Алюминиевый корпус выдерживает нагрузку в мастерской.</description>
+      <link>https://чпу-склад.рф/products/pedal-f1.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pedal-f1.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>970 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>педальный выключатель F-1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контакты</g:attribute_name>
+        <g:attribute_value>1NO+1NC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>15 А при 380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>IP62</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>pedal-fsc1</g:id>
+      <title>Педальный выключатель FSC-1 с защитой</title>
+      <description>FSC-1 закрывает педаль кожухом и защищает от случайного нажатия. Контакты 1NO+1NC. Подходит для станков, где важно исключить ложный пуск.</description>
+      <link>https://чпу-склад.рф/products/pedal-fsc1.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pedal-fsc1.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1540 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>педальный выключатель FSC-1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контакты</g:attribute_name>
+        <g:attribute_value>1NO+1NC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>15 А при 380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>кожух, IP62</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>pedal-ftc1</g:id>
+      <title>Педальный выключатель FTC-1 с защитой</title>
+      <description>FTC-1 — педаль с верхним кожухом. Он защищает механизм от стружки и случайного нажатия. Контакты 1NO+1NC подходят для пуска и блокировки.</description>
+      <link>https://чпу-склад.рф/products/pedal-ftc1.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pedal-ftc1.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1320 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>педальный выключатель FTC-1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контакты</g:attribute_name>
+        <g:attribute_value>1NO+1NC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>15 А при 380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>верхний кожух, IP62</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>datchik-lj12a3</g:id>
+      <title>Датчик индуктивный LJ12A3-4-Z, M12</title>
+      <description>Датчик замечает металл без касания. Подходит для концевых упоров и контроля положения. Четыре исполнения: AX, AY, BX, BY — NPN/PNP и нормально открытый/закрытый выход.</description>
+      <link>https://чпу-склад.рф/products/datchik-lj12a3.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/datchik-lj12a3.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>300 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>индуктивный датчик LJ12A3-4-Z</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>M12</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Расстояние</g:attribute_name>
+        <g:attribute_value>4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>6–36 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>NPN или PNP, NO или NC</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kontsevye-lsa</g:id>
+      <title>Концевые выключатели LSA, металлический корпус</title>
+      <description>LSA ставится на край хода оси. Металлический корпус и стальной ролик выдерживают частые срабатывания. Кабельный ввод PG11 защищает контакты от пыли и стружки.</description>
+      <link>https://чпу-склад.рф/products/kontsevye-lsa.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontsevye-lsa.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>680 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>концевой выключатель LSA</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>металл</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ход рычага</g:attribute_name>
+        <g:attribute_value>до 95°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>10 А при 220 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ресурс</g:attribute_name>
+        <g:attribute_value>10 млн срабатываний</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>datchik-sn04</g:id>
+      <title>Датчик индуктивный SN04, 4 мм</title>
+      <description>SN04 замечает металлический флажок или упор без касания. Прямоугольный корпус удобно крепить на плоскость. Подходит для концевых упоров и защиты от переезда.</description>
+      <link>https://чпу-склад.рф/products/datchik-sn04.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/datchik-sn04.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>290 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>индуктивный датчик SN04</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Расстояние</g:attribute_name>
+        <g:attribute_value>4 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>10–30 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>NPN или PNP, NO или NC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>прямоугольный</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kontsevye-wlca-wld</g:id>
+      <title>Концевые выключатели WLCA и WLD</title>
+      <description>WLCA и WLD — промышленные концевые выключатели с двумя цепями. Корпус защищает механизм от масла и воды. Индикаторная пластина показывает положение, что упрощает настройку.</description>
+      <link>https://чпу-склад.рф/products/kontsevye-wlca-wld.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontsevye-wlca-wld.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1120 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>концевой выключатель WLCA / WLD</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контакты</g:attribute_name>
+        <g:attribute_value>двухцепные</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>литой алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>от масла, воды и давления</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Индикация</g:attribute_name>
+        <g:attribute_value>пластина положения</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kontsevye-yblx-me</g:id>
+      <title>Концевые выключатели YBLX-ME</title>
+      <description>YBLX-ME срабатывает от упора и отключает цепь управления. Компактный корпус ставится в ограниченном месте. Подходит для станков, дверей и защитных кожухов.</description>
+      <link>https://чпу-склад.рф/products/kontsevye-yblx-me.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontsevye-yblx-me.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>440 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>путевой выключатель YBLX-ME</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>до 380 В AC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>0,8 А AC / 0,16 А DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод</g:attribute_name>
+        <g:attribute_value>рычаг с роликом</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>3d-naydenie-tp06</g:id>
+      <title>3D-щуп TP06-V6 для нахождения кромки</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Щуп касается кромки заготовки и замыкает цепь. Контроллер фиксирует координату, и оператор задаёт ноль. Светодиод показывает касание. Корпус защищён от пыли и воды.</description>
+      <link>https://чпу-склад.рф/products/3d-naydenie-tp06.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/3d-naydenie-tp06.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>750 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>3D edge finder TP06-V6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Совместимость</g:attribute_name>
+        <g:attribute_value>GRBL, Mach3, вход probe</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Индикация</g:attribute_name>
+        <g:attribute_value>светодиод</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>водо- и пылезащита</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>modul-rele</g:id>
+      <title>Модуль реле 5 В, 2–8 каналов</title>
+      <description>Модуль принимает сигнал 5 В от контроллера и замыкает силовую цепь. Оптопара развязывает плату и нагрузку. Подходит для включения шпинделя, насоса, освещения и пылесоса.</description>
+      <link>https://чпу-склад.рф/products/modul-rele.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/modul-rele.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>220 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>модуль реле</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Каналы</g:attribute_name>
+        <g:attribute_value>2 / 4 / 6 / 8</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>5 В, 15–20 мА на канал</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Контакты</g:attribute_name>
+        <g:attribute_value>AC 250 В 10 А / DC 30 В 10 А</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>tverdotelnoe-rele-ssr</g:id>
+      <title>Твердотельное реле SSR-25DA / SSR-40DA</title>
+      <description>SSR включается сигналом постоянного тока и коммутирует переменную нагрузку без механических контактов. Подходит для нагревателей, шпинделя и освещения. Требует радиатора при большом токе.</description>
+      <link>https://чпу-склад.рф/products/tverdotelnoe-rele-ssr.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/tverdotelnoe-rele-ssr.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>320 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>твердотельное реле SSR-DA</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>3–32 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Нагрузка</g:attribute_name>
+        <g:attribute_value>24–380 В AC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>25 / 40 А</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>derzhatel-ssr</g:id>
+      <title>Держатель SSR на DIN-рейку 35 мм</title>
+      <description>Держатель фиксирует SSR в шкафу на стандартной DIN-рейке. Реле снимается без инструмента. Подходит для однофазных SSR.</description>
+      <link>https://чпу-склад.рф/products/derzhatel-ssr.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/derzhatel-ssr.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>90 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>держатель SSR</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтаж</g:attribute_name>
+        <g:attribute_value>DIN-рейка 35 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Фаз</g:attribute_name>
+        <g:attribute_value>1</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
