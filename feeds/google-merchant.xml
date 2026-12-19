@@ -1338,6 +1338,153 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>portal-cnc-450-640</g:id>
+      <title>Станок ЧПУ фрезерный undefined, рабочее поле 450×640×100 мм</title>
+      <description>Цельнометаллический портальный фрезерно-гравировальный станок с ЧПУ для учебных мастерских, инженерных классов, лабораторий прототипирования и небольших производств. Рабочее поле 450×640×100 мм удобно для настольного размещения в классе: на нём выполняют лабораторные работы по ЧПУ, корпуса приборов, детали робототехники и печатные платы. Рама и портал собраны из алюминиевого сплава 6061-T6, силовые стойки — фрезерованные плиты толщиной 10 мм. По осям стоят закалённые валы Ø16 мм и по четыре каретки на ось, перемещение дают трапецеидальные винты из нержавеющей стали. Станок приходит полностью собранным и настроенным, без сборки из комплекта на месте. Шпиндель постоянного тока 400–500 Вт с цангой ER11 обрабатывает дерево, фанеру, МДФ, инженерные пластики, оргстекло, текстолит, модельный воск, а на щадящих режимах — алюминий и латунь. Управление — контроллер GRBL и программа на компьютере; ручные перемещения можно вести со смартфона по QR-коду в локальной сети учреждения, без облачных сервисов. В поставку входят обучение работе на станке и подготовке программ в ArtCAM, документация на русском языке, гарантия 12 месяцев и удалённая техподдержка. Карточка подходит для коммерческой закупки и для подготовки технического задания образовательной организацией.</description>
+      <link>https://чпу-склад.рф/machines/tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-450-640-mm.html</link>
+      <g:image_link>https://чпу-склад.рф/equipment-data/tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-450-640-mm/main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-450-640-mm/photo-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-450-640-mm/photo-3.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>299000 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Станки ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>450 × 640 × 100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>400–500 Вт, постоянный ток, воздушное охлаждение</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод осей</g:attribute_name>
+        <g:attribute_value>трапецеидальные винты из нержавеющей стали, шаговые двигатели 57×56 мм, 3,0 А, 1,26 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Направляющие</g:attribute_name>
+        <g:attribute_value>закалённые цилиндрические валы Ø16 мм, 4 каретки на ось</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>контроллер GRBL, USB, пульт со смартфона по QR-коду в локальной сети</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материалы</g:attribute_name>
+        <g:attribute_value>дерево, фанера, МДФ, пластики, оргстекло, текстолит, печатные платы, воск, алюминий и латунь на щадящих режимах</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>portal-cnc-1000-500</g:id>
+      <title>Станок ЧПУ фрезерный undefined, рабочее поле 1000×500×100 мм</title>
+      <description>Цельнометаллический портальный фрезерно-гравировальный станок с ЧПУ с увеличенным продольным полем 1000×500×100 мм. Формат рассчитан на раскрой листовых и длинномерных заготовок, изготовление макетов, учебно-демонстрационных стендов и проектных изделий в мастерских колледжей, техникумов, вузов и небольших производств. Конструкция та же, что у модели 450×640 мм: рама и портал из сплава 6061-T6, стойки из плит 10 мм, закалённые валы Ø16 мм, по четыре каретки на ось и трапецеидальные винты из нержавеющей стали. Станок поставляется собранным, отъюстированным и настроенным. Шпиндель 400–500 Вт с цангой ER11 выполняет раскрой, выборку пазов, сверление, рельефную обработку и гравировку по дереву, фанере, МДФ, пластикам, оргстеклу, текстолиту и модельным материалам. Алюминий и латунь обрабатывают на щадящих режимах. Управление — GRBL, пульт со смартфона по QR-коду в локальной сети, обучение ArtCAM и удалённая поддержка. Для государственных и муниципальных заказчиков карточка даёт готовые формулировки характеристик, комплекта поставки и сопровождения. Для частной мастерской важны собранная поставка, понятное управление и возможность позже добавить поворотную ось или другую оснастку.</description>
+      <link>https://чпу-склад.рф/machines/tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-1000-500-mm.html</link>
+      <g:image_link>https://чпу-склад.рф/equipment-data/tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-1000-500-mm/main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-1000-500-mm/photo-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-1000-500-mm/photo-3.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>299000 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Станки ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>1000 × 500 × 100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>400–500 Вт, постоянный ток, воздушное охлаждение</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод осей</g:attribute_name>
+        <g:attribute_value>трапецеидальные винты из нержавеющей стали, шаговые двигатели 57×56 мм, 3,0 А, 1,26 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Направляющие</g:attribute_name>
+        <g:attribute_value>закалённые цилиндрические валы Ø16 мм, 4 каретки на ось</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>контроллер GRBL, USB, пульт со смартфона по QR-коду в локальной сети</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материалы</g:attribute_name>
+        <g:attribute_value>дерево, фанера, МДФ, пластики, оргстекло, текстолит, печатные платы, воск, алюминий и латунь на щадящих режимах</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>laser-cnc-1200-900</g:id>
+      <title>Станок ЧПУ фрезерный undefined, рабочее поле 1200×900 мм</title>
+      <description>Лазерный гравировально-режущий станок с ЧПУ с рабочим полем 1200×900 мм для учебных мастерских, центров технического творчества и небольших производств. На нём гравируют, маркируют и раскраивают листовые материалы, делают модели, таблички и наглядные пособия. Источник — полупроводниковый диодный модуль 40 Вт с длиной волны 450 нм. Режет фанеру, древесину, МДФ, картон, кожу, фетр, непрозрачный цветной акрил и вспененные материалы. Гравирует дерево, кожу, камень, анодированный и окрашенный металл, нержавеющую сталь, керамику и пластики. Прозрачное стекло и прозрачный акрил без покрытия луч 450 нм не режет. На корпусе излучателя стоит фрезерованный водоблок, замкнутый контур охлаждает промышленный чиллер CW-3000. Датчики протока и температуры, аварийный останов, режим лазерной модуляции и воздушный обдув зоны реза снижают риск перегрева, прожига и нагара на оптике. В комплекте защитные очки с оптической плотностью OD4+ на 450 нм. Управление — контроллер GRBL, программа на компьютере и пульт со смартфона по QR-коду в локальной сети без облака. В поставку входят дистанционное обучение, документация на русском языке, гарантия 12 месяцев и удалённая поддержка. Характеристики можно перенести в техническое задание для закупки образовательной или производственной организацией.</description>
+      <link>https://чпу-склад.рф/machines/lazernyy-stanok-s-chpu-1200-900-mm-diod-40-vt.html</link>
+      <g:image_link>https://чпу-склад.рф/equipment-data/lazernyy-stanok-s-chpu-1200-900-mm-diod-40-vt/main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/lazernyy-stanok-s-chpu-1200-900-mm-diod-40-vt/photo-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/lazernyy-stanok-s-chpu-1200-900-mm-diod-40-vt/photo-3.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>299000 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Станки ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>1200 × 900 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>жидкостное: водоблок на модуле и чиллер CW-3000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод осей</g:attribute_name>
+        <g:attribute_value>зубчатый ремень шаг 2 мм, три шаговых двигателя, два синхронных по оси Y</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Направляющие</g:attribute_name>
+        <g:attribute_value>ролики с V-образной фаской на закрытых подшипниках, эксцентриковая регулировка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>контроллер GRBL, USB, пульт со смартфона по QR-коду в локальной сети</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материалы</g:attribute_name>
+        <g:attribute_value>резка: фанера, дерево, МДФ, картон, кожа, фетр, непрозрачный акрил; гравировка: дерево, кожа, камень, металл, керамика, пластики</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес в упаковке</g:attribute_name>
+        <g:attribute_value>≈ 35 кг с чиллером</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>20001</g:id>
       <title>Шпиндель для ЧПУ Changsheng GDZ-80-1.5 1,5 кВт, водяное охлаждение, 80 мм, длина 213 мм, 220 В, ER16</title>
       <description>Электрошпиндель для ЧПУ 1,5 кВт (водяное охлаждение, корпус Ø80 мм, 220 В, цанга ER16, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель 1,5 кВт с водяным охлаждением для фрезерно-гравировальных станков по дереву. Корпус Ø80 мм, длина корпуса 210 мм, вылет вала 32 мм, цанга ER16.</description>
