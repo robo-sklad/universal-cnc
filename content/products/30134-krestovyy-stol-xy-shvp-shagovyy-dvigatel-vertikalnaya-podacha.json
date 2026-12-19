@@ -21,9 +21,6 @@
     "Модификацию можно выбрать на этой странице: цена пересчитывается для выбранного варианта."
   ],
   "ruOnly": true,
-  "supplierUrl": "https://item.taobao.com/item.htm?id=570029223222",
-  "packageWeight": 12.0,
-  "costPrice": 11864,
   "descriptionSource": "фото товара и название карточки (страница Taobao недоступна без входа)",
   "sections": [
     {
