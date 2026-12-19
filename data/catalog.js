@@ -2093,6 +2093,9 @@ var MACHINES = [
   "priceOnRequest": true,
   "cat": "machines",
   "img": "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/photo-1.jpg",
+  "video": "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/video.mp4",
+  "videoPoster": "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/video-poster.jpg",
+  "videoNote": "Съёмка на производстве Jinghui: резка дерева, объёмная выборка, рельеф по камню.",
   "link": "machines/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo.html",
   "description": [
     "Универсальный фрезерный станок Jinghui 1325 с ЧПУ. Рабочее поле 1300 × 2500 мм. Шпиндель 3 кВт, частотный преобразователь Best. Исполнение: дерево, металл, камень.",
