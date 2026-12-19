@@ -26,6 +26,10 @@
       "Серия C, C125-5.5, C125-7.5"
     ],
     [
+      "Особенности серии",
+      "Самая массовая серия: высокоточные гибридные подшипники"
+    ],
+    [
       "Интерфейс инструмента",
       "BT30"
     ],
@@ -46,14 +50,17 @@
       "Консистентная смазка"
     ],
     [
+      "Контроль зажима",
+      "Датчик зажима и разжима инструмента"
+    ],
+    [
       "Исполнения",
       "8 — см. таблицу исполнений"
     ]
   ],
   "photos": [
-    "/images/lusintun/lusintun-c125-photo-1.jpg",
-    "/images/lusintun/lusintun-c125-photo-2.jpg",
     "/images/lusintun/lusintun-c125-photo-3.jpg",
+    "/images/lusintun/lusintun-c125-photo-2.jpg",
     "/images/lusintun/lusintun-c125-photo-4.jpg"
   ],
   "description": [

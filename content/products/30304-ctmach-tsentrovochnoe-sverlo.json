@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-tsentrovochnoe-sverlo",
+  "sku": "30304",
+  "slug": "ctmach-tsentrovochnoe-sverlo",
+  "cat": "ctmach-tooling",
+  "title": "Центровочное сверло",
+  "short": "Центровочное сверло для подготовки центровых отверстий под токарную обработку в центрах",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Центровочное сверло для подготовки центровых отверстий под токарную обработку в центрах.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-tsentrovochnoe-sverlo/main.jpg",
+    "equipment-data/ctmach-tsentrovochnoe-sverlo/photo-2.jpg",
+    "equipment-data/ctmach-tsentrovochnoe-sverlo/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-tsentrovochnoe-sverlo/main.jpg"
+}

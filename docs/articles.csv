@@ -2,6 +2,7 @@
 10001;Станок;"Станок ЧПУ 3040, 1500 Вт";cnc-3040;https://чпу-склад.рф/machines/cnc-3040.html
 10002;Станок;"Станок ЧПУ 4060, 1500 Вт";cnc-4060;https://чпу-склад.рф/machines/cnc-4060.html
 10003;Станок;"Станок ЧПУ 6090FX, 2200 Вт";cnc-6090fx;https://чпу-склад.рф/machines/cnc-6090fx.html
+10004;Станок;Настольный токарно-винторезный станок CTMACH CT2050;ctmach-ct2050;https://чпу-склад.рф/machines/tokarno-vintorezniy-stanok-ctmach-ct2050.html
 10005;Станок;"Станок ЧПУ 4040, 2200 Вт";cnc-4040;https://чпу-склад.рф/machines/cnc-4040.html
 10006;Станок;"Станок ЧПУ 6090, 2200 Вт";cnc-6090;https://чпу-склад.рф/machines/cnc-6090.html
 10007;Станок;"Станок ЧПУ TwoTrees ED1, 600 Вт, закрытый корпус";twotrees-ed1;https://чпу-склад.рф/machines/twotrees-ed1.html
@@ -14,6 +15,247 @@
 10015;Станок;Вертикальный обрабатывающий центр Jingyan 540;jingyan-540;https://чпу-склад.рф/machines/jingyan-540.html
 10016;Станок;Пятиосевой фрезер Yunjia P53;yunjia-p53;https://чпу-склад.рф/machines/yunjia-p53.html
 10017;Станок;Четырёхосевой станок 6060;cnc-6060-4ax;https://чпу-склад.рф/machines/cnc-6060-4ax.html
+10018;Станок;"Универсальный фрезерный станок Jinghui JONHV-1020, 1,5 кВт × 6";universalnyy-frezernyy-stanok-jinghui-jonhv-1020-1-5-kvt-6;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1020-1-5-kvt-6.html
+10019;Станок;"Универсальный фрезерный станок Jinghui JONHV-1030, 5,5 кВт, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-1030-5-5-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1030-5-5-kvt.html
+10020;Станок;"Деревообрабатывающий станок Jinghui JONHV-1212, 3 кВт";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1212-3-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1212-3-kvt.html
+10021;Станок;"Деревообрабатывающий станок Jinghui JONHV-1212, 5,5 кВт × 2, полная защита от пыли, две независимые головы";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1212-5-5-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1212-5-5-kvt.html
+10022;Станок;"Гравировальный станок Jinghui 4040, 1,5 кВт, настольное исполнение, шпиндель с водяным охлаждением";gravirovalnyy-stanok-jinghui-4040-1-5-kvt-nastolnoe;https://чпу-склад.рф/machines/gravirovalnyy-stanok-jinghui-4040-1-5-kvt-nastolnoe.html
+10023;Станок;"Универсальный фрезерный станок Jinghui JONHV-1212, 2,2 кВт, полная защита от пыли, шкаф с компьютером";universalnyy-frezernyy-stanok-jinghui-jonhv-1212-2-2-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1212-2-2-kvt.html
+10024;Станок;"Универсальный фрезерный станок Jinghui JONHV-1212, 2,2 кВт, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-1212-2-2-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1212-2-2-kvt-2.html
+10025;Станок;"Универсальный фрезерный станок Jinghui JONHV-1212, 2,2 кВт, вакуумный стол";universalnyy-frezernyy-stanok-jinghui-jonhv-1212-2-2-kvt-3;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1212-2-2-kvt-3.html
+10026;Станок;"Универсальный фрезерный станок Jinghui JONHV-1212, 2,2 кВт";universalnyy-frezernyy-stanok-jinghui-jonhv-1212-2-2-kvt-4;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1212-2-2-kvt-4.html
+10027;Станок;"Станок для камня Jinghui JONHV-1212, 5,5 кВт";stanok-dlya-kamnya-jinghui-jonhv-1212-5-5-kvt;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1212-5-5-kvt.html
+10028;Станок;"Деревообрабатывающий станок Jinghui JONHV-1215, 3 кВт, пневмоцилиндры позиционирования, полная защита от пыли";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1215-3-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1215-3-kvt.html
+10029;Станок;"Универсальный фрезерный станок Jinghui JONHV-1215, 3 кВт × 2, шкаф с компьютером, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-1215-3-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1215-3-kvt-2.html
+10030;Станок;"Универсальный фрезерный станок Jinghui JONHV-1325, 2,2 кВт × 6, полная защита от пыли";universalnyy-frezernyy-stanok-jinghui-jonhv-1325-2-2-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1325-2-2-kvt.html
+10031;Станок;"Универсальный фрезерный станок Jinghui JONHV-1325, 3 кВт × 2, две независимые головы, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt-2.html
+10032;Станок;"Плазменный станок Jinghui JONHV-1325, 8,5 кВт";plazmennyy-stanok-jinghui-jonhv-1325-8-5-kvt;https://чпу-склад.рф/machines/plazmennyy-stanok-jinghui-jonhv-1325-8-5-kvt.html
+10033;Станок;"Плазменный станок Jinghui JONHV-1325, 8,5 кВт (исполнение 2)";plazmennyy-stanok-jinghui-jonhv-1325-8-5-kvt-ispolnenie-2;https://чпу-склад.рф/machines/plazmennyy-stanok-jinghui-jonhv-1325-8-5-kvt-ispolnenie-2.html
+10034;Станок;"Лазерный станок Jinghui W1325, 80 Вт";lazernyy-stanok-jinghui-w1325-80-vt;https://чпу-склад.рф/machines/lazernyy-stanok-jinghui-w1325-80-vt.html
+10035;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3,5 кВт (возд.), вакуумный стол";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt.html
+10036;Станок;"Универсальный фрезерный станок Jinghui 1325, 3 кВт, дерево, металл, камень";universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo.html
+10037;Станок;"Деревообрабатывающий станок Jinghui 6090, 2,2 кВт × 2, две головы на одной портальной раме";derevoobrabatyvayuschiy-stanok-jinghui-6090-2-2-kvt-2-dve;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-6090-2-2-kvt-2-dve.html
+10038;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3 кВт, полная защита от пыли, шкаф с компьютером";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt.html
+10039;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3 кВт, увеличенная высота портала, поворотная ось";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-2;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-2.html
+10040;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3 кВт, шкаф с компьютером";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-3;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-3.html
+10041;Станок;"Станок с поворотной осью Jinghui JONHV-1325, 3 кВт";stanok-s-povorotnoy-osyu-jinghui-jonhv-1325-3-kvt;https://чпу-склад.рф/machines/stanok-s-povorotnoy-osyu-jinghui-jonhv-1325-3-kvt.html
+10042;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 5,5 кВт, пневмоприжим роликами";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-5-5-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-5-5-kvt.html
+10043;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 5,5 кВт, пневмоприжим роликами, шкаф с компьютером";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-5-5-kvt-2;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-5-5-kvt-2.html
+10044;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3 кВт, два шпинделя";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-4;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-4.html
+10045;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 1,5 кВт × 4";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-1-5-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-1-5-kvt.html
+10046;Станок;"Универсальный фрезерный станок Jinghui JONHV-1325, 3 кВт, полная защита от пыли, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt.html
+10047;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3,5 кВт (возд.) × 2 + 4,5 кВт × 1, три инструмента, шкаф с компьютером";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt-2;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt-2.html
+10048;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3,5 кВт (возд.) × 2 + 4,5 кВт × 1, три инструмента, пылеулавливающий кожух";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt-3;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt-3.html
+10049;Станок;"Универсальный фрезерный станок Jinghui JONHV-1325, 3 кВт, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt-3;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt-3.html
+10050;Станок;"Универсальный фрезерный станок Jinghui JONHV-1325, 3 кВт, боковая поворотная ось, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt-4;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt-4.html
+10051;Станок;"Универсальный фрезерный станок Jinghui JONHV-1325, 2,2 кВт × 4, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-1325-2-2-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1325-2-2-kvt-2.html
+10052;Станок;"Универсальный фрезерный станок Jinghui JONHV-1325, 3 кВт × 4, две независимые головы, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt-4-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1325-3-kvt-4-2.html
+10053;Станок;"Универсальный фрезерный станок Jinghui JONHV-1325, 2,2 кВт × 4";universalnyy-frezernyy-stanok-jinghui-jonhv-1325-2-2-kvt-4;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-1325-2-2-kvt-4.html
+10054;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 5,5 кВт, пневмоприжим роликами (исполнение 2)";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-5-5-kvt-3;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-5-5-kvt-3.html
+10055;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3 кВт, малые опоры станины";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-5;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-5.html
+10056;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3 кВт, малые опоры станины, шкаф с компьютером";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-6;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-kvt-6.html
+10057;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 2,2 кВт × 2, вырез в столе под ось, поворотная ось";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-2-2-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-2-2-kvt.html
+10058;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 2,2 кВт × 6";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-2-2-kvt-2;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-2-2-kvt-2.html
+10059;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 4,5 кВт (возд.) × 4, четыре инструмента, вакуумный стол";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-4-5-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-4-5-kvt.html
+10060;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3,5 кВт (возд.) × 2 + 4,5 кВт (возд.) × 1, три инструмента, вакуумный стол";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt-4;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt-4.html
+10061;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 3,5 кВт (возд.), вакуумный стол (исполнение 2)";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt-5;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-3-5-kvt-5.html
+10062;Станок;"Деревообрабатывающий станок Jinghui JONHV-1325, 5,5 кВт (вода), пневмоприжим роликами, вакуумный стол";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-5-5-kvt-4;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-1325-5-5-kvt-4.html
+10063;Станок;"Станок с поворотной осью Jinghui JONHV-1325, 5,5 кВт, боковая поворотная ось";stanok-s-povorotnoy-osyu-jinghui-jonhv-1325-5-5-kvt;https://чпу-склад.рф/machines/stanok-s-povorotnoy-osyu-jinghui-jonhv-1325-5-5-kvt.html
+10064;Станок;"Станок с поворотной осью Jinghui JONHV-1325, 5,5 кВт, боковая поворотная ось (исполнение 2)";stanok-s-povorotnoy-osyu-jinghui-jonhv-1325-5-5-kvt-2;https://чпу-склад.рф/machines/stanok-s-povorotnoy-osyu-jinghui-jonhv-1325-5-5-kvt-2.html
+10065;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт, шкаф с компьютером";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-shkaf-s;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-shkaf-s.html
+10066;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт, шкаф с компьютером (исполнение 2)";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-shkaf-s-2;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-shkaf-s-2.html
+10067;Станок;"Станок для камня Jinghui JONHV-1325, 3 кВт";stanok-dlya-kamnya-jinghui-jonhv-1325-3-kvt;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-3-kvt.html
+10068;Станок;"Станок для камня Jinghui JONHV-1325, 4,5 кВт (возд.)";stanok-dlya-kamnya-jinghui-jonhv-1325-4-5-kvt-vozd;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-4-5-kvt-vozd.html
+10069;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт, боковая поворотная ось";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-bokovaya;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-bokovaya.html
+10070;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt.html
+10071;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт, шкаф с компьютером (исполнение 3)";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-shkaf-s-3;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-shkaf-s-3.html
+10072;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт, поворотная ось";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-povorotnaya;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-povorotnaya.html
+10073;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт, поворотная ось (исполнение 2)";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-povorotnaya-2;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-povorotnaya-2.html
+10074;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт × 2, две независимые головы";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-2-dve;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-2-dve.html
+10075;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт × 2, шкаф с компьютером, две независимые головы";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-2-shkaf-s;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-2-shkaf-s.html
+10076;Станок;"Станок для камня Jinghui JONHV-1325, 5,5 кВт × 2, две независимые головы (исполнение 2)";stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-2-dve-2;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-5-5-kvt-2-dve-2.html
+10077;Станок;"Станок для камня Jinghui JONHV-1325, 3 кВт × 2, боковая поворотная ось, две независимые головы";stanok-dlya-kamnya-jinghui-jonhv-1325-3-kvt-2-bokovaya;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-1325-3-kvt-2-bokovaya.html
+10078;Станок;"Плазменный станок Jinghui JONHV-1340, 8,5 кВт";plazmennyy-stanok-jinghui-jonhv-1340-8-5-kvt;https://чпу-склад.рф/machines/plazmennyy-stanok-jinghui-jonhv-1340-8-5-kvt.html
+10079;Станок;"Лазерный станок Jinghui W1390, 80 Вт";lazernyy-stanok-jinghui-w1390-80-vt;https://чпу-склад.рф/machines/lazernyy-stanok-jinghui-w1390-80-vt.html
+10080;Станок;"Вакуум-формовочная машина Jinghui, формовка объёмных изделий из листового пластика";vakuum-formovochnaya-mashina-jinghui-formovka-obemnyh;https://чпу-склад.рф/machines/vakuum-formovochnaya-mashina-jinghui-formovka-obemnyh.html
+10081;Станок;"Станок с поворотной осью Jinghui, 3 кВт";stanok-s-povorotnoy-osyu-jinghui-3-kvt;https://чпу-склад.рф/machines/stanok-s-povorotnoy-osyu-jinghui-3-kvt.html
+10082;Станок;"Станок с поворотной осью Jinghui, 3 кВт × 4, полная защита от пыли";stanok-s-povorotnoy-osyu-jinghui-3-kvt-4-polnaya-zaschita;https://чпу-склад.рф/machines/stanok-s-povorotnoy-osyu-jinghui-3-kvt-4-polnaya-zaschita.html
+10083;Станок;"Станок с поворотной осью Jinghui, 3 кВт × 2";stanok-s-povorotnoy-osyu-jinghui-3-kvt-2;https://чпу-склад.рф/machines/stanok-s-povorotnoy-osyu-jinghui-3-kvt-2.html
+10084;Станок;"Станок с поворотной осью Jinghui, 5,5 кВт, вырез в столе под ось";stanok-s-povorotnoy-osyu-jinghui-5-5-kvt-vyrez-v-stole;https://чпу-склад.рф/machines/stanok-s-povorotnoy-osyu-jinghui-5-5-kvt-vyrez-v-stole.html
+10085;Станок;"Станок с поворотной осью Jinghui, 2,2 кВт × 10";stanok-s-povorotnoy-osyu-jinghui-2-2-kvt-10;https://чпу-склад.рф/machines/stanok-s-povorotnoy-osyu-jinghui-2-2-kvt-10.html
+10086;Станок;"Универсальный фрезерный станок Jinghui, 3 кВт × 2 + 4,5 кВт × 1, три инструмента";universalnyy-frezernyy-stanok-jinghui-3-kvt-2-4-5-kvt-1;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-3-kvt-2-4-5-kvt-1.html
+10087;Станок;"Универсальный фрезерный станок Jinghui JONHV-9060, 2,2 кВт × 3, поворотная ось, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-9060-2-2-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-9060-2-2-kvt.html
+10088;Станок;"Универсальный фрезерный станок Jinghui JONHV-9060, 1,5 кВт × 3, поворотная ось";universalnyy-frezernyy-stanok-jinghui-jonhv-9060-1-5-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-9060-1-5-kvt.html
+10089;Станок;"Станок для камня Jinghui JONHV-9018, 4,5 кВт (возд.)";stanok-dlya-kamnya-jinghui-jonhv-9018-4-5-kvt-vozd;https://чпу-склад.рф/machines/stanok-dlya-kamnya-jinghui-jonhv-9018-4-5-kvt-vozd.html
+10090;Станок;"Универсальный фрезерный станок Jinghui JONHV-9018, 5,5 кВт × 2, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-9018-5-5-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-9018-5-5-kvt.html
+10091;Станок;"Универсальный фрезерный станок Jinghui JONHV-9018, 3 кВт, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-9018-3-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-9018-3-kvt.html
+10092;Станок;"Универсальный фрезерный станок Jinghui JONHV-9015, 2,2 кВт, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt.html
+10093;Станок;"Универсальный фрезерный станок Jinghui JONHV-6060, 2,2 кВт, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt.html
+10094;Станок;"Универсальный фрезерный станок Jinghui JONHV-6060, 2,2 кВт, закрытый корпус, шкаф с компьютером";universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-2.html
+10095;Станок;"Универсальный фрезерный станок Jinghui JONHV-6060, 2,2 кВт, закрытый корпус, чугунная станина";universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-3;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-3.html
+10096;Станок;"Универсальный фрезерный станок Jinghui JONHV-6060, 2,2 кВт, закрытый корпус, шкаф с компьютером (исполнение 2)";universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-4;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-4.html
+10097;Станок;"Универсальный фрезерный станок Jinghui JONHV-6060, 2,2 кВт, стол-ванна, чугунная станина";universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-5;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-5.html
+10098;Станок;"Универсальный фрезерный станок Jinghui JONHV-6060, 2,2 кВт, стол-ванна, чугунная станина (исполнение 2)";universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-6;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6060-2-2-kvt-6.html
+10099;Станок;"Деревообрабатывающий станок Jinghui JONHV-6090, 2,2 кВт, увеличенная высота портала, поворотная ось";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-6090-2-2-kvt;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-6090-2-2-kvt.html
+10100;Станок;"Деревообрабатывающий станок Jinghui JONHV-6090, 2,2 кВт, два рабочих стола";derevoobrabatyvayuschiy-stanok-jinghui-jonhv-6090-2-2-kvt-2;https://чпу-склад.рф/machines/derevoobrabatyvayuschiy-stanok-jinghui-jonhv-6090-2-2-kvt-2.html
+10101;Станок;"Универсальный фрезерный станок Jinghui JONHV-6090, 3 кВт, вырез в столе под ось";universalnyy-frezernyy-stanok-jinghui-jonhv-6090-3-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6090-3-kvt.html
+10102;Станок;"Универсальный фрезерный станок Jinghui JONHV-6090, 2,2 кВт, стол-ванна";universalnyy-frezernyy-stanok-jinghui-jonhv-6090-2-2-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6090-2-2-kvt.html
+10103;Станок;"Универсальный фрезерный станок Jinghui JONHV-6090, 2,2 кВт";universalnyy-frezernyy-stanok-jinghui-jonhv-6090-2-2-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6090-2-2-kvt-2.html
+10104;Станок;"Универсальный фрезерный станок Jinghui JONHV-6090, 2,2 кВт, поворотная ось";universalnyy-frezernyy-stanok-jinghui-jonhv-6090-2-2-kvt-3;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6090-2-2-kvt-3.html
+10105;Станок;"Универсальный фрезерный станок Jinghui JONHV-6090, 1,5 кВт";universalnyy-frezernyy-stanok-jinghui-jonhv-6090-1-5-kvt;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6090-1-5-kvt.html
+10106;Станок;"Универсальный фрезерный станок Jinghui JONHV-6090, 2,2 кВт, стол-ванна (исполнение 2)";universalnyy-frezernyy-stanok-jinghui-jonhv-6090-2-2-kvt-4;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-6090-2-2-kvt-4.html
+10107;Станок;"Универсальный фрезерный станок Jinghui JONHV-8012, 3 кВт × 2 + 5,5 кВт × 1, три инструмента, вакуумный стол";universalnyy-frezernyy-stanok-jinghui-jonhv-8012-3-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-8012-3-kvt-2.html
+10108;Станок;"Универсальный фрезерный станок Jinghui JONHV-9015, 2,2 кВт × 2";universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt-2;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt-2.html
+10109;Станок;"Универсальный фрезерный станок Jinghui JONHV-9015, 2,2 кВт × 2 (исполнение 2)";universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt-3;https://чпу-склад.рф/machines/universalnyy-frezernyy-stanok-jinghui-jonhv-9015-2-2-kvt-3.html
+10693;Станок;Станок с ЧПУ CTMACH Black Box CNC;ctmach-black-box-cnc;https://чпу-склад.рф/machines/stanok-chpu-ctmach-black-box-cnc.html
+10694;Станок;Станок с ЧПУ CTMACH CTCNC21C;ctmach-ctcnc21c;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc21c.html
+10695;Станок;Станок с ЧПУ CTMACH CTCNC40C;ctmach-ctcnc40c;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc40c.html
+10696;Станок;Станок с ЧПУ CTMACH Black Box CNC (Siemens);ctmach-black-box-cnc-siemens;https://чпу-склад.рф/machines/stanok-chpu-ctmach-black-box-cnc-siemens.html
+10697;Станок;Токарный станок CTMACH CT6125;ctmach-ct6125;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6125.html
+10698;Станок;Токарный станок CTMACH W20/W30;ctmach-w20-w30;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-w20-w30.html
+10699;Станок;Токарный станок CTMACH CT2520;ctmach-ct2520;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2520.html
+10700;Станок;Токарный станок CTMACH C25;ctmach-c25;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-c25.html
+10701;Станок;Токарный станок CTMACH CT2550ES;ctmach-ct2550es;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2550es.html
+10702;Станок;Токарный станок CTMACH CTC250/CTC250L;ctmach-ctc250-ctc250l;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc250-ctc250l.html
+10703;Станок;Токарный станок CTMACH CT2670E;ctmach-ct2670e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2670e.html
+10704;Станок;Токарный станок CTMACH 250×750;ctmach-250-750;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-250-750.html
+10705;Станок;Токарный станок CTMACH CT25;ctmach-ct25;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct25.html
+10706;Станок;Токарный станок CTMACH CTC280 (20″);ctmach-ctc280-20;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc280-20.html
+10707;Станок;Токарный станок CTMACH CTC280 (24″);ctmach-ctc280-24;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc280-24.html
+10708;Станок;Токарный станок CTMACH 280×700;ctmach-280-700;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-280-700.html
+10709;Станок;Токарный станок CTMACH CTC320;ctmach-ctc320;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc320.html
+10710;Станок;Токарный станок CTMACH CT6132;ctmach-ct6132;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6132.html
+10711;Станок;Токарный станок CTMACH CT3275;ctmach-ct3275;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3275.html
+10712;Станок;Токарный станок CTMACH C31;ctmach-c31;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-c31.html
+10713;Станок;Токарный станок CTMACH CT6132G;ctmach-ct6132g;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6132g.html
+10714;Станок;Токарный станок CTMACH 310×900;ctmach-310-900;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-310-900.html
+10715;Станок;Токарный станок CTMACH CT6133;ctmach-ct6133;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6133.html
+10716;Станок;Токарный станок CTMACH CT3090;ctmach-ct3090;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3090.html
+10717;Станок;Токарный станок CTMACH CQ6133;ctmach-cq6133;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-cq6133.html
+10718;Станок;Токарный станок CTMACH 330×700;ctmach-330-700;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-330-700.html
+10719;Станок;Токарный станок CTMACH CTC330;ctmach-ctc330;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc330.html
+10720;Станок;Токарный станок CTMACH CT3310;ctmach-ct3310;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3310.html
+10721;Станок;Токарный станок CTMACH CTC360;ctmach-ctc360;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc360.html
+10722;Станок;Токарный станок CTMACH CT3795E;ctmach-ct3795e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3795e.html
+10723;Станок;Токарный станок CTMACH CT3510;ctmach-ct3510;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3510.html
+10724;Станок;Токарный станок CTMACH CT3710;ctmach-ct3710;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct3710.html
+10725;Станок;Токарный станок CTMACH CT6136;ctmach-ct6136;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6136.html
+10726;Станок;Токарный станок CTMACH CTC380;ctmach-ctc380;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctc380.html
+10727;Станок;Токарный станок CTMACH CT6140;ctmach-ct6140;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6140.html
+10728;Станок;Токарный станок CTMACH CT6241;ctmach-ct6241;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6241.html
+10729;Станок;Токарный станок CTMACH CTW1060;ctmach-ctw1060;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctw1060.html
+10730;Станок;Токарный станок CTMACH CT6246;ctmach-ct6246;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6246.html
+10731;Станок;Фрезерный станок CTMACH 18X;ctmach-18x;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-18x.html
+10732;Станок;Токарный станок CTMACH CT6253;ctmach-ct6253;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6253.html
+10733;Станок;Токарный станок CTMACH CQ0618;ctmach-cq0618;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-cq0618.html
+10734;Станок;Токарный станок CTMACH 18C;ctmach-18c;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-18c.html
+10735;Станок;Станок с ЧПУ CTMACH Black Box Mini CNC;ctmach-black-box-mini-cnc;https://чпу-склад.рф/machines/stanok-chpu-ctmach-black-box-mini-cnc.html
+10736;Станок;Токарный станок CTMACH WM210V/WM210VL;ctmach-wm210v-wm210vl;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-wm210v-wm210vl.html
+10737;Станок;Токарный станок CTMACH CT2140E;ctmach-ct2140e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2140e.html
+10738;Станок;Токарный станок CTMACH CT2140;ctmach-ct2140;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2140.html
+10739;Станок;Токарный станок CTMACH 210×500;ctmach-210-500;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-210-500.html
+10740;Станок;Токарный станок CTMACH T1000;ctmach-t1000;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-t1000.html
+10741;Станок;Токарный станок CTMACH C21;ctmach-c21;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-c21.html
+10742;Станок;Токарный станок CTMACH CT2550E;ctmach-ct2550e;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct2550e.html
+10743;Станок;Комбинированный токарно-фрезерный станок CTMACH CT125;ctmach-ct125;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct125.html
+10744;Станок;Комбинированный токарно-фрезерный станок CTMACH CT125E;ctmach-ct125e;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct125e.html
+10745;Станок;Фрезерный станок CTMACH CT1450A;ctmach-ct1450a;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ct1450a.html
+10746;Станок;Комбинированный токарно-фрезерный станок CTMACH CT2520 Combo;ctmach-ct2520-combo;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct2520-combo.html
+10747;Станок;Комбинированный токарно-фрезерный станок CTMACH CT2930;ctmach-ct2930;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct2930.html
+10748;Станок;Комбинированный токарно-фрезерный станок CTMACH CT300;ctmach-ct300;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct300.html
+10749;Станок;Комбинированный токарно-фрезерный станок CTMACH CT300-X;ctmach-ct300-x;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct300-x.html
+10750;Станок;Комбинированный токарно-фрезерный станок CTMACH CT300V;ctmach-ct300v;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct300v.html
+10751;Станок;Комбинированный токарно-фрезерный станок CTMACH CT3023;ctmach-ct3023;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct3023.html
+10752;Станок;Комбинированный токарно-фрезерный станок CTMACH CT3325;ctmach-ct3325;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct3325.html
+10753;Станок;Комбинированный токарно-фрезерный станок CTMACH CT3325L;ctmach-ct3325l;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct3325l.html
+10754;Станок;Комбинированный токарно-фрезерный станок CTMACH CT400;ctmach-ct400;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct400.html
+10755;Станок;Ленточнопильный станок CTMACH CT4028H;ctmach-ct4028h;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ct4028h.html
+10756;Станок;Ленточнопильный станок CTMACH CT4028S;ctmach-ct4028s;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ct4028s.html
+10757;Станок;Комбинированный токарно-фрезерный станок CTMACH CT500;ctmach-ct500;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct500.html
+10758;Станок;Сверлильный станок CTMACH CT50E;ctmach-ct50e;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ct50e.html
+10759;Станок;Комбинированный токарно-фрезерный станок CTMACH CT520;ctmach-ct520;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct520.html
+10760;Станок;Шлифовальный станок CTMACH CT6025B;ctmach-ct6025b;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ct6025b.html
+10761;Станок;Расточной станок CTMACH CT7220B;ctmach-ct7220b;https://чпу-склад.рф/machines/rastochnoy-stanok-ctmach-ct7220b.html
+10762;Станок;Комбинированный токарно-фрезерный станок CTMACH CT750;ctmach-ct750;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct750.html
+10763;Станок;Комбинированный токарно-фрезерный станок CTMACH CT800;ctmach-ct800;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct800.html
+10764;Станок;Шлифовальный станок CTMACH CT9120A;ctmach-ct9120a;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ct9120a.html
+10765;Станок;Комбинированный токарно-фрезерный станок CTMACH CT915;ctmach-ct915;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ct915.html
+10766;Станок;Долбёжный станок CTMACH CTB5020;ctmach-ctb5020;https://чпу-склад.рф/machines/dolbezhniy-stanok-ctmach-ctb5020.html
+10767;Станок;Токарный станок CTMACH CTBD40;ctmach-ctbd40;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ctbd40.html
+10768;Станок;Ленточнопильный станок CTMACH CTBS115;ctmach-ctbs115;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs115.html
+10769;Станок;Ленточнопильный станок CTMACH CTBS150;ctmach-ctbs150;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs150.html
+10770;Станок;Ленточнопильный станок CTMACH CTBS260G;ctmach-ctbs260g;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs260g.html
+10771;Станок;"Ленточнопильный станок CTMACH CTBS712N 1,1 кВт";ctmach-ctbs712n-1-1-kvt;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs712n-1-1-kvt.html
+10772;Станок;Ленточнопильный станок CTMACH CTBS712N 750 Вт;ctmach-ctbs712n-750-vt;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs712n-750-vt.html
+10773;Станок;Ленточнопильный станок CTMACH CTBS712R;ctmach-ctbs712r;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctbs712r.html
+10774;Станок;Станок с ЧПУ CTMACH CTCNC45;ctmach-ctcnc45;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc45.html
+10775;Станок;Станок с ЧПУ CTMACH CTCNC45 Combo;ctmach-ctcnc45-combo;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc45-combo.html
+10776;Станок;Станок с ЧПУ CTMACH CTCNC600X;ctmach-ctcnc600x;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc600x.html
+10777;Станок;Станок с ЧПУ CTMACH CTCNC70X;ctmach-ctcnc70x;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc70x.html
+10778;Станок;Станок с ЧПУ CTMACH CTCNC71X;ctmach-ctcnc71x;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc71x.html
+10779;Станок;Комбинированный токарно-фрезерный станок CTMACH CTCX30;ctmach-ctcx30;https://чпу-склад.рф/machines/kombinirovanniy-tokarno-frezerniy-stanok-ctmach-ctcx30.html
+10780;Станок;Сверлильный станок CTMACH CTG16;ctmach-ctg16;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctg16.html
+10781;Станок;Фрезерный станок CTMACH CTGS20;ctmach-ctgs20;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctgs20.html
+10782;Станок;Фрезерный станок CTMACH CTGS35;ctmach-ctgs35;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctgs35.html
+10783;Станок;Шлифовальный станок CTMACH CTM115;ctmach-ctm115;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ctm115.html
+10784;Станок;Станок с ЧПУ CTMACH CK32L;ctmach-ck32l;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ck32l.html
+10785;Станок;Токарный станок CTMACH CT6236;ctmach-ct6236;https://чпу-склад.рф/machines/tokarniy-stanok-ctmach-ct6236.html
+10786;Станок;Станок с ЧПУ CTMACH CTCNC36C;ctmach-ctcnc36c;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc36c.html
+10787;Станок;Шлифовальный станок CTMACH CTMY1224;ctmach-ctmy1224;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ctmy1224.html
+10788;Станок;Шлифовальный станок CTMACH CTMY3270;ctmach-ctmy3270;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ctmy3270.html
+10789;Станок;Шлифовальный станок CTMACH CTPRS76;ctmach-ctprs76;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-ctprs76.html
+10790;Станок;Шлифовальный станок CTMACH CTS50;ctmach-cts50;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-cts50.html
+10791;Станок;Шлифовальный станок CTMACH CTS75;ctmach-cts75;https://чпу-склад.рф/machines/shlifovalniy-stanok-ctmach-cts75.html
+10792;Станок;Сверлильный станок CTMACH CTSK25;ctmach-ctsk25;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctsk25.html
+10793;Станок;Фрезерный станок CTMACH CTV21;ctmach-ctv21;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctv21.html
+10794;Станок;Фрезерный станок CTMACH CTV36;ctmach-ctv36;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctv36.html
+10795;Станок;Станок с ЧПУ CTMACH CTVMC420L;ctmach-ctvmc420l;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctvmc420l.html
+10796;Станок;Ленточнопильный станок CTMACH CTVS500;ctmach-ctvs500;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctvs500.html
+10797;Станок;Ленточнопильный станок CTMACH CTVS400;ctmach-ctvs400;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctvs400.html
+10798;Станок;Ленточнопильный станок CTMACH CTVS505;ctmach-ctvs505;https://чпу-склад.рф/machines/lentochnopilniy-stanok-ctmach-ctvs505.html
+10799;Станок;Станок с ЧПУ CTMACH CTX28;ctmach-ctx28;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctx28.html
+10800;Станок;Фрезерный станок CTMACH CTX6325;ctmach-ctx6325;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctx6325.html
+10801;Станок;Сверлильный станок CTMACH CTYB32;ctmach-ctyb32;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctyb32.html
+10802;Станок;Сверлильный станок CTMACH CTYB40;ctmach-ctyb40;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctyb40.html
+10803;Станок;Сверлильный станок CTMACH CTZ12ZD;ctmach-ctz12zd;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz12zd.html
+10804;Станок;Сверлильный станок CTMACH CTZ16;ctmach-ctz16;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz16.html
+10805;Станок;Сверлильный станок CTMACH CTZ16Q;ctmach-ctz16q;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz16q.html
+10806;Станок;Сверлильный станок CTMACH CTZ25;ctmach-ctz25;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz25.html
+10807;Станок;Сверлильный станок CTMACH CTZ25;ctmach-ctz25-2;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz25-2.html
+10808;Станок;Сверлильный станок CTMACH CTZ30;ctmach-ctz30;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz30.html
+10809;Станок;Сверлильный станок CTMACH CTZ35;ctmach-ctz35;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz35.html
+10810;Станок;Сверлильный станок CTMACH CTZ45;ctmach-ctz45;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz45.html
+10811;Станок;Сверлильный станок CTMACH CTZ50;ctmach-ctz50;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz50.html
+10812;Станок;Сверлильный станок CTMACH CTZ5025;ctmach-ctz5025;https://чпу-склад.рф/machines/sverlilniy-stanok-ctmach-ctz5025.html
+10813;Станок;Фрезерный станок CTMACH CTZD45;ctmach-ctzd45;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzd45.html
+10814;Станок;Фрезерный станок CTMACH CTZD45V;ctmach-ctzd45v;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzd45v.html
+10815;Станок;Фрезерный станок CTMACH CTZX1200;ctmach-ctzx1200;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx1200.html
+10816;Станок;Фрезерный станок CTMACH CTZX25;ctmach-ctzx25;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx25.html
+10817;Станок;Фрезерный станок CTMACH CTZX32;ctmach-ctzx32;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx32.html
+10818;Станок;Фрезерный станок CTMACH CTZX32/R8;ctmach-ctzx32-r8;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx32-r8.html
+10819;Станок;Фрезерный станок CTMACH CTZX40;ctmach-ctzx40;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx40.html
+10820;Станок;Фрезерный станок CTMACH CTZX40H;ctmach-ctzx40h;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx40h.html
+10821;Станок;Фрезерный станок CTMACH CTZX45;ctmach-ctzx45;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx45.html
+10822;Станок;Фрезерный станок CTMACH CTZX45/R8;ctmach-ctzx45-r8;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx45-r8.html
+10823;Станок;Фрезерный станок CTMACH CTZX45V;ctmach-ctzx45v;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx45v.html
+10824;Станок;Фрезерный станок CTMACH CTZX50;ctmach-ctzx50;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx50.html
+10825;Станок;Фрезерный станок CTMACH CTZX7550;ctmach-ctzx7550;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-ctzx7550.html
+10826;Станок;Станок с ЧПУ CTMACH CTMACH;ctmach-ctmach;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctmach.html
+10827;Станок;Станок с ЧПУ CTMACH HUMBIRD CNC GSK;ctmach-humbird-cnc-gsk;https://чпу-склад.рф/machines/stanok-chpu-ctmach-humbird-cnc-gsk.html
+10828;Станок;Станок с ЧПУ CTMACH HUMBIRD CNC;ctmach-humbird-cnc;https://чпу-склад.рф/machines/stanok-chpu-ctmach-humbird-cnc.html
+10829;Станок;Станок с ЧПУ CTMACH HUMBIRD CNC Desktop;ctmach-humbird-cnc-desktop;https://чпу-склад.рф/machines/stanok-chpu-ctmach-humbird-cnc-desktop.html
+10830;Станок;Станок с ЧПУ CTMACH LITTLE WASP CNC;ctmach-little-wasp-cnc;https://чпу-склад.рф/machines/stanok-chpu-ctmach-little-wasp-cnc.html
+10831;Станок;Станок с ЧПУ CTMACH CTCNC21C/CTCNC22X;ctmach-ctcnc21c-ctcnc22x;https://чпу-склад.рф/machines/stanok-chpu-ctmach-ctcnc21c-ctcnc22x.html
+10832;Станок;Станок с ЧПУ CTMACH Rubik's Cube CNC Mini;ctmach-rubik-s-cube-cnc-mini;https://чпу-склад.рф/machines/stanok-chpu-ctmach-rubik-s-cube-cnc-mini.html
+10833;Станок;Станок с ЧПУ CTMACH Rubik's Cube CNC Mini (tool magazine);ctmach-rubik-s-cube-cnc-mini-tool-magazine;https://чпу-склад.рф/machines/stanok-chpu-ctmach-rubik-s-cube-cnc-mini-tool-magazine.html
+10834;Станок;Фрезерный станок CTMACH WMD25V;ctmach-wmd25v;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-wmd25v.html
+10835;Станок;Фрезерный станок CTMACH WMD25V Plus;ctmach-wmd25v-plus;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-wmd25v-plus.html
+10836;Станок;Фрезерный станок CTMACH X25;ctmach-x25;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-x25.html
+10837;Станок;Фрезерный станок CTMACH X28;ctmach-x28;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-x28.html
+10838;Станок;Фрезерный станок CTMACH X30;ctmach-x30;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-x30.html
+10839;Станок;Фрезерный станок CTMACH X35;ctmach-x35;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-x35.html
+10840;Станок;Фрезерный станок CTMACH ZX13;ctmach-zx13;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-zx13.html
+10841;Станок;Фрезерный станок CTMACH ZX16;ctmach-zx16;https://чпу-склад.рф/machines/frezerniy-stanok-ctmach-zx16.html
 20001;Шпиндель;"Шпиндель Changsheng GDZ-80-1.5 80×213 1,5 кВт";cs-80-1.5-skf;https://чпу-склад.рф/spindles/changsheng-80-1-5kw-skf.html
 20002;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B 2.2 кВт;cs-80-2.2-7;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b.html
 20003;Шпиндель;Шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение) 2.2 кВт;cs-80-2.2-skf;https://чпу-склад.рф/spindles/changsheng-gdz-80-2-2b-skf.html
@@ -65,6 +307,9 @@
 20049;Шпиндель;"Шпиндель 3 кВт ER20 (водяное, длина 246 мм)";shpindel-100mm-3kw-er20-vodyanoe-246mm;https://чпу-склад.рф/spindles/shpindel-100mm-3kw-er20-vodyanoe-246mm.html
 20050;Шпиндель;"Шпиндель 1,5 кВт ER11 (квадратный, воздушное)";kvadratnyy-shpindel-80x73-1-5kw-er11-vozdushnoe;https://чпу-склад.рф/spindles/kvadratnyy-shpindel-80x73-1-5kw-er11-vozdushnoe.html
 20051;Шпиндель;"Шпиндель 7,5 кВт ER32 (квадратный, воздушное)";kvadratnyy-shpindel-120x103-7-5kw-er32-vozdushnoe;https://чпу-склад.рф/spindles/kvadratnyy-shpindel-120x103-7-5kw-er32-vozdushnoe.html
+20052;Шпиндель;"Шпиндель Lusintun серия X, Ø125 мм, ATC BT40 7,5 кВт";lusintun-atc-x125;https://чпу-склад.рф/spindles/lusintun-atc-x125-bt40-7-5kw.html
+20053;Шпиндель;"Шпиндель Lusintun серия X, Ø150 мм, ATC BT40 11 кВт";lusintun-atc-x150;https://чпу-склад.рф/spindles/lusintun-atc-x150-bt40-11kw.html
+20054;Шпиндель;"Шпиндель Lusintun серия X, Ø170 мм, ATC BT40 17 кВт";lusintun-atc-x170;https://чпу-склад.рф/spindles/lusintun-atc-x170-bt40-17kw.html
 30001;Товары;Комплект фрез для ЧПУ (10 шт);frezy-set;https://чпу-склад.рф/catalog/komplekt-frez-dlya-chpu-10-sht.html
 30002;Товары;Фреза спиральная 6 мм однозаходная;freza-6mm;https://чпу-склад.рф/catalog/freza-spiralnaya-6-mm-odnozakhodnaya.html
 30003;Товары;Линейные направляющие HGR15 комплект;guides-hgr15;https://чпу-склад.рф/catalog/lineynye-napravlyayushchie-hgr15-komplekt.html
@@ -182,7 +427,7 @@
 30142;Товары;"Реле 24 В, 2 канала, радиоуправление реверсивным ходом";hj-589647903886;https://чпу-склад.рф/products/rele-24-v-2-kanala-radiopupravlenie-reversivnym-khodom.html
 30143;Товары;"Ручной модуль: ШВП, рельса, маховик, крестовая схема";hj-591018219741;https://чпу-склад.рф/products/ruchnoy-modul-shvp-relsa-makhovik-krestovaya-skhema.html
 30144;Товары;Крестовый стол XY на ШВП с шаговыми двигателями;hj-592736344326;https://чпу-склад.рф/products/krestovyy-stol-xy-na-shvp-s-shagovymi-dvigatelyami.html
-30146;Товары;"Драйвер DM542M: 4,2 А, микрошаг 128, для 57 и 86";hj-593484053294;https://чпу-склад.рф/products/drayver-dm542m-4-2-a-mikroshag-128-dlya-57-i-86.html
+30146;Товары;Драйвер шагового двигателя DM542N / DM556 (DM556 с RS485);hj-593484053294;https://чпу-склад.рф/products/drayver-dm542m-4-2-a-mikroshag-128-dlya-57-i-86.html
 30147;Товары;"Драйвер DM430/DM442: 2 А, микрошаг 128, для 20–42";hj-593872987293;https://чпу-склад.рф/products/drayver-dm430-dm442-2-a-mikroshag-128-dlya-20-42.html
 30148;Товары;"Ременной модуль 45 мм: высокоскоростной, пылезащищённый, портальный";hj-594671135730;https://чпу-склад.рф/products/remennoy-modul-45-mm-vysokoskorostnoy-pylezashchishchennyy-portalnyy.html
 30149;Товары;"Муфта жёсткая (обжимная), алюминий, для валов ШВП и двигателя";hj-598845322813;https://чпу-склад.рф/products/mufta-zhestkaya-obzhimnaya-alyuminiy-dlya-valov-shvp-i-dvigatelya.html
@@ -191,14 +436,14 @@
 30152;Товары;"Ременной модуль: крестовый, XYZ-портал, для манипулятора";hj-604879565971;https://чпу-склад.рф/products/remennoy-modul-krestovyy-xyz-portal-dlya-manipulyatora.html
 30153;Товары;"Контроллер: одна ось, программируемый, для модулей и приводов";hj-605704877055;https://чпу-склад.рф/products/kontroller-odna-os-programmiruemyy-dlya-moduley-i-privodov.html
 30154;Товары;"Шкаф управления: 1–4 оси, готовый электрошкаф для модулей";hj-606005429941;https://чпу-склад.рф/products/shkaf-upravleniya-1-4-osi-gotovyy-elektroshkaf-dlya-moduley.html
-30155;Товары;Планетарный редуктор PL60 / PL80 для шаговых и серво двигателей;hj-606759014940;https://чпу-склад.рф/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovykh-i-servo-dvigateley.html
+30155;Товары;"Планетарный редуктор PL40–PL160 для серво- и шаговых двигателей, одно- и двухступенчатый";hj-606759014940;https://чпу-склад.рф/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovykh-i-servo-dvigateley.html
 30156;Товары;"Модуль: ШВП, две рельсы, возвратный ход, шаговый двигатель";hj-608511984519;https://чпу-склад.рф/products/modul-shvp-dve-relsy-vozvratnyy-khod-shagovyy-dvigatel.html
 30157;Товары;"Замкнутый шаговый двигатель 42: энкодер 1000 линий, драйвер";hj-609251943078;https://чпу-склад.рф/products/zamknutyy-shagovyy-dvigatel-42-enkoder-1000-liniy-drayver.html
 30158;Товары;"Ручной модуль: ШВП с правой и левой резьбой, маховик, крестовая схема";hj-611308758079;https://чпу-склад.рф/products/ruchnoy-modul-shvp-s-pravoy-i-levoy-rezboy-makhovik-krestovaya-skhema.html
 30159;Товары;Поворотный стол Y200RA60 с шаговым двигателем;hj-613718122169;https://чпу-склад.рф/products/povorotnyy-stol-y200ra60-s-shagovym-dvigatelem.html
 30160;Товары;"Модуль H150BDF: тяжёлый, ШВП, две рельсы, защита «меха»";hj-614016833321;https://чпу-склад.рф/products/modul-h150bdf-tyazhelyy-shvp-dve-relsy-zashchita-mekha.html
 30161;Товары;"Модуль с пылезащитой: ШВП, рельса, шаговый двигатель 57";hj-615284494589;https://чпу-склад.рф/products/modul-s-pylezashchitoy-shvp-relsa-shagovyy-dvigatel-57.html
-30162;Товары;"Планетарный редуктор 90° для двигателей 57, 86, 110";hj-623652383928;https://чпу-склад.рф/products/planetarnyy-reduktor-90-dlya-dvigateley-57-86-110.html
+30162;Товары;"Планетарный редуктор 90° для двигателей 57, 60, 80/86, 110: 1–3 ступени";hj-623652383928;https://чпу-склад.рф/products/planetarnyy-reduktor-90-dlya-dvigateley-57-86-110.html
 30163;Товары;"Модуль: ШВП, две рельсы, тяжёлый, пылезащита, рабочий стол";hj-630184657675;https://чпу-склад.рф/products/modul-shvp-dve-relsy-tyazhelyy-pylezashchita-rabochiy-stol.html
 30164;Товары;"Контроллер HJ35D (TC55): шаговые и серво, 1–4 оси, генератор импульсов";hj-632061297475;https://чпу-склад.рф/products/kontroller-hj35d-tc55-shagovye-i-servo-1-4-osi-generator-impulsov.html
 30165;Товары;"Модуль тяжёлый: полностью закрытый, ШВП, две рельсы";hj-634349629358;https://чпу-склад.рф/products/modul-tyazhelyy-polnostyu-zakrytyy-shvp-dve-relsy.html
@@ -287,7 +532,7 @@
 30253;Товары;"Кнопка LA38: Ø22 мм, самовозврат или фиксация, 1НО+1НЗ";hj-722056188002;https://чпу-склад.рф/products/knopka-la38-samovozvrat-ili-fiksaciya-22mm.html
 30254;Товары;"Модуль EMB: двухвальный ШВП, закрытый, ход 100–600 мм";hj-724751965380;https://чпу-склад.рф/products/modul-emb-dvuhvalovyy-shvp-polnozakrytyy.html
 30255;Товары;"Контроллер HJ65D: импульсный, с маховиком, 1–6 осей";hj-727843648948;https://чпу-склад.рф/products/kontroller-hj65d-impulsnyy-s-mahovikom-1-6-osey.html
-30256;Товары;"Контроллер автономный 3/4 оси для ЧПУ: шаговые и серво, с маховиком";hj-744824512704;https://чпу-склад.рф/products/kontroller-avtonomnyy-3-4-osi-cnc-s-mahovikom.html
+30256;Товары;"Контроллер автономный 3/4 оси для ЧПУ: шаговые и серво, с блоком питания или без";hj-744824512704;https://чпу-склад.рф/products/kontroller-avtonomnyy-3-4-osi-cnc-s-mahovikom.html
 30257;Товары;"Линейный двигатель на T-винте: 20/28/35/42/57/86, ход 100–300 мм";hj-799748348942;https://чпу-склад.рф/products/lineynyy-dvigatel-t-vint-20-28-35-42-57-86.html
 30258;Товары;"Линейный двигатель на ШВП: 20/28/35/42/57/86, ход 100–300 мм";hj-800377651102;https://чпу-склад.рф/products/lineynyy-dvigatel-shvp-20-28-35-42-57-86.html
 30259;Товары;"Контроллер TOPCNC M3C: сенсорный 7″, 1–6 осей, PLC-логика";hj-805515379841;https://чпу-склад.рф/products/kontroller-m3c-sensornyy-1-6-osey-plc.html
@@ -297,3 +542,53 @@
 30263;Товары;Драйвер шаговый EtherCAT / RS485 / CANopen: 28–110 мм;hj-891184461949;https://чпу-склад.рф/products/drayver-shagovyy-elektcat-rs485-canopen.html
 30264;Товары;"Модуль реечный: тяжёлый портальный, ширина 120–270 мм, ход до 4500 мм";hj-920483071052;https://чпу-склад.рф/products/modul-reechnyy-tyazhelyy-portalnyy-na-zakaz.html
 30265;Товары;"Датчик приближения TL-Q5MC: NPN, 24 В, кабель 1–5 м";hj-975505786564;https://чпу-склад.рф/products/datchik-priblizheniya-tl-q5mc-npn.html
+30300;Товары;Медный молоток 1 кг;ctmach-mednyy-molotok-1-kg;https://чпу-склад.рф/products/ctmach-mednyy-molotok-1-kg.html
+30301;Товары;Набор прижимов и шпилек 58 предметов;ctmach-nabor-prizhimov-i-shpilek-58-predmetov;https://чпу-склад.рф/products/ctmach-nabor-prizhimov-i-shpilek-58-predmetov.html
+30302;Товары;Резцедержатель американского типа;ctmach-reztsederzhatel-amerikanskogo-tipa;https://чпу-склад.рф/products/ctmach-reztsederzhatel-amerikanskogo-tipa.html
+30303;Товары;Оправка BT30;ctmach-opravka-bt30;https://чпу-склад.рф/products/ctmach-opravka-bt30.html
+30304;Товары;Центровочное сверло;ctmach-tsentrovochnoe-sverlo;https://чпу-склад.рф/products/ctmach-tsentrovochnoe-sverlo.html
+30305;Товары;Резец токарный с пластиной (ЧПУ);ctmach-rezets-tokarnyy-s-plastinoy-chpu;https://чпу-склад.рф/products/ctmach-rezets-tokarnyy-s-plastinoy-chpu.html
+30306;Товары;Цанговая оправка;ctmach-tsangovaya-opravka;https://чпу-склад.рф/products/ctmach-tsangovaya-opravka.html
+30307;Товары;Ступенчатое сверло из кобальтовой стали;ctmach-stupenchatoe-sverlo-iz-kobaltovoy-stali;https://чпу-склад.рф/products/ctmach-stupenchatoe-sverlo-iz-kobaltovoy-stali.html
+30308;Товары;Помпа охлаждения (СОЖ);ctmach-pompa-okhlazhdeniya-sozh;https://чпу-склад.рф/products/ctmach-pompa-okhlazhdeniya-sozh.html
+30309;Товары;Тумба-подставка для токарного станка CTMACH;ctmach-tumba-podstavka-dlya-tokarnogo-stanka-ctmach;https://чпу-склад.рф/products/ctmach-tumba-podstavka-dlya-tokarnogo-stanka-ctmach.html
+30310;Товары;Тумба-подставка для фрезерного станка CTMACH;ctmach-tumba-podstavka-dlya-frezernogo-stanka-ctmach;https://чпу-склад.рф/products/ctmach-tumba-podstavka-dlya-frezernogo-stanka-ctmach.html
+30311;Товары;Делительная головка;ctmach-delitelnaya-golovka;https://чпу-склад.рф/products/ctmach-delitelnaya-golovka.html
+30312;Товары;Сверлильный патрон;ctmach-sverlilnyy-patron;https://чпу-склад.рф/products/ctmach-sverlilnyy-patron.html
+30313;Товары;Набор цанговых патронов ER;ctmach-nabor-tsangovykh-patronov-er;https://чпу-склад.рф/products/ctmach-nabor-tsangovykh-patronov-er.html
+30314;Товары;Резцедержатель европейского типа;ctmach-reztsederzhatel-evropeyskogo-tipa;https://чпу-склад.рф/products/ctmach-reztsederzhatel-evropeyskogo-tipa.html
+30315;Товары;Торцевая фреза;ctmach-tortsevaya-freza;https://чпу-склад.рф/products/ctmach-tortsevaya-freza.html
+30316;Товары;Планшайба для токарного станка;ctmach-planshayba-dlya-tokarnogo-stanka;https://чпу-склад.рф/products/ctmach-planshayba-dlya-tokarnogo-stanka.html
+30317;Товары;Четырёхкулачковый патрон;ctmach-chetyrekhkulachkovyy-patron;https://чпу-склад.рф/products/ctmach-chetyrekhkulachkovyy-patron.html
+30318;Товары;Модульная фреза для зубчатых колёс;ctmach-modulnaya-freza-dlya-zubchatykh-koles;https://чпу-склад.рф/products/ctmach-modulnaya-freza-dlya-zubchatykh-koles.html
+30319;Товары;Коронка (кольцевое сверло);ctmach-koronka-koltsevoe-sverlo;https://чпу-склад.рф/products/ctmach-koronka-koltsevoe-sverlo.html
+30320;Товары;Накатной инструмент для токарного станка;ctmach-nakatnoy-instrument-dlya-tokarnogo-stanka;https://чпу-склад.рф/products/ctmach-nakatnoy-instrument-dlya-tokarnogo-stanka.html
+30321;Товары;Люнет для токарного станка;ctmach-lyunet-dlya-tokarnogo-stanka;https://чпу-склад.рф/products/ctmach-lyunet-dlya-tokarnogo-stanka.html
+30322;Товары;LED-светильник для станка;ctmach-led-svetilnik-dlya-stanka;https://чпу-склад.рф/products/ctmach-led-svetilnik-dlya-stanka.html
+30323;Товары;Магнитная стойка с индикатором;ctmach-magnitnaya-stoyka-s-indikatorom;https://чпу-склад.рф/products/ctmach-magnitnaya-stoyka-s-indikatorom.html
+30324;Товары;Фрезерная цанга;ctmach-frezernaya-tsanga;https://чпу-склад.рф/products/ctmach-frezernaya-tsanga.html
+30325;Товары;Расточная оправка для фрезерного станка;ctmach-rastochnaya-opravka-dlya-frezernogo-stanka;https://чпу-склад.рф/products/ctmach-rastochnaya-opravka-dlya-frezernogo-stanka.html
+30326;Товары;Кромкоискатель для фрезерного станка;ctmach-kromkoiskatel-dlya-frezernogo-stanka;https://чпу-склад.рф/products/ctmach-kromkoiskatel-dlya-frezernogo-stanka.html
+30327;Товары;Концевые фрезы для фрезерного станка;ctmach-kontsevye-frezy-dlya-frezernogo-stanka;https://чпу-склад.рф/products/ctmach-kontsevye-frezy-dlya-frezernogo-stanka.html
+30328;Товары;Цанга R8;ctmach-tsanga-r8;https://чпу-склад.рф/products/ctmach-tsanga-r8.html
+30329;Товары;Развёртка для фрезерного станка;ctmach-razvertka-dlya-frezernogo-stanka;https://чпу-склад.рф/products/ctmach-razvertka-dlya-frezernogo-stanka.html
+30330;Товары;Станочные тиски для фрезерного станка;ctmach-stanochnye-tiski-dlya-frezernogo-stanka;https://чпу-склад.рф/products/ctmach-stanochnye-tiski-dlya-frezernogo-stanka.html
+30331;Товары;Рабочий стол для фрезерного станка;ctmach-rabochiy-stol-dlya-frezernogo-stanka;https://чпу-склад.рф/products/ctmach-rabochiy-stol-dlya-frezernogo-stanka.html
+30332;Товары;Переходник патрона с конусом Морзе;ctmach-perekhodnik-patrona-s-konusom-morze;https://чпу-склад.рф/products/ctmach-perekhodnik-patrona-s-konusom-morze.html
+30333;Товары;Переходная втулка Морзе;ctmach-perekhodnaya-vtulka-morze;https://чпу-склад.рф/products/ctmach-perekhodnaya-vtulka-morze.html
+30334;Товары;Цифровая индикация осей (УЦИ);ctmach-tsifrovaya-indikatsiya-osey-utsi;https://чпу-склад.рф/products/ctmach-tsifrovaya-indikatsiya-osey-utsi.html
+30335;Товары;Торцевая фреза R8;ctmach-tortsevaya-freza-r8;https://чпу-склад.рф/products/ctmach-tortsevaya-freza-r8.html
+30336;Товары;Рашпиль;ctmach-rashpil;https://чпу-склад.рф/products/ctmach-rashpil.html
+30337;Товары;Вращающийся центр;ctmach-vrashchayushchiysya-tsentr;https://чпу-склад.рф/products/ctmach-vrashchayushchiysya-tsentr.html
+30338;Товары;Поворотный стол;ctmach-povorotnyy-stol;https://чпу-склад.рф/products/ctmach-povorotnyy-stol.html
+30339;Товары;Набор метчиков и плашек;ctmach-nabor-metchikov-i-plashek;https://чпу-склад.рф/products/ctmach-nabor-metchikov-i-plashek.html
+30340;Товары;Педаль для нарезания резьбы;ctmach-pedal-dlya-narezaniya-rezby;https://чпу-склад.рф/products/ctmach-pedal-dlya-narezaniya-rezby.html
+30341;Товары;Патрон для метчиков;ctmach-patron-dlya-metchikov;https://чпу-склад.рф/products/ctmach-patron-dlya-metchikov.html
+30342;Товары;Метчики;ctmach-metchiki;https://чпу-склад.рф/products/ctmach-metchiki.html
+30343;Товары;Спиральное сверло;ctmach-spiralnoe-sverlo;https://чпу-склад.рф/products/ctmach-spiralnoe-sverlo.html
+30344;Товары;Штангенциркуль;ctmach-shtangentsirkul;https://чпу-склад.рф/products/ctmach-shtangentsirkul.html
+30345;Товары;Резец для сварных швов;ctmach-rezets-dlya-svarnykh-shvov;https://чпу-склад.рф/products/ctmach-rezets-dlya-svarnykh-shvov.html
+30346;Товары;Резец из быстрорежущей стали;ctmach-rezets-iz-bystrorezhushchey-stali;https://чпу-склад.рф/products/ctmach-rezets-iz-bystrorezhushchey-stali.html
+30347;Товары;Патрон для токарного станка по дереву;ctmach-patron-dlya-tokarnogo-stanka-po-derevu;https://чпу-склад.рф/products/ctmach-patron-dlya-tokarnogo-stanka-po-derevu.html
+30348;Товары;Резец для точения дерева со сменной пластиной;ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy;https://чпу-склад.рф/products/ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy.html
+30349;Товары;Резец для точения дерева;ctmach-rezets-dlya-tocheniya-dereva;https://чпу-склад.рф/products/ctmach-rezets-dlya-tocheniya-dereva.html

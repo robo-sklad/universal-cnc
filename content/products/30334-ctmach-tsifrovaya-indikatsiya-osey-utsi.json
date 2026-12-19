@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-tsifrovaya-indikatsiya-osey-utsi",
+  "sku": "30334",
+  "slug": "ctmach-tsifrovaya-indikatsiya-osey-utsi",
+  "cat": "ctmach-tooling",
+  "title": "Цифровая индикация осей (УЦИ)",
+  "short": "Устройство цифровой индикации осей для позиционирования инструмента и контроля перемещений",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Устройство цифровой индикации осей для позиционирования инструмента и контроля перемещений.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-tsifrovaya-indikatsiya-osey-utsi/main.jpg",
+    "equipment-data/ctmach-tsifrovaya-indikatsiya-osey-utsi/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-tsifrovaya-indikatsiya-osey-utsi/main.jpg"
+}

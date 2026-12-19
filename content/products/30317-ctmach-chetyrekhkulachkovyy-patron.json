@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-chetyrekhkulachkovyy-patron",
+  "sku": "30317",
+  "slug": "ctmach-chetyrekhkulachkovyy-patron",
+  "cat": "ctmach-tooling",
+  "title": "Четырёхкулачковый патрон",
+  "short": "Четырёхкулачковый патрон для токарного станка: независимая установка кулачков, крепление несимметричных заготовок",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Четырёхкулачковый патрон для токарного станка: независимая установка кулачков, крепление несимметричных заготовок.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-chetyrekhkulachkovyy-patron/main.jpg",
+    "equipment-data/ctmach-chetyrekhkulachkovyy-patron/photo-2.jpg",
+    "equipment-data/ctmach-chetyrekhkulachkovyy-patron/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-chetyrekhkulachkovyy-patron/main.jpg"
+}

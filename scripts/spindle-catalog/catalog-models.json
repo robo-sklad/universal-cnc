@@ -1,0 +1,637 @@
+[
+  {
+    "code": "B100-3.2-1.2K-4-2/3",
+    "series": "B",
+    "power_kw": 3.2,
+    "torque_nm": 3.2,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": null,
+    "poles": 4,
+    "bearing_type_cn": "高精度角接触轴承",
+    "front_bearing": "7007*2",
+    "back_bearing": "7005",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "C100-3-2.4K-4-2/3",
+    "series": "C",
+    "power_kw": 3.0,
+    "torque_nm": 3.2,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7007*2",
+    "back_bearing": "7005",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "C100-3.5-2.4K-4-2/3",
+    "series": "C",
+    "power_kw": 3.5,
+    "torque_nm": 4.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7007*2",
+    "back_bearing": "7005",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "C100-3-1.8K-8-2/3",
+    "series": "C",
+    "power_kw": 3.0,
+    "torque_nm": 3.2,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7007*2",
+    "back_bearing": "7005",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "C100-3.5-1.8K-8-2/3",
+    "series": "C",
+    "power_kw": 3.5,
+    "torque_nm": 4.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7007*2",
+    "back_bearing": "7005",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "C125-5.5-2.4K-4-2/3",
+    "series": "C",
+    "power_kw": 5.5,
+    "torque_nm": 5.6,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "C125-7.5-2.4K-4-2/3",
+    "series": "C",
+    "power_kw": 7.5,
+    "torque_nm": 7.6,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "C125-5.5-1.8K-8-2/3",
+    "series": "C",
+    "power_kw": 5.5,
+    "torque_nm": 5.6,
+    "speed_rpm": 18000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "C125-7.5-1.8K-8-2/3",
+    "series": "C",
+    "power_kw": 7.5,
+    "torque_nm": 7.6,
+    "speed_rpm": 18000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "P100-3-2.4K-4-2/3",
+    "series": "P",
+    "power_kw": 3.0,
+    "torque_nm": 3.2,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7007*2",
+    "back_bearing": "7005",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "P100-3.5-2.4K-4-2/3",
+    "series": "P",
+    "power_kw": 3.5,
+    "torque_nm": 4.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7007*2",
+    "back_bearing": "7005",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "P100-3-1.8K-8-2/3",
+    "series": "P",
+    "power_kw": 3.0,
+    "torque_nm": 3.2,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7007*2",
+    "back_bearing": "7005",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "P100-3.5-1.8K-8-2/3",
+    "series": "P",
+    "power_kw": 3.5,
+    "torque_nm": 4.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7007*2",
+    "back_bearing": "7005",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "P125-5.5-2.4K-4-2/3",
+    "series": "P",
+    "power_kw": 5.5,
+    "torque_nm": 5.6,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "P125-7.5-2.4K-4-2/3",
+    "series": "P",
+    "power_kw": 7.5,
+    "torque_nm": 7.6,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "P125-5.5-1.8K-8-2/3",
+    "series": "P",
+    "power_kw": 5.5,
+    "torque_nm": 5.6,
+    "speed_rpm": 18000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "P125-7.5-1.8K-8-2/3",
+    "series": "P",
+    "power_kw": 7.5,
+    "torque_nm": 7.6,
+    "speed_rpm": 18000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT30",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "X125-7.5-1.5K-6-3",
+    "series": "X",
+    "power_kw": 7.5,
+    "torque_nm": 9.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      600,
+      12000
+    ],
+    "max_hz_rpm": [
+      750,
+      15000
+    ],
+    "poles": 6,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7010*2",
+    "back_bearing": "7007*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT40",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "X150-11-1.2K-8-3",
+    "series": "X",
+    "power_kw": 11.0,
+    "torque_nm": 15.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": null,
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7010*2",
+    "back_bearing": "7008*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT40",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "X170-17-1.2K-8-3",
+    "series": "X",
+    "power_kw": 17.0,
+    "torque_nm": 20.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": null,
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7010*3",
+    "back_bearing": "7008*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT40",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "S100-3-2.4K-4-2/3",
+    "series": "S",
+    "power_kw": 3.0,
+    "torque_nm": 3.2,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7005*2",
+    "lubrication": "Grease",
+    "tool_interface": "HSK 40E",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "S100-3.5-2.4K-4-2/3",
+    "series": "S",
+    "power_kw": 3.5,
+    "torque_nm": 4.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7005*2",
+    "lubrication": "Grease",
+    "tool_interface": "HSK 40E",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "S100-3-1.8K-8-2/3",
+    "series": "S",
+    "power_kw": 3.0,
+    "torque_nm": 3.2,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7005*2",
+    "lubrication": "Grease",
+    "tool_interface": "HSK 40E",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "S100-3.5-1.8K-8-2/3",
+    "series": "S",
+    "power_kw": 3.5,
+    "torque_nm": 4.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7005*2",
+    "lubrication": "Grease",
+    "tool_interface": "HSK 40E",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "S125-5.5-2.4K-4-2/3",
+    "series": "S",
+    "power_kw": 5.5,
+    "torque_nm": 5.6,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "HSK 40E",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "S125-7.5-2.4K-4-2/3",
+    "series": "S",
+    "power_kw": 7.5,
+    "torque_nm": 7.6,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      400,
+      12000
+    ],
+    "max_hz_rpm": [
+      800,
+      24000
+    ],
+    "poles": 4,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "HSK 40E",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "S125-5.5-1.8K-8-2/3",
+    "series": "S",
+    "power_kw": 5.5,
+    "torque_nm": 5.6,
+    "speed_rpm": 18000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "HSK 40E",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "S125-7.5-1.8K-8-2/3",
+    "series": "S",
+    "power_kw": 7.5,
+    "torque_nm": 7.6,
+    "speed_rpm": 18000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": [
+      1200,
+      18000
+    ],
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7008*2",
+    "back_bearing": "7006*2",
+    "lubrication": "Grease",
+    "tool_interface": "HSK 40E",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  }
+]

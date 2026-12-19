@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-pompa-okhlazhdeniya-sozh",
+  "sku": "30308",
+  "slug": "ctmach-pompa-okhlazhdeniya-sozh",
+  "cat": "ctmach-tooling",
+  "title": "Помпа охлаждения (СОЖ)",
+  "short": "Помпа подачи смазочно-охлаждающей жидкости для станка",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Помпа подачи смазочно-охлаждающей жидкости для станка. Погружной насос с патрубком.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-pompa-okhlazhdeniya-sozh/main.jpg",
+    "equipment-data/ctmach-pompa-okhlazhdeniya-sozh/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-pompa-okhlazhdeniya-sozh/main.jpg"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-povorotnyy-stol",
+  "sku": "30338",
+  "slug": "ctmach-povorotnyy-stol",
+  "cat": "ctmach-tooling",
+  "title": "Поворотный стол",
+  "short": "Поворотный стол для фрезерного станка: обработка по окружности и под углом",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Поворотный стол для фрезерного станка: обработка по окружности и под углом.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-povorotnyy-stol/main.jpg",
+    "equipment-data/ctmach-povorotnyy-stol/photo-2.jpg",
+    "equipment-data/ctmach-povorotnyy-stol/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-povorotnyy-stol/main.jpg"
+}

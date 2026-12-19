@@ -1,0 +1,19 @@
+{
+  "id": "ctmach-perekhodnik-patrona-s-konusom-morze",
+  "sku": "30332",
+  "slug": "ctmach-perekhodnik-patrona-s-konusom-morze",
+  "cat": "ctmach-tooling",
+  "title": "Переходник патрона с конусом Морзе",
+  "short": "Переходник для установки сверлильного патрона в шпиндель с конусом Морзе",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Переходник для установки сверлильного патрона в шпиндель с конусом Морзе.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-perekhodnik-patrona-s-konusom-morze/main.jpg",
+    "equipment-data/ctmach-perekhodnik-patrona-s-konusom-morze/photo-2.jpg"
+  ],
+  "img": "equipment-data/ctmach-perekhodnik-patrona-s-konusom-morze/main.jpg"
+}

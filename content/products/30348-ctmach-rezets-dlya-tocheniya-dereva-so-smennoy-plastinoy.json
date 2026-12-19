@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy",
+  "sku": "30348",
+  "slug": "ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy",
+  "cat": "ctmach-tooling",
+  "title": "Резец для точения дерева со сменной пластиной",
+  "short": "Токарный резец со сменной пластиной для обработки дерева",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Токарный резец со сменной пластиной для обработки дерева.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy/main.jpg",
+    "equipment-data/ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy/photo-2.jpg",
+    "equipment-data/ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-rezets-dlya-tocheniya-dereva-so-smennoy-plastinoy/main.jpg"
+}

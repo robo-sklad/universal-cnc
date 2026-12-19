@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-nabor-metchikov-i-plashek",
+  "sku": "30339",
+  "slug": "ctmach-nabor-metchikov-i-plashek",
+  "cat": "ctmach-tooling",
+  "title": "Набор метчиков и плашек",
+  "short": "Набор метчиков и плашек для нарезания метрической резьбы вручную",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Набор метчиков и плашек для нарезания метрической резьбы вручную.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-nabor-metchikov-i-plashek/main.jpg",
+    "equipment-data/ctmach-nabor-metchikov-i-plashek/photo-2.jpg",
+    "equipment-data/ctmach-nabor-metchikov-i-plashek/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-nabor-metchikov-i-plashek/main.jpg"
+}

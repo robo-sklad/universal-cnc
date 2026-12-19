@@ -26,6 +26,10 @@
       "Серия S, S125-5.5, S125-7.5"
     ],
     [
+      "Особенности серии",
+      "На базе серии P, смена инструмента HSK: для высокоскоростной и высокоточной обработки"
+    ],
+    [
       "Интерфейс инструмента",
       "HSK 40E"
     ],
@@ -46,14 +50,17 @@
       "Консистентная смазка"
     ],
     [
+      "Контроль зажима",
+      "Датчик зажима и разжима инструмента"
+    ],
+    [
       "Исполнения",
       "8 — см. таблицу исполнений"
     ]
   ],
   "photos": [
-    "/images/lusintun/lusintun-s125-photo-1.jpg",
-    "/images/lusintun/lusintun-s125-photo-2.jpg",
     "/images/lusintun/lusintun-s125-photo-3.jpg",
+    "/images/lusintun/lusintun-s125-photo-2.jpg",
     "/images/lusintun/lusintun-s125-photo-4.jpg"
   ],
   "description": [

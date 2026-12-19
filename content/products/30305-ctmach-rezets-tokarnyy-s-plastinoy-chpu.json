@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-rezets-tokarnyy-s-plastinoy-chpu",
+  "sku": "30305",
+  "slug": "ctmach-rezets-tokarnyy-s-plastinoy-chpu",
+  "cat": "ctmach-tooling",
+  "title": "Резец токарный с пластиной (ЧПУ)",
+  "short": "Токарный резец со сменной пластиной для станков с ЧПУ",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Токарный резец со сменной пластиной для станков с ЧПУ. Державка под стандартное крепление резцедержателя.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-rezets-tokarnyy-s-plastinoy-chpu/main.jpg",
+    "equipment-data/ctmach-rezets-tokarnyy-s-plastinoy-chpu/photo-2.jpg",
+    "equipment-data/ctmach-rezets-tokarnyy-s-plastinoy-chpu/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-rezets-tokarnyy-s-plastinoy-chpu/main.jpg"
+}

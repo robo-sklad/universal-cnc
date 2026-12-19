@@ -26,6 +26,10 @@
       "Серия B, B100-3.2"
     ],
     [
+      "Особенности серии",
+      "Базовая серия: угловые контактные подшипники класса P4, базовые функции пневматической смены инструмента"
+    ],
+    [
       "Интерфейс инструмента",
       "BT30"
     ],
@@ -46,14 +50,17 @@
       "Консистентная смазка"
     ],
     [
+      "Контроль зажима",
+      "Датчик зажима и разжима инструмента"
+    ],
+    [
       "Исполнения",
       "2 — см. таблицу исполнений"
     ]
   ],
   "photos": [
-    "/images/lusintun/lusintun-b100-photo-1.jpg",
-    "/images/lusintun/lusintun-b100-photo-2.jpg",
     "/images/lusintun/lusintun-b100-photo-3.jpg",
+    "/images/lusintun/lusintun-b100-photo-2.jpg",
     "/images/lusintun/lusintun-b100-photo-4.jpg"
   ],
   "description": [

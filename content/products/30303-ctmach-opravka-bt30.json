@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-opravka-bt30",
+  "sku": "30303",
+  "slug": "ctmach-opravka-bt30",
+  "cat": "ctmach-tooling",
+  "title": "Оправка BT30",
+  "short": "Оправка с хвостовиком BT30 для крепления патронов и фрез в шпинделе станка с ЧПУ",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Оправка с хвостовиком BT30 для крепления патронов и фрез в шпинделе станка с ЧПУ.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-opravka-bt30/main.jpg",
+    "equipment-data/ctmach-opravka-bt30/photo-2.jpg",
+    "equipment-data/ctmach-opravka-bt30/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-opravka-bt30/main.jpg"
+}

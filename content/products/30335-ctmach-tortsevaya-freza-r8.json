@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-tortsevaya-freza-r8",
+  "sku": "30335",
+  "slug": "ctmach-tortsevaya-freza-r8",
+  "cat": "ctmach-tooling",
+  "title": "Торцевая фреза R8",
+  "short": "Торцевая фреза с хвостовиком R8 для обработки плоскостей",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Торцевая фреза с хвостовиком R8 для обработки плоскостей.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-tortsevaya-freza-r8/main.jpg",
+    "equipment-data/ctmach-tortsevaya-freza-r8/photo-2.jpg",
+    "equipment-data/ctmach-tortsevaya-freza-r8/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-tortsevaya-freza-r8/main.jpg"
+}

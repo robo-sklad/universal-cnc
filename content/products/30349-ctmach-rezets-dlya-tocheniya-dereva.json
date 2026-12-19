@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-rezets-dlya-tocheniya-dereva",
+  "sku": "30349",
+  "slug": "ctmach-rezets-dlya-tocheniya-dereva",
+  "cat": "ctmach-tooling",
+  "title": "Резец для точения дерева",
+  "short": "Токарный резец для обработки деревянных заготовок",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Токарный резец для обработки деревянных заготовок.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-rezets-dlya-tocheniya-dereva/main.jpg",
+    "equipment-data/ctmach-rezets-dlya-tocheniya-dereva/photo-2.jpg",
+    "equipment-data/ctmach-rezets-dlya-tocheniya-dereva/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-rezets-dlya-tocheniya-dereva/main.jpg"
+}

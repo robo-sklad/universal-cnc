@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-reztsederzhatel-evropeyskogo-tipa",
+  "sku": "30314",
+  "slug": "ctmach-reztsederzhatel-evropeyskogo-tipa",
+  "cat": "ctmach-tooling",
+  "title": "Резцедержатель европейского типа",
+  "short": "Резцедержатель европейского типа для токарного станка",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Резцедержатель европейского типа для токарного станка. Установка на суппорт, крепление резца болтами.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-reztsederzhatel-evropeyskogo-tipa/main.jpg",
+    "equipment-data/ctmach-reztsederzhatel-evropeyskogo-tipa/photo-2.jpg",
+    "equipment-data/ctmach-reztsederzhatel-evropeyskogo-tipa/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-reztsederzhatel-evropeyskogo-tipa/main.jpg"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-patron-dlya-metchikov",
+  "sku": "30341",
+  "slug": "ctmach-patron-dlya-metchikov",
+  "cat": "ctmach-tooling",
+  "title": "Патрон для метчиков",
+  "short": "Патрон для метчиков с компенсацией осевого хода",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Патрон для метчиков с компенсацией осевого хода.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-patron-dlya-metchikov/main.jpg",
+    "equipment-data/ctmach-patron-dlya-metchikov/photo-2.jpg",
+    "equipment-data/ctmach-patron-dlya-metchikov/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-patron-dlya-metchikov/main.jpg"
+}

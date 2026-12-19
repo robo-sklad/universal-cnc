@@ -1,0 +1,20 @@
+{
+  "id": "ctmach-frezernaya-tsanga",
+  "sku": "30324",
+  "slug": "ctmach-frezernaya-tsanga",
+  "cat": "ctmach-tooling",
+  "title": "Фрезерная цанга",
+  "short": "Цанга для крепления концевых фрез с цилиндрическим хвостовиком",
+  "priceOnRequest": true,
+  "ruOnly": true,
+  "description": [
+    "Цанга для крепления концевых фрез с цилиндрическим хвостовиком.",
+    "Позиция поставляется как опция к станкам CTMACH. Совместимость с конкретной моделью станка уточняйте при заказе — присоединительные размеры у разных линеек отличаются."
+  ],
+  "photos": [
+    "equipment-data/ctmach-frezernaya-tsanga/main.jpg",
+    "equipment-data/ctmach-frezernaya-tsanga/photo-2.jpg",
+    "equipment-data/ctmach-frezernaya-tsanga/photo-3.jpg"
+  ],
+  "img": "equipment-data/ctmach-frezernaya-tsanga/main.jpg"
+}
