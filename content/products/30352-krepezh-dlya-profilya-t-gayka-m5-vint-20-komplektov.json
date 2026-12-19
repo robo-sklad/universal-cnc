@@ -5,8 +5,8 @@
   "cat": "mechanics",
   "title": "Крепёж для профиля: T-гайка M5 и винт M5×10, 20 комплектов",
   "short": "Подвижное соединение в пазу 6 мм: T-гайка M5 и винт M5×10, оцинкованная сталь. 20 комплектов в упаковке.",
-  "price": 0,
-  "priceOnRequest": true,
+  "price": 690,
+  "photos": ["images/products/krepezh-dlya-profilya-t-gayka-m5-vint-20-komplektov.jpg"],
   "ruOnly": true,
   "specs": [
     { "name": "Резьба", "value": "M5" },
