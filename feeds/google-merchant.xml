@@ -16706,5 +16706,591 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>blok-pitaniya-mdr</g:id>
+      <title>Блок питания MDR-60/20 на DIN-рейку</title>
+      <description>MDR питает контроллеры, реле и датчики в шкафу. Крепится на DIN-рейку и занимает мало места. Выходное напряжение регулируется, есть светодиодная индикация.</description>
+      <link>https://чпу-склад.рф/products/blok-pitaniya-mdr.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/blok-pitaniya-mdr.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1020 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>блок питания MDR</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>5 / 12 / 24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>15–60 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вход</g:attribute_name>
+        <g:attribute_value>85–264 В AC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтаж</g:attribute_name>
+        <g:attribute_value>DIN-рейка</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>blok-pitaniya-sw</g:id>
+      <title>Блок питания SW, 12–48 В</title>
+      <description>SW питает драйверы, светодиодные ленты и оборудование. Корпус с вентиляцией отводит тепло. Выходное напряжение регулируется в небольших пределах.</description>
+      <link>https://чпу-склад.рф/products/blok-pitaniya-sw.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/blok-pitaniya-sw.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>570 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>импульсный блок питания SW</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>12 / 24 / 36 / 48 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>5–40 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>перфорированный металл</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>transformator-toroidalnyy</g:id>
+      <title>Трансформатор тороидальный 1000 Вт, 60 В</title>
+      <description>Трансформатор даёт стабильное питание без электроники. Простая конструкция служит долго. Подходит для гибридных драйверов, которые принимают переменный ток.</description>
+      <link>https://чпу-склад.рф/products/transformator-toroidalnyy.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/transformator-toroidalnyy.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>6770 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>тороидальный трансформатор</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>1000 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>60 В AC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>драйверы шаговых двигателей</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>lampa-stanochnaya-led</g:id>
+      <title>Лампа станочная LED, IP67</title>
+      <description>Лампа освещает зону резания и не боится СОЖ. Корпус защищён от воды и масла. Светодиоды дают ровный свет без мерцания.</description>
+      <link>https://чпу-склад.рф/products/lampa-stanochnaya-led.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/lampa-stanochnaya-led.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1270 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>станочная LED-лампа</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>IP67, маслостойкая</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>220 В или 24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>220 / 400 / 620 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>nasos-membrannyy-bs6500</g:id>
+      <title>Насос мембранный BS6500, 12 В</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Насос подаёт воду или СОЖ без предварительной заливки. Мембрана не боится мелких частиц. Подходит для охлаждения шпинделя и промывки.</description>
+      <link>https://чпу-склад.рф/products/nasos-membrannyy-bs6500.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/nasos-membrannyy-bs6500.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1170 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>мембранный насос BS6500</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>12 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Режим</g:attribute_name>
+        <g:attribute_value>самовсасывающий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>СОЖ, вода, промывка</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>nasos-pogruzhnoi-yb3000</g:id>
+      <title>Насос погружной YB-3000, 75 Вт</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Погружной насос ставится в бак с СОЖ и подаёт жидкость к зоне резания. Работает тихо. Корпус устойчив к коррозии и кислотам.</description>
+      <link>https://чпу-склад.рф/products/nasos-pogruzhnoi-yb3000.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/nasos-pogruzhnoi-yb3000.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1460 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>погружной насос YB-3000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>75 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Производительность</g:attribute_name>
+        <g:attribute_value>2500 л/ч</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напор</g:attribute_name>
+        <g:attribute_value>до 2,5 м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>220–240 В, 50 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>okhlazhdenie-tumanom</g:id>
+      <title>Распылитель СОЖ BPV-3000</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Распылитель подаёт мелкую смесь воздуха и СОЖ прямо в зону резания. Расход жидкости небольшой. Латунное сопло и ручки не ржавеют, поток регулируется.</description>
+      <link>https://чпу-склад.рф/products/okhlazhdenie-tumanom.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/okhlazhdenie-tumanom.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>740 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>распылитель СОЖ BPV-3000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сопло</g:attribute_name>
+        <g:attribute_value>латунное, регулируемое</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подача</g:attribute_name>
+        <g:attribute_value>воздух и жидкость</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>магнитное или на кронштейне</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>fresa-wct-glubokaya</g:id>
+      <title>Фреза WCT для глубокой резьбы, D6</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Фреза снимает материал на глубину без чернового прохода. Два зуба дают чистый край. Подходит для дерева, пластика и мягких металлов.</description>
+      <link>https://чпу-склад.рф/products/fresa-wct-glubokaya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/fresa-wct-glubokaya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>610 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>фреза WCT для глубокой гравировки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>60 / 70 / 80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Радиус</g:attribute_name>
+        <g:attribute_value>R0,3 / R0,5 / R1,0 / R1,5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>твердый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>gayka-przhimnaya</g:id>
+      <title>Гайка прижимная для станочного крепления</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Гайка наворачивается на прижимной винт и прижимает планку к заготовке. Работает в паре с прижимной планкой и Т-гайкой.</description>
+      <link>https://чпу-склад.рф/products/gayka-przhimnaya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/gayka-przhimnaya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>100 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>прижимная гайка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M12 / M14 / M16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>прижим заготовки на столе</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>planka-przhimnaya</g:id>
+      <title>Планка прижимная станочная</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Планка прижимает заготовку через винт и гайку. Паз позволяет смещать точку прижима. Сталь выдерживает усилие затяжки.</description>
+      <link>https://чпу-склад.рф/products/planka-przhimnaya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/planka-przhimnaya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>330 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>прижимная планка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M12 / M16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>80 / 100 / 150 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>сталь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shtanga-przhimnaya</g:id>
+      <title>Штанга прижимная с резьбой</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Штанга вставляется в Т-паз и держит планку. Резьба по всей длине позволяет менять высоту. Работает с прижимной планкой и гайкой.</description>
+      <link>https://чпу-склад.рф/products/shtanga-przhimnaya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shtanga-przhimnaya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>80 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>прижимная штанга</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M12 / M14 / M16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>80–200 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>сталь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>gayka-t-obraznaya</g:id>
+      <title>Гайка Т-образная станочная</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Т-гайка вставляется в паз стола и держит прижимной винт. Не проворачивается при затяжке. Работает с прижимной штангой и планкой.</description>
+      <link>https://чпу-склад.рф/products/gayka-t-obraznaya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/gayka-t-obraznaya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>110 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>Т-образная гайка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M12 / M14 / M16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>Т-паз стола</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>сталь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>prizhim-plastik</g:id>
+      <title>Прижим пластиковый для заготовки</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Прижим держит заготовку и не повреждает фрезу при касании. Подходит для тонких деталей. Пластик не оставляет следов на обработанной поверхности.</description>
+      <link>https://чпу-склад.рф/products/prizhim-plastik.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/prizhim-plastik.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>150 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>пластиковый прижим заготовки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>пластик</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>винт и гайка</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>nabor-przhimov-t-paz</g:id>
+      <title>Набор прижимов для Т-паза, 58 предметов</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Набор закрывает типовые задачи крепления на фрезерном столе. В кейсе штанги, планки, гайки и Т-гайки. Стальные детали выдерживают усилие затяжки.</description>
+      <link>https://чпу-склад.рф/products/nabor-przhimov-t-paz.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/nabor-przhimov-t-paz.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>3330 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>набор прижимов для Т-паза</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба</g:attribute_name>
+        <g:attribute_value>M10 / M12 / M14 / M16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>58 предметов</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>сталь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>fresa-ls-tverdosplav</g:id>
+      <title>Фреза концевая твердосплавная LS, D6</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Фреза LS режет пазы и контуры. Твердый сплав держит кромку при высокой скорости. Подходит для универсальных работ на ЧПУ.</description>
+      <link>https://чпу-склад.рф/products/fresa-ls-tverdosplav.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/fresa-ls-tverdosplav.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>790 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>концевая фреза LS</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>6 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>50–80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>твердый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>металл, пластик, дерево</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>fresa-hssal</g:id>
+      <title>Фреза концевая HSSAL</title>
+      <description>Фреза для фрезерного станка с ЧПУ. HSSAL — недорогая фреза для мягкой стали и алюминия. Быстрорежущая сталь прощает ошибки в режиме. Подходит для ремонта и разовых работ.</description>
+      <link>https://чпу-склад.рф/products/fresa-hssal.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/fresa-hssal.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>200 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>концевая фреза HSSAL</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>6 / 8 / 12 / 14 / 18 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>быстрорежущая сталь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>мягкая сталь, алюминий, цветные металлы</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>paralleli-precision</g:id>
+      <title>Параллели шлифованные для тисков, 18 шт.</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Параллели поднимают заготовку над губками тисков на точную высоту. Шлифованные поверхности дают стабильную базу. Набор из 18 штук закрывает типовые высоты.</description>
+      <link>https://чпу-склад.рф/products/paralleli-precision.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/paralleli-precision.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>6240 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>параллели для тисков</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>18 предметов</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>150 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>шлифованная сталь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>sverla-stupenchatye</g:id>
+      <title>Сверла ступенчатые, наборы</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Одно ступенчатое сверло заменяет несколько обычных. Каждая ступень расширяет отверстие. Подходит для тонкого металла и пластика.</description>
+      <link>https://чпу-склад.рф/products/sverla-stupenchatye.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/sverla-stupenchatye.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>500 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>ступенчатое сверло</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>3 сверла</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>HSS</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>листовой металл, отверстия и фаски</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
