@@ -2092,7 +2092,12 @@ var MACHINES = [
   "short": "Фрезерно-гравировальный станок с ЧПУ: дерево, пластик, камень, цветные металлы — рабочее поле 1300 × 2500 мм",
   "priceOnRequest": true,
   "cat": "machines",
-  "img": "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/photo-1.jpg",
+  "img": "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/photo-1-v2.jpg",
+  "photos": [
+    "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/photo-1-v2.jpg",
+    "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/photo-2-v2.jpg",
+    "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/photo-3-v2.jpg"
+  ],
   "video": "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/video.mp4",
   "videoPoster": "equipment-data/universalnyy-frezernyy-stanok-jinghui-1325-3-kvt-derevo/video-poster.jpg",
   "videoNote": "Съёмка на производстве Jinghui: резка дерева, объёмная выборка, рельеф по камню.",
