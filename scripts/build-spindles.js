@@ -921,6 +921,22 @@ const CARD_EXTRA_CSS = `        .req-note { font-size: 0.9rem; color: #475569; m
         .faq summary { font-weight: 600; cursor: pointer; }
         .faq details p { margin: 10px 0 4px; }
 `;
+const CARD_VIDEO_CSS = `        .card-video video { width: 100%; max-width: 880px; display: block; border-radius: 10px; background: #000; }
+        .card-video .video-note { font-size: 0.9rem; color: #475569; margin: 8px 0 0; }
+`;
+function cardVideoHtml(m) {
+  if (!m.video) return '';
+  const src = photoSrc(m.video, '../');
+  const poster = m.videoPoster ? ` poster="${esc(photoSrc(m.videoPoster, '../'))}"` : '';
+  return `<div class="section card-video">
+        <h2>Видео работы</h2>
+        <video controls preload="none" playsinline${poster}>
+            <source src="${esc(src)}" type="video/mp4">
+            <a href="${esc(src)}">Скачать видео (MP4)</a>
+        </video>
+        ${m.videoNote ? `<p class="video-note">${esc(m.videoNote)}</p>` : ''}
+    </div>`;
+}
 function cardExtraHtml(m) {
   const out = [];
   for (const sec of (m.sections || [])) {
@@ -1266,7 +1282,7 @@ function cardPage(m, opt) {
   const specRows = opt.specRows + SI.originRowHtml(m);
   const description = (m.description && m.description.length ? m.description : [m.short])
     .map(p => `<p>${esc(p)}</p>`).join('\n        ');
-  const extraSections = cardExtraHtml(m);
+  const extraSections = cardVideoHtml(m) + cardExtraHtml(m);
   const reqMsg = `Здравствуйте. Прошу коммерческое предложение и счёт: ${m.title} (арт. ${m.sku}). Организация: ... Регион доставки: ... Количество: ...`;
   const reqWa = 'https://wa.me/79619910176?text=' + encodeURIComponent(reqMsg);
   const reqMail = 'mailto:stepmotoren@yandex.ru?subject=' + encodeURIComponent(`Запрос КП и счёта: ${m.title} (арт. ${m.sku})`) + '&body=' + encodeURIComponent(reqMsg.replace('. Организация', '.\n\nОрганизация').replace('. Регион', '\nРегион').replace('. Количество', '\nКоличество') + '\n');
@@ -1333,7 +1349,7 @@ function cardPage(m, opt) {
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
         .no-photo { padding: 40px 16px; color: #888; }
-${extraSections ? CARD_EXTRA_CSS : ''}${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}${opts ? OPTIONS_CSS : ''}    </style>
+${extraSections ? CARD_EXTRA_CSS : ''}${m.video ? CARD_VIDEO_CSS : ''}${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}${opts ? OPTIONS_CSS : ''}    </style>
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
     <script type="application/ld+json">${JSON.stringify(crumbs)}</script>${faqLd ? `\n    <script type="application/ld+json">${JSON.stringify(faqLd)}</script>` : ''}
 ${METRIKA}
