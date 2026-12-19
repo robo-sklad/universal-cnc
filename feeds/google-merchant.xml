@@ -17292,5 +17292,596 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>opravka-bt40-er</g:id>
+      <title>Оправка BT40 ER20/ER32</title>
+      <description>Оправка BT40 держит цангу ER и фрезу в шпинделе вертикального центра. Хвостовик с лыской фиксируется от проворота. Балансировка и закалка корпуса позволяют работать на высоких оборотах.</description>
+      <link>https://чпу-склад.рф/products/opravka-bt40-er.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/opravka-bt40-er.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>3080 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Оснастка и инструмент CTMACH</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>оправка BT40 ER</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конус</g:attribute_name>
+        <g:attribute_value>BT40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20 / ER32</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вылет</g:attribute_name>
+        <g:attribute_value>70 / 100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>закалённая сталь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ustroystvo-zatyazhki-bt40</g:id>
+      <title>Устройство затяжки оправок BT40</title>
+      <description>Приспособление держит оправку BT40 при затяжке гайки. Можно работать в горизонтальном и вертикальном положении. Корпус защищает оправку от повреждения и облегчает сборку.</description>
+      <link>https://чпу-склад.рф/products/ustroystvo-zatyazhki-bt40.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ustroystvo-zatyazhki-bt40.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2310 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Оснастка и инструмент CTMACH</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>устройство затяжки BT40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конус</g:attribute_name>
+        <g:attribute_value>BT40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Положение</g:attribute_name>
+        <g:attribute_value>горизонтальное и вертикальное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтаж</g:attribute_name>
+        <g:attribute_value>стол или верстак</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>pattron-bt40-apu</g:id>
+      <title>Патрон сверлильный BT40 APU</title>
+      <description>Патрон APU самозажимает сверло при вращении. Подходит для высокоскоростного сверления. Оправка BT40 ставится в шпиндель вертикального центра.</description>
+      <link>https://чпу-склад.рф/products/pattron-bt40-apu.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pattron-bt40-apu.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>5670 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Оснастка и инструмент CTMACH</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>сверлильный патрон BT40-APU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конус</g:attribute_name>
+        <g:attribute_value>BT40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Зажим</g:attribute_name>
+        <g:attribute_value>APU13 / APU16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вылет</g:attribute_name>
+        <g:attribute_value>110 / 120 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>opravka-nbt30-er32</g:id>
+      <title>Оправка NBT30-ER32 с цангой</title>
+      <description>NBT30 — вариант BT30 без боковых лысок для ATC на фрезерных порталах. Цанга ER32 держит хвостовик до 20 мм. В комплекте поводок и зажим для смены инструмента.</description>
+      <link>https://чпу-склад.рф/products/opravka-nbt30-er32.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/opravka-nbt30-er32.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2740 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Оснастка и инструмент CTMACH</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>оправка NBT30-ER32</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конус</g:attribute_name>
+        <g:attribute_value>NBT30, без лысок</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER32, до 20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>оправка, поводок, зажим</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>hvostovik-povodkovyy</g:id>
+      <title>Поводковый болт (pull stud) BT30/BT40</title>
+      <description>Pull stud соединяет оправку с механизмом зажима шпинделя. От него зависит удержание инструмента под нагрузкой. Закалённая сталь выдерживает усилие зажима и вибрацию.</description>
+      <link>https://чпу-склад.рф/products/hvostovik-povodkovyy.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/hvostovik-povodkovyy.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>290 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Оснастка и инструмент CTMACH</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>поводковый болт pull stud</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конус</g:attribute_name>
+        <g:attribute_value>BT30 / BT40</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>закалённая сталь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>derzhatel-plazmennyy-antipovrezhdenie</g:id>
+      <title>Держатель плазмотрона с защитой от удара</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Держатель удерживает плазмотрон и отклоняется при ударе о лист или стружку. Это спасает дорогой расходник. Компактная конструкция ставится на ось Z.</description>
+      <link>https://чпу-склад.рф/products/derzhatel-plazmennyy-antipovrezhdenie.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/derzhatel-plazmennyy-antipovrezhdenie.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>5800 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>антиколлизионный держатель плазмотрона</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>пассивная, от удара</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Реакция</g:attribute_name>
+        <g:attribute_value>немедленный отвод при столкновении</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтаж</g:attribute_name>
+        <g:attribute_value>на оси Z</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>podemnik-plazmotrona</g:id>
+      <title>Подъёмник плазмотрона для оси Z</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Подъёмник опускает и поднимает плазмотрон по команде контроллера. Держит заданную высоту реза. Редуктор с двигателем дают плавный ход без рывков.</description>
+      <link>https://чпу-склад.рф/products/podemnik-plazmotrona.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/podemnik-plazmotrona.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>17200 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>подъёмник плазмотрона</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод</g:attribute_name>
+        <g:attribute_value>DC-двигатель с редуктором</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ось</g:attribute_name>
+        <g:attribute_value>Z</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>плазменная и газовая резка</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>stanok-plazmennoy-rezki</g:id>
+      <title>Станок плазменной резки ЧПУ с THC</title>
+      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. Станок ведёт плазмотрон по программе и держит высоту через THC. Режет лист любого размера на направляющих. Подходит для плазменной и газовой резки.</description>
+      <link>https://чпу-склад.рф/products/stanok-plazmennoy-rezki.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/stanok-plazmennoy-rezki.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>236300 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Лазерные граверы и маркеры</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>станок плазменной резки ЧПУ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>ЧПУ с THC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочая зона</g:attribute_name>
+        <g:attribute_value>2500–12000 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резка</g:attribute_name>
+        <g:attribute_value>плазма и газ</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>rezak-plazmennyy-lgk</g:id>
+      <title>Резак плазменный LGK IGBT</title>
+      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. LGK режет сталь, нержавейку и алюминий плазмой. IGBT-инвертор даёт стабильную дугу. Серия подходит для ЧПУ-станков и ручной резки.</description>
+      <link>https://чпу-склад.рф/products/rezak-plazmennyy-lgk.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/rezak-plazmennyy-lgk.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>89800 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Лазерные граверы и маркеры</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>плазменный резак LGK IGBT</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>63 / 100 / 120 / 160 / 200 / 300 / 400 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>для ЧПУ и ручной резки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>plazmotron-p80</g:id>
+      <title>Плазмотрон P80 и расходники</title>
+      <description>Фреза для фрезерного станка с ЧПУ. P80 — распространённый плазмотрон для аппаратов до 100 А. Расходники меняются без инструмента. Сопла 1,1–1,7 мм подбираются под толщину металла.</description>
+      <link>https://чпу-склад.рф/products/plazmotron-p80.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/plazmotron-p80.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>60 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>плазмотрон P80</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>до 100 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Совместимость</g:attribute_name>
+        <g:attribute_value>LGK-63/100 и другие до 100 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>горелка, электроды, сопла, защита</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>plazmotron-yk100</g:id>
+      <title>Плазмотрон YK100 и расходники</title>
+      <description>Фреза для фрезерного станка с ЧПУ. YK100 — оригинальная горелка YIKUAI для аппаратов до 120 А. Детали взаимозаменяемы в пределах серии. Сопла 1,2–2,2 мм подбираются под толщину металла.</description>
+      <link>https://чпу-склад.рф/products/plazmotron-yk100.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/plazmotron-yk100.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>140 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>плазмотрон YK100</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>до 120 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Совместимость</g:attribute_name>
+        <g:attribute_value>LGK-100/120 и другие до 120 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>горелка, сопла, электрод, крышки</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>soplo-gazovoy-rezki</g:id>
+      <title>Сопло газовой резки G02/G03</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Сопло формирует подогревающее пламя и струю кислорода. Номер сопла определяет толщину металла. G02 — для ацетилена, G03 — для пропана.</description>
+      <link>https://чпу-склад.рф/products/soplo-gazovoy-rezki.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/soplo-gazovoy-rezki.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>390 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>сопло газовой резки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>G02 ацетилен / G03 пропан</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размеры</g:attribute_name>
+        <g:attribute_value>00–10</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>медь</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>gorelka-gazovoy-rezki</g:id>
+      <title>Горелка газовой резки прямая</title>
+      <description>Фреза для фрезерного станка с ЧПУ. Горелка ставится на портальный станок и режет лист кислородно-газовой смесью. Прямой корпус удобен для машинной резки. Для пропана нужно сопло G03, для ацетилена — G02.</description>
+      <link>https://чпу-склад.рф/products/gorelka-gazovoy-rezki.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/gorelka-gazovoy-rezki.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>16400 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>горелка газовой резки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтаж</g:attribute_name>
+        <g:attribute_value>на станок</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Газ</g:attribute_name>
+        <g:attribute_value>ацетилен или пропан</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сопло</g:attribute_name>
+        <g:attribute_value>G02 или G03, отдельно</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>pult-plazmennogo-chpu</g:id>
+      <title>Пульт для плазменного ЧПУ F1510/F1520</title>
+      <description>Контроллер ЧПУ (блок управления станком). Пульт позволяет управлять станком рядом с зоной резки. Кнопки дублируют основные функции контроллера. Подходит для настройки и ручного перемещения.</description>
+      <link>https://чпу-склад.рф/products/pult-plazmennogo-chpu.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pult-plazmennogo-chpu.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>12900 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>пульт для плазменного ЧПУ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>F1510-T / F1520-T</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Совместимость</g:attribute_name>
+        <g:attribute_value>F2100 / F2300 / F2500</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Связь</g:attribute_name>
+        <g:attribute_value>кабель</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kontroller-f2100b</g:id>
+      <title>Контроллер плазменного ЧПУ F2100B</title>
+      <description>Контроллер ЧПУ (блок управления станком). F2100B управляет двухосевым станком резки. На дисплее видно траекторию и параметры. Поддерживает плазму, лазер и газовую резку.</description>
+      <link>https://чпу-склад.рф/products/kontroller-f2100b.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontroller-f2100b.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>27300 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>контроллер F2100B</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дисплей</g:attribute_name>
+        <g:attribute_value>7″, 800×480, цветной</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Языки</g:attribute_name>
+        <g:attribute_value>русский и другие</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>плазма, лазер, газовая резка</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>thc-hp105</g:id>
+      <title>Контроллер ЧПУ высоты плазмотрона HP105</title>
+      <description>Контроллер ЧПУ (блок управления станком). HP105 измеряет напряжение дуги и поднимает или опускает плазмотрон. Расстояние до листа остаётся постоянным. Подходит для плазменных станков с DC-приводом оси Z.</description>
+      <link>https://чпу-склад.рф/products/thc-hp105.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/thc-hp105.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>19800 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>THC HP105</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Двигатель</g:attribute_name>
+        <g:attribute_value>DC, PWM, 1–2 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Скорость</g:attribute_name>
+        <g:attribute_value>до 3000 мм/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вход</g:attribute_name>
+        <g:attribute_value>1:1 или 50:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>IP64</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>ustroystvo-otscheta-es19</g:id>
+      <title>Устройство цифровой индикации ES-19, 1 ось</title>
+      <description>Контроллер ЧПУ (блок управления станком). ES-19 показывает положение оси на крупном дисплее. Шкала крепится на станок, головка считывает перемещение. Комплект включает дисплей, шкалу и кабель.</description>
+      <link>https://чпу-склад.рф/products/ustroystvo-otscheta-es19.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/ustroystvo-otscheta-es19.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>11700 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>DRO ES-19, 1 ось</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Разрешение</g:attribute_name>
+        <g:attribute_value>5 мкм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шкала</g:attribute_name>
+        <g:attribute_value>EW50–EW1000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Кабель</g:attribute_name>
+        <g:attribute_value>3 м</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>golovka-shkaly</g:id>
+      <title>Считывающая головка линейной шкалы</title>
+      <description>Контроллер ЧПУ (блок управления станком). Головка считывает риски шкалы и передаёт сигнал на дисплей. Меняется при износе или повреждении кабеля. Экранированный кабель защищает сигнал от помех.</description>
+      <link>https://чпу-склад.рф/products/golovka-shkaly.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/golovka-shkaly.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>2850 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>считывающая головка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>EW</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Кабель</g:attribute_name>
+        <g:attribute_value>3 м, экранированный</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Разъём</g:attribute_name>
+        <g:attribute_value>DB9</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
