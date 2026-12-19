@@ -14021,5 +14021,747 @@
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
+    <item>
+      <g:id>kontroller-nvem-ethernet</g:id>
+      <title>Контроллер NVEM Ethernet для Mach3, 3–6 осей</title>
+      <description>Контроллер ЧПУ (блок управления станком). NVEM связывает компьютер с драйверами станка по Ethernet. Сеть устойчивее к помехам, чем USB, и позволяет поставить контроллер в шкафу. Плата поддерживает Mach3 и ручной пульт MPG. Частота 300 кГц подходит для точных подач и высокого дробления.</description>
+      <link>https://чпу-склад.рф/products/kontroller-nvem-ethernet.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontroller-nvem-ethernet.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>7760 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>контроллер NVEM V5 Ethernet</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>3 / 4 / 6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>до 300 кГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Интерфейс</g:attribute_name>
+        <g:attribute_value>Ethernet</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Поддержка</g:attribute_name>
+        <g:attribute_value>Mach3, MPG</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24 В</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kontroller-usb-mach3-4axis</g:id>
+      <title>Контроллер USB Mach3, 4 оси</title>
+      <description>Контроллер ЧПУ (блок управления станком). Плата ставится между ноутбуком и драйверами шаговых двигателей. Mach3 управляет осями через USB. Изолированные входы и выходы защищают компьютер от помех. Аналоговый выход задаёт обороты шпинделя через VFD.</description>
+      <link>https://чпу-склад.рф/products/kontroller-usb-mach3-4axis.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kontroller-usb-mach3-4axis.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>970 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>USB-контроллер Mach3</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>до 4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>до 100 кГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Входы</g:attribute_name>
+        <g:attribute_value>4 изолированных</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходы</g:attribute_name>
+        <g:attribute_value>4 изолированных релейных</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>аналог 0–10 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24 В для внешних портов</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>mpg-makhovik</g:id>
+      <title>Маховик MPG OSBAO-80, 4 и 6 импульсов</title>
+      <description>Контроллер ЧПУ (блок управления станком). Маховик позволяет вручную перемещать оси и точно выставлять заготовку. Он выдаёт импульсы A/B, которые считает контроллер. Модель 4P даёт 4 импульса на оборот, 6P — 6. Выбор зависит от требуемой чувствительности.</description>
+      <link>https://чпу-склад.рф/products/mpg-makhovik.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/mpg-makhovik.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1940 RUB</g:price>
+      <g:mpn>OSBAO-80-100B-5E-4P / 6P</g:mpn>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>ручной генератор импульсов MPG</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>OSBAO-80-100B-5E-4P / 6P</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Импульсов на оборот</g:attribute_name>
+        <g:attribute_value>100</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>5 В</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>mpg6aa-pult</g:id>
+      <title>Пульт MPG6AA, 4 оси, аварийный стоп</title>
+      <description>Контроллер ЧПУ (блок управления станком). MPG6AA объединяет маховик, выбор оси и аварийный стоп в одном пульте. Он подключается к контроллеру и работает как выносной пульт. Пульт удобен при наладке: можно подвести инструмент, не трогая компьютер.</description>
+      <link>https://чпу-склад.рф/products/mpg6aa-pult.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/mpg6aa-pult.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>6390 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>пульт MPG6AA</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Оси</g:attribute_name>
+        <g:attribute_value>4</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>5–24 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Потребление</g:attribute_name>
+        <g:attribute_value>150 мА</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>до 10 кГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Функции</g:attribute_name>
+        <g:attribute_value>маховик, выбор оси, аварийный стоп</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>pylesbornik-dc</g:id>
+      <title>Пылесборник для шпинделя DC-75–DC-100</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Пылесборник охватывает шпиндель и собирает стружку в зоне фрезы. Щётка прилегает к заготовке и не даёт пыли разлетаться. Корпус из ABS устойчив к ударам и температуре. Щётку можно заменить.</description>
+      <link>https://чпу-склад.рф/products/pylesbornik-dc.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pylesbornik-dc.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1370 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>пылесборник DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр шпинделя</g:attribute_name>
+        <g:attribute_value>75 / 80 / 85 / 90 / 100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>ABS-пластик</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Щётка</g:attribute_name>
+        <g:attribute_value>сменная</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shchetka-pylesbornika</g:id>
+      <title>Щётка пылесборника, 100 см</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Лента вставляется в паз пылесборника и образует мягкую юбку вокруг фрезы. Ворс пропускает воздух, но задерживает стружку. Ленту можно отрезать под нужный периметр и заменить без замены корпуса.</description>
+      <link>https://чпу-склад.рф/products/shchetka-pylesbornika.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shchetka-pylesbornika.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>380 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>щёточная лента для пылесборника</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>100 см</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина ворса</g:attribute_name>
+        <g:attribute_value>70 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>нейлон</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>pylesbornik-v1</g:id>
+      <title>Пылесборник V1 для шпинделя 70–100 мм</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. V1 — улучшенная версия пылесборника с более сильным всасыванием и удобной заменой фрезы. Нейлоновый корпус прочнее ABS. Щётка охватывает зону резания и собирает стружку в шланг пылесоса.</description>
+      <link>https://чпу-склад.рф/products/pylesbornik-v1.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/pylesbornik-v1.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1560 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>пылесборник V1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр шпинделя</g:attribute_name>
+        <g:attribute_value>70 / 75 / 80 / 85 / 90 / 100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>нейлон</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Щётка</g:attribute_name>
+        <g:attribute_value>сменная</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>canga-er-lc</g:id>
+      <title>Цанга ER LC, ER11–ER32</title>
+      <description>Цанга ER зажимает хвостовик фрезы в гайке шпинделя. Закалённая сталь держит усилие зажима и не теряет упругость. Серия LC — бюджетный вариант для обычных фрезерных работ. Для тяжёлого режима выбирайте цанги класса точности выше.</description>
+      <link>https://чпу-склад.рф/products/canga-er-lc.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/canga-er-lc.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>120 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Оснастка и инструмент CTMACH</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>цанга ER, серия LC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>ER11 / ER16 / ER20 / ER25 / ER32</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>3 / 6 / 8 / 10 / 12 / 16 / 20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>легированная пружинная сталь, закалка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>фрезерование, сверление, развёртывание</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shlang-okhlazhdeniya-shpindelya</g:id>
+      <title>Шланг охлаждения шпинделя POE, 8×5 мм</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Шланг соединяет шпиндель с насосом и радиатором. Гибкий материал не трескается при изгибе и не выделяет пластификаторы. Внутренний диаметр 5 мм даёт достаточный поток для шпинделей 1,5–3 кВт.</description>
+      <link>https://чпу-склад.рф/products/shlang-okhlazhdeniya-shpindelya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shlang-okhlazhdeniya-shpindelya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>90 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шланг POE для охлаждения шпинделя</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Наружный диаметр</g:attribute_name>
+        <g:attribute_value>8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Внутренний диаметр</g:attribute_name>
+        <g:attribute_value>5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>полиолефиновый эластомер</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>kronshteyn-shpindelya</g:id>
+      <title>Кронштейн шпинделя 80 и 100 мм</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кронштейн охватывает шпиндель по всей окружности и крепит его к оси Z. Литая стенка гасит вибрацию. Внутреннее отверстие обработано на станке, поэтому шпиндель садится по всей поверхности.</description>
+      <link>https://чпу-склад.рф/products/kronshteyn-shpindelya.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/kronshteyn-shpindelya.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>1330 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>кронштейн шпинделя</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>80 / 100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>литой алюминий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>четыре винта в основании</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shpindel-atc-30</g:id>
+      <title>Шпиндель ATC 3,0 кВт BT30, 220/380 В</title>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. ATC-шпиндель меняет инструмент пневматикой без участия оператора. Корпус 100 мм и BT30 дают жёсткость для фрезеровки алюминия и пластика. Жидкостное охлаждение держит температуру при длительной работе. Номинальные обороты 12000, максимальные 24000.</description>
+      <link>https://чпу-склад.рф/products/shpindel-atc-30.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shpindel-atc-30.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>98200 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шпиндель ATC BT30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>3,0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220 / 380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>12000 номинал, до 24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>жидкостное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Смена инструмента</g:attribute_name>
+        <g:attribute_value>пневматическая, BT30</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>chastotnik-folinn-h110</g:id>
+      <title>Частотный преобразователь (частотник) Folinn H110 для шпинделя ЧПУ, 2,2–11 кВт</title>
+      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. H110 — компактный векторный преобразователь для шпинделей. Он держит момент на низких оборотах и позволяет задавать несколько скоростей. Выход до 1000 Гц подходит для высокоскоростных шпинделей с частотой 400 или 800 Гц.</description>
+      <link>https://чпу-склад.рф/products/chastotnik-folinn-h110.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/chastotnik-folinn-h110.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>10700 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Частотные преобразователи</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>частотный преобразователь Folinn H110</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2,2 / 3,7 / 4,0 / 5,5 / 7,5 / 11,0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220 / 380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>до 1000 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>векторное, многоступенчатое</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shpindel-gdl60-6kw</g:id>
+      <title>Шпиндель GDL60-30-24Z, 6 кВт, ISO30</title>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. GDL60 — шестикиловаттный ATC-шпиндель с воздушным охлаждением. Он держит высокую мощность на высоких оборотах и не требует воды. Патрон ISO30 с цангой ER32 принимает стандартный инструмент. Пневматическая смена работает при давлении 6 бар.</description>
+      <link>https://чпу-склад.рф/products/shpindel-gdl60-6kw.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shpindel-gdl60-6kw.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>168900 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шпиндель ATC GDL60-30-24Z</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>6,0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>12,5 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Момент</g:attribute_name>
+        <g:attribute_value>2,38 Н·м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>12000–24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Патрон</g:attribute_name>
+        <g:attribute_value>ISO30 (ER32)</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shpindel-gdl70-9kw</g:id>
+      <title>Шпиндель GDL70-24Z-9, 9 кВт, ISO30</title>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. GDL70 на 9 кВт — тяжёлый шпиндель для непрерывной обработки дерева, алюминия и пластика. Воздушное охлаждение упрощает обвязку. Быстрая пневматическая смена ISO30 сокращает время переналадки. Шпиндель рассчитан на длительную работу под нагрузкой.</description>
+      <link>https://чпу-склад.рф/products/shpindel-gdl70-9kw.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shpindel-gdl70-9kw.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>185800 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шпиндель ATC GDL70-24Z-9</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>9,0 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>до 24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Патрон</g:attribute_name>
+        <g:attribute_value>ISO30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Смена инструмента</g:attribute_name>
+        <g:attribute_value>пневматическая, быстрая</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shpindel-gdl80-atc</g:id>
+      <title>Шпиндель GDL80 ATC, 1,5 и 2,2 кВт, ISO20</title>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. GDL80 — компактный ATC-шпиндель для лёгкой обработки. Водяное охлаждение держит температуру при длительной работе. ISO20 и пневматическая смена позволяют автоматизировать смену инструмента на небольших порталах.</description>
+      <link>https://чпу-склад.рф/products/shpindel-gdl80-atc.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shpindel-gdl80-atc.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>176000 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шпиндель ATC GDL80-20-24Z</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>1,5 / 2,2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>до 24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>водяное, 3–6 л/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Патрон</g:attribute_name>
+        <g:attribute_value>ISO20, ER16/ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес</g:attribute_name>
+        <g:attribute_value>8 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shpindel-gdz-atc-45</g:id>
+      <title>Шпиндель GDZ-ATC 4,5 кВт, ISO30, 220/380 В</title>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. GDZ-ATC 4,5 кВт — воздушный ATC-шпиндель с ISO30. Он даёт высокий момент на средних оборотах и подходит для алюминия, дерева и пластика. Пневматическая смена инструмента работает при 6 бар. Корпус рассчитан на длительную нагрузку.</description>
+      <link>https://чпу-склад.рф/products/shpindel-gdz-atc-45.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shpindel-gdz-atc-45.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>184800 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шпиндель ATC GDZ120X103-4.5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>4,5 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220 / 380 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>10,7 / 9 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Момент</g:attribute_name>
+        <g:attribute_value>3,6 Н·м при 12000 об/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>12000–24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Патрон</g:attribute_name>
+        <g:attribute_value>ISO30 (ER32)</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shpindel-gdz80-22-vozdushnyy</g:id>
+      <title>Шпиндель GDZ80x73, 2,2 кВт, ER20, воздушный</title>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. GDZ80x73 — воздушный шпиндель для фрезеровки и гравировки. Вентилятор внутри корпуса охлаждает двигатель без воды. Цанга ER20 принимает хвостовики до 13 мм. Шпиндель подходит для дерева, пластика и мягких металлов.</description>
+      <link>https://чпу-склад.рф/products/shpindel-gdz80-22-vozdushnyy.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shpindel-gdz80-22-vozdushnyy.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>10700 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шпиндель GDZ80X73-2.2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2,2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>до 24000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_value>80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>shpindel-vodyanoy-22</g:id>
+      <title>Шпиндель водоохлаждаемый 2,2 кВт, ER20</title>
+      <description>Шаговый двигатель с энкодером и драйвером замкнутого контура для станка ЧПУ. Водоохлаждаемый шпиндель работает тише воздушного и лучше держит температуру при длительной нагрузке. Корпус 80 мм, цанга ER20. Минимальные обороты 5000: на меньшей скорости насос не обеспечивает достаточный поток.</description>
+      <link>https://чпу-склад.рф/products/shpindel-vodyanoy-22.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/shpindel-vodyanoy-22.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>14600 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Сервоприводы и шаговые с обратной связью</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>шпиндель GDZ-80-2.2B</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность</g:attribute_name>
+        <g:attribute_value>2,2 кВт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Напряжение</g:attribute_name>
+        <g:attribute_value>220 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_value>8,5 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_value>400 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Обороты</g:attribute_name>
+        <g:attribute_value>до 24000, минимум 5000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>водяное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цанга</g:attribute_name>
+        <g:attribute_value>ER20, 1–13 мм</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
   </channel>
 </rss>
