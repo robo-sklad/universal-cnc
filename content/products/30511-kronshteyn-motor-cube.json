@@ -1,0 +1,74 @@
+{
+  "id": "kronshteyn-motor-cube",
+  "sku": "30511",
+  "slug": "kronshteyn-motor-cube",
+  "cat": "mechanics",
+  "title": "Кронштейн Motor Cube для NEMA23 и NEMA34",
+  "short": "Усиленный алюминиевый кронштейн-куб для шагового двигателя.",
+  "photos": [
+    "images/products/kronshteyn-motor-cube.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Тип",
+      "value": "кронштейн Motor Cube"
+    },
+    {
+      "name": "Типоразмер",
+      "value": "NEMA23 / NEMA34"
+    },
+    {
+      "name": "Материал",
+      "value": "алюминий, усиленный"
+    },
+    {
+      "name": "Крепление",
+      "value": "четыре винта"
+    },
+    {
+      "name": "Наличие",
+      "value": "под заказ, срок уточняем при заказе"
+    }
+  ],
+  "description": [
+    "Куб охватывает двигатель с четырёх сторон и крепит его к плите. Усиленная конструкция снижает вибрацию.",
+    "Подходит для NEMA23 и NEMA34 в осях с ремнём или винтом."
+  ],
+  "sections": [
+    {
+      "id": "podbor",
+      "title": "Подбор и установка",
+      "paragraphs": [
+        "DB57 — для NEMA23, DB86 — для NEMA34. Проверьте посадочные размеры двигателя.",
+        "Закрепите двигатель в кубе, затем куб на раме. Проверьте соосность вала."
+      ]
+    }
+  ],
+  "options": {
+    "groups": [
+      {
+        "key": "v",
+        "name": "Исполнение",
+        "values": [
+          {
+            "id": "db57",
+            "label": "DB57 — NEMA23",
+            "summary": "NEMA23"
+          },
+          {
+            "id": "db86",
+            "label": "DB86 — NEMA34",
+            "summary": "NEMA34"
+          }
+        ]
+      }
+    ],
+    "prices": {
+      "db57": 780,
+      "db86": 1070
+    }
+  },
+  "_price": 8.69,
+  "price": 780,
+  "ruOnly": true
+}
