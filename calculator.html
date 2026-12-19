@@ -569,6 +569,18 @@
 
   checkSpindle();
   checkDriver();
+
+  // ?sku=20001 — открыть проверку совместимости с шпинделем из карточки
+  var wantSku = new URLSearchParams(location.search).get('sku');
+  if (wantSku) {
+    var hit = LIST.filter(function (x) { return String(x.sku) === String(wantSku).trim(); })[0];
+    if (hit) {
+      sel.value = hit.id;
+      sel.dispatchEvent(new Event('change'));
+    }
+    var box = document.getElementById('sovmestimost');
+    if (box) setTimeout(function () { box.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50);
+  }
 })();
 </script>
 </body>
