@@ -388,6 +388,69 @@
     "monitoring_en": "Claw"
   },
   {
+    "code": "X125-7.5-1.5K-6-3",
+    "series": "X",
+    "power_kw": 7.5,
+    "torque_nm": 9.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      600,
+      12000
+    ],
+    "max_hz_rpm": [
+      750,
+      15000
+    ],
+    "poles": 6,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7010*2",
+    "back_bearing": "7007*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT40",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "X150-11-1.2K-8-3",
+    "series": "X",
+    "power_kw": 11.0,
+    "torque_nm": 15.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": null,
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7010*2",
+    "back_bearing": "7008*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT40",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
+    "code": "X170-17-1.2K-8-3",
+    "series": "X",
+    "power_kw": 17.0,
+    "torque_nm": 20.0,
+    "speed_rpm": 12000,
+    "rated_hz_rpm": [
+      800,
+      12000
+    ],
+    "max_hz_rpm": null,
+    "poles": 8,
+    "bearing_type_cn": "高精度陶瓷球轴承",
+    "front_bearing": "7010*3",
+    "back_bearing": "7008*2",
+    "lubrication": "Grease",
+    "tool_interface": "BT40",
+    "monitoring_cn": "拉爪夹紧/松开",
+    "monitoring_en": "Claw"
+  },
+  {
     "code": "S100-3-2.4K-4-2/3",
     "series": "S",
     "power_kw": 3.0,

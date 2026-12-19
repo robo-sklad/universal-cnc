@@ -308,7 +308,10 @@
     "Скорость ленты": "Belt speed",
     "Макс. размер обработки": "Max. grinding size",
     "Макс. длина обработки": "Max. grinding length",
-    "Диаметр колонны": "Column diameter"
+    "Диаметр колонны": "Column diameter",
+    "Особенности серии": "Series features",
+    "Контроль зажима": "Clamp monitoring",
+    "Исполнение": "Version"
   },
   "glossary": {
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
@@ -688,7 +691,22 @@
     "Шлифовальный станок": "Grinding machine",
     "Долбёжный станок": "Slotting machine",
     "Расточной станок": "Boring machine",
-    "Комбинированный токарно-фрезерный станок": "Combination lathe-mill"
+    "Комбинированный токарно-фрезерный станок": "Combination lathe-mill",
+    "800 Гц (номинальная)": "800 Hz (rated)",
+    "600 Гц (номинальная); максимальная 750 Гц (15 000 об/мин)": "600 Hz (rated); maximum 750 Hz (15,000 rpm)",
+    "Трёхфазный, 6-полюсный": "Three-phase, 6-pole",
+    "Трёхфазный, 8-полюсный": "Three-phase, 8-pole",
+    "Высокоточные керамические шариковые: 7010 — 2 шт., 7007 — 2 шт.": "High-precision ceramic ball bearings: 7010 — 2 pcs, 7007 — 2 pcs",
+    "Высокоточные керамические шариковые: 7010 — 2 шт., 7008 — 2 шт.": "High-precision ceramic ball bearings: 7010 — 2 pcs, 7008 — 2 pcs",
+    "Высокоточные керамические шариковые: 7010 — 3 шт., 7008 — 2 шт.": "High-precision ceramic ball bearings: 7010 — 3 pcs, 7008 — 2 pcs",
+    "Датчик зажима и разжима инструмента": "Tool clamp/unclamp sensor",
+    "Серия X, X125": "Series X, X125",
+    "Серия X, X150": "Series X, X150",
+    "Серия X, X170": "Series X, X170",
+    "Базовая серия: угловые контактные подшипники класса P4, базовые функции пневматической смены инструмента": "Basic series: P4 angular contact bearings, basic functions of pneumatic tool change",
+    "Самая массовая серия: высокоточные гибридные подшипники": "The most widely used series: high-precision hybrid bearings",
+    "Повышенная жёсткость и улучшенное охлаждение по сравнению с серией C": "Higher rigidity and improved cooling compared to series C",
+    "На базе серии P, смена инструмента HSK: для высокоскоростной и высокоточной обработки": "Based on series P with HSK tool change: for high-speed and high-precision machining"
   },
   "units": {
     "об/мин": "rpm",
