@@ -6,6 +6,7 @@
  *   1) spindles/<slug>.html — отдельная SEO-страница каждого шпинделя;
  *   1б) machines/<slug>.html — простые карточки станков из data/catalog.js → MACHINES;
  *   1в) products/<slug>.html — карточки товаров из data/products.js → PRODUCTS (лазеры, частотники, приводы и т.д.);
+ *   1д) equipment/zakupka-do-300-tys-pp-1875.html — памятка о закупке оборудования до 300 000 ₽;
  *   2) список всех шпинделей на spindle-changsheng.html (между маркерами SPINDLES:START/END);
  *   3) записи spindle-changsheng.html и spindles/*.html в sitemap.xml (между маркерами spindles:start/end);
  *   4) docs/articles.csv — таблица артикулов всех товаров (data/spindles.js + data/catalog.js).
@@ -1309,6 +1310,13 @@ function cardSeo(m, opt, onReq, minPrice, maxPrice, variants) {
   return { title, desc };
 }
 
+function b2gMachineNote(m, opt) {
+  if (!opt || opt.dir !== 'machines') return '';
+  const price = Number(m && m.price);
+  if (!(price > 0 && price <= 300000)) return '';
+  return `<p class="b2g-note">Для госзаказчиков (44-ФЗ / 223-ФЗ): стоимость до 300 000 ₽ соответствует условиям п. 5 ПП РФ № 1875 — <a href="../equipment/zakupka-do-300-tys-pp-1875.html">памятка по оформлению</a>.</p>`;
+}
+
 function cardRelatedHtml(m, opt) {
   const links = [];
   if (opt.dir === 'machines' || isAubo(m) || m.cat === 'robots' || m.cat === 'robocells') {
@@ -1457,11 +1465,12 @@ ${opts ? `    <nav class="breadcrumbs" aria-label="Навигация"><a href="
             <h1 class="tb-title">${esc(m.title)}</h1>
             ${m.short && m.short !== m.title ? `<p class="tb-short">${esc(m.short)}</p>` : ''}
             ${skuLine(m.sku)}
-            <div class="tb-pricebox">
+                <div class="tb-pricebox">
                 <div class="machine-price" data-opt-price data-from="от ${fmtRubNb(m.price)}">от ${fmtRubNb(m.price)}</div>
                 <div class="tb-price-note" data-opt-pricenote>${opts.prices && Math.max(...optPrices(m)) !== m.price ? `Цена зависит от модификации: от ${fmtRubNb(m.price).replace('\u00a0₽', '')} до ${fmtRubNb(Math.max(...optPrices(m)))}.` : ''}</div>
                 <div class="tb-selected" data-selected aria-live="polite">Выберите модификацию</div>
             </div>
+            ${b2gMachineNote(m, opt)}
             ${optionsBlockHtml(m)}
             <div class="tb-actions">
                 <button type="button" class="btn tb-buy" data-opt-buy>Купить сейчас</button>
@@ -1483,6 +1492,7 @@ ${opts ? `    <nav class="breadcrumbs" aria-label="Навигация"><a href="
         <div class="machine-buy">
             ${skuLine(m.sku)}
             <div class="machine-price"${variants ? ' data-variant-price' : ''}>${onReq ? 'Цена по запросу' : fmtRub(payPrice)}</div>${onReq ? '\n            <p class="req-note">Коммерческое предложение и счёт готовим в течение рабочего дня. Цена зависит от комплектации и количества.</p>' : ''}
+            ${b2gMachineNote(m, opt)}
             ${variants && minPrice !== maxPrice ? `<div class="price-range">В зависимости от комплектации: от ${fmtRub(minPrice).replace(' ₽', '')} до ${fmtRub(maxPrice)}</div>\n            ` : ''}${variants ? variantPickerHtml(m, variants, defVar) + '\n            ' : ''}<div class="machine-actions">
                 <button type="button" class="btn btn-primary"${variants ? ` data-add-variant data-id="${esc(addId)}"` : ` onclick="addToCart('${esc(m.id)}')"`}>${onReq ? 'Запросить КП (в корзину)' : 'В корзину'}</button>${onReq ? `
                 <a class="btn btn-secondary" href="${esc(reqWa)}">Запросить КП в WhatsApp</a>
@@ -1587,6 +1597,9 @@ const csvRows = [
 fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'docs', 'articles.csv'),
   '\ufeff' + [['Артикул', 'Тип', 'Название', 'id (ключ корзины)', 'Ссылка'], ...csvRows].map(r => r.map(csvCell).join(';')).join('\r\n') + '\r\n');
+
+// 1д) посадочная страница: станки до 300 000 ₽ и исключение ПП РФ № 1875
+require('./build-b2g-300k.js').buildB2g300k();
 
 // 4б) языковые версии /en/, /kk/, /uz/, /hy/, /ka/, /ky/ — до меток ?v=, чтобы метки получили и они
 // заглушки скрытых товаров пишем до языковой сборки: иначе при ошибке перевода build-i18n.js удалит их языковые страницы
