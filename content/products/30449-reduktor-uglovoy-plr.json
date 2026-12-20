@@ -1,0 +1,169 @@
+{
+  "id": "reduktor-uglovoy-plr",
+  "sku": "30449",
+  "slug": "reduktor-uglovoy-plr",
+  "cat": "gearbox",
+  "title": "Редуктор планетарный угловой PLR60–PLR90",
+  "short": "Планетарный редуктор с выходом под 90°. Для NEMA23/34 и серводвигателей 60/90 мм.",
+  "photos": [
+    "images/products/reduktor-uglovoy-plr.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Тип",
+      "value": "угловой планетарный редуктор PLR, 90°"
+    },
+    {
+      "name": "Типоразмер",
+      "value": "PLR60 / PLR90"
+    },
+    {
+      "name": "Передаточное число",
+      "value": "3:1 / 5:1 / 7:1 / 10:1"
+    },
+    {
+      "name": "Люфт",
+      "value": "не более 16 / 12 угловых минут"
+    },
+    {
+      "name": "КПД",
+      "value": "не менее 96%"
+    },
+    {
+      "name": "Защита",
+      "value": "IP65"
+    },
+    {
+      "name": "Вес",
+      "value": "1,70 / 4,60 кг"
+    },
+    {
+      "name": "Наличие",
+      "value": "под заказ, срок уточняем при заказе"
+    }
+  ],
+  "description": [
+    "PLR разворачивает привод на 90°. Это позволяет поставить двигатель вдоль станины и сэкономить место по высоте или ширине.",
+    "Угловая передача применяется в компактных порталах, поворотных головах и осях, где прямой редуктор не помещается."
+  ],
+  "sections": [
+    {
+      "id": "podbor",
+      "title": "Подбор и установка",
+      "paragraphs": [
+        "PLR60 ставится на NEMA23 или серводвигатель 60 мм, PLR90 — на NEMA34 или сервопривод 90 мм. Передача выбирается по скорости и моменту.",
+        "При монтаже проверьте, что выходной вал развёрнут в нужную сторону. После затяжки проверьте люфт и плавность вращения."
+      ]
+    }
+  ],
+  "options": {
+    "groups": [
+      {
+        "key": "v",
+        "name": "Исполнение",
+        "values": [
+          {
+            "id": "plr603",
+            "label": "PLR60 NEMA23 — 3:1",
+            "summary": "PLR60 NEMA23 3:1"
+          },
+          {
+            "id": "plr605",
+            "label": "PLR60 NEMA23 — 5:1",
+            "summary": "PLR60 NEMA23 5:1"
+          },
+          {
+            "id": "plr607",
+            "label": "PLR60 NEMA23 — 7:1",
+            "summary": "PLR60 NEMA23 7:1"
+          },
+          {
+            "id": "plr6010",
+            "label": "PLR60 NEMA23 — 10:1",
+            "summary": "PLR60 NEMA23 10:1"
+          },
+          {
+            "id": "plr903",
+            "label": "PLR90 NEMA34 — 3:1",
+            "summary": "PLR90 NEMA34 3:1"
+          },
+          {
+            "id": "plr905",
+            "label": "PLR90 NEMA34 — 5:1",
+            "summary": "PLR90 NEMA34 5:1"
+          },
+          {
+            "id": "plr907",
+            "label": "PLR90 NEMA34 — 7:1",
+            "summary": "PLR90 NEMA34 7:1"
+          },
+          {
+            "id": "plr9010",
+            "label": "PLR90 NEMA34 — 10:1",
+            "summary": "PLR90 NEMA34 10:1"
+          },
+          {
+            "id": "plr60s3",
+            "label": "PLR60 servo — 3:1",
+            "summary": "PLR60 servo 3:1"
+          },
+          {
+            "id": "plr60s5",
+            "label": "PLR60 servo — 5:1",
+            "summary": "PLR60 servo 5:1"
+          },
+          {
+            "id": "plr60s7",
+            "label": "PLR60 servo — 7:1",
+            "summary": "PLR60 servo 7:1"
+          },
+          {
+            "id": "plr60s10",
+            "label": "PLR60 servo — 10:1",
+            "summary": "PLR60 servo 10:1"
+          },
+          {
+            "id": "plr90s3",
+            "label": "PLR90 servo — 3:1",
+            "summary": "PLR90 servo 3:1"
+          },
+          {
+            "id": "plr90s5",
+            "label": "PLR90 servo — 5:1",
+            "summary": "PLR90 servo 5:1"
+          },
+          {
+            "id": "plr90s7",
+            "label": "PLR90 servo — 7:1",
+            "summary": "PLR90 servo 7:1"
+          },
+          {
+            "id": "plr90s10",
+            "label": "PLR90 servo — 10:1",
+            "summary": "PLR90 servo 10:1"
+          }
+        ]
+      }
+    ],
+    "prices": {
+      "plr603": 9500,
+      "plr605": 9500,
+      "plr607": 9500,
+      "plr6010": 9500,
+      "plr903": 13200,
+      "plr905": 13200,
+      "plr907": 13200,
+      "plr9010": 13200,
+      "plr60s3": 9500,
+      "plr60s5": 9500,
+      "plr60s7": 9500,
+      "plr60s10": 9500,
+      "plr90s3": 13200,
+      "plr90s5": 13200,
+      "plr90s7": 13200,
+      "plr90s10": 13200
+    }
+  },
+  "price": 9500,
+  "ruOnly": true
+}

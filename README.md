@@ -84,7 +84,7 @@ GitHub Pages отдаёт файлы с заголовком `Cache-Control: max
 - `node scripts/build-spindles.js` создаёт `products/<slug>.html` (разметка Product), добавляет товары в sitemap (`products:start/end`), ItemList на `marketplace.html` и `docs/articles.csv`. Скрипт проверяет цену, категорию, дубли и отсутствие иероглифов.
 - Новая категория: ключ и название в `PRODUCT_CATS` и кнопка `data-cat` в `marketplace.html`.
 - Необязательные поля карточки (для сложных позиций, например роботов-манипуляторов `cat: "robots"`):
-  - `priceOnRequest: true` — «Цена по запросу» вместо цены: `price` не задают, вариантов нет; вместо оплаты кнопки «Запросить КП» (корзина, WhatsApp, почта); в Product JSON-LD нет `offers`; в корзине такая позиция не попадает в сумму оплаты;
+  - `priceOnRequest: true` — «Цена по запросу» вместо цены: `price` не задают, вариантов нет; вместо оплаты кнопки «Запросить КП» (корзина, WhatsApp, почта); в Product JSON-LD блок `offers` содержит `url`, `availability` и `priceCurrency`, без выдуманной цены (`price` Google требует для rich results, поэтому сумму не подставляем); в корзине такая позиция не попадает в сумму оплаты;
   - `ruOnly: true` — не создавать языковые версии (длинный русский текст без перевода);
   - `brand` — бренд для разметки Product; `family` и `familyTitle` — группа моделей, на карточке выводится список «Другие модели серии» со ссылками;
   - `sections` — блоки текста под характеристиками: `{id, title, paragraphs: [..], items: [строка | {lead, text}], table: [{name, value}]}`;

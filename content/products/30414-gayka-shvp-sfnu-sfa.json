@@ -1,0 +1,113 @@
+{
+  "id": "gayka-shvp-sfnu-sfa",
+  "sku": "30414",
+  "slug": "gayka-shvp-sfnu-sfa",
+  "cat": "mechanics",
+  "title": "Гайка ШВП SFNU / SFA",
+  "short": "Гайки ШВП внутренней и торцевой циркуляции. Восемь исполнений под винты 16, 20 и 25 мм.",
+  "price": 1240,
+  "photos": [
+    "images/products/gayka-shvp-sfnu-sfa.jpg"
+  ],
+  "ruOnly": true,
+  "specs": [
+    {
+      "name": "Тип",
+      "value": "гайка ШВП SFNU / SFA"
+    },
+    {
+      "name": "Модели",
+      "value": "SFNUR1605-4, SFNUR1610-3, SFNUR2005-4, SFNUR2505-4, SFNUR2510-4, SFAR1616-2.8, SFAR2010-3.8, SFAR2020-2.8"
+    },
+    {
+      "name": "Диаметр винта",
+      "value": "16 / 20 / 25 мм"
+    },
+    {
+      "name": "Шаг",
+      "value": "5 / 10 / 16 / 20 мм"
+    },
+    {
+      "name": "Циркуляция",
+      "value": "SFNU — внутренняя, SFA — торцевая"
+    },
+    {
+      "name": "Наличие",
+      "value": "под заказ, срок уточняем при заказе"
+    }
+  ],
+  "description": [
+    "Гайка ШВП преобразует вращение винта в точное линейное перемещение. Модели SFNU имеют внутреннюю циркуляцию шариков, SFA — торцевую.",
+    "Гайку подбирают строго под модель винта: одинаковый диаметр и шаг не гарантируют совместимость канавок и диаметра шариков."
+  ],
+  "sections": [
+    {
+      "id": "sovmestimost",
+      "title": "Совместимость",
+      "paragraphs": [
+        "SFNUR1605-4 работает с SCR1605, SFNUR1610-3 — с SCR1610, SFNUR2005-4 — с SCR2005, SFNUR2505-4 — с SCR2505, SFNUR2510-4 — с SCR2510.",
+        "SFAR1616-2.8 ставится на SSR1616, SFAR2010-3.8 — на SSR2010, SFAR2020-2.8 — на SCR2020."
+      ]
+    }
+  ],
+  "options": {
+    "groups": [
+      {
+        "key": "v",
+        "name": "Исполнение",
+        "values": [
+          {
+            "id": "sfnu1605",
+            "label": "SFNUR1605-4 — d16, шаг 5",
+            "summary": "SFNUR1605-4"
+          },
+          {
+            "id": "sfnu1610",
+            "label": "SFNUR1610-3 — d16, шаг 10",
+            "summary": "SFNUR1610-3"
+          },
+          {
+            "id": "sfnu2005",
+            "label": "SFNUR2005-4 — d20, шаг 5",
+            "summary": "SFNUR2005-4"
+          },
+          {
+            "id": "sfnu2505",
+            "label": "SFNUR2505-4 — d25, шаг 5",
+            "summary": "SFNUR2505-4"
+          },
+          {
+            "id": "sfnu2510",
+            "label": "SFNUR2510-4 — d25, шаг 10",
+            "summary": "SFNUR2510-4"
+          },
+          {
+            "id": "sfa1616",
+            "label": "SFAR1616-2.8 — d16, шаг 16",
+            "summary": "SFAR1616-2.8"
+          },
+          {
+            "id": "sfa2010",
+            "label": "SFAR2010-3.8 — d20, шаг 10",
+            "summary": "SFAR2010-3.8"
+          },
+          {
+            "id": "sfa2020",
+            "label": "SFAR2020-2.8 — d20, шаг 20",
+            "summary": "SFAR2020-2.8"
+          }
+        ]
+      }
+    ],
+    "prices": {
+      "sfnu1605": 1240,
+      "sfnu1610": 1650,
+      "sfnu2005": 1460,
+      "sfnu2505": 1770,
+      "sfnu2510": 2220,
+      "sfa1616": 2880,
+      "sfa2010": 1680,
+      "sfa2020": 3120
+    }
+  }
+}

@@ -232,6 +232,7 @@ const NAV = p => `<header>
             <ul>
                 <li><a href="${p}index.html">Главная</a></li>
                 <li><a href="${p}marketplace.html" class="nav-catalog active">Товары</a></li>
+                <li><a href="${p}calculator.html">Калькулятор</a></li>
                 <li><a href="${p}program.html">Программы</a></li>
                 <li><a href="${p}cart.html">Корзина <span id="headerCartCount" style="background:#dc3545;color:white;border-radius:10px;padding:1px 6px;font-size:0.75rem;">0</span></a></li>
                 <li><a href="${p}obuchenie/">Обучение</a></li>
@@ -451,7 +452,7 @@ function photoBlock(s) {
     return `<div class="spindle-photo"><img src="${esc(srcs[0])}" alt="${esc(alts[0])}"></div>`;
   }
   const thumbs = srcs.map((src, i) =>
-    `<button type="button" class="gallery-thumb${i === 0 ? ' is-active' : ''}" data-i="${i}" aria-label="${esc(alts[i])}" aria-current="${i === 0 ? 'true' : 'false'}"><img src="${esc(src)}" alt=""></button>`
+    `<button type="button" class="gallery-thumb${i === 0 ? ' is-active' : ''}" data-i="${i}" aria-label="${esc(alts[i])}" aria-current="${i === 0 ? 'true' : 'false'}"><img src="${esc(src)}" alt="${esc(alts[i])}"></button>`
   ).join('\n        ');
   return `<div class="spindle-photo gallery" data-spindle-gallery data-model="${esc(s.model)}" data-photos="${esc(JSON.stringify(srcs))}">
         <div class="gallery-main">
@@ -582,7 +583,7 @@ function detailPage(s) {
     '@context': 'https://schema.org', '@type': 'Product', name: s.model, description: s.short,
     brand: /другие/i.test(s.brand) ? undefined : { '@type': 'Brand', name: s.brand.replace(/\s*\(.*\)$/, '') },
     image: imgAbsList.length > 1 ? imgAbsList : (imgAbs || undefined), sku: s.sku, productID: s.id, url,
-    offers: s.price ? { '@type': 'Offer', price: s.price, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' } : undefined
+    offers: productOfferLd(s, url)
   }, s);
   const crumbs = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -674,6 +675,7 @@ ${NAV('../')}
             ${choicesOf(s) ? choicesBlockHtml(s, x => x) + '\n            ' : ''}<div class="spindle-actions">
                 <button class="btn btn-primary"${choicesOf(s) ? ` data-sp-cart data-base-id="${esc(s.id)}" data-id="${esc(s.id)}" onclick="addChoiceToCart(this)"` : ` onclick="addToCart('${esc(s.id)}')"`}>${s.price ? 'В корзину' : 'Запросить цену (в корзину)'}</button>
                 <a class="btn btn-secondary" href="mailto:stepmotoren@yandex.ru?subject=${mailSubj}">Задать вопрос</a>
+                <a class="btn btn-secondary" href="../calculator.html?sku=${encodeURIComponent(s.sku)}#sovmestimost" title="Подобрать частотник к этому шпинделю">Проверить совместимость</a>
             </div>
             <p style="font-size:0.85rem;color:#666;">Цены и наличие уточняйте у менеджера: stepmotoren@yandex.ru</p>
         </div>
@@ -921,6 +923,22 @@ const CARD_EXTRA_CSS = `        .req-note { font-size: 0.9rem; color: #475569; m
         .faq summary { font-weight: 600; cursor: pointer; }
         .faq details p { margin: 10px 0 4px; }
 `;
+const CARD_VIDEO_CSS = `        .card-video video { width: 100%; max-width: 880px; display: block; border-radius: 10px; background: #000; }
+        .card-video .video-note { font-size: 0.9rem; color: #475569; margin: 8px 0 0; }
+`;
+function cardVideoHtml(m) {
+  if (!m.video) return '';
+  const src = photoSrc(m.video, '../');
+  const poster = m.videoPoster ? ` poster="${esc(photoSrc(m.videoPoster, '../'))}"` : '';
+  return `<div class="section card-video">
+        <h2>Видео работы</h2>
+        <video controls preload="none" playsinline${poster}>
+            <source src="${esc(src)}" type="video/mp4">
+            <a href="${esc(src)}">Скачать видео (MP4)</a>
+        </video>
+        ${m.videoNote ? `<p class="video-note">${esc(m.videoNote)}</p>` : ''}
+    </div>`;
+}
 function cardExtraHtml(m) {
   const out = [];
   for (const sec of (m.sections || [])) {
@@ -1033,7 +1051,7 @@ function optionsBlockHtml(m) {
   const o = optionsOf(m);
   const groups = o.groups.map(g => `<div class="opt-group" data-opt-group="${esc(g.key)}" role="group" aria-label="${esc(g.name)}">
                 <div class="opt-name">${esc(g.name)}</div>
-                <div class="opt-values">${g.values.map(v => `<button type="button" class="opt-chip" data-opt-value="${esc(v.id)}" aria-pressed="false">${v.img ? `<img src="${esc(v.img)}" alt="">` : ''}${esc(v.label)}</button>`).join('')}</div>
+                <div class="opt-values">${g.values.map(v => `<button type="button" class="opt-chip" data-opt-value="${esc(v.id)}" aria-pressed="false">${v.img ? `<img src="${esc(v.img)}" alt="${esc(v.label)}">` : ''}${esc(v.label)}</button>`).join('')}</div>
             </div>`).join('\n            ');
   const extras = (o.extras || []).length ? `<div class="opt-group" data-opt-extras>
                 <div class="opt-name">Дополнительно</div>
@@ -1212,6 +1230,101 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 else cncInitOptions();
 `;
 
+const isAubo = m => /AUBO/i.test(String((m && (m.brand || m.title || m.id)) || ''));
+const isEduMachine = m => m && (m.id === 'cnc-3040' || m.id === 'cnc-4060' || m.slug === 'cnc-3040' || m.slug === 'cnc-4060');
+const KP_SLUGS = new Set([
+  'tokarno-vintorezniy-stanok-ctmach-ct2050',
+  'tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-450-640-mm',
+  'tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-1000-500-mm',
+  'lazernyy-stanok-s-chpu-1200-900-mm-diod-40-vt'
+]);
+
+// Offer для Product JSON-LD.
+// Google Rich Results требуют price у Offer; для merchant listing цена должна быть больше нуля.
+// Если в каталоге есть реальная цена — ставим её. Если «цена по запросу», фиктивную сумму не пишем:
+// Offer остаётся с url, availability и priceCurrency. Поле price не заполняем нулём и не выдумываем.
+function productOfferLd(item, url, extra) {
+  extra = extra || {};
+  const onReq = !!item.priceOnRequest && !(item.price > 0);
+  const offer = {
+    '@type': extra.type || 'Offer',
+    url,
+    priceCurrency: 'RUB',
+    availability: 'https://schema.org/InStock'
+  };
+  if (extra.type === 'AggregateOffer') {
+    offer.lowPrice = extra.lowPrice;
+    offer.highPrice = extra.highPrice;
+    offer.offerCount = extra.offerCount;
+    return offer;
+  }
+  if (!onReq && extra.price > 0) offer.price = extra.price;
+  else if (!onReq && item.price > 0) offer.price = item.price;
+  else offer.description = 'Цена по запросу: коммерческое предложение и счёт';
+  return offer;
+}
+
+function cardSeo(m, opt, onReq, minPrice, maxPrice, variants) {
+  const priceNow = variants && minPrice !== maxPrice ? minPrice : (m.price || minPrice);
+  const priceLabel = priceNow > 0 ? fmtRub(priceNow) : '';
+  const shortTitle = String(m.title || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+  if (isAubo(m) || m.cat === 'robots' || m.cat === 'robocells') {
+    return {
+      title: `${shortTitle} — КП, 44-ФЗ | ЧПУ-склад`,
+      desc: `${shortTitle} (арт. ${m.sku}). Цена по запросу, КП и счёт. Поставка по 44-ФЗ и 223-ФЗ, доставка по РФ.`
+    };
+  }
+  if (isEduMachine(m)) {
+    return {
+      title: `${m.title} — ${priceLabel}, 44-ФЗ | ЧПУ-склад`,
+      desc: `${m.title} (арт. ${m.sku}): ${m.short}. Цена ${priceLabel}. КП для школ и колледжей, 44-ФЗ и 223-ФЗ, доставка по РФ.`
+    };
+  }
+  if (KP_SLUGS.has(m.slug)) {
+    const kpTitle = {
+      'tokarno-vintorezniy-stanok-ctmach-ct2050': 'CTMACH CT2050 — токарный станок',
+      'tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-450-640-mm': 'Фрезер ЧПУ 450×640 мм',
+      'tselnometallicheskiy-portalnyy-frezernyy-stanok-s-chpu-1000-500-mm': 'Фрезер ЧПУ 1000×500 мм',
+      'lazernyy-stanok-s-chpu-1200-900-mm-diod-40-vt': 'Лазер ЧПУ 1200×900 мм, 40 Вт'
+    }[m.slug] || shortTitle;
+    return {
+      title: `${kpTitle} — ${priceLabel}, КП | ЧПУ-склад`,
+      desc: `${m.title} (арт. ${m.sku}). Цена ${priceLabel}. Коммерческое предложение, 44-ФЗ и 223-ФЗ, доставка по РФ.`
+    };
+  }
+  if (opt.dir === 'machines') {
+    return {
+      title: onReq ? `${shortTitle} — КП и счёт | ЧПУ-склад` : `${shortTitle} — цена ${priceLabel} | ЧПУ-склад`,
+      desc: `${m.title} (арт. ${m.sku}): ${m.short}. ${onReq ? 'Цена по запросу, КП и счёт.' : 'Цена ' + priceLabel + '.'} Доставка по РФ — ЧПУ-склад.`
+    };
+  }
+  const title = onReq ? `${m.title} — характеристики, комплектация, КП | ЧПУ-склад` : `${m.title} — характеристики и цена | ЧПУ-склад`;
+  const pricePhrase = onReq ? 'Цена по запросу, коммерческое предложение и счёт в течение рабочего дня'
+    : variants && minPrice !== maxPrice
+    ? `Цена от ${fmtRub(minPrice).replace(' ₽', '')} до ${fmtRub(maxPrice)}`
+    : `Цена ${fmtRub(m.price)}`;
+  const desc = onReq
+    ? `${m.title} (арт. ${m.sku}): ${m.short}. ${pricePhrase}. ЧПУ-склад.`
+    : `${m.title} (арт. ${m.sku}): ${m.short}. ${pricePhrase}. Характеристики, фото — ЧПУ-склад.`;
+  return { title, desc };
+}
+
+function cardRelatedHtml(m, opt) {
+  const links = [];
+  if (opt.dir === 'machines' || isAubo(m) || m.cat === 'robots' || m.cat === 'robocells') {
+    links.push('<a href="../equipment/goszakupki.html">Поставка по 44-ФЗ и 223-ФЗ</a>');
+    links.push('<a href="../calculator.html">Калькуляторы ЧПУ</a>');
+  }
+  if (opt.dir === 'machines') links.push('<a href="../marketplace.html?cat=machines">Все станки</a>');
+  if (isAubo(m) || m.cat === 'robots') {
+    links.push('<a href="../equipment/roboty-aubo.html">Роботы AUBO</a>');
+    links.push('<a href="../marketplace.html?cat=robots">Категория роботов</a>');
+  }
+  if (m.cat === 'robocells') links.push('<a href="../marketplace.html?cat=robocells">Ячейки и решения</a>');
+  if (!links.length) return '';
+  return `    <p class="card-related" style="margin:16px 0 0;">${links.join(' · ')}</p>\n`;
+}
+
 function cardPage(m, opt) {
   const url = `${SITE}/${opt.dir}/${m.slug}.html`;
   const variants = Array.isArray(m.variants) && m.variants.length ? m.variants : null;
@@ -1223,14 +1336,9 @@ function cardPage(m, opt) {
   const addId = defVar ? defVar.id : m.id;
   // «Цена по запросу» (priceOnRequest): без цены, без блока оплаты; вместо корзины с ценой — запрос КП и счёта
   const onReq = !!m.priceOnRequest && !variants;
-  const title = onReq ? `${m.title} — характеристики, комплектация, КП | ЧПУ-склад` : `${m.title} — характеристики и цена | ЧПУ-склад`;
-  const pricePhrase = onReq ? 'Цена по запросу, коммерческое предложение и счёт в течение рабочего дня'
-    : variants && minPrice !== maxPrice
-    ? `Цена от ${fmtRub(minPrice).replace(' ₽', '')} до ${fmtRub(maxPrice)}`
-    : `Цена ${fmtRub(m.price)}`;
-  const desc = onReq
-    ? `${m.title} (арт. ${m.sku}): ${m.short}. ${pricePhrase}. ЧПУ-склад.`
-    : `${m.title} (арт. ${m.sku}): ${m.short}. ${pricePhrase}. Характеристики, фото — ЧПУ-склад.`;
+  const seo = cardSeo(m, opt, onReq, minPrice, maxPrice, variants);
+  const title = seo.title;
+  const desc = seo.desc;
   const imgRel = m.img || gPhotosFirst(m) || '';
   const imgAbs = imgRel ? photoAbs(imgRel) : '';
   const imgSrc = imgRel ? photoSrc(imgRel, '../') : '';
@@ -1248,7 +1356,7 @@ function cardPage(m, opt) {
             <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
             <span class="gallery-counter" aria-live="polite">1 / ${gPhotos.length}</span>
         </div>
-        <div class="gallery-thumbs">${gSrcs.map((src, i) => `<button type="button" class="gallery-thumb${i === 0 ? ' is-active' : ''}" data-i="${i}" aria-label="${esc(gAlt(i))}" aria-current="${i === 0 ? 'true' : 'false'}"><img src="${esc(src)}" alt=""></button>`).join('\n        ')}</div>
+        <div class="gallery-thumbs">${gSrcs.map((src, i) => `<button type="button" class="gallery-thumb${i === 0 ? ' is-active' : ''}" data-i="${i}" aria-label="${esc(gAlt(i))}" aria-current="${i === 0 ? 'true' : 'false'}"><img src="${esc(src)}" alt="${esc(gAlt(i))}"></button>`).join('\n        ')}</div>
     </div>`
     : imgSrc
     ? `<img src="${esc(imgSrc)}" alt="${esc(m.title)}">`
@@ -1266,7 +1374,7 @@ function cardPage(m, opt) {
   const specRows = opt.specRows + SI.originRowHtml(m);
   const description = (m.description && m.description.length ? m.description : [m.short])
     .map(p => `<p>${esc(p)}</p>`).join('\n        ');
-  const extraSections = cardExtraHtml(m);
+  const extraSections = cardVideoHtml(m) + cardExtraHtml(m);
   const reqMsg = `Здравствуйте. Прошу коммерческое предложение и счёт: ${m.title} (арт. ${m.sku}). Организация: ... Регион доставки: ... Количество: ...`;
   const reqWa = 'https://wa.me/79619910176?text=' + encodeURIComponent(reqMsg);
   const reqMail = 'mailto:stepmotoren@yandex.ru?subject=' + encodeURIComponent(`Запрос КП и счёта: ${m.title} (арт. ${m.sku})`) + '&body=' + encodeURIComponent(reqMsg.replace('. Организация', '.\n\nОрганизация').replace('. Регион', '\nРегион').replace('. Количество', '\nКоличество') + '\n');
@@ -1278,11 +1386,11 @@ function cardPage(m, opt) {
     '@context': 'https://schema.org', '@type': 'Product', name: m.title, description: m.short,
     image: imgAbs || undefined, sku: m.sku, productID: m.id, url,
     brand: m.brand ? { '@type': 'Brand', name: m.brand } : undefined,
-    offers: onReq ? undefined : opts && opts.prices && optPrices(m).length
-      ? { '@type': 'AggregateOffer', lowPrice: Math.min(...optPrices(m)), highPrice: Math.max(...optPrices(m)), offerCount: optPrices(m).length, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
+    offers: opts && opts.prices && optPrices(m).length
+      ? productOfferLd(m, url, { type: 'AggregateOffer', lowPrice: Math.min(...optPrices(m)), highPrice: Math.max(...optPrices(m)), offerCount: optPrices(m).length })
       : variants && minPrice !== maxPrice
-      ? { '@type': 'AggregateOffer', lowPrice: minPrice, highPrice: maxPrice, offerCount: variants.length, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
-      : { '@type': 'Offer', price: payPrice, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
+      ? productOfferLd(m, url, { type: 'AggregateOffer', lowPrice: minPrice, highPrice: maxPrice, offerCount: variants.length })
+      : productOfferLd(m, url, { price: payPrice })
   }, m);
   const faqLd = Array.isArray(m.faq) && m.faq.length ? {
     '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -1333,7 +1441,7 @@ function cardPage(m, opt) {
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
         .no-photo { padding: 40px 16px; color: #888; }
-${extraSections ? CARD_EXTRA_CSS : ''}${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}${opts ? OPTIONS_CSS : ''}    </style>
+${extraSections ? CARD_EXTRA_CSS : ''}${m.video ? CARD_VIDEO_CSS : ''}${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}${opts ? OPTIONS_CSS : ''}    </style>
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
     <script type="application/ld+json">${JSON.stringify(crumbs)}</script>${faqLd ? `\n    <script type="application/ld+json">${JSON.stringify(faqLd)}</script>` : ''}
 ${METRIKA}
@@ -1344,7 +1452,7 @@ ${NAV('../')}
 ${opts ? `    <nav class="breadcrumbs" aria-label="Навигация"><a href="../index.html">Главная</a> › <a href="../marketplace.html">Товары</a> › ${opt.catName ? `<a href="${esc(opt.catHref)}">${esc(opt.catName)}</a> › ` : ''}${esc(m.title)}</nav>
     <div class="tb-layout">
     <div class="machine-top">
-        <div class="machine-photo"><div class="tb-gallery">${photoHtml}${(gPhotos.length > 1 ? '' : (imgSrc ? `<div class="tb-thumbs"><button type="button" class="tb-thumb is-active" aria-label="Фото 1"><img src="${esc(imgSrc)}" alt=""></button></div>` : ''))}</div></div>
+        <div class="machine-photo"><div class="tb-gallery">${photoHtml}${(gPhotos.length > 1 ? '' : (imgSrc ? `<div class="tb-thumbs"><button type="button" class="tb-thumb is-active" aria-label="Фото 1"><img src="${esc(imgSrc)}" alt="${esc(m.title)}"></button></div>` : ''))}</div></div>
         <div class="machine-buy">
             <h1 class="tb-title">${esc(m.title)}</h1>
             ${m.short && m.short !== m.title ? `<p class="tb-short">${esc(m.short)}</p>` : ''}
@@ -1389,7 +1497,7 @@ ${payBlock(m.sku, payTitle, payPrice)}    <div class="section">
         ${description}${m.id === 'cnc-4060' ? `
         <p>Школам, колледжам, техникумам и вузам: поставка по прямому договору, коммерческое предложение и порядок по ПП 1875 на <a href="../equipment/goszakupki.html">странице для госзаказчиков</a>.</p>` : ''}
     </div>
-    ${extraSections}${relatedProductsHtml(m)}${tech}${m.id === 'cnc-6090fx' ? `
+    ${extraSections}${relatedProductsHtml(m)}${cardRelatedHtml(m, opt)}${tech}${m.id === 'cnc-6090fx' ? `
     <div class="section" style="text-align:center;">
         <p style="font-size:1.1em; margin-bottom:14px;"><strong>📄 Официальный паспорт станка (PDF, технические характеристики и комплектация)</strong></p>
         <a href="../equipment-data/cnc-6090fx/passport.pdf" download class="btn btn-primary" style="display:inline-block; background:#1e40af; color:#fff; text-decoration:none; padding:14px 28px; border-radius:8px; font-weight:600;">Скачать паспорт (PDF)</a>

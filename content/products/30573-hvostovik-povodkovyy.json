@@ -1,0 +1,69 @@
+{
+  "id": "hvostovik-povodkovyy",
+  "sku": "30573",
+  "slug": "hvostovik-povodkovyy",
+  "cat": "ctmach-tooling",
+  "title": "Поводковый болт (pull stud) BT30/BT40",
+  "short": "Болт, удерживающий оправку в шпинделе станка.",
+  "photos": [
+    "images/products/hvostovik-povodkovyy.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Тип",
+      "value": "поводковый болт pull stud"
+    },
+    {
+      "name": "Конус",
+      "value": "BT30 / BT40"
+    },
+    {
+      "name": "Материал",
+      "value": "закалённая сталь"
+    },
+    {
+      "name": "Наличие",
+      "value": "под заказ, срок уточняем при заказе"
+    }
+  ],
+  "description": [
+    "Pull stud соединяет оправку с механизмом зажима шпинделя. От него зависит удержание инструмента под нагрузкой.",
+    "Закалённая сталь выдерживает усилие зажима и вибрацию."
+  ],
+  "sections": [
+    {
+      "id": "podbor",
+      "title": "Подбор и установка",
+      "paragraphs": [
+        "BT30 и BT40 не взаимозаменяемы. Выбирайте под конус оправки.",
+        "Вкрутите болт в оправку с рекомендуемым моментом. Проверьте зажим в шпинделе."
+      ]
+    }
+  ],
+  "options": {
+    "groups": [
+      {
+        "key": "v",
+        "name": "Исполнение",
+        "values": [
+          {
+            "id": "bt30",
+            "label": "BT30-standard-pull-stud",
+            "summary": "BT30"
+          },
+          {
+            "id": "bt40",
+            "label": "BT40-standard-pull-stud",
+            "summary": "BT40"
+          }
+        ]
+      }
+    ],
+    "prices": {
+      "bt30": 290,
+      "bt40": 310
+    }
+  },
+  "price": 290,
+  "ruOnly": true
+}

@@ -1,0 +1,133 @@
+{
+  "id": "plazmotron-yk100",
+  "sku": "30579",
+  "slug": "plazmotron-yk100",
+  "cat": "tools",
+  "title": "Плазмотрон YK100 и расходники",
+  "short": "Плазмотрон YIKUAI YK100 до 120 А и сменные детали.",
+  "photos": [
+    "images/products/plazmotron-yk100.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Тип",
+      "value": "плазмотрон YK100"
+    },
+    {
+      "name": "Ток",
+      "value": "до 120 А"
+    },
+    {
+      "name": "Совместимость",
+      "value": "LGK-100/120 и другие до 120 А"
+    },
+    {
+      "name": "Комплект",
+      "value": "горелка, сопла, электрод, крышки"
+    },
+    {
+      "name": "Наличие",
+      "value": "под заказ, срок уточняем при заказе"
+    }
+  ],
+  "description": [
+    "YK100 — оригинальная горелка YIKUAI для аппаратов до 120 А. Детали взаимозаменяемы в пределах серии.",
+    "Сопла 1,2–2,2 мм подбираются под толщину металла."
+  ],
+  "sections": [
+    {
+      "id": "podbor",
+      "title": "Подбор и подключение",
+      "paragraphs": [
+        "Для тонкого металла — сопло 1,2 мм, для толстого — 2,2 мм. Горелка с кабелем 8 м — для ручной резки.",
+        "Соберите горелку, проверьте электрод и защиту. Подключите воздух."
+      ]
+    }
+  ],
+  "options": {
+    "groups": [
+      {
+        "key": "v",
+        "name": "Исполнение",
+        "values": [
+          {
+            "id": "torch",
+            "label": "YK100 Plasma CNC Torch — горелка",
+            "summary": "горелка"
+          },
+          {
+            "id": "cable",
+            "label": "YK100 Plasma Torch + 8m Cable — с кабелем",
+            "summary": "горелка 8 м"
+          },
+          {
+            "id": "nozzle12",
+            "label": "YK100 Nozzle 1.2mm — сопло",
+            "summary": "сопло 1,2"
+          },
+          {
+            "id": "nozzle16",
+            "label": "YK100 Nozzle 1.6mm — сопло",
+            "summary": "сопло 1,6"
+          },
+          {
+            "id": "nozzle18",
+            "label": "YK100 Nozzle 1.8mm — сопло",
+            "summary": "сопло 1,8"
+          },
+          {
+            "id": "nozzle22",
+            "label": "YK100 Nozzle 2.2mm — сопло",
+            "summary": "сопло 2,2"
+          },
+          {
+            "id": "electrode",
+            "label": "YK100 Electrode — электрод",
+            "summary": "электрод"
+          },
+          {
+            "id": "shield",
+            "label": "YK100 Shielding Cap — защитный колпак",
+            "summary": "колпак"
+          },
+          {
+            "id": "retcap",
+            "label": "YK100 Retaining Cap — крышка",
+            "summary": "крышка"
+          },
+          {
+            "id": "nut",
+            "label": "YK100 Retaining Nut — гайка",
+            "summary": "гайка"
+          },
+          {
+            "id": "aircore",
+            "label": "YK100 Air Core — воздушный сердечник",
+            "summary": "сердечник"
+          },
+          {
+            "id": "retcaph",
+            "label": "YK100H Retaining Cap — крышка H",
+            "summary": "крышка H"
+          }
+        ]
+      }
+    ],
+    "prices": {
+      "torch": 7950,
+      "cable": 16000,
+      "nozzle12": 160,
+      "nozzle16": 160,
+      "nozzle18": 160,
+      "nozzle22": 180,
+      "electrode": 140,
+      "shield": 560,
+      "retcap": 970,
+      "nut": 710,
+      "aircore": 190,
+      "retcaph": 970
+    }
+  },
+  "price": 140,
+  "ruOnly": true
+}

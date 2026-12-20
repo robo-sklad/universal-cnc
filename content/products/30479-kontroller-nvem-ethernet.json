@@ -1,0 +1,87 @@
+{
+  "id": "kontroller-nvem-ethernet",
+  "sku": "30479",
+  "slug": "kontroller-nvem-ethernet",
+  "cat": "controllers",
+  "title": "Контроллер NVEM Ethernet для Mach3, 3–6 осей",
+  "short": "Сетевой контроллер Mach3 с частотой до 300 кГц. Версии на 3, 4 и 6 осей.",
+  "photos": [
+    "images/products/kontroller-nvem-ethernet.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Тип",
+      "value": "контроллер NVEM V5 Ethernet"
+    },
+    {
+      "name": "Оси",
+      "value": "3 / 4 / 6"
+    },
+    {
+      "name": "Частота",
+      "value": "до 300 кГц"
+    },
+    {
+      "name": "Интерфейс",
+      "value": "Ethernet"
+    },
+    {
+      "name": "Поддержка",
+      "value": "Mach3, MPG"
+    },
+    {
+      "name": "Питание",
+      "value": "24 В"
+    },
+    {
+      "name": "Наличие",
+      "value": "под заказ, срок уточняем при заказе"
+    }
+  ],
+  "description": [
+    "NVEM связывает компьютер с драйверами станка по Ethernet. Сеть устойчивее к помехам, чем USB, и позволяет поставить контроллер в шкафу.",
+    "Плата поддерживает Mach3 и ручной пульт MPG. Частота 300 кГц подходит для точных подач и высокого дробления."
+  ],
+  "sections": [
+    {
+      "id": "podbor",
+      "title": "Подбор и подключение",
+      "paragraphs": [
+        "Для 3-осевого станка берите версию 3-Axis, для 4 осей — 4-Axis. Версия NVMPG на 6 осей включает поддержку пульта.",
+        "Настройте сетевой адрес платы, проверьте питание 24 В и соответствие STEP/DIR. Перед запуском проверьте аварийный стоп."
+      ]
+    }
+  ],
+  "options": {
+    "groups": [
+      {
+        "key": "v",
+        "name": "Исполнение",
+        "values": [
+          {
+            "id": "nv3",
+            "label": "NVEM 3-Axis — 3 оси",
+            "summary": "3 оси"
+          },
+          {
+            "id": "nv4",
+            "label": "NVEM 4-Axis — 4 оси",
+            "summary": "4 оси"
+          },
+          {
+            "id": "nvmpg",
+            "label": "NVMPG — 6 осей с MPG",
+            "summary": "6 осей MPG"
+          }
+        ]
+      }
+    ],
+    "prices": {
+      "nv3": 7760,
+      "nv4": 8460,
+      "nvmpg": 9730
+    }
+  },
+  "price": 7760,
+  "ruOnly": true
+}

@@ -1,0 +1,89 @@
+{
+  "id": "datchik-lj12a3",
+  "sku": "30524",
+  "slug": "datchik-lj12a3",
+  "cat": "power",
+  "title": "Датчик индуктивный LJ12A3-4-Z, M12",
+  "short": "Индуктивный датчик M12 с расстоянием срабатывания 4 мм.",
+  "photos": [
+    "images/products/datchik-lj12a3.jpg"
+  ],
+  "specs": [
+    {
+      "name": "Тип",
+      "value": "индуктивный датчик LJ12A3-4-Z"
+    },
+    {
+      "name": "Корпус",
+      "value": "M12"
+    },
+    {
+      "name": "Расстояние",
+      "value": "4 мм"
+    },
+    {
+      "name": "Питание",
+      "value": "6–36 В DC"
+    },
+    {
+      "name": "Выход",
+      "value": "NPN или PNP, NO или NC"
+    },
+    {
+      "name": "Наличие",
+      "value": "под заказ, срок уточняем при заказе"
+    }
+  ],
+  "description": [
+    "Датчик замечает металл без касания. Подходит для концевых упоров и контроля положения.",
+    "Четыре исполнения: AX, AY, BX, BY — NPN/PNP и нормально открытый/закрытый выход."
+  ],
+  "sections": [
+    {
+      "id": "podbor",
+      "title": "Подбор и подключение",
+      "paragraphs": [
+        "AX и AY — NPN, BX и BY — PNP. Выбирайте под вход контроллера.",
+        "Закрепите датчик с зазором 4 мм до металла. Проверьте срабатывание и индикатор."
+      ]
+    }
+  ],
+  "options": {
+    "groups": [
+      {
+        "key": "v",
+        "name": "Исполнение",
+        "values": [
+          {
+            "id": "ljax",
+            "label": "LJ12A3-4-Z/AX — NPN NO",
+            "summary": "AX"
+          },
+          {
+            "id": "ljay",
+            "label": "LJ12A3-4-Z/AY — NPN NC",
+            "summary": "AY"
+          },
+          {
+            "id": "ljbx",
+            "label": "LJ12A3-4-Z/BX — PNP NO",
+            "summary": "BX"
+          },
+          {
+            "id": "ljby",
+            "label": "LJ12A3-4-Z/BY — PNP NC",
+            "summary": "BY"
+          }
+        ]
+      }
+    ],
+    "prices": {
+      "ljax": 300,
+      "ljay": 300,
+      "ljbx": 300,
+      "ljby": 300
+    }
+  },
+  "price": 300,
+  "ruOnly": true
+}
