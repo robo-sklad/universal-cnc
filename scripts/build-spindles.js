@@ -1276,9 +1276,12 @@ function cardSeo(m, opt, onReq, minPrice, maxPrice, variants) {
     };
   }
   if (isEduMachine(m)) {
+    const under300 = priceNow > 0 && priceNow <= 300000;
+    const b2gTitle = under300 ? ', закупка до 300 000 ₽ без ограничений ПП 1875' : ', 44-ФЗ';
+    const b2gDesc = under300 ? ' Закупка до 300 000 ₽ без ограничений ПП 1875.' : '';
     return {
-      title: `${m.title} — ${priceLabel}, 44-ФЗ | ЧПУ-склад`,
-      desc: `${m.title} (арт. ${m.sku}): ${m.short}. Цена ${priceLabel}. КП для школ и колледжей, 44-ФЗ и 223-ФЗ, доставка по РФ.`
+      title: `${m.title} — ${priceLabel}${b2gTitle} | ЧПУ-склад`,
+      desc: `${m.title} (арт. ${m.sku}): ${m.short}. Цена ${priceLabel}.${b2gDesc} КП для школ и колледжей, доставка по РФ.`
     };
   }
   if (KP_SLUGS.has(m.slug)) {
