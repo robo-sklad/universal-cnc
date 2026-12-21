@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:03:45Z",
+  "updatedAt": "2026-12-21T16:03:34Z",
   "source": "Официальный ЕИС ПМД (int.zakupki.gov.ru)",
   "regionsScanned": [
     "01",
@@ -281,38 +281,6 @@
         "impossibility": false,
         "restriction": false,
         "preference": true
-      }
-    },
-    {
-      "purchaseNumber": "0187300003226000581",
-      "law": "44-ФЗ",
-      "category": "it_dev",
-      "categoryName": "Разработка сайтов, ПО, ботов",
-      "title": "Оказание услуг по разработке адаптивной версии сайта http://oktregion.ru и приведению его в соответствие с требованиями доступности для инвалидов по зрению",
-      "customer": "АДМИНИСТРАЦИЯ ОКТЯБРЬСКОГО РАЙОНА",
-      "region": "Ханты-Мансийский автономный округ — Югра",
-      "nmck": 685400.0,
-      "maxUnitPrice": 685400.0,
-      "okpd2": [
-        "63.12.10.000"
-      ],
-      "deadline": "2026-12-25T10:00:00+05:00",
-      "stage": "Подача заявок",
-      "procedureType": "Электронный аукцион",
-      "url": "https://zakupki.gov.ru/epz/order/notice/ea20/view/common-info.html?regNumber=0187300003226000581",
-      "positions": [
-        {
-          "name": "Программное обеспечение экранного доступа для инвалидов, в том числе детей-инвалидов, с нарушениями функций одновременно слуха и зрения",
-          "okpd2": "63.12.10.000",
-          "qty": 1.0,
-          "unitPrice": 685400.0
-        }
-      ],
-      "nationalRegime": {
-        "prohibition": false,
-        "impossibility": false,
-        "restriction": false,
-        "preference": false
       }
     },
     {
@@ -610,38 +578,6 @@
         "prohibition": false,
         "impossibility": false,
         "restriction": true,
-        "preference": false
-      }
-    },
-    {
-      "purchaseNumber": "0343100005226000129",
-      "law": "44-ФЗ",
-      "category": "cnc",
-      "categoryName": "Станки ЧПУ, роботы, VR, оборудование",
-      "title": "Поставка установки селективного лазерного сплавления для КГУ",
-      "customer": "КГУ",
-      "region": "Курганская область",
-      "nmck": 7801000.0,
-      "maxUnitPrice": 7801000.0,
-      "okpd2": [
-        "28.41.34.110"
-      ],
-      "deadline": "2026-12-23T10:00:00+05:00",
-      "stage": "Подача заявок",
-      "procedureType": "Запрос котировок в электронной форме",
-      "url": "https://zakupki.gov.ru/epz/order/notice/zk20/view/common-info.html?regNumber=0343100005226000129",
-      "positions": [
-        {
-          "name": "Аддитивные установки синтеза на подложке",
-          "okpd2": "28.41.34.110",
-          "qty": 1.0,
-          "unitPrice": 7801000.0
-        }
-      ],
-      "nationalRegime": {
-        "prohibition": true,
-        "impossibility": true,
-        "restriction": false,
         "preference": false
       }
     },
@@ -1134,5 +1070,17 @@
         "preference": false
       }
     }
-  ]
+  ],
+  "cancelledNumbers": {
+    "0187300003226000581": "2026-12-21",
+    "0343100005226000129": "2026-12-21"
+  },
+  "stats": {
+    "cancelledRemovedThisRun": 2,
+    "cancelledNewlyDetected": [
+      "0187300003226000581",
+      "0343100005226000129"
+    ],
+    "cancelCheckUnchecked": 0
+  }
 }
