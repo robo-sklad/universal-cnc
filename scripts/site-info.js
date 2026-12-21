@@ -122,7 +122,7 @@ function htmlFiles(dir) {
 const LANGS = new Set(['en', 'kk', 'uz', 'hy', 'ka', 'ky']);
 
 // Страницы, на которые ставится полный блок Organization (между маркерами ORG-LD)
-const ORG_PAGES = new Set(['index.html', 'marketplace.html', 'calculator.html', 'o-kompanii.html', 'equipment/goszakupki.html', 'equipment/uchebnyj-stanok-trud-tochka-rosta.html',
+const ORG_PAGES = new Set(['index.html', 'marketplace.html', 'calculator.html', 'o-kompanii.html', 'equipment/goszakupki.html', 'equipment/uchebnyj-stanok-trud-tochka-rosta.html', 'equipment/zakupka-do-300-tys-pp-1875.html',
   'obuchenie/dlya-goszakazchikov.html', 'obuchenie/stanok-i-kurs.html', 'vozvrat.html']);
 const ORG_A = '<!-- ORG-LD:START (генерируется scripts/site-info.js) -->';
 const ORG_B = '<!-- ORG-LD:END -->';
