@@ -34,6 +34,17 @@ function page(lang, prefix, d) {
         .unavailable p { color: #555; margin: 0 0 20px; }
         .unavailable .btn { display: inline-block; padding: 10px 18px; border-radius: 8px; background: #0d6efd; color: white; text-decoration: none; }
     </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F6BS8XZ8VR"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window.__ga4Init) {
+        window.__ga4Init = true;
+        gtag('js', new Date());
+        gtag('config', 'G-F6BS8XZ8VR');
+    }
+</script>
 </head>
 <body>
 <header>
