@@ -139,7 +139,18 @@ const METRIKA = `<!-- Yandex.Metrika counter -->
     ym(114351392, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/114351392" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->`;
+<!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F6BS8XZ8VR"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window.__ga4Init) {
+        window.__ga4Init = true;
+        gtag('js', new Date());
+        gtag('config', 'G-F6BS8XZ8VR');
+    }
+</script>`;
 
 const CARD_CSS = `
         .breadcrumbs { font-size: 0.85rem; color: #666; margin: 10px 0 16px; }
