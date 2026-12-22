@@ -149,12 +149,35 @@
         .btn.archive:hover {
             background: #5a6268;
         }
+        .btn.linux {
+            background: #0d6efd;
+        }
+        .btn.linux:hover {
+            background: #0b5ed7;
+        }
+        .version-card.linux {
+            border: 2px solid #0d6efd;
+            background: #f3f8ff;
+        }
         .sysreq {
             background: #eef5ff;
             border-left: 5px solid #0066cc;
             padding: 12px 16px;
             border-radius: 8px;
             margin: 16px 0;
+        }
+        .linux-hint {
+            background: #f4f8ff;
+            border-left: 5px solid #0d6efd;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+        }
+        .linux-hint code {
+            font-size: 0.92em;
+            background: #e8eef8;
+            padding: 1px 5px;
+            border-radius: 4px;
         }
 
         /* Адаптация для мобильных */
@@ -251,12 +274,12 @@
 
     <section>
         <h2>Системные требования</h2>
-        <p class="sysreq"><strong>Windows 10 / 11 (64-bit)</strong>. Сборка v2.0 — 64-разрядный исполняемый файл для современных версий Windows.</p>
+        <p class="sysreq"><strong>Windows 10 / 11 (64-bit)</strong> и <strong>Linux x86-64</strong> (Ubuntu 22.04+, Astra Linux, РЕД ОС, Альт Линукс). Сборка v2.0 — 64-разрядные файлы для современных версий Windows и Linux.</p>
     </section>
 
     <section>
     <h2>Скачать программу</h2>
-    <p>Доступны две версии: рекомендуемая v2.0 и архивная v1.0 от 03.02.2026. Исходный файл v1.0 сохранён без изменений.</p>
+    <p>Доступны рекомендуемая v2.0 для Windows и Linux x86-64, а также архивная v1.0 от 03.02.2026. Исходный файл v1.0 сохранён без изменений.</p>
 
     <div class="version-grid">
         <div class="version-card recommended">
@@ -275,6 +298,11 @@
             </ul>
             <a class="btn download" href="../universal_cnc_v2.0.exe" download>Скачать v2.0 (рекомендуемая, Windows 10/11 64-bit)</a>
         </div>
+        <div class="version-card linux">
+            <h3>Версия 2.0 для Linux</h3>
+            <p>Сборка x86-64, ~92 МБ. Ubuntu / Astra Linux / РЕД ОС / Альт Линукс.</p>
+            <a class="btn linux" href="../universal_cnc_v2.0_linux_x64.tar.gz" download>Скачать для Linux (x64)</a>
+        </div>
         <div class="version-card">
             <h3>Версия 1.0</h3>
             <p>Архивная версия от 03.02.2026. Резервная копия предыдущей сборки, 63.6 МБ. Файл <code>universal_cnc.exe</code> не заменялся.</p>
@@ -282,6 +310,7 @@
             <p class="archive-copy"><a href="archive/universal_cnc_v1.0.exe" download>Та же архивная копия: universal_cnc_v1.0.exe</a></p>
         </div>
     </div>
+    <p class="linux-hint">Для Linux: распакуйте архив и выполните <code>chmod +x universal_cnc &amp;&amp; ./universal_cnc</code>. Для доступа к USB-порту (<code>/dev/ttyUSB0</code> / <code>/dev/ttyACM0</code>): <code>sudo usermod -aG dialout $USER</code> (затем перелогиниться).</p>
     
     <p><strong>
         <a href="../referat.pdf" download>Скачать реферат (PDF)</a>
