@@ -6,7 +6,7 @@
  "model": "Changlong GDZ80-1.5C",
  "name": "Changlong GDZ80-1.5C / Ø80 мм / 1,5 кВт / ER11 / 220 В / 24 000 об/мин / водяное охлаждение",
  "short": "Водяное охлаждение, 1,5 кВт, 220 В, 400 Гц, 24 000 об/мин, ER11, Ø80×188 мм",
- "priceOnRequest": true,
+ "price": 8900,
  "hideUnknownSpecs": true,
  "specs": {
   "power": "1,5 кВт",

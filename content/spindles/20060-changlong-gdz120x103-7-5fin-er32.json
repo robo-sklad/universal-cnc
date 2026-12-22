@@ -6,7 +6,7 @@
  "model": "Changlong GDZ120X103-7.5FIN",
  "name": "Changlong GDZ120X103-7.5FIN / 7,5 кВт / ER32 / 380 В / 18 000 об/мин / воздушное охлаждение, фланец",
  "short": "Воздушное охлаждение, 7,5 кВт, ER32, 380 В, 18 000 об/мин, квадратный корпус 120×103 мм с монтажным фланцем",
- "priceOnRequest": true,
+ "price": 24400,
  "hideUnknownSpecs": true,
  "specs": {
   "power": "7,5 кВт",

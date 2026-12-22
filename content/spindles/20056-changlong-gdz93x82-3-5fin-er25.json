@@ -6,7 +6,7 @@
  "model": "Changlong GDZ93x82-3.5FIN",
  "name": "Changlong GDZ93x82-3.5FIN / 3,5 кВт / ER25 / 220 или 380 В / 18 000 об/мин / воздушное охлаждение, фланец",
  "short": "Воздушное охлаждение, 3,5 кВт, ER25, 18 000 об/мин, квадратный корпус 93×82 мм с монтажным фланцем",
- "priceOnRequest": true,
+ "price": 21000,
  "hideUnknownSpecs": true,
  "specs": {
   "power": "3,5 кВт",

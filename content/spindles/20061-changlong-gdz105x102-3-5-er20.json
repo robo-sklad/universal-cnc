@@ -6,7 +6,7 @@
  "model": "Changlong GDZ105X102-3.5",
  "name": "Changlong GDZ105X102-3.5 / 3,5 кВт / ER20 / 220 или 380 В / 18 000 об/мин / воздушное охлаждение, фланец",
  "short": "Воздушное охлаждение, 3,5 кВт, ER20, 18 000 об/мин, корпус 105×102 мм с монтажным фланцем",
- "priceOnRequest": true,
+ "price": 15000,
  "hideUnknownSpecs": true,
  "specs": {
   "power": "3,5 кВт",
