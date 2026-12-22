@@ -6,6 +6,7 @@ from __future__ import annotations
 import os
 import sys
 import tempfile
+import threading
 import time
 from pathlib import Path
 
@@ -238,10 +239,15 @@ def test_list_serial_ports_uses_enumeration(monkeypatch):
         def __init__(self, device):
             self.device = device
 
-    monkeypatch.setattr(cnc.list_ports, "comports", lambda: [Port("COM12"), Port("/dev/ttyUSB0")])
+    monkeypatch.setattr(
+        cnc.list_ports,
+        "comports",
+        lambda: [Port("COM12"), Port("/dev/ttyUSB0"), Port("/dev/ttyACM0")],
+    )
     ports = cnc.list_serial_ports()
     assert "COM12" in ports
     assert "/dev/ttyUSB0" in ports
+    assert "/dev/ttyACM0" in ports
     assert ports != [f"COM{i}" for i in range(1, 10)]
 
 
@@ -287,11 +293,13 @@ def test_jog_restores_g90(qapp):
         window.grbl.send_line = fake_send  # type: ignore[method-assign]
         window.switch_mode("milling")
         window.safe_move("X", 1.0)
+        _wait_until(qapp, lambda: window.command_worker.is_idle() and sent)
         assert "G91" in sent
         assert sent[-1] == "G90"
         window.switch_mode("laser")
         sent.clear()
         window.safe_move("Y", -1.0)
+        _wait_until(qapp, lambda: window.command_worker.is_idle() and sent)
         assert "G91" in sent
         assert sent[-1] == "G90"
     finally:
@@ -368,3 +376,144 @@ def test_switch_mode_stops_continuous_jog(qapp):
         assert window.jog_timers == {}
     finally:
         window.close()
+
+
+def _wait_until(qapp, predicate, timeout=2.0):
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        qapp.processEvents()
+        if predicate():
+            return
+        time.sleep(0.01)
+    raise AssertionError("условие не выполнилось за отведённое время")
+
+
+class ThreadSafeSerial(FakeSerial):
+    def __init__(self, responses=None, ok_delay=0.0):
+        super().__init__(responses=responses)
+        self._io_lock = threading.Lock()
+        self.ok_delay = ok_delay
+
+    def write(self, data):
+        if isinstance(data, str):
+            data = data.encode("utf-8")
+        with self._io_lock:
+            self.written.append(data)
+            if data == b"?":
+                self._inbox.append(b"<Idle|MPos:1.250,2.500,3.750|FS:0,0>\r\n")
+            elif data in (b"!", b"~", b"\x18"):
+                return
+            elif data.endswith(b"\n") or data.endswith(b"\r\n"):
+                if self.ok_delay:
+                    timer = threading.Timer(self.ok_delay, self._enqueue_ok)
+                    timer.daemon = True
+                    timer.start()
+                else:
+                    self._inbox.append(b"ok\r\n")
+
+    def _enqueue_ok(self):
+        with self._io_lock:
+            self._inbox.append(b"ok\r\n")
+
+    def readline(self):
+        with self._io_lock:
+            if self._inbox:
+                return self._inbox.pop(0)
+            return b""
+
+
+def test_query_status_does_not_swallow_ok_during_send_line():
+    fake = ThreadSafeSerial(ok_delay=0.25)
+    client = cnc.GrblSerialClient(fake, timeout=2.0)
+    client.drain_startup(wait_s=0.2)
+    result = {}
+    errors = []
+
+    def sender():
+        try:
+            result["response"] = client.send_line("G1 X1")
+        except Exception as exc:  # pragma: no cover
+            errors.append(exc)
+
+    thread = threading.Thread(target=sender)
+    thread.start()
+    time.sleep(0.05)
+    status = client.query_status()
+    thread.join(timeout=2.0)
+    assert not thread.is_alive()
+    assert not errors
+    assert result.get("response", "").lower().startswith("ok")
+    assert status is None or "position" in status or status == client.last_status
+
+
+def test_pause_resume_estop_send_realtime_once(qapp):
+    window = cnc.RoboSkladUniversalCNC()
+    fake = ThreadSafeSerial()
+    try:
+        window.simulation_mode = False
+        window.simulation_checkbox.setChecked(False)
+        window.grbl.serial = fake
+        window.set_gcode_lines(["G21", "G90", "G1 X1"])
+        window.execution_running = True
+        window.pause_execution()
+        assert fake.written.count(b"!") == 1
+        window.start_execution()
+        assert fake.written.count(b"~") == 1
+        window.emergency_stop()
+        assert fake.written.count(b"\x18") == 1
+        assert sum(1 for item in fake.written if item.startswith(b"M5")) == 1
+    finally:
+        window.simulation_mode = True
+        window.close()
+
+
+def test_jog_runs_off_ui_thread_and_keeps_g91_g90_order(qapp):
+    window = cnc.RoboSkladUniversalCNC()
+    sent = []
+    send_threads = []
+    ui_thread = threading.get_ident()
+    try:
+        window.simulation_mode = False
+        window.simulation_checkbox.setChecked(False)
+        window.grbl.serial = ThreadSafeSerial()
+        window.grbl.serial.is_open = True
+
+        def fake_send(command, timeout=None):
+            send_threads.append(threading.get_ident())
+            time.sleep(0.12)
+            sent.append(command)
+            return "ok"
+
+        window.grbl.send_line = fake_send  # type: ignore[method-assign]
+        window.switch_mode("milling")
+        started = time.time()
+        window.safe_move("X", 1.0)
+        elapsed = time.time() - started
+        assert elapsed < 0.1
+        window.safe_move("Y", 1.0)
+        _wait_until(qapp, lambda: window.command_worker.is_idle() and len(sent) >= 3, timeout=3.0)
+        assert send_threads
+        assert all(thread_id != ui_thread for thread_id in send_threads)
+        assert sent[:3] == ["G91", "G1 X1.000 F1000", "G90"]
+        assert sent.count("G91") == 1
+        assert sent[-1] == "G90"
+    finally:
+        window.simulation_mode = True
+        window.close()
+
+
+def test_linux_serial_fallback_lists_usb_and_acm(monkeypatch):
+    monkeypatch.setattr(cnc.list_ports, "comports", lambda: [])
+    monkeypatch.setattr(cnc.os, "name", "posix")
+    monkeypatch.setattr(
+        "glob.glob",
+        lambda pattern: {
+            "/dev/ttyUSB*": ["/dev/ttyUSB0"],
+            "/dev/ttyACM*": ["/dev/ttyACM1"],
+            "/dev/ttyAMA*": [],
+        }.get(pattern, []),
+    )
+    ports = cnc.list_serial_ports()
+    assert "/dev/ttyUSB0" in ports
+    assert "/dev/ttyACM1" in ports
+    assert not any(port.startswith("COM") for port in ports)
