@@ -1,0 +1,50 @@
+name: Build Universal CNC Windows
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'program/src/**'
+      - 'program/tests/**'
+      - '.github/workflows/build-universal-cnc.yml'
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r program/src/requirements.txt
+          pip install pyinstaller
+
+      - name: Run tests
+        env:
+          QT_QPA_PLATFORM: offscreen
+          PYTHONPATH: program/src
+        run: pytest program/tests/test_universal_cnc.py -q
+
+      - name: Build 64-bit universal_cnc.exe
+        working-directory: program/src
+        run: >
+          pyinstaller --noconfirm --clean --onefile --windowed
+          --name universal_cnc
+          --hidden-import matplotlib.backends.backend_qt5agg
+          --hidden-import mpl_toolkits.mplot3d
+          universal_cnc.py
+
+      - name: Upload Windows x64 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: universal_cnc-windows-x64
+          path: program/src/dist/universal_cnc.exe
+          if-no-files-found: error
