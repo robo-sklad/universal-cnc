@@ -6,7 +6,7 @@
  "model": "Changlong GDZ120X103-4.5FIN",
  "name": "Changlong GDZ120X103-4.5FIN / 4,5 кВт / ER32 / 220 или 380 В / 18 000 об/мин / воздушное охлаждение, фланец",
  "short": "Воздушное охлаждение, 4,5 кВт, ER32, 18 000 об/мин, квадратный корпус 120×103 мм с монтажным фланцем",
- "priceOnRequest": true,
+ "price": 21000,
  "hideUnknownSpecs": true,
  "specs": {
   "power": "4,5 кВт",

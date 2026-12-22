@@ -6,7 +6,7 @@
  "model": "Changlong GDZ120X103-6",
  "name": "Changlong GDZ120X103-6 / 6 кВт / ER32 / 220 или 380 В / 18 000 об/мин / воздушное охлаждение, 120×103",
  "short": "Воздушное охлаждение, 6 кВт, ER32, 18 000 об/мин, квадратный корпус 120×103 мм",
- "priceOnRequest": true,
+ "price": 22200,
  "hideUnknownSpecs": true,
  "specs": {
   "power": "6 кВт",

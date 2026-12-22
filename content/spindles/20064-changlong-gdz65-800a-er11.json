@@ -6,7 +6,7 @@
  "model": "Changlong GDZ65-800A",
  "name": "Changlong GDZ65-800A / Ø65 мм / 800 Вт / ER11 / 220 В / 24 000 об/мин / водяное охлаждение",
  "short": "Водяное охлаждение, 800 Вт, 220 В, 400 Гц, 24 000 об/мин, ER11, Ø65×195 мм",
- "priceOnRequest": true,
+ "price": 8200,
  "hideUnknownSpecs": true,
  "specs": {
   "power": "800 Вт",

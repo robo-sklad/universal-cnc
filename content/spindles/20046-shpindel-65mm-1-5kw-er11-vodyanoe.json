@@ -6,7 +6,7 @@
  "model": "Changlong GDZ65-1.5",
  "name": "Changlong GDZ65-1.5 / Ø65 мм / 1,5 кВт / ER11 / 220 В / 24 000 об/мин / водяное охлаждение",
  "short": "Водяное охлаждение, 1,5 кВт, 220 В, 400 Гц, 24 000 об/мин, ER11, Ø65 мм",
- "priceOnRequest": true,
+ "price": 9500,
  "hideUnknownSpecs": true,
  "specs": {
   "power": "1,5 кВт",
