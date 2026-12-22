@@ -103,8 +103,8 @@ assert(expected3kw.every(s => mm.some(p => p.sku===s)), '«3 квт» all-catalo
 
 const q22 = show('шпиндель 2.2', 'spindle');
 assert(q22.o.length === 0, 'old «шпиндель 2.2» misses (not a contiguous substring)');
-const expected22 = ['20002','20003','20005','20006','20012','20024','20026','20042'];
-assert(q22.n.length === 8 && expected22.every(s => q22.n.some(p => p.sku===s)), 'new «шпиндель 2.2» finds 8 spindles, got ' + q22.n.map(p=>p.sku));
+const expected22 = ['20002','20003','20005','20006','20012','20024','20026','20042','20055','20062'];
+assert(q22.n.length === 10 && expected22.every(s => q22.n.some(p => p.sku===s)), 'new «шпиндель 2.2» finds 10 spindles, got ' + q22.n.map(p=>p.sku));
 
 const comma = count('2,2', 'spindle', 'new');
 const dot = count('2.2', 'spindle', 'new');
