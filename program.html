@@ -98,6 +98,7 @@
             text-decoration: none;
             font-weight: 600;
             width: 100%;
+            box-sizing: border-box;
             text-align: center;
         }
         .btn:hover {
@@ -114,6 +115,48 @@
         }
         .btn.download:hover {
             background: #218838;
+        }
+        .btn.archive {
+            background: #6c757d;
+        }
+        .btn.archive:hover {
+            background: #5a6268;
+        }
+        .version-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+            margin-top: 12px;
+        }
+        .version-card {
+            background: #f8f9fa;
+            border: 1px solid #d9e2ef;
+            border-radius: 10px;
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+        .version-card.recommended {
+            border: 2px solid #28a745;
+            background: #f3fbf5;
+        }
+        .version-card h4 {
+            margin: 0 0 8px 0;
+        }
+        .version-card ul {
+            margin: 8px 0 12px 18px;
+            padding: 0;
+            color: #444;
+            font-size: 0.92rem;
+        }
+        .version-card li {
+            margin: 4px 0;
+        }
+        .version-card .btn {
+            margin-top: auto;
+            white-space: normal;
+            line-height: 1.35;
         }
 
         /* Адаптация для мобильных */
@@ -187,7 +230,28 @@
     <div class="product-card">
         <div class="product-info">
             <h3>Универсал - система ЧПУ</h3>
-            <p>Программа предназначена для автоматизации управления станками с ЧПУ</p>
+            <p>Программа предназначена для автоматизации управления станками с ЧПУ: 3D-печать, фрезеровка и лазерная гравировка.</p>
+            <p>Системные требования: <strong>Windows 10 / 11 (64-bit)</strong>.</p>
+            <div class="version-grid">
+                <div class="version-card recommended">
+                    <h4>Версия 2.0</h4>
+                    <p>Рекомендуемая сборка, 64.8 МБ.</p>
+                    <ul>
+                        <li>3D-печать из STL с расчётом экструзии <code>E</code> и нагревом <code>M109</code>/<code>M190</code></li>
+                        <li>Многопроходная фрезеровка из STL</li>
+                        <li>Растровая лазерная гравировка из изображений</li>
+                        <li>Кнопка «Аварийный стоп», пауза без сброса на начало</li>
+                        <li>Неблокирующий GRBL с ожиданием <code>ok</code> и чтением координат</li>
+                        <li>Автопоиск COM-портов, сохранение G-кода, возврат <code>G90</code> после ручных перемещений</li>
+                    </ul>
+                    <a href="universal_cnc_v2.0.exe" class="btn download" download>Скачать v2.0 (рекомендуемая, Windows 10/11 64-bit)</a>
+                </div>
+                <div class="version-card">
+                    <h4>Версия 1.0</h4>
+                    <p>Архивная версия от 03.02.2026, 63.6 МБ. Исходный файл сохранён без изменений.</p>
+                    <a href="universal_cnc.exe" class="btn archive" download>Скачать v1.0 (архивная версия от 03.02.2026)</a>
+                </div>
+            </div>
             <a href="program/universal.html" class="btn">Подробнее →</a>
         </div>
     </div>
