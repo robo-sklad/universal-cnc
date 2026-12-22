@@ -12488,6 +12488,246 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>podshipnik-lineynyy-sbr-uu</g:id>
+      <title>Подшипник линейный открытый SBR16UU–SBR25UU</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. SBR..UU — открытый линейный модуль для цилиндрического вала на опоре. Алюминиевый корпус имеет продольный паз: вал лежит в опорном рельсе SBR или TBS, а каретка проходит над этой опорой и не снимается с вала вверх. Модуль работает как каретка прямолинейного движения на лёгких и средних осях. Внутри корпуса стоит стандартная открытая втулка LM..UUOP: LM16UUOP, LM20UUOP или LM25UUOP. С двух сторон стоят пыльники UU, которые снимают пыль и стружку с вала. Сбоку расположен винт регулировки преднатяга: им поджимают корпус и уменьшают люфт после установки на вал. Каретку крепят четырьмя винтами в резьбовые отверстия 4-S1 на верхней плоскости. Для SBR16UU это винты M5×12, для SBR20UU и SBR25UU — M6×12. Типоразмер выбирают по диаметру вала: SBR16UU для 16 мм, SBR20UU для 20 мм, SBR25UU для 25 мм. Динамическая нагрузка C составляет 774, 882 и 980 Н, статическая Co — 1180, 1370 и 1570 Н. Вал должен быть закалён и отшлифован. Паз корпуса должен смотреть на опору рельса, а две каретки на одном валу выставляют без перекоса.</description>
+      <link>https://чпу-склад.рф/products/podshipnik-lineynyy-sbr-uu.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-sbr-uu.png</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-sbr-uu-razmery-chertezh.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>410 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>открытый линейный модуль SBR..UU в алюминиевом корпусе</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>SBR16UU, SBR20UU, SBR25UU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_value>16 / 20 / 25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Внутренний подшипник</g:attribute_name>
+        <g:attribute_value>LM16UUOP / LM20UUOP / LM25UUOP</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>алюминиевый, открытый, с продольным пазом под опору рельса</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пыльники</g:attribute_name>
+        <g:attribute_value>двусторонние уплотнения UU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Регулировка</g:attribute_name>
+        <g:attribute_value>боковой винт преднатяга</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление каретки 4-S1</g:attribute_name>
+        <g:attribute_value>M5×12 / M6×12 / M6×12</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина M × ширина W × высота G</g:attribute_name>
+        <g:attribute_value>45×45×33 / 50×48×39 / 65×60×47 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота до оси вала h2</g:attribute_name>
+        <g:attribute_value>20 / 23 / 27 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Угол раскрытия θ</g:attribute_name>
+        <g:attribute_value>80° / 60° / 50°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>774 / 882 / 980 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка Co</g:attribute_name>
+        <g:attribute_value>1180 / 1370 / 1570 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>150 / 200 / 450 г</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>podshipnik-lineynyy-scs-uu</g:id>
+      <title>Подшипник линейный закрытый SCS12UU–SCS25UU</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. SCS..UU — закрытый линейный модуль для цилиндрического вала. Алюминиевый корпус охватывает вал по окружности и воспринимает нагрузку сверху, снизу и с боков. Модуль ставят на вал, который не опирается по всей длине, а закреплён по концам в опорах SHF или SK. Внутри корпуса стоит сменная втулка LM..UU: LM12UU, LM16UU, LM20UU или LM25UU. Втулку удерживают стопорные кольца, поэтому её можно заменить без замены корпуса. С двух сторон стоят пыльники UU, которые снимают пыль и стружку с вала при ходе каретки. Сверху расположены четыре резьбовых отверстия 4-S1 для крепления каретки. Для SCS12UU и SCS16UU это винты M5×12, для SCS20UU — M6×12, для SCS25UU — M8×18. Типоразмер выбирают по диаметру вала: SCS12UU для 12 мм, SCS16UU для 16 мм, SCS20UU для 20 мм, SCS25UU для 25 мм. Динамическая нагрузка C составляет 510, 774, 882 и 980 Н, статическая Co — 784, 1180, 1370 и 1570 Н. Вал должен быть закалён и отшлифован, обычно это хромированный вал WCS. Два модуля на одном валу выставляют соосно: перекос ускоряет износ шариков и дорожек.</description>
+      <link>https://чпу-склад.рф/products/podshipnik-lineynyy-scs-uu.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-scs-uu.png</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-scs-uu-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-scs-uu-razmery-chertezh.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>210 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>закрытый линейный модуль SCS..UU в алюминиевом корпусе</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>SCS12UU, SCS16UU, SCS20UU, SCS25UU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_value>12 / 16 / 20 / 25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Внутренний подшипник</g:attribute_name>
+        <g:attribute_value>LM12UU / LM16UU / LM20UU / LM25UU, сменный, со стопорными кольцами</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>алюминиевый, закрытый, для вала без продольной опоры</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пыльники</g:attribute_name>
+        <g:attribute_value>двусторонние уплотнения UU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление каретки</g:attribute_name>
+        <g:attribute_value>четыре резьбовых отверстия сверху: 4-S1 и сквозные 4-S2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба 4-S1</g:attribute_name>
+        <g:attribute_value>M5×12 / M5×12 / M6×12 / M8×18</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина W × длина L × высота H</g:attribute_name>
+        <g:attribute_value>42×36×28 / 50×44×38,5 / 54×50×41 / 76×67×51,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота до оси вала h</g:attribute_name>
+        <g:attribute_value>15 / 19 / 21 / 26 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>510 / 774 / 882 / 980 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка Co</g:attribute_name>
+        <g:attribute_value>784 / 1180 / 1370 / 1570 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>102 / 200 / 255 / 600 г</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>podshipnik-lineynyy-tbr-uu</g:id>
+      <title>Подшипник линейный TBR16UU–TBR25UU на опору</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. TBR..UU — открытый фланцевый линейный модуль для цилиндрического вала на опоре. Алюминиевый корпус имеет продольный паз и боковые фланцы: вал лежит в опорном рельсе, а каретка проходит над опорой. По высоте корпус ниже, чем у модуля SBR..UU того же диаметра вала. Внутри корпуса стоит стандартная открытая втулка LM..UUOP: LM16UUOP, LM20UUOP или LM25UUOP. С двух сторон стоят пыльники UU, которые снимают пыль и стружку с вала. Сбоку расположен винт регулировки преднатяга: им поджимают корпус и уменьшают люфт после посадки на вал. Каретку крепят четырьмя винтами через отверстия 4-S1 во фланцах. Для TBR16UU нужны винты M5, для TBR20UU — M6, для TBR25UU — M8. Типоразмер выбирают по диаметру вала: TBR16UU для 16 мм, TBR20UU для 20 мм, TBR25UU для 25 мм. Динамическая нагрузка C составляет 392, 784 и 1568 Н, статическая Co — 490, 1176 и 2352 Н. Высота оси h2 равна 18, 21 и 28 мм. Модуль ставят на ровную плиту вместе с опорным рельсом; при двух и более каретках их выставляют по одной линии и проверяют лёгкость хода.</description>
+      <link>https://чпу-склад.рф/products/podshipnik-lineynyy-tbr-uu.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-tbr-uu.png</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-tbr-uu-razmery-chertezh.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>400 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>открытый фланцевый линейный модуль TBR..UU в алюминиевом корпусе</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>TBR16UU, TBR20UU, TBR25UU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_value>16 / 20 / 25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Внутренний подшипник</g:attribute_name>
+        <g:attribute_value>LM16UUOP / LM20UUOP / LM25UUOP</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>алюминиевый, открытый, с боковыми фланцами; ниже корпуса SBR..UU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пыльники</g:attribute_name>
+        <g:attribute_value>двусторонние уплотнения UU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Регулировка</g:attribute_name>
+        <g:attribute_value>боковой винт преднатяга</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление 4-S1</g:attribute_name>
+        <g:attribute_value>четыре отверстия во фланцах: M5 / M6 / M8</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина M × ширина W × высота G</g:attribute_name>
+        <g:attribute_value>42×62×26 / 51×68×31 / 65×82×41 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота до оси вала h2</g:attribute_name>
+        <g:attribute_value>18 / 21 / 28 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>392 / 784 / 1568 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка Co</g:attribute_name>
+        <g:attribute_value>490 / 1176 / 2352 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>180 / 300 / 600 г</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>lineynyy-blok-ghh-ca</g:id>
       <title>Каретка линейная GHH15CA–GHH30CA, квадратная</title>
       <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Каретка GHH-CA — квадратный корпус с четырёхрядной циркуляцией шариков. Она работает в паре с рельсом GHR и воспринимает нагрузку в радиальном, обратном и боковых направлениях. Серия подходит для порталов и осей, где нужна высокая жёсткость при компактных габаритах каретки.</description>
@@ -12924,6 +13164,142 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Крепление</g:attribute_name>
         <g:attribute_value>зажимные винты</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>opora-vala-shf</g:id>
+      <title>Опора вала SHF12A–SHF30A</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. SHF — фланцевая опора конца цилиндрического вала. Корпус выполнен из анодированного алюминиевого сплава. Сверху корпус разрезан, и разъёмный зажим стягивается винтом с внутренним шестигранником: вал садится в отверстие и фиксируется без проворота. Опору крепят к плите или профилю двумя винтами через фланец. Её ставят на концы закалённых валов линейных направляющих и на валы, которые не опираются по всей длине. В паре с закрытым линейным подшипником SCS опора удерживает вал WCS на заданной высоте оси. Типоразмер выбирают по диаметру вала: SHF12A для 12 мм, SHF16A для 16 мм, SHF20A для 20 мм, SHF25A для 25 мм и SHF30A для 30 мм. Длина фланца L растёт от 47 мм у SHF12A до 80 мм у SHF30A, масса — от 20 до 110 г. Для длинного вала ставят опору с каждого конца. Перед окончательной затяжкой крепёжных винтов валы выставляют по одной линии. Зажимной винт затягивают после посадки вала в отверстие и проверяют, что вал не проворачивается и не смещается вдоль оси.</description>
+      <link>https://чпу-склад.рф/products/opora-vala-shf.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/opora-vala-shf.png</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vala-shf-razmery-chertezh.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>160 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>опора вала SHF..A, фланцевая, с разъёмным зажимом</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>SHF12A, SHF16A, SHF20A, SHF25A, SHF30A</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_value>12 / 16 / 20 / 25 / 30 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>анодированный алюминиевый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Зажим вала</g:attribute_name>
+        <g:attribute_value>разъёмный, винт с внутренним шестигранником M4 / M4 / M5 / M5 / M6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>два отверстия 2-S во фланце: Ø5,5 мм (M5) / Ø5,5 мм (M5) / Ø7,0 мм (M6) / Ø7,0 мм (M6) / Ø9,0 мм (M8)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина фланца L</g:attribute_name>
+        <g:attribute_value>47 / 50 / 60 / 70 / 80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота H</g:attribute_name>
+        <g:attribute_value>28 / 31 / 37 / 42 / 50 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина корпуса T</g:attribute_name>
+        <g:attribute_value>13 / 16 / 20 / 25 / 30 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Межосевое расстояние B</g:attribute_name>
+        <g:attribute_value>36 / 40 / 48 / 56 / 64 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>20 / 27 / 40 / 60 / 110 г</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>opora-vala-sk</g:id>
+      <title>Опора вала SK-12–SK-30</title>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. SK — вертикальная стойка для конца цилиндрического вала. Корпус выполнен из анодированного алюминиевого сплава. Стойка поднимает ось вала над плитой, а разъёмный зажим сверху стягивается винтом J с внутренним шестигранником и удерживает вал без проворота. Основание крепят двумя винтами через отверстия 2-S. Такая схема оставляет доступ к торцу вала и к линейному подшипнику. Опору SK обычно ставят в паре с закрытыми модулями SCS на хромированных валах WCS, когда вал закреплён только по концам. Типоразмер выбирают по диаметру вала: SK-12 для 12 мм, SK-16 для 16 мм, SK-20 для 20 мм, SK-25 для 25 мм и SK-30 для 30 мм. Высота оси h растёт от 23 мм у SK-12 до 42 мм у SK-30, ширина основания W — от 42 до 84 мм, масса — от 30 до 180 г. Две опоры на одном валу выставляют по одной линии до окончательной затяжки основания. После посадки вала затягивают винт J и проверяют, что вал не проворачивается. Перекос опор нагружает подшипник и ускоряет износ дорожек.</description>
+      <link>https://чпу-склад.рф/products/opora-vala-sk.html</link>
+      <g:image_link>https://чпу-склад.рф/images/products/opora-vala-sk.png</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vala-sk-razmery-chertezh.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>120 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>опора вала SK, вертикальная стойка с разъёмным зажимом</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>SK-12, SK-16, SK-20, SK-25, SK-30</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала d</g:attribute_name>
+        <g:attribute_value>12 / 16 / 20 / 25 / 30 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>анодированный алюминиевый сплав</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Зажим вала J</g:attribute_name>
+        <g:attribute_value>разъёмный, винт с внутренним шестигранником M4 / M4 / M5 / M6 / M6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>два отверстия 2-S в основании: Ø5,5 мм (M5) / Ø5,5 мм (M5) / Ø6,6 мм (M6) / Ø6,6 мм (M6) / Ø9,0 мм (M8)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Высота оси h</g:attribute_name>
+        <g:attribute_value>23 / 27 / 31 / 35 / 42 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габаритная высота H</g:attribute_name>
+        <g:attribute_value>37,5 / 44 / 51 / 60 / 70 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина основания W</g:attribute_name>
+        <g:attribute_value>42 / 48 / 60 / 70 / 84 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина стойки B</g:attribute_name>
+        <g:attribute_value>14 / 16 / 20 / 24 / 28 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>30 / 40 / 70 / 130 / 180 г</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
