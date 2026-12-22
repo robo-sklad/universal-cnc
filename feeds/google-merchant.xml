@@ -15446,6 +15446,21 @@
         <g:attribute_name>Диаметр</g:attribute_name>
         <g:attribute_value>80 мм</g:attribute_value>
       </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подшипники</g:attribute_name>
+        <g:attribute_value>4 шт., серия 7, угловые контактные OUSRC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса брутто</g:attribute_name>
+        <g:attribute_value>7,0 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты упаковки</g:attribute_name>
+        <g:attribute_value>43×16×17 см</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
