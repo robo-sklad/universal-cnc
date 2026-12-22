@@ -98,6 +98,7 @@
             text-decoration: none;
             font-weight: 600;
             width: 100%;
+            box-sizing: border-box;
             text-align: center;
         }
         .btn:hover {
@@ -132,6 +133,9 @@
             border: 1px solid #d9e2ef;
             border-radius: 10px;
             padding: 14px;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
         }
         .version-card.recommended {
             border: 2px solid #28a745;
@@ -148,6 +152,11 @@
         }
         .version-card li {
             margin: 4px 0;
+        }
+        .version-card .btn {
+            margin-top: auto;
+            white-space: normal;
+            line-height: 1.35;
         }
 
         /* Адаптация для мобильных */
