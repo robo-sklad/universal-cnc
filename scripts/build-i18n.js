@@ -287,9 +287,9 @@ function itemPage(l, it) {
   const url = absUrl(file);
   const ld = [
     SI.decorateProduct({ '@context': 'https://schema.org', '@type': 'Product', name: title, description: `${cat}. ${DICT[l].catDesc[it.cat]}`, image: imgAbs || undefined, sku: it.sku, productID: it.id, url,
-      offers: it.price
+      offers: it.price > 0
         ? { '@type': 'Offer', price: it.price, priceCurrency: 'RUB', url, availability: 'https://schema.org/InStock' }
-        : { '@type': 'Offer', url, priceCurrency: 'RUB', availability: 'https://schema.org/InStock', description: 'Price on request' } }, it),
+        : undefined }, it),
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: ui.navHome, item: `${SITE}/${l}/` },
       { '@type': 'ListItem', position: 2, name: ui.navCatalog, item: `${SITE}/${l}/marketplace.html` },
