@@ -14355,7 +14355,7 @@
     <item>
       <g:id>kontroller-nvem-ethernet</g:id>
       <title>Контроллер NVEM Ethernet для Mach3, 3–6 осей</title>
-      <description>Контроллер ЧПУ (блок управления станком). NVEM связывает компьютер с драйверами станка по Ethernet. Сеть устойчивее к помехам, чем USB, и позволяет поставить контроллер в шкафу. Плата поддерживает Mach3 и ручной пульт MPG. Частота 300 кГц подходит для точных подач и высокого дробления.</description>
+      <description>Контроллер ЧПУ (блок управления станком). Novusun NVEM V5 связывает компьютер с Mach3 и драйверами станка по Ethernet. На главном фото плата подписана NVEM V5 4 AXIS, 300 кГц, Ethernet, Mach3; клемма питания маркирована 12-32VIN. Частота импульсов до 300 кГц нужна для мелкого дробления шага и высоких подач. На этой странице выбирается исполнение: NVEM на 3 оси, NVEM на 4 оси или NVMPG на 6 осей с пультом. Цена пересчитывается для выбранного варианта. На фото показана четырёхосевая плата V5: сверху клеммы осей X, Y, Z, A, B, C и шпинделя, справа порт MPG и питание, снизу входы, выходы и потенциометры коррекции. Контроллер ставит в шкаф рядом с драйверами. Ethernet устойчивее к помехам длинной линии, чем USB, и позволяет отнести компьютер от силовой части. Для прямой связи кабелем на компьютере задают адрес 192.168.4.X, где X от 10 до 99; через маршрутизатор плата получает адрес автоматически. Питание 12–32 В DC. По руководству ток источника для основной клеммы — не менее 1 А. Перед запуском проверяют аварийный стоп, соответствие STEP/DIR драйверам и выбранный плагин NVEM в Mach3.</description>
       <link>https://чпу-склад.рф/products/kontroller-nvem-ethernet.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/kontroller-nvem-ethernet.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -14364,33 +14364,63 @@
       <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>Novusun CNC NVEM V5</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>контроллер NVEM V5 Ethernet</g:attribute_value>
+        <g:attribute_value>Ethernet-контроллер движения для Mach3</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Оси</g:attribute_name>
-        <g:attribute_value>3 / 4 / 6</g:attribute_value>
+        <g:attribute_value>3, 4 или 6 (на выбор)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Частота</g:attribute_name>
+        <g:attribute_name>Частота импульсов</g:attribute_name>
         <g:attribute_value>до 300 кГц</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Интерфейс</g:attribute_name>
-        <g:attribute_value>Ethernet</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Поддержка</g:attribute_name>
-        <g:attribute_value>Mach3, MPG</g:attribute_value>
+        <g:attribute_value>Ethernet RJ45</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Питание</g:attribute_name>
-        <g:attribute_value>24 В</g:attribute_value>
+        <g:attribute_value>12–32 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходы осей</g:attribute_name>
+        <g:attribute_value>STEP/DIR, общая анодная схема COM+, CP−, DIR−</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>VSO 0–10 В, INDEX, OUT1, OUT2</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Входы</g:attribute_name>
+        <g:attribute_value>12 оптоизолированных, включая STOP и PROB</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходы</g:attribute_name>
+        <g:attribute_value>10 оптоизолированных OUT1–OUT10</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пульт</g:attribute_name>
+        <g:attribute_value>порт MPG; исполнение NVMPG — 6 осей с выносным пультом</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты</g:attribute_name>
+        <g:attribute_value>163,1 × 80,8 × 27,8 мм; крепление 101,4 × 39,5 мм, 4 отверстия Ø4 мм</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -16710,32 +16740,79 @@
     <item>
       <g:id>ositsillograf-fnirsi-dso-tc3</g:id>
       <title>Осциллограф FNIRSI DSO-TC3</title>
-      <description>Фреза для фрезерного станка с ЧПУ. DSO-TC3 показывает форму сигнала и проверяет компоненты. В одном приборе осциллограф, тестер и генератор. Пригодится для настройки драйверов, энкодеров и ШИМ.</description>
+      <description>Фреза для фрезерного станка с ЧПУ. FNIRSI DSO-TC3 объединяет в одном корпусе цифровой осциллограф, тестер электронных компонентов и генератор сигналов. Корпус синий с чёрной лицевой панелью, экран 2,4″, справа от экрана ИК-приёмник, слева панелька для проверки деталей. Питание от встроенного аккумулятора, зарядка через USB Type-C. В режиме осциллографа прибор пишет сигнал с частотой 10 Мвыб/с при полосе 500 кГц. Этого достаточно, чтобы увидеть импульсы STEP/DIR, ШИМ шпинделя, пульсации блока питания и работу датчиков. Есть автоматический, нормальный и одиночный запуск, кнопка AUTO, заморозка осциллограммы и автоматические измерения. Входное сопротивление 1 МОм, связь AC или DC, измеряемое напряжение до 400 В с учётом делителя щупа. Тестер сам определяет тип и цоколёвку биполярных транзисторов NPN/PNP, полевых транзисторов, диодов и тиристоров. На лицевой панели для этого есть панелька с контактами 1-2-3 и K-A-A. Прибор измеряет ёмкость вместе с ESR, сопротивление и индуктивность, а также декодирует ИК-команды протокола NEC. Генератор выдаёт шесть форм: синус, меандр, импульс, треугольник, пилу и постоянный уровень. Отдельно доступны прозвонка цепи, измерение напряжения 0–40 В, выход ШИМ, проверка стабилитронов до 32 В и чтение датчиков DS18B20 и DHT11. При ремонте электроники станка прибор помогает быстро отличить неисправный драйвер, просевшее питание или оборванный датчик от ошибки программы.</description>
       <link>https://чпу-склад.рф/products/ositsillograf-fnirsi-dso-tc3.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/ositsillograf-fnirsi-dso-tc3.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/ositsillograf-fnirsi-dso-tc3-vid-speredi.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>6180 RUB</g:price>
+      <g:mpn>FNIRSI DSO-TC3</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>FNIRSI DSO-TC3</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>цифровой осциллограф DSO-TC3</g:attribute_value>
+        <g:attribute_value>осциллограф, тестер компонентов и генератор сигналов</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Дисплей</g:attribute_name>
-        <g:attribute_value>2,4″ цветной TFT</g:attribute_value>
+        <g:attribute_value>2,4″ цветной TFT с LED-подсветкой</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Функции</g:attribute_name>
-        <g:attribute_value>осциллограф, тестер, генератор, мультиметр</g:attribute_value>
+        <g:attribute_name>Осциллограф</g:attribute_name>
+        <g:attribute_value>10 Мвыб/с, полоса 500 кГц, вход 1 МОм, связь AC/DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Развёртка</g:attribute_name>
+        <g:attribute_value>вертикаль 10 мВ–10 В на деление (×1), горизонталь 1 мкс–10 с</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Запуск</g:attribute_name>
+        <g:attribute_value>автоматический, нормальный, одиночный; фронт нарастающий или спадающий</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вход осциллографа</g:attribute_name>
+        <g:attribute_value>до 400 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Генератор</g:attribute_name>
+        <g:attribute_value>синус, меандр, импульс, треугольник, пила, постоянный уровень; 1–100 кГц, до 3,3 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Тестер компонентов</g:attribute_name>
+        <g:attribute_value>NPN/PNP, MOSFET, JFET, диоды, тиристоры; ёмкость, ESR, сопротивление, индуктивность</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дополнительно</g:attribute_name>
+        <g:attribute_value>прозвонка, напряжение 0–40 В, ШИМ, стабилитроны до 32 В, DS18B20, DHT11, ИК NEC</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Питание</g:attribute_name>
-        <g:attribute_value>встроенный литиевый аккумулятор</g:attribute_value>
+        <g:attribute_value>встроенный литиевый аккумулятор, зарядка USB Type-C, 5 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты</g:attribute_name>
+        <g:attribute_value>79 × 103 × 31 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Условия работы</g:attribute_name>
+        <g:attribute_value>−5…+40 °C, влажность не выше 80%</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -17040,37 +17117,74 @@
     <item>
       <g:id>blok-pitaniya-mdr</g:id>
       <title>Блок питания MDR-60/20 на DIN-рейку</title>
-      <description>MDR питает контроллеры, реле и датчики в шкафу. Крепится на DIN-рейку и занимает мало места. Выходное напряжение регулируется, есть светодиодная индикация.</description>
+      <description>Блок питания Mean Well серий MDR-60 и MDR-20 крепится на DIN-рейку и питает контроллеры, реле, датчики и другую автоматику шкафа. На этой странице выбирается исполнение по напряжению и мощности; цена пересчитывается для выбранного варианта. На главном фото показан MDR-60-24: 24 В, 2,5 А, вход 100–240 В AC, индикатор и контакт DC OK, подстройка +V ADJ. Вход универсальный: 85–264 В переменного тока или 120–370 В постоянного тока, частота 47–63 Гц. Охлаждение естественное, без вентилятора. Потребление на холостом ходу меньше 0,75 Вт. Есть защиты от короткого замыкания, перегрузки и перенапряжения; после перегрузки выход восстанавливается сам, после перенапряжения питание нужно снять и подать снова. У MDR-60 сигнал нормальной работы выхода — релейный контакт DC OK. У MDR-20 вместо реле активный сигнал DC OK. Выходное напряжение подстраивают резистором +V ADJ на лицевой панели. Рабочая температура −20…+70 °C; при нагреве шкафа допустимую нагрузку снижают по кривой производителя. Габаритные чертежи MDR-60 и MDR-20 из официальных спецификаций Mean Well добавлены в галерею. Сравнение тока, мощности и размеров — в разделах ниже.</description>
       <link>https://чпу-склад.рф/products/blok-pitaniya-mdr.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/blok-pitaniya-mdr.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/blok-pitaniya-mdr-60-razmery-chertezh.png</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/blok-pitaniya-mdr-20-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>1020 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Питание, датчики и электроника</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>Mean Well MDR-60 и MDR-20</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>блок питания MDR</g:attribute_value>
+        <g:attribute_value>импульсный блок питания на DIN-рейку</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Выход</g:attribute_name>
-        <g:attribute_value>5 / 12 / 24 В</g:attribute_value>
+        <g:attribute_value>5 / 12 / 24 В (на выбор)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Мощность</g:attribute_name>
-        <g:attribute_value>15–60 Вт</g:attribute_value>
+        <g:attribute_value>MDR-60: 50 Вт для 5 В и 60 Вт для 12/24 В; MDR-20: 15 Вт для 5 В, 20 Вт для 12 В, 24 Вт для 24 В</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Вход</g:attribute_name>
-        <g:attribute_value>85–264 В AC</g:attribute_value>
+        <g:attribute_value>85–264 В AC, 120–370 В DC, 47–63 Гц</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Монтаж</g:attribute_name>
-        <g:attribute_value>DIN-рейка</g:attribute_value>
+        <g:attribute_value>DIN-рейка TS-35/7.5 или TS-35/15</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>естественная конвекция</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защиты</g:attribute_name>
+        <g:attribute_value>короткое замыкание, перегрузка, перенапряжение</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Холостой ход</g:attribute_name>
+        <g:attribute_value>менее 0,75 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочая температура</g:attribute_name>
+        <g:attribute_value>−20…+70 °C, с учётом кривой снижения мощности</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сигнал DC OK</g:attribute_name>
+        <g:attribute_value>MDR-60 — релейный контакт до 30 В / 1 А; MDR-20 — активный сигнал</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты</g:attribute_name>
+        <g:attribute_value>MDR-60: 40 × 90 × 100 мм; MDR-20: 22,5 × 90 × 100 мм (Ш × В × Г)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -18074,79 +18188,177 @@
     <item>
       <g:id>kontroller-f2100b</g:id>
       <title>Контроллер плазменного ЧПУ F2100B</title>
-      <description>Контроллер ЧПУ (блок управления станком). F2100B управляет двухосевым станком резки. На дисплее видно траекторию и параметры. Поддерживает плазму, лазер и газовую резку.</description>
+      <description>Контроллер ЧПУ (блок управления станком). FangLing F2100B — панельный контроллер для двухосевого станка термической резки. Он ведёт оси X и Y, показывает траекторию на цветном экране 7″ и работает в четырёх режимах: плазменная резка, газовая (кислородная) резка, маркировка и демонстрация. Точность интерполяции ±0,001 мм, диапазон координат ±99999,999 мм, частота импульсов до 200 кГц, скорость перемещения до 15 000 мм/мин. Программа может содержать до 150 000 строк G-кода, размер одного файла — до 4 МБ. Память системы: 64 МБ SDRAM и 256 МБ под пользовательские программы. Контроллер принимает G-код EIA и программы из CAM-систем FastCAM, FreeNest, SmartNest и IBE. В памяти есть библиотека типовых фигур; фигуру можно повернуть, масштабировать и отразить, а также учесть угол листа. При отключении питания система запоминает точку останова. Интерфейс многоязычный, включая русский. Для плазмы контроллер работает с внешним THC, в том числе с контроллером высоты HP105. В газовом режиме поддерживаются двухступенчатый подогрев и трёхступенчатый прожиг. Питание 24 В DC; программы и обновление прошивки загружаются через USB на лицевой панели.</description>
       <link>https://чпу-склад.рф/products/kontroller-f2100b.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/kontroller-f2100b.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kontroller-f2100b-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>27300 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>FangLing F2100B</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>контроллер F2100B</g:attribute_value>
+        <g:attribute_value>двухосевой контроллер ЧПУ для резки и маркировки</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Оси</g:attribute_name>
-        <g:attribute_value>2</g:attribute_value>
+        <g:attribute_value>2 (X, Y)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Режимы</g:attribute_name>
+        <g:attribute_value>плазма, газовая (кислородная) резка, маркировка, демонстрация</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Точность интерполяции</g:attribute_name>
+        <g:attribute_value>±0,001 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диапазон координат</g:attribute_name>
+        <g:attribute_value>±99999,999 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота импульсов</g:attribute_name>
+        <g:attribute_value>до 200 кГц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальная скорость</g:attribute_name>
+        <g:attribute_value>15 000 мм/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Временное разрешение</g:attribute_name>
+        <g:attribute_value>10 мс</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Программа</g:attribute_name>
+        <g:attribute_value>до 150 000 строк G-кода, файл до 4 МБ</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Дисплей</g:attribute_name>
-        <g:attribute_value>7″, 800×480, цветной</g:attribute_value>
+        <g:attribute_value>7″ цветной LCD, 800×480, 16 млн цветов</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Языки</g:attribute_name>
-        <g:attribute_value>русский и другие</g:attribute_value>
+        <g:attribute_name>Память</g:attribute_name>
+        <g:attribute_value>64 МБ SDRAM; пользовательская память программ 256 МБ</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Применение</g:attribute_name>
-        <g:attribute_value>плазма, лазер, газовая резка</g:attribute_value>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>24 В DC, мощность источника более 80 Вт</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочая температура</g:attribute_name>
+        <g:attribute_value>−10…+60 °C, относительная влажность 0–95%</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Интерфейсы</g:attribute_name>
+        <g:attribute_value>DB15 приводов X/Y, DB25 16 входов и DB25 16 выходов с оптоизоляцией, USB на лицевой панели, опционально RS232 (DB9)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходы</g:attribute_name>
+        <g:attribute_value>16 оптоизолированных каналов, ток до 300 мА</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты панели</g:attribute_name>
+        <g:attribute_value>298 × 202 мм, вырез 280 × 184 мм, глубина 75 мм</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>thc-hp105</g:id>
       <title>Контроллер ЧПУ высоты плазмотрона HP105</title>
-      <description>Контроллер ЧПУ (блок управления станком). HP105 измеряет напряжение дуги и поднимает или опускает плазмотрон. Расстояние до листа остаётся постоянным. Подходит для плазменных станков с DC-приводом оси Z.</description>
+      <description>Контроллер ЧПУ (блок управления станком). HEAVTH HP105 — контроллер высоты плазмотрона для станка с коллекторным двигателем оси Z. Во время реза он измеряет напряжение дуги и поднимает или опускает резак, чтобы расстояние до листа оставалось постоянным. Чем дальше сопло от металла, тем выше напряжение дуги; контроллер возвращает заданное напряжение, а вместе с ним и высоту. Питание 24 В DC подают от отдельного изолированного источника, не общего с электромагнитными клапанами. На коллекторный двигатель подъёмника HP105 выдаёт 24 В DC с ШИМ-управлением, ток 1–2 А. Руководство рекомендует скорость подвеса 1500 мм/мин и требует, чтобы максимальная скорость не превышала 2000 мм/мин. На передней панели видны ЖК-дисплей, кнопки HAND, MENU, ENTER, UP и DOWN, кнопка ручного и автоматического режима и пять индикаторов: POWER, AUTO, ARCON, TRANS и COLLISION. Корпус рассчитан на установку в панель, степень защиты IP64, масса 0,8 кг. Вход напряжения дуги по умолчанию 1:1: внутри стоит изолированный делитель 100:1. Если источник плазмы уже отдаёт сигнал через свой делитель 50:1, вход HP105 переключают на 50:1. Точность поддержания напряжения задаётся в пределах ±1…±5 В.</description>
       <link>https://чпу-склад.рф/products/thc-hp105.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/thc-hp105.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/thc-hp105-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>19800 RUB</g:price>
+      <g:mpn>HEAVTH HP105</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Контроллеры ЧПУ</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>HEAVTH HP105</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>THC HP105</g:attribute_value>
+        <g:attribute_value>контроллер высоты плазмотрона по напряжению дуги</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Питание</g:attribute_name>
-        <g:attribute_value>24 В DC</g:attribute_value>
+        <g:attribute_value>24 В DC ±10%, отдельный изолированный источник</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Двигатель</g:attribute_name>
-        <g:attribute_value>DC, PWM, 1–2 А</g:attribute_value>
+        <g:attribute_name>Двигатель подъёмника</g:attribute_name>
+        <g:attribute_value>коллекторный 24 В DC, ШИМ, ток 1–2 А, мощность до 40 Вт</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Скорость</g:attribute_name>
-        <g:attribute_value>до 3000 мм/мин</g:attribute_value>
+        <g:attribute_name>Скорость подъёмника</g:attribute_name>
+        <g:attribute_value>рекомендуется 1500 мм/мин; максимальная скорость подвеса не выше 2000 мм/мин</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Вход</g:attribute_name>
-        <g:attribute_value>1:1 или 50:1</g:attribute_value>
+        <g:attribute_name>Вход напряжения дуги</g:attribute_name>
+        <g:attribute_value>1:1 (встроенный изолированный делитель 100:1) или 50:1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Точность поддержания</g:attribute_name>
+        <g:attribute_value>±1…±5 В, регулируется</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Поиск металла</g:attribute_name>
+        <g:attribute_value>касание листа датчиком IHS, в том числе индуктивным NPN</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочая температура</g:attribute_name>
+        <g:attribute_value>−10…+60 °C</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Защита</g:attribute_name>
         <g:attribute_value>IP64</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты</g:attribute_name>
+        <g:attribute_value>225 × 50 × 80 мм (длина × ширина × высота по руководству)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>0,8 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Разъёмы</g:attribute_name>
+        <g:attribute_value>J1 питание, J2 связь с ЧПУ, J3 двигатель оси Z и датчик IHS, J4 источник плазмы</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>

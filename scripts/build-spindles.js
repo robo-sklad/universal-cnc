@@ -149,7 +149,18 @@ const METRIKA = `<!-- Yandex.Metrika counter -->
     ym(114351392, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/114351392" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->`;
+<!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F6BS8XZ8VR"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window.__ga4Init) {
+        window.__ga4Init = true;
+        gtag('js', new Date());
+        gtag('config', 'G-F6BS8XZ8VR');
+    }
+</script>`;
 
 function redirectPage(r) {
   const to = SPINDLES.find(s => s.id === r.to);
@@ -660,6 +671,17 @@ ${choicesOf(s) ? CHOICES_CSS : ''}${hasGallery ? GALLERY_CSS : ''}${(s.sections 
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/114351392" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F6BS8XZ8VR"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (!window.__ga4Init) {
+        window.__ga4Init = true;
+        gtag('js', new Date());
+        gtag('config', 'G-F6BS8XZ8VR');
+    }
+</script>
 </head>
 <body>
 ${NAV('../')}
@@ -1276,9 +1298,12 @@ function cardSeo(m, opt, onReq, minPrice, maxPrice, variants) {
     };
   }
   if (isEduMachine(m)) {
+    const under300 = priceNow > 0 && priceNow <= 300000;
+    const b2gTitle = under300 ? ', закупка до 300 000 ₽ без ограничений ПП 1875' : ', 44-ФЗ';
+    const b2gDesc = under300 ? ' Закупка до 300 000 ₽ без ограничений ПП 1875.' : '';
     return {
-      title: `${m.title} — ${priceLabel}, 44-ФЗ | ЧПУ-склад`,
-      desc: `${m.title} (арт. ${m.sku}): ${m.short}. Цена ${priceLabel}. КП для школ и колледжей, 44-ФЗ и 223-ФЗ, доставка по РФ.`
+      title: `${m.title} — ${priceLabel}${b2gTitle} | ЧПУ-склад`,
+      desc: `${m.title} (арт. ${m.sku}): ${m.short}. Цена ${priceLabel}.${b2gDesc} КП для школ и колледжей, доставка по РФ.`
     };
   }
   if (KP_SLUGS.has(m.slug)) {
