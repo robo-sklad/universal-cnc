@@ -122,6 +122,12 @@
         .btn.archive:hover {
             background: #5a6268;
         }
+        .btn.linux {
+            background: #0d6efd;
+        }
+        .btn.linux:hover {
+            background: #0b5ed7;
+        }
         .version-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -140,6 +146,25 @@
         .version-card.recommended {
             border: 2px solid #28a745;
             background: #f3fbf5;
+        }
+        .version-card.linux {
+            border: 2px solid #0d6efd;
+            background: #f3f8ff;
+        }
+        .linux-hint {
+            background: #f4f8ff;
+            border-left: 5px solid #0d6efd;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin: 14px 0 4px;
+            color: #333;
+            font-size: 0.95rem;
+        }
+        .linux-hint code {
+            font-size: 0.9em;
+            background: #e8eef8;
+            padding: 1px 5px;
+            border-radius: 4px;
         }
         .version-card h4 {
             margin: 0 0 8px 0;
@@ -231,7 +256,7 @@
         <div class="product-info">
             <h3>Универсал - система ЧПУ</h3>
             <p>Программа предназначена для автоматизации управления станками с ЧПУ: 3D-печать, фрезеровка и лазерная гравировка.</p>
-            <p>Системные требования: <strong>Windows 10 / 11 (64-bit)</strong>.</p>
+            <p>Системные требования: <strong>Windows 10 / 11 (64-bit)</strong> и <strong>Linux x86-64</strong> (Ubuntu 22.04+, Astra Linux, РЕД ОС, Альт Линукс).</p>
             <div class="version-grid">
                 <div class="version-card recommended">
                     <h4>Версия 2.0</h4>
@@ -246,12 +271,18 @@
                     </ul>
                     <a href="universal_cnc_v2.0.exe" class="btn download" download>Скачать v2.0 (рекомендуемая, Windows 10/11 64-bit)</a>
                 </div>
+                <div class="version-card linux">
+                    <h4>Версия 2.0 для Linux</h4>
+                    <p>Сборка x86-64, ~92 МБ. Ubuntu / Astra Linux / РЕД ОС / Альт Линукс.</p>
+                    <a href="universal_cnc_v2.0_linux_x64.tar.gz" class="btn linux" download>Скачать для Linux (x64)</a>
+                </div>
                 <div class="version-card">
                     <h4>Версия 1.0</h4>
                     <p>Архивная версия от 03.02.2026, 63.6 МБ. Исходный файл сохранён без изменений.</p>
                     <a href="universal_cnc.exe" class="btn archive" download>Скачать v1.0 (архивная версия от 03.02.2026)</a>
                 </div>
             </div>
+            <p class="linux-hint">Для Linux: распакуйте архив и выполните <code>chmod +x universal_cnc &amp;&amp; ./universal_cnc</code>. Для доступа к USB-порту (<code>/dev/ttyUSB0</code> / <code>/dev/ttyACM0</code>): <code>sudo usermod -aG dialout $USER</code> (затем перелогиниться).</p>
             <a href="program/universal.html" class="btn">Подробнее →</a>
         </div>
     </div>
