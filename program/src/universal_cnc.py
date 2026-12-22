@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import math
 import os
+import queue
 import re
 import sys
 import threading
@@ -52,6 +53,7 @@ from PyQt5.QtWidgets import (
     QMainWindow,
     QMessageBox,
     QPushButton,
+    QScrollArea,
     QSizePolicy,
     QSlider,
     QSplitter,
@@ -233,14 +235,34 @@ def extrusion_delta(
 
 
 def list_serial_ports() -> List[str]:
+    """Возвращает доступные последовательные порты.
+
+    На Linux используются имена устройств из pyserial (`/dev/ttyUSB*`,
+    `/dev/ttyACM*` и т.п.). Запасной список `COM*` строится только в Windows.
+    """
     ports: List[str] = []
+    seen = set()
     if list_ports is not None:
         try:
-            ports = [p.device for p in list_ports.comports()]
+            for info in list_ports.comports():
+                device = str(getattr(info, "device", "") or "").strip()
+                if device and device not in seen:
+                    ports.append(device)
+                    seen.add(device)
         except Exception:
             ports = []
-    if not ports and os.name == "nt":
-        ports = [f"COM{i}" for i in range(1, 21)]
+            seen = set()
+    if not ports:
+        if os.name == "nt":
+            ports = [f"COM{i}" for i in range(1, 21)]
+        else:
+            import glob
+
+            for pattern in ("/dev/ttyUSB*", "/dev/ttyACM*", "/dev/ttyAMA*"):
+                for device in sorted(glob.glob(pattern)):
+                    if device not in seen:
+                        ports.append(device)
+                        seen.add(device)
     return ports
 
 
@@ -594,6 +616,8 @@ class GrblSerialClient:
         self.serial = serial_conn
         self.timeout = timeout
         self.lock = threading.RLock()
+        self._write_lock = threading.Lock()
+        self._pending_lines: List[str] = []
         self.last_status: Optional[Dict[str, object]] = None
 
     @property
@@ -603,34 +627,43 @@ class GrblSerialClient:
     def connect(self, port: str, baudrate: int = 115200, timeout: float = 0.2):
         if serial is None:
             raise RuntimeError("pyserial не установлен")
-        self.close()
-        self.serial = serial.Serial(port, baudrate, timeout=timeout)
-        self.drain_startup()
-        return self.serial
+        with self.lock:
+            self._close_unlocked()
+            self.serial = serial.Serial(port, baudrate, timeout=timeout)
+            self._pending_lines.clear()
+            self.drain_startup()
+            return self.serial
 
     def close(self) -> None:
         with self.lock:
-            if self.serial is not None:
-                try:
-                    if getattr(self.serial, "is_open", False):
-                        self.serial.close()
-                finally:
-                    self.serial = None
+            self._close_unlocked()
+
+    def _close_unlocked(self) -> None:
+        if self.serial is not None:
+            try:
+                if getattr(self.serial, "is_open", False):
+                    self.serial.close()
+            finally:
+                self.serial = None
+                self._pending_lines.clear()
 
     def drain_startup(self, wait_s: float = 2.0) -> List[str]:
         lines: List[str] = []
         deadline = time.time() + wait_s
-        while time.time() < deadline:
-            line = self._readline()
-            if line:
-                lines.append(line)
-                if "Grbl" in line or line.lower().startswith("ok"):
-                    break
-            else:
-                time.sleep(0.05)
+        with self.lock:
+            while time.time() < deadline:
+                line = self._readline()
+                if line:
+                    lines.append(line)
+                    if "Grbl" in line or line.lower().startswith("ok"):
+                        break
+                else:
+                    time.sleep(0.05)
         return lines
 
     def _readline(self) -> str:
+        if self._pending_lines:
+            return self._pending_lines.pop(0)
         if not self.is_open:
             return ""
         raw = self.serial.readline()
@@ -640,8 +673,12 @@ class GrblSerialClient:
             return raw.decode("utf-8", errors="replace").strip()
         return str(raw).strip()
 
+    def _stash_line(self, line: str) -> None:
+        if line:
+            self._pending_lines.append(line)
+
     def write_raw(self, data: bytes) -> None:
-        with self.lock:
+        with self._write_lock:
             if not self.is_open:
                 raise RuntimeError("Соединение не установлено.")
             self.serial.write(data)
@@ -649,6 +686,7 @@ class GrblSerialClient:
                 self.serial.flush()
 
     def send_realtime(self, command: bytes) -> None:
+        # Real-time bytes must not wait for an in-flight send_line()/query_status().
         self.write_raw(command)
 
     def feed_hold(self) -> None:
@@ -661,17 +699,28 @@ class GrblSerialClient:
         self.send_realtime(b"\x18")
 
     def query_status(self) -> Optional[Dict[str, object]]:
-        self.send_realtime(b"?")
-        deadline = time.time() + 1.0
-        while time.time() < deadline:
-            line = self._readline()
-            if not line:
-                continue
-            parsed = parse_grbl_status(line)
-            if parsed:
-                self.last_status = parsed
-                return parsed
-        return self.last_status
+        acquired = self.lock.acquire(blocking=False)
+        if not acquired:
+            return self.last_status
+        try:
+            if not self.is_open:
+                return self.last_status
+            self.write_raw(b"?")
+            deadline = time.time() + 1.0
+            while time.time() < deadline:
+                line = self._readline()
+                if not line:
+                    time.sleep(0.01)
+                    continue
+                parsed = parse_grbl_status(line)
+                if parsed:
+                    self.last_status = parsed
+                    return parsed
+                # Preserve ok/error/ALARM and any other payload for the waiter.
+                self._stash_line(line)
+            return self.last_status
+        finally:
+            self.lock.release()
 
     def send_line(self, command: str, timeout: Optional[float] = None) -> str:
         timeout = self.timeout if timeout is None else timeout
@@ -681,14 +730,13 @@ class GrblSerialClient:
         with self.lock:
             if not self.is_open:
                 raise RuntimeError("Соединение не установлено.")
-            self.serial.write((payload + "\n").encode("utf-8"))
-            if hasattr(self.serial, "flush"):
-                self.serial.flush()
+            self.write_raw((payload + "\n").encode("utf-8"))
             deadline = time.time() + timeout
             collected: List[str] = []
             while time.time() < deadline:
                 line = self._readline()
                 if not line:
+                    time.sleep(0.01)
                     continue
                 collected.append(line)
                 parsed = parse_grbl_status(line)
@@ -759,6 +807,8 @@ class GrblWorker(QThread):
     def pause_stream(self) -> None:
         with self._mutex:
             self._paused = True
+        if not self.client.is_open:
+            return
         try:
             self.client.feed_hold()
         except Exception as exc:
@@ -767,6 +817,8 @@ class GrblWorker(QThread):
     def resume_stream(self) -> None:
         with self._mutex:
             self._paused = False
+        if not self.client.is_open:
+            return
         try:
             self.client.resume()
         except Exception as exc:
@@ -778,6 +830,8 @@ class GrblWorker(QThread):
             self._paused = False
             self._stop = True
             self._commands = []
+        if not self.client.is_open:
+            return
         try:
             self.client.feed_hold()
             self.client.send_line("M5", timeout=1.0)
@@ -794,7 +848,8 @@ class GrblWorker(QThread):
             self._paused = False
             self._stop = True
             self._commands = []
-        self.client.emergency_stop()
+        if self.client.is_open:
+            self.client.emergency_stop()
 
     def shutdown(self) -> None:
         self._poll = False
@@ -840,6 +895,85 @@ class GrblWorker(QThread):
                     pass
                 last_poll = now
             self.msleep(20)
+
+
+class SerialCommandWorker(QThread):
+    """Фоновая очередь ручных команд и jog, чтобы не блокировать GUI."""
+
+    log = pyqtSignal(str)
+    error = pyqtSignal(str)
+    command_applied = pyqtSignal(str)
+    jog_applied = pyqtSignal(str, float)
+
+    def __init__(self, client: GrblSerialClient, parent=None):
+        super().__init__(parent)
+        self.client = client
+        self._queue: queue.Queue = queue.Queue()
+        self._alive = True
+        self._state_lock = threading.Lock()
+        self._pending = 0
+        self._jog_active = False
+
+    def is_idle(self) -> bool:
+        with self._state_lock:
+            return self._pending == 0
+
+    def jog_busy(self) -> bool:
+        with self._state_lock:
+            return self._jog_active
+
+    def submit_commands(self, commands: Sequence[str]) -> bool:
+        payload = [str(command).strip() for command in commands if str(command).strip()]
+        if not payload:
+            return False
+        with self._state_lock:
+            self._pending += 1
+        self._queue.put({"kind": "manual", "commands": payload})
+        return True
+
+    def submit_jog(self, commands: Sequence[str], axis: str, distance: float) -> bool:
+        payload = [str(command).strip() for command in commands if str(command).strip()]
+        if not payload:
+            return False
+        with self._state_lock:
+            if self._jog_active:
+                return False
+            self._jog_active = True
+            self._pending += 1
+        self._queue.put(
+            {
+                "kind": "jog",
+                "commands": payload,
+                "axis": axis,
+                "distance": float(distance),
+            }
+        )
+        return True
+
+    def shutdown(self) -> None:
+        self._alive = False
+        self._queue.put(None)
+
+    def run(self) -> None:
+        while self._alive:
+            item = self._queue.get()
+            if item is None:
+                break
+            kind = item.get("kind", "manual")
+            try:
+                for command in item.get("commands", []):
+                    response = self.client.send_line(command)
+                    self.log.emit(f"Ответ: {response}")
+                    self.command_applied.emit(command)
+                if kind == "jog":
+                    self.jog_applied.emit(str(item.get("axis", "")), float(item.get("distance", 0.0)))
+            except Exception as exc:
+                self.error.emit(str(exc))
+            finally:
+                with self._state_lock:
+                    self._pending = max(0, self._pending - 1)
+                    if kind == "jog":
+                        self._jog_active = False
 
 
 def button_style(color: str, hover: str, pressed: str, text: str = "white") -> str:
@@ -890,6 +1024,8 @@ class MplCanvas(FigureCanvas):
         self.axes = fig.add_subplot(111, projection="3d")
         super().__init__(fig)
         self.setParent(parent)
+        self.setMinimumSize(240, 180)
+        self.setSizePolicy(QSizePolicy.Expanding, QSizePolicy.Expanding)
         self.path_x: List[float] = []
         self.path_y: List[float] = []
         self.path_z: List[float] = []
@@ -980,17 +1116,25 @@ class Printer3DWidget(BaseModeWidget):
     def _add_slider(self, grid, row, title, minimum, maximum, value, color, callback):
         label = QLabel(title)
         label.setStyleSheet("font-size: 14px;")
+        label.setWordWrap(True)
+        label.setSizePolicy(QSizePolicy.Preferred, QSizePolicy.Preferred)
         slider = QSlider(Qt.Horizontal)
         slider.setMinimum(minimum)
         slider.setMaximum(maximum)
         slider.setValue(value)
         slider.setStyleSheet(SLIDER_STYLE.format(color=color))
+        slider.setSizePolicy(QSizePolicy.Expanding, QSizePolicy.Fixed)
         slider.valueChanged.connect(callback)
         value_label = QLabel()
         value_label.setStyleSheet("font-size: 14px;")
+        value_label.setWordWrap(True)
+        value_label.setMinimumWidth(180)
+        value_label.setSizePolicy(QSizePolicy.Expanding, QSizePolicy.Preferred)
         grid.addWidget(label, row, 0)
         grid.addWidget(slider, row, 1)
         grid.addWidget(value_label, row + 1, 0, 1, 2)
+        grid.setColumnStretch(0, 1)
+        grid.setColumnStretch(1, 2)
         return slider, value_label
 
     def init_printer_ui(self) -> None:
@@ -1132,6 +1276,8 @@ class MillingWidget(BaseModeWidget):
         self.feed_rate_slider.setStyleSheet(SLIDER_STYLE.format(color="#2196F3"))
         self.feed_rate_slider.valueChanged.connect(self.update_feed_rate)
         self.feed_rate_value_label = QLabel(f"Текущая скорость: {int(p.feed_rate)} мм/мин")
+        self.feed_rate_label.setWordWrap(True)
+        self.feed_rate_value_label.setWordWrap(True)
         grid.addWidget(self.feed_rate_label, 0, 0)
         grid.addWidget(self.feed_rate_slider, 0, 1)
         grid.addWidget(self.feed_rate_value_label, 1, 0, 1, 2)
@@ -1144,6 +1290,8 @@ class MillingWidget(BaseModeWidget):
         self.spindle_speed_slider.setStyleSheet(SLIDER_STYLE.format(color="#4CAF50"))
         self.spindle_speed_slider.valueChanged.connect(self.update_spindle_speed)
         self.spindle_speed_value_label = QLabel("Текущая скорость шпинделя: 10000 об/мин")
+        self.spindle_speed_label.setWordWrap(True)
+        self.spindle_speed_value_label.setWordWrap(True)
         grid.addWidget(self.spindle_speed_label, 2, 0)
         grid.addWidget(self.spindle_speed_slider, 2, 1)
         grid.addWidget(self.spindle_speed_value_label, 3, 0, 1, 2)
@@ -1156,6 +1304,8 @@ class MillingWidget(BaseModeWidget):
         self.cut_depth_slider.setStyleSheet(SLIDER_STYLE.format(color="#FF5722"))
         self.cut_depth_slider.valueChanged.connect(self.update_cut_depth)
         self.cut_depth_value_label = QLabel("Текущая глубина резания: 0.5 мм")
+        self.cut_depth_label.setWordWrap(True)
+        self.cut_depth_value_label.setWordWrap(True)
         grid.addWidget(self.cut_depth_label, 4, 0)
         grid.addWidget(self.cut_depth_slider, 4, 1)
         grid.addWidget(self.cut_depth_value_label, 5, 0, 1, 2)
@@ -1168,9 +1318,13 @@ class MillingWidget(BaseModeWidget):
         self.step_over_slider.setStyleSheet(SLIDER_STYLE.format(color="#9C27B0"))
         self.step_over_slider.valueChanged.connect(self.update_step_over)
         self.step_over_value_label = QLabel("Текущий шаг между проходами: 1.0 мм")
+        self.step_over_label.setWordWrap(True)
+        self.step_over_value_label.setWordWrap(True)
         grid.addWidget(self.step_over_label, 6, 0)
         grid.addWidget(self.step_over_slider, 6, 1)
         grid.addWidget(self.step_over_value_label, 7, 0, 1, 2)
+        grid.setColumnStretch(0, 1)
+        grid.setColumnStretch(1, 2)
 
         group.setLayout(grid)
         self.layout.addWidget(group)
@@ -1264,6 +1418,8 @@ class LaserWidget(BaseModeWidget):
         self.laser_power_slider.setValue(50)
         self.laser_power_slider.valueChanged.connect(self.update_laser_power)
         self.laser_power_value_label = QLabel("Текущая мощность лазера: 50 %")
+        self.laser_power_label.setWordWrap(True)
+        self.laser_power_value_label.setWordWrap(True)
         grid.addWidget(self.laser_power_label, 0, 0)
         grid.addWidget(self.laser_power_slider, 0, 1)
         grid.addWidget(self.laser_power_value_label, 1, 0, 1, 2)
@@ -1275,6 +1431,8 @@ class LaserWidget(BaseModeWidget):
         self.engraving_speed_slider.setValue(200)
         self.engraving_speed_slider.valueChanged.connect(self.update_engraving_speed)
         self.engraving_speed_value_label = QLabel("Текущая скорость гравировки: 200 мм/мин")
+        self.engraving_speed_label.setWordWrap(True)
+        self.engraving_speed_value_label.setWordWrap(True)
         grid.addWidget(self.engraving_speed_label, 2, 0)
         grid.addWidget(self.engraving_speed_slider, 2, 1)
         grid.addWidget(self.engraving_speed_value_label, 3, 0, 1, 2)
@@ -1286,9 +1444,13 @@ class LaserWidget(BaseModeWidget):
         self.resolution_slider.setValue(10)
         self.resolution_slider.valueChanged.connect(self.update_resolution)
         self.resolution_value_label = QLabel("Текущее разрешение: 0.10 мм")
+        self.resolution_label.setWordWrap(True)
+        self.resolution_value_label.setWordWrap(True)
         grid.addWidget(self.resolution_label, 4, 0)
         grid.addWidget(self.resolution_slider, 4, 1)
         grid.addWidget(self.resolution_value_label, 5, 0, 1, 2)
+        grid.setColumnStretch(0, 1)
+        grid.setColumnStretch(1, 2)
 
         group.setLayout(grid)
         self.layout.addWidget(group)
@@ -1362,7 +1524,8 @@ class RoboSkladUniversalCNC(QMainWindow):
     def __init__(self):
         super().__init__()
         self.setWindowTitle(APP_TITLE)
-        self.setGeometry(100, 100, 1200, 800)
+        self.setMinimumSize(800, 600)
+        self.resize(1200, 800)
         font = QFont("Arial")
         QApplication.setFont(font)
 
@@ -1378,6 +1541,12 @@ class RoboSkladUniversalCNC(QMainWindow):
         self.worker.finished_stream.connect(self._on_stream_finished)
         self.worker.error.connect(self._on_worker_error)
         self.worker.start()
+        self.command_worker = SerialCommandWorker(self.grbl)
+        self.command_worker.log.connect(self._append_log)
+        self.command_worker.error.connect(self._on_manual_command_error)
+        self.command_worker.command_applied.connect(self._on_manual_command_applied)
+        self.command_worker.jog_applied.connect(self._on_jog_applied)
+        self.command_worker.start()
 
         self.simulation_mode = True
         self.execution_paused = False
@@ -1424,7 +1593,7 @@ class RoboSkladUniversalCNC(QMainWindow):
         self.simulation_checkbox.setChecked(True)
         left_layout.addWidget(self.simulation_checkbox)
 
-        self.port_label = QLabel("Выберите COM-порт:")
+        self.port_label = QLabel("Выберите порт:")
         left_layout.addWidget(self.port_label)
         self.port_combo = QComboBox()
         self.update_com_ports()
@@ -1536,6 +1705,8 @@ class RoboSkladUniversalCNC(QMainWindow):
         ]
         for axis, text, row, col in labels:
             label = QLabel(text)
+            label.setWordWrap(True)
+            label.setMinimumWidth(90)
             self.coord_labels[axis] = label
             coords_layout.addWidget(label, row, col)
         self.x_coord_label = self.coord_labels["X"]
@@ -1550,7 +1721,10 @@ class RoboSkladUniversalCNC(QMainWindow):
 
         self.jog_group = QGroupBox("Ручное управление осями")
         self.jog_group.setStyleSheet(GROUP_STYLE)
+        self.jog_group.setSizePolicy(QSizePolicy.Preferred, QSizePolicy.Minimum)
         self.jog_layout = QGridLayout()
+        self.jog_layout.setHorizontalSpacing(8)
+        self.jog_layout.setVerticalSpacing(6)
         self.jog_group.setLayout(self.jog_layout)
         right_layout.addWidget(self.jog_group)
 
@@ -1579,16 +1753,29 @@ class RoboSkladUniversalCNC(QMainWindow):
         right_layout.addLayout(view_layout)
 
         splitter = QSplitter(Qt.Horizontal)
-        splitter.addWidget(left)
-        splitter.addWidget(middle)
-        splitter.addWidget(right)
-        splitter.setSizes([300, 500, 900])
+        splitter.addWidget(self._scrollable_panel(left))
+        splitter.addWidget(self._scrollable_panel(middle))
+        splitter.addWidget(self._scrollable_panel(right))
+        splitter.setStretchFactor(0, 2)
+        splitter.setStretchFactor(1, 3)
+        splitter.setStretchFactor(2, 4)
+        splitter.setSizes([260, 420, 520])
+        splitter.setChildrenCollapsible(False)
         layout.addWidget(splitter)
 
         self.switch_mode("3d_printer")
         self.update_coordinates()
         self.output_text.append(f"{APP_TITLE} {APP_VERSION}")
         self.output_text.append("Режим симуляции включен.")
+
+    def _scrollable_panel(self, widget: QWidget) -> QScrollArea:
+        scroll = QScrollArea()
+        scroll.setWidgetResizable(True)
+        scroll.setFrameShape(QScrollArea.NoFrame)
+        scroll.setHorizontalScrollBarPolicy(Qt.ScrollBarAsNeeded)
+        scroll.setVerticalScrollBarPolicy(Qt.ScrollBarAsNeeded)
+        scroll.setWidget(widget)
+        return scroll
 
     def _append_log(self, text: str) -> None:
         self.output_text.append(text)
@@ -1625,6 +1812,8 @@ class RoboSkladUniversalCNC(QMainWindow):
             item = self.jog_layout.takeAt(0)
             widget = item.widget()
             if widget is not None:
+                widget.hide()
+                widget.setParent(None)
                 widget.deleteLater()
 
     def create_axis_controls(self) -> None:
@@ -1640,17 +1829,22 @@ class RoboSkladUniversalCNC(QMainWindow):
         }
         for row, axis in enumerate(axes):
             label = QLabel(f"{axis}:")
+            label.setMinimumWidth(28)
+            label.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
             spin = QDoubleSpinBox()
             spin.setRange(0.01, 100.0)
             spin.setSingleStep(0.1)
             spin.setValue(self.jog_steps[self.current_mode][axis])
             spin.setSuffix(" мм" if axis not in ("A", "B", "C") else " °")
+            spin.setMinimumWidth(90)
             spin.valueChanged.connect(lambda value, a=axis: self.update_jog_step(a, value))
             minus = QPushButton("-")
             plus = QPushButton("+")
             color = colors.get(axis, "#607D8B")
             minus.setStyleSheet(button_style(color, color, color))
             plus.setStyleSheet(button_style(color, color, color))
+            minus.setMinimumWidth(36)
+            plus.setMinimumWidth(36)
             minus.pressed.connect(lambda a=axis: self.start_continuous_move(a, -1))
             plus.pressed.connect(lambda a=axis: self.start_continuous_move(a, 1))
             minus.released.connect(self.stop_continuous_move)
@@ -1659,6 +1853,7 @@ class RoboSkladUniversalCNC(QMainWindow):
             self.jog_layout.addWidget(spin, row, 1)
             self.jog_layout.addWidget(minus, row, 2)
             self.jog_layout.addWidget(plus, row, 3)
+        self.jog_layout.setColumnStretch(1, 1)
 
     def update_jog_step(self, axis: str, value: float) -> None:
         if self.current_mode in self.jog_steps and axis in self.jog_steps[self.current_mode]:
@@ -1720,7 +1915,7 @@ class RoboSkladUniversalCNC(QMainWindow):
             return
         port = self.port_combo.currentText()
         if not port or port.startswith("("):
-            self.output_text.append("COM-порт не выбран.")
+            self.output_text.append("Порт не выбран.")
             return
         self.port = port
         self.output_text.append(f"Подключение к {port}...")
@@ -1786,16 +1981,14 @@ class RoboSkladUniversalCNC(QMainWindow):
                     self.canvas.draw_path()
                 self.update_coordinates()
                 return
+            if not self.grbl.is_open:
+                raise RuntimeError("Соединение не установлено.")
             feed = self.feed_rate
             if self.current_mode == "3d_printer":
-                self.safe_send_command(f"$J=G91 {axis}{signed:.3f} F{feed:.0f}")
-                self.safe_send_command("G90")
+                commands = [f"$J=G91 {axis}{signed:.3f} F{feed:.0f}", "G90"]
             else:
-                self.safe_send_command("G91")
-                self.safe_send_command(f"G1 {axis}{signed:.3f} F{feed:.0f}")
-                self.safe_send_command("G90")
-            self.set_axis_value(axis, self.axis_value(axis) + signed)
-            self.update_coordinates()
+                commands = ["G91", f"G1 {axis}{signed:.3f} F{feed:.0f}", "G90"]
+            self.command_worker.submit_jog(commands, axis, signed)
         except Exception as exc:
             self.output_text.append(f"Ошибка при перемещении оси {axis}: {exc}")
             traceback.print_exc()
@@ -1807,9 +2000,18 @@ class RoboSkladUniversalCNC(QMainWindow):
             return
         if not self.grbl.is_open:
             raise RuntimeError("Соединение не установлено.")
-        response = self.grbl.send_line(command)
-        self.output_text.append(f"Ответ: {response}")
+        self.command_worker.submit_commands([command])
+
+    def _on_manual_command_applied(self, command: str) -> None:
         self.parse_gcode(command)
+
+    def _on_jog_applied(self, axis: str, distance: float) -> None:
+        if axis:
+            self.set_axis_value(axis, self.axis_value(axis) + float(distance))
+            self.update_coordinates()
+
+    def _on_manual_command_error(self, message: str) -> None:
+        self.output_text.append(f"Ошибка ручной команды: {message}")
 
     def parse_gcode(self, line: str) -> Dict[str, float]:
         state = {
@@ -1931,10 +2133,6 @@ class RoboSkladUniversalCNC(QMainWindow):
         self.execution_running = False
         self.execution_timer.stop()
         if not self.simulation_mode and self.grbl.is_open:
-            try:
-                self.grbl.feed_hold()
-            except Exception as exc:
-                self.output_text.append(f"Ошибка паузы: {exc}")
             self.worker.pause_stream()
         self.output_text.append("Выполнение приостановлено.")
 
@@ -1944,12 +2142,6 @@ class RoboSkladUniversalCNC(QMainWindow):
         self.execution_running = False
         self.stop_continuous_move()
         if not self.simulation_mode and self.grbl.is_open:
-            try:
-                self.grbl.feed_hold()
-                self.grbl.send_line("M5", timeout=1.0)
-                self.grbl.soft_reset()
-            except Exception as exc:
-                self.output_text.append(f"Ошибка останова: {exc}")
             self.worker.stop_stream()
         self.current_line_index = 0
         self.output_text.append("Выполнение остановлено.")
@@ -2031,11 +2223,6 @@ class RoboSkladUniversalCNC(QMainWindow):
         self.execution_running = False
         self.stop_continuous_move()
         self.worker.emergency()
-        if not self.simulation_mode and self.grbl.is_open:
-            try:
-                self.grbl.emergency_stop()
-            except Exception:
-                pass
         self.output_text.append("Аварийный стоп! Выполнение остановлено.")
 
     def closeEvent(self, event) -> None:  # noqa: N802
@@ -2043,6 +2230,8 @@ class RoboSkladUniversalCNC(QMainWindow):
         self.execution_timer.stop()
         self.worker.shutdown()
         self.worker.wait(1000)
+        self.command_worker.shutdown()
+        self.command_worker.wait(1000)
         self.grbl.close()
         super().closeEvent(event)
 
