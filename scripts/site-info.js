@@ -79,10 +79,12 @@ function organizationLd(overrides) {
 }
 // Короткая ссылка на продавца внутри Offer
 const sellerLd = () => ({ '@type': 'Organization', '@id': ORG_ID, name: BRAND, legalName: LEGAL_NAME, taxID: INN, url: SITE + '/' });
-// Условия возврата — ровно то, что написано на странице vozvrat.html (7 дней, обратная доставка за счёт покупателя)
+// Условия возврата — ровно то, что написано на странице vozvrat.html (7 дней, обратная доставка за счёт покупателя).
+// ReturnFeesCustomerResponsibility не требует returnShippingFeesAmount (в отличие от ReturnShippingFees).
 const returnPolicyLd = () => ({ '@type': 'MerchantReturnPolicy', applicableCountry: 'RU',
   returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow', merchantReturnDays: 7,
-  returnFees: 'https://schema.org/ReturnShippingFees', merchantReturnLink: SITE + '/vozvrat.html' });
+  returnMethod: 'https://schema.org/ReturnByMail',
+  returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility', merchantReturnLink: SITE + '/vozvrat.html' });
 // TODO(shippingDetails): условия и сроки доставки по России на сайте не описаны — разметку shippingDetails не добавляем, пока их нет.
 
 // Дополняет разметку Product: продавец и возврат в offers, страна производства. Карточку 3040 не трогаем (правило сайта).

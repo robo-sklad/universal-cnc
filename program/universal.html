@@ -89,10 +89,95 @@
             text-decoration: none;
             font-weight: 600;
             width: 100%;
+            box-sizing: border-box;
             text-align: center;
         }
         .btn:hover {
             background: #0052a3;
+        }
+
+        .version-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+            margin: 18px 0 8px;
+        }
+        .version-card {
+            background: #f8f9fa;
+            border: 1px solid #d9e2ef;
+            border-radius: 12px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+        .version-card.recommended {
+            border: 2px solid #28a745;
+            background: #f3fbf5;
+        }
+        .version-card h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.15rem;
+        }
+        .version-card ul {
+            margin: 10px 0 16px 18px;
+            padding: 0;
+        }
+        .version-card li {
+            margin: 6px 0;
+            color: #444;
+        }
+        .version-card .btn {
+            margin-top: auto;
+            white-space: normal;
+            line-height: 1.35;
+        }
+        .archive-copy {
+            margin: 12px 0 0;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+        .btn.download {
+            background: #28a745;
+        }
+        .btn.download:hover {
+            background: #218838;
+        }
+        .btn.archive {
+            background: #6c757d;
+        }
+        .btn.archive:hover {
+            background: #5a6268;
+        }
+        .btn.linux {
+            background: #0d6efd;
+        }
+        .btn.linux:hover {
+            background: #0b5ed7;
+        }
+        .version-card.linux {
+            border: 2px solid #0d6efd;
+            background: #f3f8ff;
+        }
+        .sysreq {
+            background: #eef5ff;
+            border-left: 5px solid #0066cc;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+        }
+        .linux-hint {
+            background: #f4f8ff;
+            border-left: 5px solid #0d6efd;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+        }
+        .linux-hint code {
+            font-size: 0.92em;
+            background: #e8eef8;
+            padding: 1px 5px;
+            border-radius: 4px;
         }
 
         /* Адаптация для мобильных */
@@ -179,7 +264,7 @@
         <h2>Основные функции</h2>
         <ul>
             <li>Управление станками с ЧПУ (3D-печать, фрезеровка, лазерная гравировка)</li>
-            <li>Генерация G-кода из STL-файлов</li>
+            <li>Генерация G-кода из STL-файлов и изображений</li>
             <li>Ручное управление осями: X, Y, Z, E, A, B, C</li>
             <li>3D-визуализация моделей и траекторий</li>
             <li>Режим симуляции</li>
@@ -188,12 +273,44 @@
     </section>
 
     <section>
+        <h2>Системные требования</h2>
+        <p class="sysreq"><strong>Windows 10 / 11 (64-bit)</strong> и <strong>Linux x86-64</strong> (Ubuntu 22.04+, Astra Linux, РЕД ОС, Альт Линукс). Сборка v2.0 — 64-разрядные файлы для современных версий Windows и Linux.</p>
+    </section>
+
+    <section>
     <h2>Скачать программу</h2>
-    <p>Версия от 03 февраля 2026 г.</p>
-    
-    <p><strong>
-        <a href="../universal_cnc.exe" download>Скачать universal_cnc.exe (63.6 МБ)</a>
-    </strong></p>
+    <p>Доступны рекомендуемая v2.0 для Windows и Linux x86-64, а также архивная v1.0 от 03.02.2026. Исходный файл v1.0 сохранён без изменений.</p>
+
+    <div class="version-grid">
+        <div class="version-card recommended">
+            <h3>Версия 2.0</h3>
+            <p>Рекомендуемая сборка для Windows 10/11 64-bit. Размер файла: 64.8 МБ.</p>
+            <ul>
+                <li>3D-печать из STL с расчётом экструзии <code>E</code> и ожиданием нагрева <code>M109</code>/<code>M190</code></li>
+                <li>Многопроходная фрезеровка из STL</li>
+                <li>Растровая лазерная гравировка из изображений</li>
+                <li>Кнопка «Аварийный стоп»</li>
+                <li>Пауза без сброса выполнения на начало</li>
+                <li>Неблокирующий протокол GRBL с ожиданием <code>ok</code> и чтением координат</li>
+                <li>Автопоиск COM-портов</li>
+                <li>Сохранение G-кода на диск</li>
+                <li>Возврат <code>G90</code> после ручных перемещений</li>
+            </ul>
+            <a class="btn download" href="../universal_cnc_v2.0.exe" download>Скачать v2.0 (рекомендуемая, Windows 10/11 64-bit)</a>
+        </div>
+        <div class="version-card linux">
+            <h3>Версия 2.0 для Linux</h3>
+            <p>Сборка x86-64, ~92 МБ. Ubuntu / Astra Linux / РЕД ОС / Альт Линукс.</p>
+            <a class="btn linux" href="../universal_cnc_v2.0_linux_x64.tar.gz" download>Скачать для Linux (x64)</a>
+        </div>
+        <div class="version-card">
+            <h3>Версия 1.0</h3>
+            <p>Архивная версия от 03.02.2026. Резервная копия предыдущей сборки, 63.6 МБ. Файл <code>universal_cnc.exe</code> не заменялся.</p>
+            <a class="btn archive" href="../universal_cnc.exe" download>Скачать v1.0 (архивная версия от 03.02.2026)</a>
+            <p class="archive-copy"><a href="archive/universal_cnc_v1.0.exe" download>Та же архивная копия: universal_cnc_v1.0.exe</a></p>
+        </div>
+    </div>
+    <p class="linux-hint">Для Linux: распакуйте архив и выполните <code>chmod +x universal_cnc &amp;&amp; ./universal_cnc</code>. Для доступа к USB-порту (<code>/dev/ttyUSB0</code> / <code>/dev/ttyACM0</code>): <code>sudo usermod -aG dialout $USER</code> (затем перелогиниться).</p>
     
     <p><strong>
         <a href="../referat.pdf" download>Скачать реферат (PDF)</a>
@@ -209,6 +326,8 @@
         <p><strong>Email:</strong> stepmotoren@yandex.ru</p>
         <p><strong>Телефон:</strong> +7 961 991 01 76</p>
     </section>
+            </div>
+            </div>
 </main>
 
 <footer>
@@ -225,5 +344,6 @@
     <!-- REQUISITES:END -->
 </footer>
 
+</body>
+</html>
 
-   

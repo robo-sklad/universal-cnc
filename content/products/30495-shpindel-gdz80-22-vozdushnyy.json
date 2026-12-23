@@ -40,6 +40,18 @@
     {
       "name": "Наличие",
       "value": "под заказ, срок уточняем при заказе"
+    },
+    {
+      "name": "Подшипники",
+      "value": "4 шт., серия 7, угловые контактные OUSRC"
+    },
+    {
+      "name": "Масса брутто",
+      "value": "7,0 кг"
+    },
+    {
+      "name": "Габариты упаковки",
+      "value": "43×16×17 см"
     }
   ],
   "description": [
@@ -60,6 +72,12 @@
     "groups": [],
     "prices": {}
   },
-  "price": 10700,
-  "ruOnly": true
+  "price": 12500,
+  "ruOnly": true,
+  "seeAlso": [
+    {
+      "title": "Changlong GDZ80x73-2.2 в каталоге шпинделей, артикул 20062",
+      "href": "spindles/changlong-gdz80x73-2-2-er20.html"
+    }
+  ]
 }

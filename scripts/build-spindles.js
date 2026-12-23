@@ -1264,27 +1264,32 @@ const KP_SLUGS = new Set([
 
 // Offer для Product JSON-LD.
 // Google Rich Results требуют price у Offer; для merchant listing цена должна быть больше нуля.
-// Если в каталоге есть реальная цена — ставим её. Если «цена по запросу», фиктивную сумму не пишем:
-// Offer остаётся с url, availability и priceCurrency. Поле price не заполняем нулём и не выдумываем.
+// Если в каталоге есть реальная цена — ставим её. Если «цена по запросу» и числовой цены нет,
+// свойство offers у Product не выводим: Offer без price Google считает ошибкой, 0 и выдуманную сумму не подставляем.
 function productOfferLd(item, url, extra) {
   extra = extra || {};
   const onReq = !!item.priceOnRequest && !(item.price > 0);
-  const offer = {
-    '@type': extra.type || 'Offer',
+  if (extra.type === 'AggregateOffer') {
+    if (!(extra.lowPrice > 0)) return undefined;
+    return {
+      '@type': 'AggregateOffer',
+      url,
+      priceCurrency: 'RUB',
+      availability: 'https://schema.org/InStock',
+      lowPrice: extra.lowPrice,
+      highPrice: extra.highPrice,
+      offerCount: extra.offerCount
+    };
+  }
+  const price = extra.price > 0 ? extra.price : item.price;
+  if (onReq || !(price > 0)) return undefined;
+  return {
+    '@type': 'Offer',
     url,
     priceCurrency: 'RUB',
-    availability: 'https://schema.org/InStock'
+    availability: 'https://schema.org/InStock',
+    price
   };
-  if (extra.type === 'AggregateOffer') {
-    offer.lowPrice = extra.lowPrice;
-    offer.highPrice = extra.highPrice;
-    offer.offerCount = extra.offerCount;
-    return offer;
-  }
-  if (!onReq && extra.price > 0) offer.price = extra.price;
-  else if (!onReq && item.price > 0) offer.price = item.price;
-  else offer.description = 'Цена по запросу: коммерческое предложение и счёт';
-  return offer;
 }
 
 function cardSeo(m, opt, onReq, minPrice, maxPrice, variants) {
