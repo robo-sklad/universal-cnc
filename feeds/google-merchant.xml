@@ -17104,74 +17104,190 @@
     <item>
       <g:id>chastotnik-eds800</g:id>
       <title>Частотный преобразователь (частотник) EDS800 для шпинделя ЧПУ, 0,2–1,5 кВт</title>
-      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. EDS800 — компактный преобразователь для небольших двигателей и шпинделей. Занимает мало места в шкафу. Подходит для вентиляторов, насосов, конвейеров и лёгких станков.</description>
+      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. EDS800 — компактный преобразователь частоты серии ENC производства Shenzhen Encom Electric Technologies. Корпус шириной 85 мм занимает мало места в шкафу управления и рассчитан на небольшие асинхронные двигатели. На лицевой панели стоят 4-разрядный LED-дисплей, кнопки и потенциометр; при необходимости пульт выносят отдельно. Линейка закрывает мощность от 0,2 до 1,5 кВт. Исполнения 2S питаются от однофазной сети 220 В с допуском 200–260 В, исполнения 4T — от трёхфазной сети 380 В с допуском 320–460 В. Частота сети 50/60 Гц. На выходе преобразователь выдаёт 0–400 Гц: цифровое задание идёт с разрешением 0,01 Гц и точностью ±0,01%, аналоговое — с точностью ±0,5%. Управление построено на SVPWM и скалярной характеристике V/F. Доступны четыре кривые V/F, автоматическое усиление момента и ручная подстройка в диапазоне 0,1–20,0%. Диапазон регулирования скорости 1:100, пусковой момент на низкой частоте — 100%. Кратковременно преобразователь держит 150% номинального тока в течение 1 минуты и 200% в течение 0,5 с. Для останова предусмотрено DC-торможение в диапазоне 0–15 Гц длительностью 0–20 с и клеммы внешнего тормозного резистора. Встроены ПИД-регулятор, AVR, многоступенчатая скорость, автоограничение тока и блокировка кнопок. Защита срабатывает при перегрузке по току, перенапряжении, пониженном напряжении, перегреве и перегрузке. Рабочая температура −10…+40 °C, до +50 °C — со снижением нагрузки, высота установки до 1000 м.</description>
       <link>https://чпу-склад.рф/products/chastotnik-eds800.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/chastotnik-eds800.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chastotnik-eds800-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chastotnik-eds800-klemmnik.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chastotnik-eds800-razmery-chertezh.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>9100 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Частотные преобразователи</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>мини-преобразователь EDS800</g:attribute_value>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>ENC EDS800 (мини-преобразователь частоты)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Производитель</g:attribute_name>
+        <g:attribute_value>Shenzhen Encom Electric Technologies (серия ENC)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Мощность</g:attribute_name>
-        <g:attribute_value>0,2–1,5 кВт</g:attribute_value>
+        <g:attribute_value>0,2–1,5 кВт (220 В, 1 фаза) / 0,75–1,5 кВт (380 В, 3 фазы)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Напряжение</g:attribute_name>
-        <g:attribute_value>220 В (1 фаза) / 380 В (3 фазы)</g:attribute_value>
+        <g:attribute_name>Входное напряжение</g:attribute_name>
+        <g:attribute_value>1 ф. 220 В (допуск 200–260 В) / 3 ф. 380 В (допуск 320–460 В), 50/60 Гц</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Частота</g:attribute_name>
-        <g:attribute_value>до 400 Гц</g:attribute_value>
+        <g:attribute_name>Выходная частота</g:attribute_name>
+        <g:attribute_value>0–400 Гц (цифровое разрешение 0,01 Гц, точность ±0,01%; аналоговое ±0,5%)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Управление</g:attribute_name>
-        <g:attribute_value>векторное</g:attribute_value>
+        <g:attribute_name>Режим управления</g:attribute_name>
+        <g:attribute_value>SVPWM, скалярное V/F с автоусилением и ручным усилением момента (0,1–20,0%), 4 кривые V/F</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Перегрузочная способность</g:attribute_name>
+        <g:attribute_value>150% ном. тока — 1 мин; 200% — 0,5 с</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диапазон регулирования скорости</g:attribute_name>
+        <g:attribute_value>1:100, пусковой момент 100% на низкой частоте</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Торможение</g:attribute_name>
+        <g:attribute_value>DC-торможение (0–15 Гц, 0–20 с), подключение внешнего тормозного резистора</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Интерфейсы и выходы</g:attribute_name>
+        <g:attribute_value>клеммы управления (FWD, REV, X1–X5, COM), аналоговый выход AO (0–10 В / 4–20 мА), импульсный выход 0–20 кГц, RS-485</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Встроенные функции</g:attribute_name>
+        <g:attribute_value>ПИД-регулятор, AVR (стабилизация напряжения), многоступенчатая скорость, автоограничение тока, блокировка кнопок</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пульт</g:attribute_name>
+        <g:attribute_value>встроенный 4-разрядный LED-дисплей с потенциометром (возможен выносной пульт)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>от перегрузки по току, перенапряжения, пониженного напряжения, перегрева, перегрузки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты корпуса (Ш×В×Г)</g:attribute_name>
+        <g:attribute_value>85×141,5×112,5 мм (глубина с ручкой D1 = 126 мм)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтажные размеры (A×B)</g:attribute_name>
+        <g:attribute_value>74×136 мм, крепёжные отверстия Ø5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>1,0–1,2 кг (зависит от модели)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочая температура</g:attribute_name>
+        <g:attribute_value>−10…+40 °C (до +50 °C со снижением нагрузки), высота до 1000 м</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>chastotnik-en600</g:id>
       <title>Частотный преобразователь (частотник) EN600 для шпинделя ЧПУ, векторный</title>
-      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. EN600 — преобразователь с потоковым векторным управлением. Он держит момент и точно регулирует скорость. Серия подходит для шпинделей, насосов, вентиляторов и конвейеров.</description>
+      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. EN600 — векторный преобразователь частоты серии ENC производства Shenzhen Encom Electric Technologies. Силовая часть управляется 32-битным DSP. На лицевой панели стоят 5-разрядный LED-дисплей, кнопки и потенциометр; пульт можно вынести с корпуса. Преобразователь ставят на шпиндели, насосы, вентиляторы и другие приводы, где нужны устойчивый момент и точная скорость. Однофазные модели 2S закрывают мощность 0,4–3,7 кВт при питании 220 В ±15%. Трёхфазные модели 4T этой карточки рассчитаны на 0,75–15 кВт при питании 380 В ±15%; линейка серии в целом доходит до 55 кВт. Частота сети 50/60 Гц с допуском ±5%. Выходная частота регулируется в пределах 0–600 Гц: цифровое задание идёт с разрешением 0,01 Гц и точностью ±0,01%, аналоговое — с точностью ±0,5%. Доступны четыре режима: бессенсорное векторное управление SVC, векторное управление с энкодером PG, скалярное V/F и управление моментом. Диапазон регулирования скорости составляет 1:2000 в режиме PG, 1:100 в режиме SVC и 1:50 в режиме V/F. Пусковой момент — 150% при 0,5 Гц в SVC, 180% при 0 Гц в PG-векторе и 150% при 1,0 Гц в V/F. Отклик по моменту не превышает 20 мс в SVC и 10 мс в PG-векторе. Исполнения типа G держат 150% номинального тока в течение 1 минуты, исполнения типа P — 120% в течение 1 минуты. Для трёхфазных моделей до 15 кВт включительно встроен тормозной модуль: резистор подключают к клеммам (+) и PB. DC-торможение работает в диапазоне 0–15 Гц длительностью 0–30 с. Защита охватывает обрыв входной и выходной фазы, межфазное короткое замыкание, замыкание на землю, перегрузку, перенапряжение и перегрев.</description>
       <link>https://чпу-склад.рф/products/chastotnik-en600.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/chastotnik-en600.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chastotnik-en600-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chastotnik-en600-klemmnik.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chastotnik-en600-ventilyator.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>14900 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Частотные преобразователи</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>преобразователь EN600 Flux Vector</g:attribute_value>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>ENC EN600 (векторный преобразователь частоты на 32-битном DSP)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Мощность 220 В</g:attribute_name>
+        <g:attribute_name>Производитель</g:attribute_name>
+        <g:attribute_value>Shenzhen Encom Electric Technologies (серия ENC)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Мощность (220 В, 1 фаза)</g:attribute_name>
         <g:attribute_value>0,4–3,7 кВт</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Мощность 380 В</g:attribute_name>
-        <g:attribute_value>0,75–55 кВт</g:attribute_value>
+        <g:attribute_name>Мощность (380 В, 3 фазы)</g:attribute_name>
+        <g:attribute_value>0,75–15 кВт (линейка серии до 55 кВт)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Управление</g:attribute_name>
-        <g:attribute_value>векторное с обратной связью и без</g:attribute_value>
+        <g:attribute_name>Входное напряжение</g:attribute_name>
+        <g:attribute_value>1 ф. 220 В ±15% / 3 ф. 380 В ±15%, 50/60 Гц ±5%</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Частота</g:attribute_name>
-        <g:attribute_value>до 400 Гц</g:attribute_value>
+        <g:attribute_name>Выходная частота</g:attribute_name>
+        <g:attribute_value>0–600 Гц (цифровое разрешение 0,01 Гц, точность ±0,01%; аналоговое ±0,5%)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Режимы управления</g:attribute_name>
+        <g:attribute_value>бессенсорное векторное (SVC), векторное с энкодером (PG), скалярное V/F, управление моментом</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диапазон регулирования скорости</g:attribute_name>
+        <g:attribute_value>1:2000 (PG-вектор), 1:100 (SVC), 1:50 (V/F)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пусковой момент</g:attribute_name>
+        <g:attribute_value>150% при 0,5 Гц (SVC), 180% при 0 Гц (PG-вектор), 150% при 1,0 Гц (V/F)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Отклик по моменту</g:attribute_name>
+        <g:attribute_value>≤20 мс (SVC), ≤10 мс (PG-вектор)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Перегрузочная способность</g:attribute_name>
+        <g:attribute_value>тип G — 150% ном. тока 1 мин; тип P — 120% ном. тока 1 мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Торможение</g:attribute_name>
+        <g:attribute_value>встроенный тормозной модуль для 3 ф. до 15 кВт включительно (резистор на (+) и PB); DC-торможение 0–15 Гц, 0–30 с</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Входы и связь</g:attribute_name>
+        <g:attribute_value>8 дискретных входов (до 1 кГц, импульсный вход до 50 кГц), встроенный ПИД, 15 ступеней скорости, AVR, подхват на ходу; поддержка Modbus, CANopen, Profibus (с модулями расширения)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пульт</g:attribute_name>
+        <g:attribute_value>встроенный 5-разрядный LED-дисплей с потенциометром, поддержка выносного пульта</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>обрыв входной/выходной фазы, межфазное КЗ, замыкание на землю, перегрузка, перенапряжение, перегрев</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -18755,49 +18871,92 @@
     <item>
       <g:id>nasos-membrannyy-bs6500</g:id>
       <title>Насос мембранный BS6500, 12 В</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Насос подаёт воду или СОЖ без предварительной заливки. Мембрана не боится мелких частиц. Подходит для охлаждения шпинделя и промывки.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. BS6500 — самовсасывающий мембранный насос постоянного тока. Диафрагма создаёт разрежение на входе, поэтому насос поднимает жидкость без предварительной заливки корпуса. Его ставят рядом с баком, а не внутрь: открытый электродвигатель нельзя опускать в воду и нельзя оставлять под осадками. Номинальное питание 12 В DC, максимальный ток потребления 5,0 А. На открытом потоке насос выдаёт 8,0 л/мин. Когда давление в линии достигает 6,0 бар (87 PSI, заводская настройка), срабатывает отсечка и подача останавливается. К штуцерам подключают шланг 10×14 мм с внутренним диаметром 10 мм. Корпус выполнен из ABS, винты — из нержавеющей стали, на лапах стоят виброгасящие резиновые опоры. Насос рассчитан на прерывистую работу без ограничения по времени и на непрерывную циркуляцию до 24 часов. Подача зависит от напряжения: номинальный диапазон 9–14 В DC, допустимый — 4–16 В DC. Подключать насос к сети 220 В переменного тока нельзя. На всасывающей линии обязателен фильтр: крупные частицы повреждают клапаны мембраны. Насос подаёт воду и СОЖ, используется для промывки и охлаждения шпинделя. После работы с химическими растворами линию промывают чистой водой не менее 1 минуты. Перекачка горючих жидкостей и жидкостей с крупными примесями запрещена. Насос ставят выше уровня жидкости или рядом с баком так, чтобы двигатель оставался сухим.</description>
       <link>https://чпу-склад.рф/products/nasos-membrannyy-bs6500.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/nasos-membrannyy-bs6500.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>1170 RUB</g:price>
+      <g:mpn>BS6500</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>BS6500</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>мембранный насос BS6500</g:attribute_value>
+        <g:attribute_value>самовсасывающий мембранный (диафрагменный) насос постоянного тока</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Питание</g:attribute_name>
-        <g:attribute_value>12 В DC</g:attribute_value>
+        <g:attribute_name>Номинальное питание</g:attribute_name>
+        <g:attribute_value>12 В DC (номинальный диапазон 9–14 В DC, допустимо 4–16 В DC; подача зависит от напряжения)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Режим</g:attribute_name>
-        <g:attribute_value>самовсасывающий</g:attribute_value>
+        <g:attribute_name>Максимальный ток потребления</g:attribute_name>
+        <g:attribute_value>5,0 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Производительность (открытый поток)</g:attribute_name>
+        <g:attribute_value>8,0 л/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Давление отсечки (макс.)</g:attribute_name>
+        <g:attribute_value>6,0 бар (87 PSI, заводская настройка)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подключаемый шланг</g:attribute_name>
+        <g:attribute_value>10×14 мм (внутренний диаметр 10 мм)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал и крепление</g:attribute_name>
+        <g:attribute_value>корпус ABS, винты из нержавеющей стали, виброгасящие резиновые опоры</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Режим работы</g:attribute_name>
+        <g:attribute_value>прерывистый без ограничения по времени или непрерывный (до 24 ч в режиме циркуляции)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита от влаги</g:attribute_name>
+        <g:attribute_value>не погружной (открытый электродвигатель — не опускать в воду и не оставлять под осадками)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Применение</g:attribute_name>
-        <g:attribute_value>СОЖ, вода, промывка</g:attribute_value>
+        <g:attribute_value>подача воды, СОЖ, промывка, охлаждение шпинделя (обязателен входной фильтр)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>nasos-pogruzhnoi-yb3000</g:id>
       <title>Насос погружной YB-3000, 75 Вт</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Погружной насос ставится в бак с СОЖ и подаёт жидкость к зоне резания. Работает тихо. Корпус устойчив к коррозии и кислотам.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. YB-3000 — полностью погружной центробежный насос мощностью 75 Вт. Его опускают в бак с водой или СОЖ и используют для циркуляции охлаждающей жидкости: подачи к зоне резания и прокачки контура охлаждения шпинделя ЧПУ. Производительность достигает 2500 л/ч, максимальный напор — 2,5 м. Питание от сети 220–240 В, 50 Гц. На выходе стоит латунный штуцер «ёлочка» диаметром 7 мм: на него надевают шланг подходящего внутреннего диаметра и фиксируют хомутом. Вал ротора керамический, износостойкий. Корпус антикоррозионный и кислотостойкий, насос работает тихо. На основании четыре резиновые присоски — ими насос удерживают на дне бака. Передняя решётка и крышка крыльчатки съёмные: их снимают, чтобы очистить вход от стружки и осадка. Насос нельзя включать на сухую и нельзя использовать для перекачки горючих жидкостей. Розетку питания размещают выше уровня воды, чтобы капли и брызги не попадали на соединение. Штатная вилка выполнена по китайскому стандарту: потребуется переходник или замена на стандартную вилку. Для устойчивой подачи бак заполняют так, чтобы насос оставался полностью погружённым во время работы. Шланг ведут без резких перегибов, а напор 2,5 м учитывают вместе с высотой подъёма до шпинделя или зоны резания. После работы с эмульсией насос промывают чистой водой и очищают решётку.</description>
       <link>https://чпу-склад.рф/products/nasos-pogruzhnoi-yb3000.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/nasos-pogruzhnoi-yb3000.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/nasos-pogruzhnoi-yb3000-shtutser.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>1460 RUB</g:price>
+      <g:mpn>YB-3000</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>YB-3000</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>погружной насос YB-3000</g:attribute_value>
+        <g:attribute_value>полностью погружной центробежный насос</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -18806,50 +18965,117 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производительность</g:attribute_name>
-        <g:attribute_value>2500 л/ч</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Напор</g:attribute_name>
-        <g:attribute_value>до 2,5 м</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Питание</g:attribute_name>
         <g:attribute_value>220–240 В, 50 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Производительность</g:attribute_name>
+        <g:attribute_value>до 2500 л/ч</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальный напор</g:attribute_name>
+        <g:attribute_value>2,5 м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходной штуцер</g:attribute_name>
+        <g:attribute_value>латунный «ёлочка» Ø7 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вал ротора</g:attribute_name>
+        <g:attribute_value>износостойкий керамический</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_value>4 резиновые присоски на основании</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнение корпуса</g:attribute_name>
+        <g:attribute_value>антикоррозионный, кислотостойкий, тихая работа</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вилка питания</g:attribute_name>
+        <g:attribute_value>китайского стандарта (потребуется переходник или замена на стандартную вилку)</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>okhlazhdenie-tumanom</g:id>
       <title>Распылитель СОЖ BPV-3000</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Распылитель подаёт мелкую смесь воздуха и СОЖ прямо в зону резания. Расход жидкости небольшой. Латунное сопло и ручки не ржавеют, поток регулируется.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. YS-BPV-3000 — пневматический распылитель масляного тумана для подачи СОЖ в зону резания. Сжатый воздух смешивается с жидкостью в латунном сопле диаметром 2 мм и образует мелкий факел. Такой способ охлаждения применяют при обработке алюминия и цветных металлов, когда нужен небольшой расход СОЖ без обильного полива. Воздух и жидкость регулируют раздельно латунными рукоятками с накаткой. Рабочее давление воздуха — 2–10 бар (30–150 PSI). К блоку подходят быстросъёмные цанговые фитинги: линия AIR для воздуха и линия OIL для СОЖ. Всасывающий шланг длиной 1500 мм заканчивается фильтром из спечённой латуни и опускается в ёмкость с жидкостью. Корпус блока компактный: 46×40×25 мм. Для установки на кронштейн предусмотрены отверстия Ø5,5 мм с межосевыми расстояниями 42 мм и 32/36 мм. В исполнении BPV-3000MAG и в наборах блок стоит на неодимовом магните с усилием удержания до 5 кг — его ставят на стальную плиту или кожух станка без сверления. В качестве рабочей жидкости используют водорастворимые СОЖ, эмульсии, неагрессивные масла и воду. Наборы BPV-3000-Metal и BPV-3000-Plastic комплектуются бачком объёмом 3 л: в металлическом наборе рукав гибкий металлический, в пластиковом — гибкий пластиковый. Базовый блок BPV-3000 рассчитан на крепление через отверстия корпуса.</description>
       <link>https://чпу-склад.рф/products/okhlazhdenie-tumanom.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/okhlazhdenie-tumanom.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/okhlazhdenie-tumanom-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>740 RUB</g:price>
+      <g:mpn>YS-BPV-3000 (серия BPV-3000)</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>распылитель СОЖ BPV-3000</g:attribute_value>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>YS-BPV-3000 (серия BPV-3000)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Сопло</g:attribute_name>
-        <g:attribute_value>латунное, регулируемое</g:attribute_value>
+        <g:attribute_name>Назначение</g:attribute_name>
+        <g:attribute_value>пневматическая подача масляного тумана / СОЖ при обработке алюминия и цветных металлов</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Подача</g:attribute_name>
-        <g:attribute_value>воздух и жидкость</g:attribute_value>
+        <g:attribute_name>Рабочее давление воздуха</g:attribute_name>
+        <g:attribute_value>2–10 бар (30–150 PSI)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Крепление</g:attribute_name>
-        <g:attribute_value>магнитное или на кронштейне</g:attribute_value>
+        <g:attribute_name>Диаметр сопла</g:attribute_name>
+        <g:attribute_value>2 мм (латунное, регулируемое)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Регулировка</g:attribute_name>
+        <g:attribute_value>раздельная для воздуха и жидкости, латунные рукоятки с накаткой</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подключение</g:attribute_name>
+        <g:attribute_value>быстросъёмные цанговые фитинги AIR (воздух) и OIL (СОЖ)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Всасывающий шланг</g:attribute_name>
+        <g:attribute_value>длина 1500 мм с фильтром из спечённой латуни</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты корпуса блока (Ш×В×Т)</g:attribute_name>
+        <g:attribute_value>46×40×25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепёжные отверстия</g:attribute_name>
+        <g:attribute_value>Ø5,5 мм (межосевые 42 мм и 32/36 мм)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Магнитное основание</g:attribute_name>
+        <g:attribute_value>в исполнении BPV-3000MAG и наборах: неодимовый магнит с усилием удержания до 5 кг</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Бачок в наборах</g:attribute_name>
+        <g:attribute_value>BPV-3000-Metal / BPV-3000-Plastic: объём 3 л</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочие жидкости</g:attribute_name>
+        <g:attribute_value>водорастворимые СОЖ, эмульсии, неагрессивные масла, вода</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
