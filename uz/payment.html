@@ -46,19 +46,8 @@
         .info-page { max-width: 800px; margin: 0 auto; }
         .info-page h2 { margin-top: 1.8em; }
         .highlight { background: #e7f3ff; padding: 16px 18px; border-radius: 8px; margin: 20px 0; border-left: 5px solid #0d6efd; }
-        .online-pay-box { background: #fff; padding: 22px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); margin: 16px 0 24px; }
-        .online-pay-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; }
-        .online-pay-form label { display: flex; flex-direction: column; font-size: 0.95rem; color: #333; gap: 6px; }
-        .online-pay-form .wide { grid-column: 1 / -1; }
-        .online-pay-form input, .online-pay-form select { padding: 10px 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
-        .online-pay-btn { background: #0d6efd; color: #fff; border: none; padding: 12px 22px; border-radius: 8px; font-size: 1rem; cursor: pointer; }
-        .online-pay-btn:disabled { background: #c5c9ce; color: #555; cursor: wait; }
-        .online-pay-msg { margin-top: 12px; min-height: 1.2em; }
-        .online-pay-msg.error { color: #b02a37; }
-        .online-pay-msg.info { color: #0a58ca; }
-        .online-pay-note { font-size: 0.9rem; color: #666; }
+        .highlight p { margin: 0; }
         .steps li { margin-bottom: 10px; }
-        @media (max-width: 600px) { .online-pay-form { grid-template-columns: 1fr; } }
     </style>
     
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Rossiyadan tashqaridagi xaridorlar uchun toʻlov va yetkazib berish — CNC-Sklad","url":"https://чпу-склад.рф/uz/payment.html","inLanguage":"uz","isPartOf":{"@type":"WebSite","name":"CNC-Sklad","url":"https://чпу-склад.рф/uz/"}}</script>
@@ -110,26 +99,9 @@
         <p>Ushbu sahifada Rossiya Federatsiyasidan tashqaridagi xaridorlar uchun toʻlov va yetkazib berish tartibi tavsiflangan. Har bir buyurtma shartlari alohida kelishiladi.</p>
         <h2>Toʻlov</h2>
         <p>Toʻlov usuli va rekvizitlar buyurtma tasdiqlangandan soʻng amaldagi qonunchilikni hisobga olgan holda alohida kelishiladi: Rossiya valyuta nazorati qoidalari va xaridor mamlakati talablari.</p>
-        <h2>Onlayn toʻlov</h2>
-        <div id="online-pay" class="online-pay-box" data-api-base="https://universal-cnc.vercel.app">
-            <p>Toʻlov summasi va valyutasini buyurtma tasdiqlangandan soʻng menejer xabar qiladi. Kelishilgan summani kiriting va tugmani bosing — himoyalangan toʻlov sahifasi ochiladi.</p>
-            <form id="online-pay-form" class="online-pay-form" novalidate>
-                <label>Toʻlov summasi
-                    <input type="number" name="amount" min="1" max="50000" step="0.01" inputmode="decimal" required placeholder="masalan, 250">
-                </label>
-                <label>Hisob valyutasi
-                    <select name="currency"><option value="USD" selected>USD</option></select>
-                </label>
-                <label class="wide">Aloqa uchun e-mail (ixtiyoriy)
-                    <input type="email" name="email" maxlength="254" autocomplete="email" placeholder="name@example.com">
-                </label>
-                <label class="wide">Buyurtma raqami yoki izoh (ixtiyoriy)
-                    <input type="text" name="orderComment" maxlength="80" placeholder="masalan, 19.11 buyurtmasi yoki uskuna modeli">
-                </label>
-                <div class="wide"><button type="submit" class="online-pay-btn">Toʻlash</button></div>
-            </form>
-            <div id="online-pay-msg" class="online-pay-msg" role="status" aria-live="polite"></div>
-            <p class="online-pay-note">Toʻlashdan oldin summa menejer bilan kelishilganiga ishonch hosil qiling.</p>
+        <h2>Toʻlov variantlari</h2>
+        <div class="highlight">
+            <p>Chet eldan va norezident xaridorlar uchun toʻlov variantlari bor — toʻlov usulini alohida tanlaymiz va muhokama qilamiz. Qulay usulda biz bilan bogʻlaning, biz mos variantni taklif qilamiz: <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a>, WhatsApp <a href="https://wa.me/79619910176">+7 961 991 01 76</a></p>
         </div>
         <h2>Yetkazib berish</h2>
         <p>Yetkazib berish Rossiya Federatsiyasidan tashqariga amalga oshiriladi. Tashuvchi, narx va muddat buyurtma tarkibi va manzil tasdiqlangandan soʻng alohida hisoblanadi.</p>
@@ -177,37 +149,6 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
-(function () {
-    var box = document.getElementById('online-pay');
-    var form = document.getElementById('online-pay-form');
-    var msg = document.getElementById('online-pay-msg');
-    if (!box || !form || !msg) return;
-    function show(text, type) { msg.textContent = text; msg.className = 'online-pay-msg' + (type ? ' ' + type : ''); }
-    var params = new URLSearchParams(window.location.search);
-    if (params.get('pay') === 'return') show("Siz toʻlov sahifasidan qaytdingiz. Toʻlov yakunlangan boʻlsa, biz xabarnoma olamiz va siz bilan bogʻlanamiz. Toʻlov raqami:" + ' ' + (params.get('order') || '—') + '.', 'info');
-    var configuredBase = (box.getAttribute('data-api-base') || '').replace(/\/+$/, '');
-    var onVercel = /\.vercel\.app$/i.test(window.location.hostname);
-    var apiBase = (configuredBase && onVercel) ? '' : configuredBase;
-    var endpoint = apiBase + '/api/pay/create-order';
-    form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var amount = parseFloat(String(form.amount.value).replace(',', '.'));
-        if (!(amount > 0)) { show("Noldan katta summani kiriting.", 'error'); return; }
-        var btn = form.querySelector('button[type="submit"]');
-        btn.disabled = true;
-        show("Toʻlov yaratilmoqda, kuting…", 'info');
-        fetch(endpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ amount: amount, currency: form.currency.value, email: form.email.value.trim(), orderComment: form.orderComment.value.trim() })
-        }).then(function (r) {
-            return r.json().catch(function () { return {}; }).then(function (data) { return { ok: r.ok, data: data }; });
-        }).then(function (res) {
-            if (res.ok && res.data && res.data.payUrl && /^https:\/\//i.test(res.data.payUrl)) { show("Toʻlov sahifasiga oʻtilmoqda…", 'info'); window.location.href = res.data.payUrl; return; }
-            show("Toʻlov yaratilmadi. Biz bilan bogʻlaning: stepmotoren@yandex.ru.", 'error'); btn.disabled = false;
-        }).catch(function () { show("Toʻlov hozircha mavjud emas. Biz bilan bogʻlaning: stepmotoren@yandex.ru.", 'error'); btn.disabled = false; });
-    });
-})();
 </script>
 </body>
 </html>
