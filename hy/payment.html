@@ -46,19 +46,8 @@
         .info-page { max-width: 800px; margin: 0 auto; }
         .info-page h2 { margin-top: 1.8em; }
         .highlight { background: #e7f3ff; padding: 16px 18px; border-radius: 8px; margin: 20px 0; border-left: 5px solid #0d6efd; }
-        .online-pay-box { background: #fff; padding: 22px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); margin: 16px 0 24px; }
-        .online-pay-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; }
-        .online-pay-form label { display: flex; flex-direction: column; font-size: 0.95rem; color: #333; gap: 6px; }
-        .online-pay-form .wide { grid-column: 1 / -1; }
-        .online-pay-form input, .online-pay-form select { padding: 10px 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
-        .online-pay-btn { background: #0d6efd; color: #fff; border: none; padding: 12px 22px; border-radius: 8px; font-size: 1rem; cursor: pointer; }
-        .online-pay-btn:disabled { background: #c5c9ce; color: #555; cursor: wait; }
-        .online-pay-msg { margin-top: 12px; min-height: 1.2em; }
-        .online-pay-msg.error { color: #b02a37; }
-        .online-pay-msg.info { color: #0a58ca; }
-        .online-pay-note { font-size: 0.9rem; color: #666; }
+        .highlight p { margin: 0; }
         .steps li { margin-bottom: 10px; }
-        @media (max-width: 600px) { .online-pay-form { grid-template-columns: 1fr; } }
     </style>
     
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Վճարում և առաքում Ռուսաստանից դուրս գնորդների համար — CNC-Sklad","url":"https://чпу-склад.рф/hy/payment.html","inLanguage":"hy","isPartOf":{"@type":"WebSite","name":"CNC-Sklad","url":"https://чпу-склад.рф/hy/"}}</script>
@@ -110,26 +99,9 @@
         <p>Այս էջում նկարագրված է Ռուսաստանի Դաշնությունից դուրս գնորդների համար վճարման և առաքման կարգը։ Յուրաքանչյուր պատվերի պայմանները համաձայնեցվում են անհատապես։</p>
         <h2>Վճարում</h2>
         <p>Վճարման եղանակը և վավերապայմանները համաձայնեցվում են անհատապես պատվերի հաստատումից հետո՝ հաշվի առնելով կիրառելի օրենսդրությունը՝ Ռուսաստանի արժութային վերահսկողության կանոնները և գնորդի երկրի պահանջները։</p>
-        <h2>Առցանց վճարում</h2>
-        <div id="online-pay" class="online-pay-box" data-api-base="https://universal-cnc.vercel.app">
-            <p>Վճարման գումարը և արժույթը պատվերի հաստատումից հետո հայտնում է մենեջերը։ Մուտքագրեք համաձայնեցված գումարը և սեղմեք կոճակը — կբացվի պաշտպանված վճարման էջ։</p>
-            <form id="online-pay-form" class="online-pay-form" novalidate>
-                <label>Վճարման գումար
-                    <input type="number" name="amount" min="1" max="50000" step="0.01" inputmode="decimal" required placeholder="օրինակ՝ 250">
-                </label>
-                <label>Հաշվի արժույթ
-                    <select name="currency"><option value="USD" selected>USD</option></select>
-                </label>
-                <label class="wide">Էլ. փոստ կապի համար (ըստ ցանկության)
-                    <input type="email" name="email" maxlength="254" autocomplete="email" placeholder="name@example.com">
-                </label>
-                <label class="wide">Պատվերի համար կամ մեկնաբանություն (ըստ ցանկության)
-                    <input type="text" name="orderComment" maxlength="80" placeholder="օրինակ՝ 19.11 պատվեր կամ սարքավորման մոդել">
-                </label>
-                <div class="wide"><button type="submit" class="online-pay-btn">Վճարել</button></div>
-            </form>
-            <div id="online-pay-msg" class="online-pay-msg" role="status" aria-live="polite"></div>
-            <p class="online-pay-note">Վճարելուց առաջ համոզվեք, որ գումարը համաձայնեցված է մենեջերի հետ։</p>
+        <h2>Վճարման տարբերակներ</h2>
+        <div class="highlight">
+            <p>Արտերկրից և ոչ ռեզիդենտ գնորդների համար վճարման տարբերակներ կան — վճարման եղանակը ընտրում և քննարկում ենք անհատապես։ Կապվեք մեզ հետ հարմար եղանակով, և մենք կառաջարկենք համապատասխան տարբերակ՝ <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a>, WhatsApp <a href="https://wa.me/79619910176">+7 961 991 01 76</a></p>
         </div>
         <h2>Առաքում</h2>
         <p>Առաքումն իրականացվում է Ռուսաստանի Դաշնությունից դուրս։ Փոխադրողը, արժեքը և ժամկետները հաշվարկվում են անհատապես՝ պատվերի կազմը և հասցեն հաստատելուց հետո։</p>
@@ -177,37 +149,6 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
-(function () {
-    var box = document.getElementById('online-pay');
-    var form = document.getElementById('online-pay-form');
-    var msg = document.getElementById('online-pay-msg');
-    if (!box || !form || !msg) return;
-    function show(text, type) { msg.textContent = text; msg.className = 'online-pay-msg' + (type ? ' ' + type : ''); }
-    var params = new URLSearchParams(window.location.search);
-    if (params.get('pay') === 'return') show("Դուք վերադարձել եք վճարման էջից։ Եթե վճարումն ավարտված է, մենք ծանուցում կստանանք և կկապվենք Ձեզ հետ։ Վճարման համարը՝" + ' ' + (params.get('order') || '—') + '.', 'info');
-    var configuredBase = (box.getAttribute('data-api-base') || '').replace(/\/+$/, '');
-    var onVercel = /\.vercel\.app$/i.test(window.location.hostname);
-    var apiBase = (configuredBase && onVercel) ? '' : configuredBase;
-    var endpoint = apiBase + '/api/pay/create-order';
-    form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var amount = parseFloat(String(form.amount.value).replace(',', '.'));
-        if (!(amount > 0)) { show("Մուտքագրեք զրոյից մեծ գումար։", 'error'); return; }
-        var btn = form.querySelector('button[type="submit"]');
-        btn.disabled = true;
-        show("Վճարումը ստեղծվում է, սպասեք…", 'info');
-        fetch(endpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ amount: amount, currency: form.currency.value, email: form.email.value.trim(), orderComment: form.orderComment.value.trim() })
-        }).then(function (r) {
-            return r.json().catch(function () { return {}; }).then(function (data) { return { ok: r.ok, data: data }; });
-        }).then(function (res) {
-            if (res.ok && res.data && res.data.payUrl && /^https:\/\//i.test(res.data.payUrl)) { show("Անցնում ենք վճարման էջ…", 'info'); window.location.href = res.data.payUrl; return; }
-            show("Չհաջողվեց ստեղծել վճարումը։ Կապվեք մեզ հետ՝ stepmotoren@yandex.ru։", 'error'); btn.disabled = false;
-        }).catch(function () { show("Վճարումը այժմ հասանելի չէ։ Կապվեք մեզ հետ՝ stepmotoren@yandex.ru։", 'error'); btn.disabled = false; });
-    });
-})();
 </script>
 </body>
 </html>

@@ -36,6 +36,7 @@
         .info-page { max-width: 800px; margin: 0 auto; }
         .info-page h2 { margin-top: 1.8em; }
         .highlight { background: #e7f3ff; padding: 16px 18px; border-radius: 8px; margin: 20px 0; border-left: 5px solid #0d6efd; }
+        .highlight p { margin: 0; }
         .placeholder-box { background: #f8f9fa; border: 1px dashed #999; padding: 20px 22px; border-radius: 8px; margin: 16px 0 24px; color: #444; }
         .placeholder-box p { margin: 0; }
         .steps { margin: 12px 0 12px 22px; padding: 0; }
@@ -43,19 +44,6 @@
         .contacts { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); margin: 20px 0; }
         .contacts p { margin: 8px 0; }
         .contacts a { font-weight: 600; }
-        .online-pay-box { background: #fff; padding: 22px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); margin: 16px 0 24px; }
-        .online-pay-box p { margin: 0 0 12px; }
-        .online-pay-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; }
-        .online-pay-form label { display: flex; flex-direction: column; font-size: 0.95rem; color: #333; gap: 6px; }
-        .online-pay-form .wide { grid-column: 1 / -1; }
-        .online-pay-form input, .online-pay-form select { padding: 10px 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
-        .online-pay-btn { background: #0d6efd; color: #fff; border: none; padding: 12px 22px; border-radius: 8px; font-size: 1rem; cursor: pointer; }
-        .online-pay-btn:disabled { background: #c5c9ce; color: #555; cursor: wait; }
-        .online-pay-msg { margin-top: 12px; min-height: 1.2em; }
-        .online-pay-msg.error { color: #b02a37; }
-        .online-pay-msg.info { color: #0a58ca; }
-        .online-pay-note { font-size: 0.9rem; color: #666; }
-        @media (max-width: 600px) { .online-pay-form { grid-template-columns: 1fr; } }
     </style>
 
 <!-- Yandex.Metrika counter -->
@@ -115,42 +103,9 @@
         <p>Конкретный способ оплаты и реквизиты согласовываются индивидуально после подтверждения заказа, с учётом применимого законодательства: правил валютного контроля Российской Федерации и требований страны покупателя.</p>
         <p>Размещение этой информации носит справочный характер и не является гарантией того, что выбранный способ оплаты допустим в конкретной ситуации. Вопросы соответствия законодательству стороны согласовывают при подготовке сделки.</p>
 
-        <h2>Онлайн-оплата</h2>
-        <p>Оплата проходит через платёжный шлюз. Покупатель перенаправляется на страницу оплаты, средства зачисляются на иностранный счёт продавца. Условия согласовываются индивидуально, с учётом применимого законодательства. Размещение этой информации носит справочный характер и не является обещанием или гарантией проведения платежа в конкретной ситуации.</p>
-        <!--
-            Форма онлайн-оплаты. Кнопка отправляет сумму на серверную функцию
-            /api/pay/create-order, которая создаёт заказ в платёжном шлюзе,
-            после чего покупатель перенаправляется на страницу оплаты.
-            Серверные функции работают на деплое Vercel, потому что основной сайт
-            размещён на статическом хостинге. data-api-base указывает этот адрес
-            (https://universal-cnc.vercel.app, без "/" в конце). Если страница сама
-            открыта на Vercel, скрипт вызывает функцию на том же сайте — так превью
-            проверяет свой деплой. Ключи шлюза хранятся только в переменных
-            окружения Vercel, на странице их нет.
-        -->
-        <div id="online-pay" class="online-pay-box" data-api-base="https://universal-cnc.vercel.app">
-            <p>Сумму и валюту к оплате сообщает менеджер после подтверждения заказа. Укажите согласованную сумму и нажмите кнопку: откроется защищённая страница оплаты.</p>
-            <form id="online-pay-form" class="online-pay-form" novalidate>
-                <label>Сумма к оплате
-                    <input type="number" name="amount" min="1" max="50000" step="0.01" inputmode="decimal" required placeholder="Например, 250">
-                </label>
-                <label>Валюта счёта
-                    <select name="currency">
-                        <option value="USD" selected>USD</option>
-                    </select>
-                </label>
-                <label class="wide">E-mail для связи (необязательно)
-                    <input type="email" name="email" maxlength="254" autocomplete="email" placeholder="name@example.com">
-                </label>
-                <label class="wide">Номер заказа или комментарий (необязательно)
-                    <input type="text" name="orderComment" maxlength="80" placeholder="Например, заказ от 19.11 или модель оборудования">
-                </label>
-                <div class="wide">
-                    <button type="submit" class="online-pay-btn">Оплатить</button>
-                </div>
-            </form>
-            <div id="online-pay-msg" class="online-pay-msg" role="status" aria-live="polite"></div>
-            <p class="online-pay-note">Перед оплатой убедитесь, что сумма согласована с менеджером. Проведение платежа зависит от правил платёжного шлюза и применимого законодательства.</p>
+        <h2>Варианты оплаты</h2>
+        <div class="highlight">
+            <p>Варианты оплаты для покупателей из-за рубежа и нерезидентов есть — способ оплаты подбираем и обсуждаем индивидуально. Свяжитесь с нами удобным способом, и мы предложим подходящий вариант: <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a>, WhatsApp <a href="https://wa.me/79619910176">+7 961 991 01 76</a>.</p>
         </div>
 
         <h2>Доставка</h2>
@@ -196,62 +151,6 @@
     <p><a href="o-kompanii.html">О компании и реквизиты</a></p>
     <!-- REQUISITES:END -->
 </footer>
-
-<script>
-(function () {
-    var box = document.getElementById('online-pay');
-    var form = document.getElementById('online-pay-form');
-    var msg = document.getElementById('online-pay-msg');
-    if (!box || !form || !msg) return;
-
-    function show(text, type) {
-        msg.textContent = text;
-        msg.className = 'online-pay-msg' + (type ? ' ' + type : '');
-    }
-
-    var params = new URLSearchParams(window.location.search);
-    if (params.get('pay') === 'return') {
-        show('Вы вернулись со страницы оплаты. Если оплата завершена, мы получим уведомление и свяжемся с вами. Номер платежа: ' + (params.get('order') || '—') + '.', 'info');
-    }
-
-    var configuredBase = (box.getAttribute('data-api-base') || '').replace(/\/+$/, '');
-    var onVercel = /\.vercel\.app$/i.test(window.location.hostname);
-    var apiBase = (configuredBase && onVercel) ? '' : configuredBase;
-    var endpoint = apiBase + '/api/pay/create-order';
-
-    form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var amount = parseFloat(String(form.amount.value).replace(',', '.'));
-        if (!(amount > 0)) { show('Укажите сумму больше нуля.', 'error'); return; }
-        var btn = form.querySelector('button[type="submit"]');
-        btn.disabled = true;
-        show('Создаём платёж, подождите…', 'info');
-        fetch(endpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                amount: amount,
-                currency: form.currency.value,
-                email: form.email.value.trim(),
-                orderComment: form.orderComment.value.trim()
-            })
-        }).then(function (r) {
-            return r.json().catch(function () { return {}; }).then(function (data) { return { ok: r.ok, data: data }; });
-        }).then(function (res) {
-            if (res.ok && res.data && res.data.payUrl && /^https:\/\//i.test(res.data.payUrl)) {
-                show('Переходим на страницу оплаты…', 'info');
-                window.location.href = res.data.payUrl;
-                return;
-            }
-            show((res.data && res.data.message) || 'Не удалось создать платёж. Свяжитесь с нами: stepmotoren@yandex.ru.', 'error');
-            btn.disabled = false;
-        }).catch(function () {
-            show('Оплата сейчас недоступна. Свяжитесь с нами: stepmotoren@yandex.ru.', 'error');
-            btn.disabled = false;
-        });
-    });
-})();
-</script>
 
 </body>
 </html>

@@ -46,19 +46,8 @@
         .info-page { max-width: 800px; margin: 0 auto; }
         .info-page h2 { margin-top: 1.8em; }
         .highlight { background: #e7f3ff; padding: 16px 18px; border-radius: 8px; margin: 20px 0; border-left: 5px solid #0d6efd; }
-        .online-pay-box { background: #fff; padding: 22px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); margin: 16px 0 24px; }
-        .online-pay-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; }
-        .online-pay-form label { display: flex; flex-direction: column; font-size: 0.95rem; color: #333; gap: 6px; }
-        .online-pay-form .wide { grid-column: 1 / -1; }
-        .online-pay-form input, .online-pay-form select { padding: 10px 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
-        .online-pay-btn { background: #0d6efd; color: #fff; border: none; padding: 12px 22px; border-radius: 8px; font-size: 1rem; cursor: pointer; }
-        .online-pay-btn:disabled { background: #c5c9ce; color: #555; cursor: wait; }
-        .online-pay-msg { margin-top: 12px; min-height: 1.2em; }
-        .online-pay-msg.error { color: #b02a37; }
-        .online-pay-msg.info { color: #0a58ca; }
-        .online-pay-note { font-size: 0.9rem; color: #666; }
+        .highlight p { margin: 0; }
         .steps li { margin-bottom: 10px; }
-        @media (max-width: 600px) { .online-pay-form { grid-template-columns: 1fr; } }
     </style>
     
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"გადახდა და მიწოდება რუსეთის ფარგლებს გარეთ მყიდველებისთვის — CNC-Sklad","url":"https://чпу-склад.рф/ka/payment.html","inLanguage":"ka","isPartOf":{"@type":"WebSite","name":"CNC-Sklad","url":"https://чпу-склад.рф/ka/"}}</script>
@@ -110,26 +99,9 @@
         <p>ამ გვერდზე აღწერილია გადახდისა და მიწოდების წესი რუსეთის ფედერაციის ფარგლებს გარეთ მყიდველებისთვის. თითოეული შეკვეთის პირობები ინდივიდუალურად თანხმდება.</p>
         <h2>გადახდა</h2>
         <p>გადახდის მეთოდი და რეკვიზიტები ინდივიდუალურად თანხმდება შეკვეთის დადასტურების შემდეგ, მოქმედი კანონმდებლობის გათვალისწინებით: რუსეთის სავალუტო კონტროლის წესები და მყიდველის ქვეყნის მოთხოვნები.</p>
-        <h2>ონლაინ გადახდა</h2>
-        <div id="online-pay" class="online-pay-box" data-api-base="https://universal-cnc.vercel.app">
-            <p>გადასახდელ თანხასა და ვალუტას შეკვეთის დადასტურების შემდეგ მენეჯერი გეტყვით. შეიყვანეთ შეთანხმებული თანხა და დააჭირეთ ღილაკს — გაიხსნება დაცული გადახდის გვერდი.</p>
-            <form id="online-pay-form" class="online-pay-form" novalidate>
-                <label>გადასახდელი თანხა
-                    <input type="number" name="amount" min="1" max="50000" step="0.01" inputmode="decimal" required placeholder="მაგ., 250">
-                </label>
-                <label>ინვოისის ვალუტა
-                    <select name="currency"><option value="USD" selected>USD</option></select>
-                </label>
-                <label class="wide">ელ. ფოსტა კონტაქტისთვის (არასავალდებულო)
-                    <input type="email" name="email" maxlength="254" autocomplete="email" placeholder="name@example.com">
-                </label>
-                <label class="wide">შეკვეთის ნომერი ან კომენტარი (არასავალდებულო)
-                    <input type="text" name="orderComment" maxlength="80" placeholder="მაგ., 19.11-ის შეკვეთა ან აღჭურვილობის მოდელი">
-                </label>
-                <div class="wide"><button type="submit" class="online-pay-btn">გადახდა</button></div>
-            </form>
-            <div id="online-pay-msg" class="online-pay-msg" role="status" aria-live="polite"></div>
-            <p class="online-pay-note">გადახდამდე დარწმუნდით, რომ თანხა შეთანხმებულია მენეჯერთან.</p>
+        <h2>გადახდის ვარიანტები</h2>
+        <div class="highlight">
+            <p>საზღვარგარეთიდან და არარეზიდენტი მყიდველებისთვის გადახდის ვარიანტები არსებობს — გადახდის მეთოდს ინდივიდუალურად ვარჩევთ და განვიხილავთ. დაგვიკავშირდით თქვენთვის მოსახერხებელი გზით და შემოგთავაზებთ შესაბამის ვარიანტს: <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a>, WhatsApp <a href="https://wa.me/79619910176">+7 961 991 01 76</a></p>
         </div>
         <h2>მიწოდება</h2>
         <p>მიწოდება ხორციელდება რუსეთის ფედერაციის ფარგლებს გარეთ. გადამზიდი, ღირებულება და ვადები ინდივიდუალურად გამოითვლება შეკვეთის შემადგენლობისა და მისამართის დადასტურების შემდეგ.</p>
@@ -177,37 +149,6 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
-(function () {
-    var box = document.getElementById('online-pay');
-    var form = document.getElementById('online-pay-form');
-    var msg = document.getElementById('online-pay-msg');
-    if (!box || !form || !msg) return;
-    function show(text, type) { msg.textContent = text; msg.className = 'online-pay-msg' + (type ? ' ' + type : ''); }
-    var params = new URLSearchParams(window.location.search);
-    if (params.get('pay') === 'return') show("თქვენ დაბრუნდით გადახდის გვერდიდან. თუ გადახდა დასრულებულია, მივიღებთ შეტყობინებას და დაგიკავშირდებით. გადახდის ნომერი:" + ' ' + (params.get('order') || '—') + '.', 'info');
-    var configuredBase = (box.getAttribute('data-api-base') || '').replace(/\/+$/, '');
-    var onVercel = /\.vercel\.app$/i.test(window.location.hostname);
-    var apiBase = (configuredBase && onVercel) ? '' : configuredBase;
-    var endpoint = apiBase + '/api/pay/create-order';
-    form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var amount = parseFloat(String(form.amount.value).replace(',', '.'));
-        if (!(amount > 0)) { show("შეიყვანეთ ნულზე მეტი თანხა.", 'error'); return; }
-        var btn = form.querySelector('button[type="submit"]');
-        btn.disabled = true;
-        show("გადახდა იქმნება, გთხოვთ დაელოდოთ…", 'info');
-        fetch(endpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ amount: amount, currency: form.currency.value, email: form.email.value.trim(), orderComment: form.orderComment.value.trim() })
-        }).then(function (r) {
-            return r.json().catch(function () { return {}; }).then(function (data) { return { ok: r.ok, data: data }; });
-        }).then(function (res) {
-            if (res.ok && res.data && res.data.payUrl && /^https:\/\//i.test(res.data.payUrl)) { show("გადავდივართ გადახდის გვერდზე…", 'info'); window.location.href = res.data.payUrl; return; }
-            show("გადახდის შექმნა ვერ მოხერხდა. დაგვიკავშირდით: stepmotoren@yandex.ru.", 'error'); btn.disabled = false;
-        }).catch(function () { show("გადახდა ამჟამად მიუწვდომელია. დაგვიკავშირდით: stepmotoren@yandex.ru.", 'error'); btn.disabled = false; });
-    });
-})();
 </script>
 </body>
 </html>
