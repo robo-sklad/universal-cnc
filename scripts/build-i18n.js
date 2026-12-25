@@ -334,11 +334,8 @@ ${cartJs(l)}${it.choices ? '\n' + CHOICES_JS.slice(1, -1) : ''}
 }
 
 // --- каталог ---
-// Русская marketplace.html ведётся вручную: в начале <main> стоит предупреждение
-// «сайт в разработке!» и строка с телефоном (как на старой equipment.html).
+// Русская marketplace.html ведётся вручную.
 // Сборка обновляет только маркеры HREFLANG/LANG и не перезаписывает тело русской страницы.
-// На языковые /<lang>/marketplace.html это предупреждение не выносится: отдельного
-// локализованного баннера на сайте не было.
 const CAT_ORDER = ['spindle', 'bldc', 'power', 'rotary', 'linear', 'steppers', 'drives', 'controllers', 'gearbox', 'machines', 'robots', 'lasers', 'kits', 'consumables', 'vfd', 'co2', 'mechanics', 'robocells', 'tools', 'electronics', 'software'];
 function marketplacePage(l) {
   const ui = DICT[l].ui, file = `${l}/marketplace.html`, pg = PAGES.find(p => p.key === 'marketplace');
@@ -532,27 +529,15 @@ ${METRIKA}
 `;
 }
 
-// --- оплата и доставка (та же форма онлайн-оплаты, что на payment-nonresident.html) ---
+// --- оплата и доставка: онлайн-форма временно скрыта, вместо неё заметка об индивидуальном согласовании ---
 function paymentPage(l) {
   const ui = DICT[l].ui, file = `${l}/payment.html`, pg = PAGES.find(p => p.key === 'payment');
   const css = `
         .info-page { max-width: 800px; margin: 0 auto; }
         .info-page h2 { margin-top: 1.8em; }
         .highlight { background: #e7f3ff; padding: 16px 18px; border-radius: 8px; margin: 20px 0; border-left: 5px solid #0d6efd; }
-        .online-pay-box { background: #fff; padding: 22px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); margin: 16px 0 24px; }
-        .online-pay-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; }
-        .online-pay-form label { display: flex; flex-direction: column; font-size: 0.95rem; color: #333; gap: 6px; }
-        .online-pay-form .wide { grid-column: 1 / -1; }
-        .online-pay-form input, .online-pay-form select { padding: 10px 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
-        .online-pay-btn { background: #0d6efd; color: #fff; border: none; padding: 12px 22px; border-radius: 8px; font-size: 1rem; cursor: pointer; }
-        .online-pay-btn:disabled { background: #c5c9ce; color: #555; cursor: wait; }
-        .online-pay-msg { margin-top: 12px; min-height: 1.2em; }
-        .online-pay-msg.error { color: #b02a37; }
-        .online-pay-msg.info { color: #0a58ca; }
-        .online-pay-note { font-size: 0.9rem; color: #666; }
-        .steps li { margin-bottom: 10px; }
-        @media (max-width: 600px) { .online-pay-form { grid-template-columns: 1fr; } }`;
-  const M = k => JSON.stringify(ui[k]);
+        .highlight p { margin: 0; }
+        .steps li { margin-bottom: 10px; }`;
   return `${head(l, file, pg, { title: fill(ui.payTitle, { brand: ui.brand }), desc: ui.payDesc, css })}
 <body>
 ${header(l, file, pg, 'payment')}
@@ -563,25 +548,8 @@ ${header(l, file, pg, 'payment')}
         <h2>${esc(ui.payH)}</h2>
         <p>${esc(ui.pay1)}</p>
         <h2>${esc(ui.onlineH)}</h2>
-        <div id="online-pay" class="online-pay-box" data-api-base="https://universal-cnc.vercel.app">
-            <p>${esc(ui.online1)}</p>
-            <form id="online-pay-form" class="online-pay-form" novalidate>
-                <label>${esc(ui.fAmount)}
-                    <input type="number" name="amount" min="1" max="50000" step="0.01" inputmode="decimal" required placeholder="${esc(ui.fAmountPh)}">
-                </label>
-                <label>${esc(ui.fCurrency)}
-                    <select name="currency"><option value="USD" selected>USD</option></select>
-                </label>
-                <label class="wide">${esc(ui.fEmail)}
-                    <input type="email" name="email" maxlength="254" autocomplete="email" placeholder="name@example.com">
-                </label>
-                <label class="wide">${esc(ui.fComment)}
-                    <input type="text" name="orderComment" maxlength="80" placeholder="${esc(ui.fCommentPh)}">
-                </label>
-                <div class="wide"><button type="submit" class="online-pay-btn">${esc(ui.fPay)}</button></div>
-            </form>
-            <div id="online-pay-msg" class="online-pay-msg" role="status" aria-live="polite"></div>
-            <p class="online-pay-note">${esc(ui.fNote)}</p>
+        <div class="highlight">
+            <p>${esc(ui.online1)} <a href="mailto:stepmotoren@yandex.ru">stepmotoren@yandex.ru</a>, WhatsApp <a href="https://wa.me/79619910176">+7 961 991 01 76</a></p>
         </div>
         <h2>${esc(ui.delivH)}</h2>
         <p>${esc(ui.deliv1)}</p>
@@ -602,37 +570,6 @@ ${header(l, file, pg, 'payment')}
 ${footer(l, file)}
 <script>
 ${cartJs(l)}
-(function () {
-    var box = document.getElementById('online-pay');
-    var form = document.getElementById('online-pay-form');
-    var msg = document.getElementById('online-pay-msg');
-    if (!box || !form || !msg) return;
-    function show(text, type) { msg.textContent = text; msg.className = 'online-pay-msg' + (type ? ' ' + type : ''); }
-    var params = new URLSearchParams(window.location.search);
-    if (params.get('pay') === 'return') show(${M('mReturn')} + ' ' + (params.get('order') || '—') + '.', 'info');
-    var configuredBase = (box.getAttribute('data-api-base') || '').replace(/\\/+$/, '');
-    var onVercel = /\\.vercel\\.app$/i.test(window.location.hostname);
-    var apiBase = (configuredBase && onVercel) ? '' : configuredBase;
-    var endpoint = apiBase + '/api/pay/create-order';
-    form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var amount = parseFloat(String(form.amount.value).replace(',', '.'));
-        if (!(amount > 0)) { show(${M('mAmount')}, 'error'); return; }
-        var btn = form.querySelector('button[type="submit"]');
-        btn.disabled = true;
-        show(${M('mCreating')}, 'info');
-        fetch(endpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ amount: amount, currency: form.currency.value, email: form.email.value.trim(), orderComment: form.orderComment.value.trim() })
-        }).then(function (r) {
-            return r.json().catch(function () { return {}; }).then(function (data) { return { ok: r.ok, data: data }; });
-        }).then(function (res) {
-            if (res.ok && res.data && res.data.payUrl && /^https:\\/\\//i.test(res.data.payUrl)) { show(${M('mRedirect')}, 'info'); window.location.href = res.data.payUrl; return; }
-            show(${M('mFail')}, 'error'); btn.disabled = false;
-        }).catch(function () { show(${M('mUnavailable')}, 'error'); btn.disabled = false; });
-    });
-})();
 </script>
 </body>
 </html>
