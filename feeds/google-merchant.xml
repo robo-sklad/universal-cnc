@@ -19440,7 +19440,7 @@
     <item>
       <g:id>planka-przhimnaya</g:id>
       <title>Планка прижимная станочная</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Планка прижимает заготовку через винт и гайку. Паз позволяет смещать точку прижима. Сталь выдерживает усилие затяжки.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Прижимная планка ставится на стол станка и передаёт усилие от шпильки на заготовку. На фото это плоская стальная планка с чёрным оксидированием: вдоль корпуса идёт продольный паз под шпильку или болт, спереди скошенный прижимной носик, сзади сквозное резьбовое отверстие под упорный регулировочный винт. На карточке шесть исполнений серии CPP. У CPP-M12 резьба заднего отверстия M12×1,75, ширина паза 15 мм, ширина планки 32 мм. У CPP-M16 резьба M16×2,0, ширина паза 18 мм, ширина планки 38 мм. Длины 80, 100 и 150 мм. Планки длиной 80 и 100 мм имеют толщину 19 мм, планки длиной 150 мм — 22 мм. Паз шириной 15 мм у серии CPP-M12 пропускает не только шпильку или болт M12, но и M14. Планку сдвигают вдоль паза, чтобы носик лёг на край заготовки, а задний конец опёрся на ступенчатую опору или на упорный винт. Резьбовое отверстие сзади как раз служит для такого винта: им выставляют высоту задней опоры под толщину детали. Планка работает в паре со штангой или шпилькой, Т-образной гайкой в пазу стола и прижимной гайкой сверху. M12 обычно ставят на небольшие заготовки, M16 — на более тяжёлый прижим. Длину выбирают так, чтобы планка перекрыла край детали и опору, а носик не попал в зону прохода фрезы.</description>
       <link>https://чпу-склад.рф/products/planka-przhimnaya.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/planka-przhimnaya.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -19450,12 +19450,22 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>прижимная планка</g:attribute_value>
+        <g:attribute_value>прижимная планка с продольным пазом</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Резьба</g:attribute_name>
-        <g:attribute_value>M12 / M16</g:attribute_value>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>CPP-M12 и CPP-M16</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба заднего отверстия</g:attribute_name>
+        <g:attribute_value>M12×1,75 / M16×2,0</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина паза</g:attribute_name>
+        <g:attribute_value>15 мм (CPP-M12) / 18 мм (CPP-M16)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -19464,15 +19474,35 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина планки</g:attribute_name>
+        <g:attribute_value>32 мм (CPP-M12) / 38 мм (CPP-M16)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина</g:attribute_name>
+        <g:attribute_value>19 мм (длина 80 и 100 мм) / 22 мм (длина 150 мм)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Материал</g:attribute_name>
         <g:attribute_value>сталь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие на фото</g:attribute_name>
+        <g:attribute_value>чёрное оксидирование</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>прижим заготовки на столе станка</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>shtanga-przhimnaya</g:id>
       <title>Штанга прижимная с резьбой</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Штанга вставляется в Т-паз и держит планку. Резьба по всей длине позволяет менять высоту. Работает с прижимной планкой и гайкой.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Прижимная штанга соединяет Т-образную гайку в пазу стола с планкой и прижимной гайкой. На фото это двусторонняя шпилька с чёрным оксидированием: на концах два резьбовых участка, посередине гладкая часть без резьбы. Такая форма соответствует прижимным шпилькам, которые в каталогах крепежа описывают как DIN 6379. На карточке три резьбы. M12 с шагом 1,75 мм выпускается длиной 80, 100, 120, 150 и 180 мм. M14 и M16 с шагом 2,0 мм — длиной 100, 120, 150, 180 и 200 мм. Исполнения обозначены как CSR-M12x080…CSR-M16x200: в обозначении указаны резьба и полная длина штанги. Нижний конец вворачивают в Т-образную гайку. По стандарту DIN 6379 справочная длина этого конца b1 составляет 15 мм для M12, 17 мм для M14 и 19 мм для M16. Верхняя резьба под прижимную гайку длиннее нижней: её рабочий запас зависит от конкретной длины штанги и уточняется по выбранному исполнению. Гладкая середина проходит через паз планки и не цепляется за кромки отверстия. Длину выбирают по высоте заготовки и толщине планки: верхний конец должен выйти над гайкой, а нижний не должен упираться в дно паза раньше, чем планка прижмёт деталь. Резьба штанги должна совпадать с резьбой Т-гайки и прижимной гайки.</description>
       <link>https://чпу-склад.рф/products/shtanga-przhimnaya.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/shtanga-przhimnaya.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -19482,7 +19512,17 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>прижимная штанга</g:attribute_value>
+        <g:attribute_value>двусторонняя прижимная шпилька</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Форма</g:attribute_name>
+        <g:attribute_value>два резьбовых участка по концам и гладкая средняя часть</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>CSR-M12, CSR-M14, CSR-M16</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -19491,20 +19531,40 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шаг резьбы</g:attribute_name>
+        <g:attribute_value>1,75 мм (M12) / 2,0 мм (M14 и M16)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Длина</g:attribute_name>
-        <g:attribute_value>80–200 мм</g:attribute_value>
+        <g:attribute_value>80–200 мм, набор длин зависит от резьбы</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Справочная длина нижнего конца b1</g:attribute_name>
+        <g:attribute_value>15 мм (M12) / 17 мм (M14) / 19 мм (M16), по DIN 6379</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Материал</g:attribute_name>
         <g:attribute_value>сталь</g:attribute_value>
       </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие на фото</g:attribute_name>
+        <g:attribute_value>чёрное оксидирование</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>крепление прижимной планки на столе</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>gayka-t-obraznaya</g:id>
       <title>Гайка Т-образная станочная</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Т-гайка вставляется в паз стола и держит прижимной винт. Не проворачивается при затяжке. Работает с прижимной штангой и планкой.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Т-образная гайка ставится в паз стола и держит прижимную шпильку. На фото это стальная гайка с чёрным оксидированием и сквозным резьбовым отверстием по центру. Широкое основание остаётся в нижней части Т-паза, узкая шейка проходит в верхнюю щель. При затяжке гайка упирается в полки паза и не проворачивается. На карточке три резьбы: M12 с шагом 1,75 мм, M14 и M16 с шагом 2,0 мм. Исполнения обозначены как Clamping-T-Nut M12, M14 и M16. Резьба гайки должна совпадать с резьбой штанги или винта. M12 обычно ставят на небольшие станки и лёгкий прижим, M16 — на более тяжёлое крепление. Геометрия соответствует Т-гайкам, которые в каталогах крепежа описывают как DIN 508. Размеры ниже справочные по этому стандарту. Для M12 шейка рассчитана на Т-паз 14 мм по DIN 650, для M14 — на паз 16 мм, для M16 — на паз 18 мм. Перед установкой на конкретный станок сверяют фактическую ширину паза стола: у разных станков паз может отличаться от номинала. Гайку заводят в паз с торца стола или через расширенный вход, если он есть. Затем в неё вворачивают штангу, надевают планку и затягивают прижимную гайку. Слишком длинная шпилька не должна упираться в дно паза раньше, чем планка прижмёт заготовку. Гайка работает в паре с прижимной штангой, планкой и прижимной гайкой.</description>
       <link>https://чпу-склад.рф/products/gayka-t-obraznaya.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/gayka-t-obraznaya.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -19514,7 +19574,12 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>Т-образная гайка</g:attribute_value>
+        <g:attribute_value>Т-образная гайка со сквозной резьбой</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Форма</g:attribute_name>
+        <g:attribute_value>Т-образный корпус, геометрия по типу DIN 508</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -19523,20 +19588,50 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Применение</g:attribute_name>
-        <g:attribute_value>Т-паз стола</g:attribute_value>
+        <g:attribute_name>Шаг резьбы</g:attribute_name>
+        <g:attribute_value>1,75 мм (M12) / 2,0 мм (M14 и M16)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Справочный Т-паз стола</g:attribute_name>
+        <g:attribute_value>14 мм (M12) / 16 мм (M14) / 18 мм (M16), по DIN 508 и DIN 650</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Справочная ширина шейки a</g:attribute_name>
+        <g:attribute_value>14 / 16 / 18 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Справочная ширина основания e</g:attribute_name>
+        <g:attribute_value>22 / 25 / 28 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Справочная общая высота h</g:attribute_name>
+        <g:attribute_value>16 / 18 / 20 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Материал</g:attribute_name>
         <g:attribute_value>сталь</g:attribute_value>
       </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие на фото</g:attribute_name>
+        <g:attribute_value>чёрное оксидирование</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>крепление шпильки в Т-пазу стола</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>prizhim-plastik</g:id>
       <title>Прижим пластиковый для заготовки</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Прижим держит заготовку и не повреждает фрезу при касании. Подходит для тонких деталей. Пластик не оставляет следов на обработанной поверхности.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Пластиковый прижим держит заготовку на столе станка без ключа. На фото это изогнутый рычаг-коромысло серого цвета в сборе со стальным болтом с Т-образной головкой, плоской шайбой и металлической барашковой гайкой. Головка болта заходит в Т-паз, коромысло опирается одним концом на стол или подкладку, другим — на край заготовки. Корпус прижима сделан из прочной смеси жёсткого пластика и нейлона. Такой материал безопаснее стали рядом с режущим инструментом: при случайном касании фреза не скалывается и не тупится, а поверхность заготовки не царапается. Барашковую гайку затягивают рукой, поэтому прижим удобен для частой смены деталей. Масса комплекта в сборе около 90 г. В поставку входят пластиковый прижим-коромысло, Т-болт, шайба и барашковая гайка. Болт на фото с жёлто-радужным цинкованием. Диапазон зажима — от тонких листовых заготовок до деталей толщиной в несколько сантиметров: высоту задают положением коромысла на болте и толщиной опоры под задний конец. Точные размеры Т-головки и резьбы болта сверяют с пазом стола при заказе. Прижим рассчитан на лёгкое и среднее крепление небольших деталей. Для тяжёлого силового прижима используют стальную планку, штангу и гайки. Перед обработкой проверяют, что коромысло и гайка не попадают в зону прохода фрезы.</description>
       <link>https://чпу-склад.рф/products/prizhim-plastik.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/prizhim-plastik.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -19546,24 +19641,54 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>пластиковый прижим заготовки</g:attribute_value>
+        <g:attribute_value>изогнутый пластиковый прижим-коромысло</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Материал</g:attribute_name>
-        <g:attribute_value>пластик</g:attribute_value>
+        <g:attribute_name>Материал прижима</g:attribute_name>
+        <g:attribute_value>ударопрочный пластик с нейлоном</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Цвет прижима на фото</g:attribute_name>
+        <g:attribute_value>серый</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Крепление</g:attribute_name>
-        <g:attribute_value>винт и гайка</g:attribute_value>
+        <g:attribute_value>стальной Т-болт, плоская шайба и барашковая гайка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие болта на фото</g:attribute_name>
+        <g:attribute_value>жёлто-радужное цинкование</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса в сборе</g:attribute_name>
+        <g:attribute_value>около 90 г</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплектация</g:attribute_name>
+        <g:attribute_value>пластиковый прижим-коромысло, Т-болт, шайба, барашковая гайка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диапазон зажима</g:attribute_name>
+        <g:attribute_value>от тонких листовых заготовок до деталей толщиной в несколько сантиметров</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>быстрый прижим заготовки на столе</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>nabor-przhimov-t-paz</g:id>
       <title>Набор прижимов для Т-паза, 58 предметов</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Набор закрывает типовые задачи крепления на фрезерном столе. В кейсе штанги, планки, гайки и Т-гайки. Стальные детали выдерживают усилие затяжки.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Набор закрывает типовые задачи крепления заготовки на фрезерном столе с Т-пазом. На фото это открытая стойка-органайзер синего цвета с двумя крепёжными проушинами: её ставят на стол или вешают на стену. Все стальные детали на фото с чёрным оксидированием, ступенчатые планки кованые и закалённые. В комплект входят 58 предметов и держатель-органайзер. Состав: 24 резьбовые шпильки шести длин по 4 штуки, 6 Т-образных гаек, 6 прижимных гаек с буртиком, 4 соединительные гайки, 6 ступенчатых прижимных планок трёх длин по 2 штуки и 12 ступенчатых опорных блоков трёх размеров. Соединительные гайки наращивают шпильку, если высоты одной штанги не хватает. На карточке четыре исполнения: M10, M12, M14 и M16. Исполнение выбирают по резьбе и по ширине паза стола. Для M10 Т-гайка рассчитана на паз 12 мм, для M12 и M14 — на паз 16 мм, для M16 — на паз 18–20 мм. Масса набора: 6,90 кг для M10, 8,45 кг для M12, 10,9 кг для M14 и 12,45 кг для M16. Шпильку вворачивают в Т-гайку, гайку заводят в паз, на шпильку надевают ступенчатую планку и затягивают прижимную гайку с буртиком. Задний конец планки опирают на ступенчатый блок той же высоты, что и край заготовки. Перед заказом сверяют ширину паза стола с размерами Т-гайки выбранного исполнения.</description>
       <link>https://чпу-склад.рф/products/nabor-przhimov-t-paz.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/nabor-przhimov-t-paz.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -19583,12 +19708,42 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Комплект</g:attribute_name>
-        <g:attribute_value>58 предметов</g:attribute_value>
+        <g:attribute_value>58 предметов и стойка-органайзер</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_name>Хранение</g:attribute_name>
+        <g:attribute_value>открытая стойка-органайзер, настольная или с креплением на стену</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал стальных деталей</g:attribute_name>
         <g:attribute_value>сталь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Покрытие на фото</g:attribute_name>
+        <g:attribute_value>чёрное оксидирование</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Планки</g:attribute_name>
+        <g:attribute_value>ступенчатые, кованые и закалённые</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Справочный Т-паз стола</g:attribute_name>
+        <g:attribute_value>12 мм (M10) / 16 мм (M12 и M14) / 18–20 мм (M16)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса набора</g:attribute_name>
+        <g:attribute_value>6,90 кг (M10) / 8,45 кг (M12) / 10,9 кг (M14) / 12,45 кг (M16)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>крепление заготовки на фрезерном столе</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
