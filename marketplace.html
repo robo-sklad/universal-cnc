@@ -179,7 +179,7 @@
 <script src="data/spindles.js?v=9a2926c2"></script>
 <script src="data/catalog.js?v=105a01cf"></script>
 <script src="data/products.js?v=c79e07ef"></script>
-<script src="data/product-search.js?v=72ea9404"></script>
+<script src="data/product-search.js?v=a874e888"></script>
 <script>
 const products = [
     // Отдельные шпиндели подставляются из data/spindles.js (единый источник), у каждого своя страница spindles/<slug>.html
@@ -195,7 +195,7 @@ const products = [
         return {
             id: p.id, sku: p.sku, title: p.title, price: min, priceFrom: hasRange || optRange, priceOnRequest: !!p.priceOnRequest,
             cat: p.cat, desc: p.short || '',
-            searchText: [p.title, p.sku, p.id, p.slug, p.brand, p.model, p.name, p.short, p.desc, specText].filter(Boolean).join(' '),
+            searchText: [p.title, p.sku, productSearchSlug(p.id), productSearchSlug(p.slug), p.brand, p.model, p.name, p.short, p.desc, specText].filter(Boolean).join(' '),
             img: img, photoTbd: !img, link: 'products/' + p.slug + '.html'
         };
     }) : []),
@@ -210,7 +210,7 @@ const products = [
     const items = SPINDLES.map(s => ({
         id: s.id, sku: s.sku, title: spindleTitle(s), price: s.price, priceOnRequest: !!s.priceOnRequest,
         cat: 'spindle', desc: s.short, img: spindleMainPhoto(s), link: 'spindles/' + s.slug + '.html',
-        searchText: [spindleTitle(s), s.sku, s.id, s.slug, s.brand, s.model, s.name, s.short,
+        searchText: [spindleTitle(s), s.sku, productSearchSlug(s.id), productSearchSlug(s.slug), s.brand, s.model, s.name, s.short,
             (s.description || []).join(' '),
             s.specs && Object.keys(s.specs).map(function (k) { return s.specs[k]; }).join(' ')
         ].filter(Boolean).join(' ')
@@ -223,7 +223,7 @@ const products = [
     const items = MACHINES.map(m => ({
         id: m.id, sku: m.sku, title: m.title, price: m.price, priceOnRequest: !!m.priceOnRequest,
         cat: 'machines', desc: m.short || m.desc || '', img: m.img || '', photoTbd: !m.img, link: m.link,
-        searchText: [m.title, m.sku, m.id, m.slug, m.short, m.desc,
+        searchText: [m.title, m.sku, productSearchSlug(m.id), productSearchSlug(m.slug), m.short, m.desc,
             m.specs && Object.keys(m.specs).map(function (k) { return m.specs[k]; }).join(' ')
         ].filter(Boolean).join(' ')
     }));
@@ -301,7 +301,7 @@ function categoryLabel(cat) {
     return btn ? btn.textContent : (cat || '');
 }
 function productHaystack(p) {
-    return [p.searchText, p.title, p.sku, p.id, p.desc, p.cat, categoryLabel(p.cat)].filter(Boolean).join(' ');
+    return [p.searchText, p.title, p.sku, productSearchSlug(p.id), p.desc, p.cat, categoryLabel(p.cat)].filter(Boolean).join(' ');
 }
 
 function filterProducts() { renderProducts(); }

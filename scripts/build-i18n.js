@@ -35,6 +35,7 @@ const { SPINDLES, SPINDLE_SPEC_LABELS, spindleTitle, spindleMainPhoto } = requir
 const { MACHINES, CATALOG } = require(path.join(ROOT, 'data', 'catalog.js'));
 const { PRODUCTS } = require(path.join(ROOT, 'data', 'products.js'));
 const SI = require('./site-info.js');
+const { productSearchSlug } = require(path.join(ROOT, 'data', 'product-search.js'));
 const DICT = Object.fromEntries(LANGS.map(l => [l, JSON.parse(read(`i18n/${l}.json`))]));
 
 // --- словари: у всех языков одинаковый набор ключей ---
@@ -87,11 +88,11 @@ const ITEMS = [
     short: m.short || m.desc || '',
     specs: MACHINE_LABELS.filter(([k]) => m.specs && m.specs[k]).map(([k, lbl]) => [lbl, k, m.specs[k]]) })),
   ...SPINDLES.map(s => ({ kind: 'spindles', id: s.id, sku: s.sku, slug: s.slug, cat: 'spindle', title: spindleTitle(s), price: s.price, priceUsd: s.priceUsd, priceOnRequest: !!s.priceOnRequest, img: spindleMainPhoto(s) || '',
-    choices: s.choices || null, short: s.short || '', extraSearch: [s.brand, s.model, s.name, s.slug, (s.description || []).join(' ')].filter(Boolean).join(' '),
+    choices: s.choices || null, short: s.short || '', extraSearch: [s.brand, s.model, s.name, productSearchSlug(s.slug), (s.description || []).join(' ')].filter(Boolean).join(' '),
     specs: [['Производитель', null, s.brand.replace(/\s*\(.*\)$/, '')], ['Модель', null, s.model.replace(/^Шпиндель\s+/i, '')],
       ...SPINDLE_SPEC_LABELS.filter(([k]) => s.specs[k] != null && s.specs[k] !== '' && !(s.hideUnknownSpecs && s.specs[k] === 'уточнить')).map(([k, lbl]) => [lbl, k, s.specs[k]]), ...(s.extraSpecs || []).map(([k, v]) => [k, null, v])] })),
   ...PRODUCTS.filter(p => !p.ruOnly).map(p => ({ kind: 'products', id: p.id, sku: p.sku, slug: p.slug, cat: p.cat, title: p.title, price: p.price, priceOnRequest: !!p.priceOnRequest, img: p.img || '',
-    short: p.short || p.desc || '', extraSearch: [p.slug, p.brand, p.model, p.name].filter(Boolean).join(' '),
+    short: p.short || p.desc || '', extraSearch: [productSearchSlug(p.slug), p.brand, p.model, p.name].filter(Boolean).join(' '),
     specs: (p.specs || []).map(([lbl, v]) => [lbl, null, v]) })),
   ...CATALOG.filter(c => !c.ruOnly).map(c => ({ kind: null, id: c.id, sku: c.sku, cat: c.cat, title: c.title, price: c.price, img: c.img || '', short: c.short || c.desc || '', specs: [] }))
 ];
@@ -348,7 +349,7 @@ function marketplacePage(l) {
     // Цену в поисковую строку не кладём.
     const specText = (it.specs || []).filter(([lbl, k, v]) => !/^(цена|price)$/i.test(String(lbl || '')) && !/^\s*\d[\d\s]*\s*₽/.test(String(v || '')))
       .map(([lbl, k, v]) => [lbl, v].filter(Boolean).join(' ')).join(' ');
-    const search = [title, it.title, it.sku, it.id, it.cat, DICT[l].cats[it.cat] || '', specText, it.short || '', it.extraSearch || ''].filter(Boolean).join(' ');
+    const search = [title, it.title, it.sku, productSearchSlug(it.id), it.cat, DICT[l].cats[it.cat] || '', specText, it.short || '', it.extraSearch || ''].filter(Boolean).join(' ');
     return `<div class="product-card" data-cat="${esc(it.cat)}" data-search="${esc(search)}">
                 <div class="product-image">${link ? `<a href="${esc(link)}">${img}</a>` : img}</div>
                 <div class="product-info">

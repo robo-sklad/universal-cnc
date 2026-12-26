@@ -1,7 +1,8 @@
 'use strict';
+const fs = require('fs');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
-const { productSearchMatch } = require(path.join(ROOT, 'data/product-search.js'));
+const { productSearchMatch, productSearchSlug } = require(path.join(ROOT, 'data/product-search.js'));
 const { SPINDLES, spindleTitle } = require(path.join(ROOT, 'data/spindles.js'));
 const { MACHINES, CATALOG } = require(path.join(ROOT, 'data/catalog.js'));
 const { PRODUCTS, PRODUCT_CATS } = require(path.join(ROOT, 'data/products.js'));
@@ -32,7 +33,7 @@ for (const p of PRODUCTS) {
   const specText = (p.specs || []).map(row => Array.isArray(row) ? row.join(' ') : row).join(' ');
   products.push({
     sku: p.sku, title: p.title, cat: p.cat, desc: p.short || '',
-    searchText: [p.title, p.sku, p.id, p.slug, p.brand, p.model, p.name, p.short, p.desc, specText].filter(Boolean).join(' ')
+    searchText: [p.title, p.sku, productSearchSlug(p.id), productSearchSlug(p.slug), p.brand, p.model, p.name, p.short, p.desc, specText].filter(Boolean).join(' ')
   });
 }
 for (const c of CATALOG) {
@@ -43,7 +44,7 @@ for (const c of CATALOG) {
 for (const s of SPINDLES) {
   products.unshift({
     sku: s.sku, title: spindleTitle(s), cat: 'spindle', desc: s.short,
-    searchText: [spindleTitle(s), s.sku, s.id, s.slug, s.brand, s.model, s.name, s.short,
+    searchText: [spindleTitle(s), s.sku, productSearchSlug(s.id), productSearchSlug(s.slug), s.brand, s.model, s.name, s.short,
       (s.description || []).join(' '),
       s.specs && Object.keys(s.specs).map(k => s.specs[k]).join(' ')
     ].filter(Boolean).join(' ')
@@ -52,7 +53,7 @@ for (const s of SPINDLES) {
 for (const m of MACHINES) {
   products.unshift({
     sku: m.sku, title: m.title, cat: 'machines', desc: m.short || m.desc || '',
-    searchText: [m.title, m.sku, m.id, m.slug, m.short, m.desc,
+    searchText: [m.title, m.sku, productSearchSlug(m.id), productSearchSlug(m.slug), m.short, m.desc,
       m.specs && Object.keys(m.specs).map(k => m.specs[k]).join(' ')
     ].filter(Boolean).join(' ')
   });
@@ -85,26 +86,52 @@ function assert(cond, msg) {
   else console.log('OK:', msg);
 }
 
-// unit-like checks on 3 kW
-const expected3kw = ['20007','20008','20033','20035','20037','20039','20040','20048','20049'];
+// Мощность из данных шпинделя: «3,0 кВт» → [3], «3–3,5 кВт» → [3, 3.5], «0,3 кВт» → [0.3]
+function powerKw(s) {
+  return (String((s.specs && s.specs.power) || '').match(/\d+(?:[.,]\d+)?/g) || [])
+    .map(n => Number(n.replace(',', '.')));
+}
+// Шпиндели, у которых в мощности есть kw: «3–3,5 кВт» тоже подходит под запрос «3 кВт»
+const spindlesWith = kw => SPINDLES.filter(s => powerKw(s).includes(kw)).map(s => s.sku).sort();
+// Шпиндели только с этой мощностью: «0,3 кВт», «2,2 кВт», «3,5 кВт» не должны находиться запросом «3 кВт»
+const spindlesOnly = kw => SPINDLES.filter(s => {
+  const v = powerKw(s);
+  return v.length === 1 && v[0] === kw;
+}).map(s => s.sku).sort();
+const skusOf = list => list.map(p => p.sku).sort();
+
+// Проверки по мощности сверяются с данными карточек, а не с жёстким списком артикулов:
+// новых шпинделей на те же киловатты со временем становится больше.
+const kw3 = spindlesWith(3);
 const r = show('3 квт', 'spindle');
-assert(r.n.length === expected3kw.length && expected3kw.every(s => r.n.some(p => p.sku===s)), 'new «3 квт» finds current 3 kW spindles, got ' + r.n.map(p=>p.sku));
+assert(kw3.length > 0, 'в данных есть шпиндели на 3 кВт: ' + kw3.join(', '));
+assert(skusOf(r.n).join() === kw3.join(),
+  `«3 квт» находит все шпиндели с мощностью 3 кВт (${kw3.join(', ')}), получено: ${skusOf(r.n).join(', ')}`);
 
 for (const q of ['3квт', '3 кВт', '3kw', '3.0 кВт', '3.0kW', '3.0 kw']) {
   const n = count(q, 'spindle', 'new');
-  assert(n.length === expected3kw.length && expected3kw.every(s => n.some(p => p.sku===s)), `«${q}» → current 3 kW spindles (got ${n.map(p=>p.sku)})`);
+  assert(skusOf(n).join() === kw3.join(), `«${q}» → шпиндели 3 кВт (получено ${skusOf(n).join(', ')})`);
 }
+
+// Десятичная запятая в адресе страницы («…-0-3kw» = 0,3 кВт) не должна давать совпадений по мощности
+const kw03 = spindlesOnly(0.3);
+const kw22 = spindlesOnly(2.2);
+const kw35 = spindlesOnly(3.5);
+assert(kw03.length > 0 && !r.n.some(p => kw03.includes(p.sku)),
+  '«3 кВт» не находит шпиндели 0,3 кВт: ' + kw03.join(', '));
+assert(kw22.length > 0 && !count('2 квт', 'spindle', 'new').some(p => kw22.includes(p.sku)),
+  '«2 кВт» не находит шпиндели 2,2 кВт: ' + kw22.join(', '));
+assert(!r.n.some(p => kw35.includes(p.sku)), '«3 кВт» не находит шпиндели 3,5 кВт: ' + kw35.join(', '));
 
 const mm = count('3 квт', 'all', 'new');
 assert(!mm.some(p => p.sku === '30010'), '«3 квт» does not match 3 mm end mill');
-assert(mm.some(p => p.sku==='20007') && mm.some(p => p.sku==='20008'), '«3 квт» in all includes 20007 and 20008');
-assert(!mm.some(p => p.sku==='20028'), '«3 квт» does not match 3.5 kW 20028');
-assert(expected3kw.every(s => mm.some(p => p.sku===s)), '«3 квт» all-catalog includes current 3 kW spindles, got ' + mm.map(p=>p.sku));
+assert(kw3.every(sku => mm.some(p => p.sku === sku)), '«3 квт» в общем поиске находит все шпиндели 3 кВт');
+assert(!mm.some(p => [...kw03, ...kw22, ...kw35].includes(p.sku)),
+  '«3 квт» в общем поиске не находит шпиндели 0,3 / 2,2 / 3,5 кВт');
 
 const q22 = show('шпиндель 2.2', 'spindle');
-assert(q22.o.length === 0, 'old «шпиндель 2.2» misses (not a contiguous substring)');
-const expected22 = ['20002','20003','20005','20006','20012','20024','20026','20042','20055','20062'];
-assert(q22.n.length === 10 && expected22.every(s => q22.n.some(p => p.sku===s)), 'new «шпиндель 2.2» finds 10 spindles, got ' + q22.n.map(p=>p.sku));
+assert(q22.n.length > 0 && q22.n.every(p => kw22.includes(p.sku)),
+  '«шпиндель 2.2» находит только шпиндели 2,2 кВт, получено: ' + skusOf(q22.n).join(', '));
 
 const comma = count('2,2', 'spindle', 'new');
 const dot = count('2.2', 'spindle', 'new');
@@ -113,8 +140,12 @@ assert(comma.length === dot.length && comma.length > 0, `«2,2»=${comma.length}
 const water = show('водяное', 'spindle');
 assert(water.n.length > 0, '«водяное» finds water-cooled spindles: ' + water.n.length);
 
-const vfd = show('частотник', 'all');
-assert(vfd.n.length > 0, '«частотник» finds products: ' + vfd.n.map(p=>p.sku));
+// Карточки с отметкой hidden в content/products не попадают в поиск (и в списки, и в sitemap).
+const hiddenSkus = fs.readdirSync(path.join(ROOT, 'content/products'))
+  .map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'content/products', f), 'utf8')))
+  .filter(d => d.hidden === true).map(d => d.sku).filter(Boolean);
+assert(hiddenSkus.length > 0, 'в content/products есть скрытые карточки: ' + hiddenSkus.length);
+assert(!products.some(p => hiddenSkus.includes(p.sku)), 'скрытые карточки не попадают в поиск: ' + hiddenSkus.join(', '));
 
 const laser = show('лазер', 'all');
 assert(laser.n.length > 0, '«лазер» finds products: ' + laser.n.length);

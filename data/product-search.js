@@ -54,6 +54,13 @@
     return s;
   }
 
+  // Адрес страницы (slug) — не текст товара: десятичная запятая записана в нём дефисом,
+  // «shpindel-48mm-0-3kw» — это 0,3 кВт. Склеиваем цифры через дефис, иначе запрос «3 кВт»
+  // находил бы шпиндель на 0,3 кВт, «2 кВт» — на 2,2 кВт.
+  function slugForSearch(slug) {
+    return String(slug || '').replace(/\d(?:-\d)+/g, function (m) { return m.replace(/-/g, ''); });
+  }
+
   function parseQty(tok) {
     var m = String(tok).match(new RegExp('^(\\d+)(\\.\\d+)?(' + POWER_UNIT + ')?$'));
     if (!m) return null;
@@ -144,6 +151,7 @@
     normalizeProductSearch: normalizeRaw,
     productSearchQueryWords: queryWords,
     productSearchTokens: tokenize,
+    productSearchSlug: slugForSearch,
     stripArticlePrefix: stripArticlePrefix
   };
 
@@ -151,4 +159,5 @@
     module.exports = api;
   }
   root.productSearchMatch = productSearchMatch;
+  root.productSearchSlug = slugForSearch;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
