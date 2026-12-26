@@ -44,6 +44,26 @@
         .faq summary { font-weight: 600; cursor: pointer; }
         .faq details p { margin: 10px 0 4px; }
 
+        .spindle-photo.gallery { flex-direction: column; background: transparent; min-height: 0; align-items: stretch; }
+        .gallery-main { position: relative; background: #f8f9fa; border-radius: 12px; width: 100%; display: flex; align-items: center; justify-content: center; }
+        .gallery-main-img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 12px; cursor: zoom-in; }
+        .gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 36px; height: 36px; font-size: 1.5rem; line-height: 1; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,0.15); z-index: 1; color: #222; }
+        .gallery-nav:hover { background: #fff; }
+        .gallery-prev { left: 8px; }
+        .gallery-next { right: 8px; }
+        .gallery-counter { position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,0.6); color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.85rem; }
+        .gallery-thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; width: 100%; }
+        .gallery-thumb { border: 2px solid transparent; border-radius: 8px; padding: 0; background: #f8f9fa; cursor: pointer; width: 72px; height: 72px; overflow: hidden; }
+        .gallery-thumb.is-active { border-color: #0d6efd; }
+        .gallery-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+        .gallery-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; display: flex; align-items: center; justify-content: center; }
+        .gallery-lightbox[hidden] { display: none; }
+        .gallery-lightbox-img { max-width: 92vw; max-height: 88vh; object-fit: contain; }
+        .gallery-lightbox-close { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 2; }
+        .gallery-lightbox .gallery-nav { background: rgba(255,255,255,0.92); }
+        .gallery-lightbox .gallery-counter { right: 16px; bottom: 16px; }
+        .machine-photo .gallery { width: 100%; }
+
         .tb-layout .machine-top { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); gap: 28px; align-items: start; background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
         .tb-layout .machine-photo { flex: none; background: #f8f9fa; }
         .tb-gallery { display: flex; flex-direction: column; gap: 10px; }
@@ -144,7 +164,16 @@
     <nav class="breadcrumbs" aria-label="Навигация"><a href="../">Главная</a> › <a href="../marketplace.html">Товары</a> › <a href="../marketplace.html?cat=mechanics">Механика и направляющие</a> › Гайка Т-образная станочная</nav>
     <div class="tb-layout">
     <div class="machine-top">
-        <div class="machine-photo"><div class="tb-gallery"><img src="../images/products/gayka-t-obraznaya.jpg" alt="Гайка Т-образная станочная"><div class="tb-thumbs"><button type="button" class="tb-thumb is-active" aria-label="Фото 1"><img src="../images/products/gayka-t-obraznaya.jpg" alt="Гайка Т-образная станочная"></button></div></div></div>
+        <div class="machine-photo"><div class="tb-gallery"><div class="spindle-photo gallery" data-spindle-gallery data-plain-alt data-model="Гайка Т-образная станочная" data-photos="[&quot;../images/products/gayka-t-obraznaya.jpg&quot;,&quot;../images/products/gayka-t-obraznaya-chertezh.jpg&quot;]">
+        <div class="gallery-main">
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+            <img class="gallery-main-img" src="../images/products/gayka-t-obraznaya.jpg" alt="Гайка Т-образная станочная — фото 1 из 2">
+            <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter" aria-live="polite">1 / 2</span>
+        </div>
+        <div class="gallery-thumbs"><button type="button" class="gallery-thumb is-active" data-i="0" aria-label="Гайка Т-образная станочная — фото 1 из 2" aria-current="true"><img src="../images/products/gayka-t-obraznaya.jpg" alt="Гайка Т-образная станочная — фото 1 из 2"></button>
+        <button type="button" class="gallery-thumb" data-i="1" aria-label="Гайка Т-образная станочная — фото 2 из 2" aria-current="false"><img src="../images/products/gayka-t-obraznaya-chertezh.jpg" alt="Гайка Т-образная станочная — фото 2 из 2"></button></div>
+    </div></div></div>
         <div class="machine-buy">
             <h1 class="tb-title">Гайка Т-образная станочная</h1>
             <p class="tb-short">Т-гайка для крепления прижимов в пазу стола. M12, M14, M16.</p>
@@ -174,10 +203,17 @@
             <div class="tb-hint" data-opt-hint role="status" aria-live="polite"></div>
             <table class="specs">
             <tr><th>Артикул</th><td>30562</td></tr>
-            <tr><th>Тип</th><td>Т-образная гайка</td></tr>
+            <tr><th>Тип</th><td>Т-образная гайка со сквозной резьбой</td></tr>
+            <tr><th>Форма</th><td>Т-образный корпус, геометрия по типу DIN 508</td></tr>
             <tr><th>Резьба</th><td>M12 / M14 / M16</td></tr>
-            <tr><th>Применение</th><td>Т-паз стола</td></tr>
+            <tr><th>Шаг резьбы</th><td>1,75 мм (M12) / 2,0 мм (M14 и M16)</td></tr>
+            <tr><th>Справочный Т-паз стола</th><td>14 мм (M12) / 16 мм (M14) / 18 мм (M16), по DIN 508 и DIN 650</td></tr>
+            <tr><th>Справочная ширина шейки a</th><td>14 / 16 / 18 мм</td></tr>
+            <tr><th>Справочная ширина основания e</th><td>22 / 25 / 28 мм</td></tr>
+            <tr><th>Справочная общая высота h</th><td>16 / 18 / 20 мм</td></tr>
             <tr><th>Материал</th><td>сталь</td></tr>
+            <tr><th>Покрытие на фото</th><td>чёрное оксидирование</td></tr>
+            <tr><th>Применение</th><td>крепление шпильки в Т-пазу стола</td></tr>
             <tr><th>Наличие</th><td>под заказ, срок уточняем при заказе</td></tr>
             <tr><th>Страна производства</th><td>Китай</td></tr>
             </table>
@@ -192,13 +228,45 @@
     </div>
     <section class="section pay-block" id="oplata" data-pay data-sku="30562" data-title="Гайка Т-образная станочная" data-price="110" hidden></section>
     <div class="section">
-        <p>Т-гайка вставляется в паз стола и держит прижимной винт. Не проворачивается при затяжке.</p>
-        <p>Работает с прижимной штангой и планкой.</p>
+        <p>Т-образная гайка ставится в паз стола и держит прижимную шпильку. На фото это стальная гайка с чёрным оксидированием и сквозным резьбовым отверстием по центру. Широкое основание остаётся в нижней части Т-паза, узкая шейка проходит в верхнюю щель. При затяжке гайка упирается в полки паза и не проворачивается.</p>
+        <p>На карточке три резьбы: M12 с шагом 1,75 мм, M14 и M16 с шагом 2,0 мм. Исполнения обозначены как Clamping-T-Nut M12, M14 и M16. Резьба гайки должна совпадать с резьбой штанги или винта. M12 обычно ставят на небольшие станки и лёгкий прижим, M16 — на более тяжёлое крепление.</p>
+        <p>Геометрия соответствует Т-гайкам, которые в каталогах крепежа описывают как DIN 508. Размеры ниже справочные по этому стандарту. Для M12 шейка рассчитана на Т-паз 14 мм по DIN 650, для M14 — на паз 16 мм, для M16 — на паз 18 мм. Перед установкой на конкретный станок сверяют фактическую ширину паза стола: у разных станков паз может отличаться от номинала.</p>
+        <p>Гайку заводят в паз с торца стола или через расширенный вход, если он есть. Затем в неё вворачивают штангу, надевают планку и затягивают прижимную гайку. Слишком длинная шпилька не должна упираться в дно паза раньше, чем планка прижмёт заготовку. Гайка работает в паре с прижимной штангой, планкой и прижимной гайкой.</p>
     </div>
     <div class="section" id="podbor">
         <h2>Подбор и установка</h2>
-        <p>Ширина гайки должна совпадать с пазом стола. Резьба — с винтом.</p>
-        <p>Вставьте гайку в паз с торца, наверните штангу и затяните.</p>
+        <p>Ширина шейки должна проходить в паз стола, а основание — опираться на нижние полки Т-паза. Резьба должна совпадать со штангой. Гайку заводят в паз, вворачивают штангу, ставят планку и затягивают верхнюю гайку.</p>
+        <p>Размеры на этой карточке справочные по DIN 508. При подборе под конкретный станок сверяют ширину паза стола и высоту нижней полости. Если паз шире или уже номинала, гайка либо не войдёт, либо будет болтаться в щели.</p>
+        <ul>
+            <li><strong>M12.</strong> Шаг 1,75 мм. Справочно под Т-паз 14 мм: шейка a = 14 мм, основание e = 22 мм, высота h = 16 мм, буртик k = 8 мм.</li>
+            <li><strong>M14.</strong> Шаг 2,0 мм. Справочно под Т-паз 16 мм: шейка a = 16 мм, основание e = 25 мм, высота h = 18 мм, буртик k = 9 мм.</li>
+            <li><strong>M16.</strong> Шаг 2,0 мм. Справочно под Т-паз 18 мм: шейка a = 18 мм, основание e = 28 мм, высота h = 20 мм, буртик k = 10 мм.</li>
+            <li><strong>Пара.</strong> Гайка работает с прижимной штангой, планкой и прижимной гайкой.</li>
+        </ul>
+    </div>
+    <div class="section" id="razmery-chertezhi">
+        <h2>Размеры и чертежи</h2>
+        <p>На фото показана Т-образная форма и сквозное резьбовое отверстие. Отдельного чертежа на карточке нет. Числа ниже — справочные размеры формы DIN 508. Буквы: a — ширина шейки, e — ширина основания, h — общая высота, k — высота буртика. При подборе под конкретный станок сверяют ширину паза стола.</p>
+        <table class="specs">
+            <tr><th>Резьба</th><td>M12 / M14 / M16</td></tr>
+            <tr><th>Шаг резьбы</th><td>1,75 мм для M12; 2,0 мм для M14 и M16</td></tr>
+            <tr><th>Т-паз стола, справочно</th><td>14 мм для M12; 16 мм для M14; 18 мм для M16</td></tr>
+            <tr><th>a — ширина шейки</th><td>14 / 16 / 18 мм; для M12 допуск −0,3/−0,5 мм</td></tr>
+            <tr><th>e — ширина основания</th><td>22 / 25 / 28 мм</td></tr>
+            <tr><th>h — общая высота</th><td>16 / 18 / 20 мм</td></tr>
+            <tr><th>k — высота буртика</th><td>8 / 9 / 10 мм</td></tr>
+            <tr><th>M12</th><td>паз 14 мм, a = 14 мм (допуск −0,3/−0,5), e = 22 мм, h = 16 мм, k = 8 мм</td></tr>
+            <tr><th>M14</th><td>паз 16 мм, a = 16 мм, e = 25 мм, h = 18 мм, k = 9 мм</td></tr>
+            <tr><th>M16</th><td>паз 18 мм, a = 18 мм, e = 28 мм, h = 20 мм, k = 10 мм</td></tr>
+        </table>
+    </div>
+    <div class="section" id="sm-takzhe">
+        <h2>Читайте также</h2>
+        <ul>
+            <li><a href="../products/gayka-przhimnaya.html">Гайка прижимная</a></li>
+            <li><a href="../products/planka-przhimnaya.html">Планка прижимная</a></li>
+            <li><a href="../products/shtanga-przhimnaya.html">Штанга прижимная</a></li>
+        </ul>
     </div>
     <p><a href="../marketplace.html?cat=mechanics">← Механика и направляющие</a> · <a href="../marketplace.html">Все товары</a></p>
 </main>
@@ -214,6 +282,13 @@
     <p><a href="../o-kompanii.html">О компании и реквизиты</a></p>
     <!-- REQUISITES:END -->
 </footer>
+<div class="gallery-lightbox" hidden data-gallery-lightbox>
+    <button type="button" class="gallery-lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+    <img class="gallery-lightbox-img" src="../images/products/gayka-t-obraznaya.jpg" alt="Гайка Т-образная станочная — фото 1 из 2">
+    <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+    <span class="gallery-counter" aria-live="polite">1 / 2</span>
+</div>
 <script src="../assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 function addToCart(id) {
@@ -235,6 +310,99 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
+function initSpindleGallery() {
+  var root = document.querySelector('[data-spindle-gallery]');
+  if (!root) return;
+  var srcs = JSON.parse(root.getAttribute('data-photos'));
+  var model = root.getAttribute('data-model') || '';
+  var i = 0;
+  var mainImg = root.querySelector('.gallery-main-img');
+  var mainCounter = root.querySelector('.gallery-counter');
+  var thumbs = root.querySelectorAll('.gallery-thumb');
+  var lb = document.querySelector('[data-gallery-lightbox]');
+  var lbImg = lb && lb.querySelector('.gallery-lightbox-img');
+  var lbCounter = lb && lb.querySelector('.gallery-counter');
+  var lbOpen = false;
+
+  function alt(k) {
+    return (root.hasAttribute('data-plain-alt') ? model : 'Шпиндель ' + model) + ' — фото ' + (k + 1) + ' из ' + srcs.length;
+  }
+  function show(n) {
+    i = (n + srcs.length) % srcs.length;
+    mainImg.src = srcs[i];
+    mainImg.alt = alt(i);
+    mainCounter.textContent = (i + 1) + ' / ' + srcs.length;
+    for (var t = 0; t < thumbs.length; t++) {
+      thumbs[t].classList.toggle('is-active', t === i);
+      thumbs[t].setAttribute('aria-current', t === i ? 'true' : 'false');
+    }
+    if (lbImg) {
+      lbImg.src = srcs[i];
+      lbImg.alt = alt(i);
+    }
+    if (lbCounter) lbCounter.textContent = (i + 1) + ' / ' + srcs.length;
+  }
+  function prev() { show(i - 1); }
+  function next() { show(i + 1); }
+  function openLb() {
+    if (!lb) return;
+    lb.hidden = false;
+    lbOpen = true;
+    show(i);
+    var closeBtn = lb.querySelector('.gallery-lightbox-close');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+    lbOpen = false;
+  }
+
+  root.querySelector('.gallery-prev').addEventListener('click', prev);
+  root.querySelector('.gallery-next').addEventListener('click', next);
+  mainImg.addEventListener('click', openLb);
+  for (var t = 0; t < thumbs.length; t++) {
+    (function (k) {
+      thumbs[k].addEventListener('click', function () { show(k); });
+    })(t);
+  }
+  if (lb) {
+    lb.querySelector('.gallery-prev').addEventListener('click', prev);
+    lb.querySelector('.gallery-next').addEventListener('click', next);
+    lb.querySelector('.gallery-lightbox-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLb();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft') prev();
+    else if (e.key === 'ArrowRight') next();
+    else if (e.key === 'Escape' && lbOpen) closeLb();
+  });
+
+  var startX = null;
+  function onStart(e) {
+    startX = (e.touches ? e.touches[0].clientX : e.clientX);
+  }
+  function onEnd(e) {
+    if (startX == null) return;
+    var x = (e.changedTouches ? e.changedTouches[0].clientX : e.clientX);
+    var dx = x - startX;
+    startX = null;
+    if (Math.abs(dx) < 40) return;
+    if (dx < 0) next(); else prev();
+  }
+  var swipeEl = root.querySelector('.gallery-main');
+  swipeEl.addEventListener('touchstart', onStart, { passive: true });
+  swipeEl.addEventListener('touchend', onEnd);
+  if (lb) {
+    lb.addEventListener('touchstart', onStart, { passive: true });
+    lb.addEventListener('touchend', onEnd);
+  }
+}
+initSpindleGallery();
 function cncInitOptions() {
   var root = document.querySelector('[data-options]');
   if (!root) return;
