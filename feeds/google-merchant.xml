@@ -11121,47 +11121,60 @@
     <item>
       <g:id>chiller-teyu-cw-series</g:id>
       <title>Промышленный чиллер охлаждения шпинделя S&amp;A TEYU CW-3000 / CW-5000 / CW-5200</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Промышленные чиллеры S&amp;A TEYU серий CW-3000, CW-5000 и CW-5200 обеспечивают стабильное замкнутое охлаждение шпинделей станков с ЧПУ и лазерных излучателей CO2. Все модели оснащены встроенным циркуляционным насосом и датчиком протока. CW-3000 — пассивный радиаторный охладитель (50 Вт/°C) для шпинделей небольшой и средней мощности при умеренной температуре в цеху. CW-5000 и CW-5200 — активные компрессорные чиллеры с точным цифровым терморегулятором, способные удерживать температуру жидкости ниже окружающей среды при длительной тяжёлой работе. Выберите подходящую модель — цена пересчитается автоматически.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Чиллер гоняет воду по замкнутому контуру шпинделя и не даёт обмотке перегреться на длинной обработке. На главном фото белый корпус с двумя чёрными ручками, надпись CW-5200 T-series, логотип TEYU, цифровой регулятор температуры и клавиша POWER SWITCH. Сбоку стоит решётка забора воздуха. На крупном плане регулятор подписан T-503D. Это компрессорный аппарат: он умеет держать воду холоднее воздуха в цехе. В карточке три исполнения на 220–240 В. CW-3000-TGTY компрессора не имеет: вентилятор снимает тепло через радиатор, производитель указывает 50 Вт/°C, бак 9 л, расход 6 л/мин и ток 0,4–0,7 А. Такой аппарат производитель относит к шпинделям примерно 1–3 кВт, если в цехе не жарко. CW-5000-TGTY уже с компрессором: холод 0,75 кВт, бак 8 л, расход 6 л/мин. На странице для шпинделя производитель указывает ток 0,4–2,4 А, а на другой своей странице той же модели — 0,4–3,3 А, поэтому ток сверяют по шильдику. CW-5200-THTY сильнее: холод 1,43 кВт, бак 8 л, расход 8 л/мин, ток 0,5–3,6 А. У компрессорных моделей точность ±0,3 °C и диапазон уставки 5–35 °C. Производитель относит CW-5000 к шпинделям примерно 3–6 кВт, а CW-5200 — к шпинделям примерно 7–15 кВт. Корпус CW-3000 ниже и короче: 49×27×38 см и около 9 кг. CW-5000 и CW-5200 одного габарита 58×29×47 см, масса около 21 кг и 24 кг. Штуцеры у этих исполнений — ёлочка с наружным диаметром 10 мм. На задней панели компрессорной модели производитель показывает вход, выход, клемму аварии, разъём питания, два вентилятора, указатель уровня и слив. В бак заливают дистиллированную или деионизированную воду. Производитель советует менять воду примерно раз в три месяца и не ставить чиллер в помещение выше 45 °C. До решётки забора воздуха оставляют больше 1 м, до выхода горячего воздуха — больше 1,5 м. Насос без воды не запускают. Зимой контур защищают от замерзания, иначе теплообменник шпинделя может лопнуть.</description>
       <link>https://чпу-склад.рф/products/chiller-ohlazhdeniya-shpindelya-teyu-cw-3000-5000-5200.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/chiller-ohlazhdeniya-shpindelya-teyu-cw-3000-5000-5200.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chiller-teyu-cw-5200-pered.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chiller-teyu-cw-5200-sboku.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chiller-teyu-cw-5200-kontroller.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chiller-teyu-cw-5200-uroven.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chiller-teyu-cw-3000.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chiller-teyu-cw-5000.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chiller-teyu-ventilyaciya.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/chiller-teyu-shema-ohlazhdeniya.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>14100 RUB</g:price>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Механика и направляющие</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Производитель / серия</g:attribute_name>
-        <g:attribute_value>S&amp;A TEYU (CW-3000-TGTY / CW-5000-TGTY / CW-5200-THTY)</g:attribute_value>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>S&amp;A TEYU CW-3000 / CW-5000 / CW-5200, исполнение T-series на фото</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения карточки</g:attribute_name>
+        <g:attribute_value>CW-3000-TGTY, CW-5000-TGTY, CW-5200-THTY</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Питание</g:attribute_name>
-        <g:attribute_value>220–240 В, 50/60 Гц (1 фаза)</g:attribute_value>
+        <g:attribute_value>220–240 В, 50/60 Гц, одна фаза</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Тип охлаждения</g:attribute_name>
-        <g:attribute_value>CW-3000 — радиаторный (50 Вт/°C); CW-5000/5200 — активный фреоновый</g:attribute_value>
+        <g:attribute_name>CW-3000-TGTY</g:attribute_name>
+        <g:attribute_value>без компрессора, отвод тепла 50 Вт/°C, бак 9 л, расход 6 л/мин, 49×27×38 см, 9 кг</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Циркуляционный насос</g:attribute_name>
-        <g:attribute_value>встроенный (поток до 10–13 л/мин)</g:attribute_value>
+        <g:attribute_name>CW-5000-TGTY</g:attribute_name>
+        <g:attribute_value>компрессор, холод 0,75 кВт, ток 0,4–2,4 А на странице для шпинделя, точность ±0,3 °C, бак 8 л, расход 6 л/мин, 58×29×47 см, 21 кг</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Объём бака</g:attribute_name>
-        <g:attribute_value>9 л (CW-3000) / 6 л (CW-5000, CW-5200)</g:attribute_value>
+        <g:attribute_name>CW-5200-THTY</g:attribute_name>
+        <g:attribute_value>компрессор, холод 1,43 кВт, ток 0,5–3,6 А, точность ±0,3 °C, бак 8 л, расход 8 л/мин, 58×29×47 см, 24 кг</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Штуцеры</g:attribute_name>
-        <g:attribute_value>наружный Ø10 мм</g:attribute_value>
+        <g:attribute_value>наружный диаметр 10 мм, ёлочка, для исполнений TGTY и THTY</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Защита</g:attribute_name>
-        <g:attribute_value>сигнализация потока и температуры, аварийный выход</g:attribute_value>
+        <g:attribute_name>Диапазон температуры</g:attribute_name>
+        <g:attribute_value>5–35 °C у CW-5000 и CW-5200</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -16545,7 +16558,7 @@
     <item>
       <g:id>chastotnik-folinn-h110</g:id>
       <title>Частотный преобразователь (частотник) Folinn H110 для шпинделя ЧПУ, 2,2–11 кВт</title>
-      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. H110 — компактный векторный преобразователь для шпинделей. Он держит момент на низких оборотах и позволяет задавать несколько скоростей. Выход до 1000 Гц подходит для высокоскоростных шпинделей с частотой 400 или 800 Гц.</description>
+      <description>Частотный преобразователь (частотник, инвертор VFD) для управления высокооборотным шпинделем ЧПУ. Folinn H110 — компактный преобразователь для шпинделя гравировального станка. На фото два светлых корпуса разного размера с одинаковой клавиатурой: дисплей, рукоятка задания, клавиша ENTER, RUN и STOP/RESET, сверху решётка вентилятора. На нижней крышке знак разряда конденсаторов и надпись 10 min: после снятия питания клеммы ещё держат напряжение. Производитель относит H110 к серии для гравировального станка и указывает выходную частоту до 1000 Гц. Краткое руководство серии задаёт с завода параметры двигателя 400 Гц и 24 000 об/мин, а в примере макроса максимальная частота тоже 400 Гц. Перед пуском мощность, напряжение, частоту, ток и обороты меняют по шильдику своего шпинделя. Если шпинделю нужна частота выше 400 Гц, предел P02.18 поднимают только в пределах, которые допускает шильдик. Скорость задают рукояткой на панели, внешним сигналом 0–10 В или клеммами многоступенчатой скорости. Аналоговую линию ведут экранированным кабелем не длиннее 20 м. Пуск с завода завязан на клемму S1. Есть четыре цифровых входа, релейный выход аварии и порт RS485. Макрос гравировального станка в кратком руководстве обозначен как P01.20 = 84. Исполнение выбирают по напряжению и току шпинделя, а не только по киловаттам. Для сети 220 В в карточке есть 2,2, 3,7 и 5,5 кВт, для 380 В — 4,0, 5,5, 7,5 и 11 кВт. Модели 3,7 и 5,5 кВт на 220 В в руководстве допускают и однофазный, и трёхфазный вход, токи при этом разные. Корпус ставят в шкаф с зазором для воздуха, силовые и сигнальные провода разносят.</description>
       <link>https://чпу-склад.рф/products/chastotnik-folinn-h110.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/chastotnik-folinn-h110.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -16554,28 +16567,43 @@
       <g:product_type>Станки и комплектующие ЧПУ &gt; Частотные преобразователи</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>частотный преобразователь Folinn H110</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Мощность</g:attribute_name>
-        <g:attribute_value>2,2 / 3,7 / 4,0 / 5,5 / 7,5 / 11,0 кВт</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Напряжение</g:attribute_name>
-        <g:attribute_value>220 / 380 В</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Частота</g:attribute_name>
-        <g:attribute_value>до 1000 Гц</g:attribute_value>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>Folinn H110</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Управление</g:attribute_name>
-        <g:attribute_value>векторное, многоступенчатое</g:attribute_value>
+        <g:attribute_value>скалярное U/f и бездатчиковое векторное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выходная частота</g:attribute_name>
+        <g:attribute_value>до 1000 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Заводские параметры двигателя</g:attribute_name>
+        <g:attribute_value>400 Гц и 24 000 об/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Задание скорости</g:attribute_name>
+        <g:attribute_value>клавиатура, аналоговый вход 0–10 В, клеммы многоступенчатой скорости</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Связь</g:attribute_name>
+        <g:attribute_value>RS485, выносная клавиатура через RJ45</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Входы и выход</g:attribute_name>
+        <g:attribute_value>4 цифровых входа S1–S4, релейный выход RA–RB</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения карточки</g:attribute_name>
+        <g:attribute_value>2,2 / 3,7 / 5,5 кВт на 220 В и 4,0 / 5,5 / 7,5 / 11 кВт на 380 В</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
