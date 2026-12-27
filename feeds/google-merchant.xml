@@ -6807,17 +6807,21 @@
     <item>
       <g:id>hj-606759014940</g:id>
       <title>Планетарный редуктор PL40–PL160 для серво- и шаговых двигателей, одно- и двухступенчатый</title>
-      <description>Прецизионный планетарный редуктор для серво- и шаговых двигателей: низкий шум, высокая точность, работа на высоких оборотах. Есть исполнения PL40, PL60, PL80 и PL90 для серводвигателей, PL86 для шаговых двигателей, а также PL120 и PL160; каждое — одноступенчатое или двухступенчатое. Исполнение выбирается на этой странице — цена пересчитывается для выбранного варианта.</description>
+      <description>Планетарный редуктор снижает обороты двигателя и поднимает момент на валу. Его ставят между серво- или шаговым двигателем и винтом, рейкой, поворотной осью или конвейером, когда прямой привод не даёт нужного усилия либо слишком чувствителен к инерции нагрузки. Корпус соосный: входной фланец смотрит на двигатель, выходной вал выходит с противоположной стороны. На карточке линейка PL40–PL160. Число в обозначении — сторона квадратного фланца в миллиметрах и одновременно ориентир по двигателю. PL40, PL60, PL80, PL90, PL120 и PL160 подбирают под серводвигатели соответствующего габарита. PL86 рассчитан на шаговый двигатель с фланцем 86 мм. Исполнения PL40 на этой странице дополнительно разделены по передаче: одноступенчатые 4 / 5 / 8 и двухступенчатые 16–64. Одноступенчатый редуктор короче и обычно имеет меньший люфт. Двухступенчатый длиннее, зато даёт большее передаточное отношение и больший момент на выходе при тех же оборотах двигателя. На фото показаны два образца: слева компактный редуктор с квадратным выходным фланцем и маркировкой 80PF010-80SV — типоразмер 80 мм, передача 10:1, фланец под серводвигатель 80 мм; справа более крупный двухступенчатый корпус с круглым выходным фланцем. Маркировка на фото относится к серии PF, а выбираемые исполнения этой карточки — к линейке PL, поэтому посадочные размеры сверяют по выбранному варианту. Перед заказом сверяют не только типоразмер, но и двигатель: диаметр вала, длину вала, диаметр посадочного пояска, межцентровое расстояние крепёжных отверстий и наличие шпонки. Одинаковый фланец 80 мм у серводвигателя и шагового двигателя ещё не означает одинаковую посадку. Передаточное число, класс люфта и допустимый момент конкретной партии уточняются при заказе.</description>
       <link>https://чпу-склад.рф/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovykh-i-servo-dvigateley.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/planetarnyy-reduktor-pl60-pl80-dlya-shagovyh-i-servo-dvigate.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>3240 RUB</g:price>
-      <g:mpn>PL40, PL60, PL80, PL86, PL90, PL120, PL160</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>прямой планетарный редуктор для серво- и шаговых двигателей</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типоразмеры</g:attribute_name>
         <g:attribute_value>PL40, PL60, PL80, PL86, PL90, PL120, PL160</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
@@ -6827,8 +6831,13 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типовые передачи</g:attribute_name>
+        <g:attribute_value>1 ступень — обычно 3–10; 2 ступени — обычно 12–70. Для PL40 на карточке указаны 4 / 5 / 8 и 16–64</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Модель на фото</g:attribute_name>
-        <g:attribute_value>80PF005-80SV</g:attribute_value>
+        <g:attribute_value>80PF010-80SV</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -8736,28 +8745,42 @@
     <item>
       <g:id>hj-873797859385</g:id>
       <title>Планетарный редуктор 90° (AD/ADR64/90/110), фланцевый выход</title>
-      <description>Угловой планетарный редуктор серий AD/ADR с выходным фланцем, типоразмеры 64, 90 и 110. Подробные характеристики на фото не указаны и уточняются при заказе. Цена указана за базовую комплектацию (минимальный размер, ход или мощность). Другие варианты — по запросу: укажите нужный типоразмер, длину хода, мощность или комплектацию.</description>
+      <description>Угловой планетарный редуктор разворачивает ось двигателя на 90°. Двигатель можно поставить вдоль станины или корпуса узла, а нагрузку снять с фланца, который смотрит в сторону. Такая компоновка нужна там, где прямой редуктор не помещается по длине: на поворотных столах, в индексных механизмах, на осях роботов и в компактных приводах. На фото чёрный угловой корпус, серебристый входной фланец под серводвигатель и круглый выходной фланец с пояском и отверстиями под крепёж. Выступающего выходного вала нет: момент передаётся через жёсткий фланец. Для серии ADR такой выход обычно выполняют по ISO 9409-1, чтобы фланец стыковался с ответной плитой стола или захватного узла. Точная схема отверстий конкретной партии уточняется при заказе. В названии карточки указаны серии AD/ADR и три типоразмера: 64, 90 и 110 мм. Число — диаметр посадочного пояска выходного фланца. Чем больше типоразмер, тем выше допустимый момент и тем крупнее входной фланец двигателя. ADR64, ADR90 и ADR110 — разные исполнения одной линейки, их нельзя смешивать при подборе. Передаточное число, класс люфта, диаметр вала двигателя и сторона входного фланца на фото не читаются. Их выбирают вместе с двигателем и ответной деталью. Перед установкой сверяют поясок фланца, межцентровое расстояние крепёжных отверстий, глубину посадки вала двигателя и направление выхода.</description>
       <link>https://чпу-склад.рф/products/planetarnyy-reduktor-90-ad-adr64-90-110-flantsevyy-vykhod.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/planetarnyy-reduktor-90-ad-adr64-90-110-flancevyy-vyhod.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>10800 RUB</g:price>
-      <g:mpn>ADR64</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Редукторы</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Модель</g:attribute_name>
-        <g:attribute_value>ADR64</g:attribute_value>
+        <g:attribute_name>Тип</g:attribute_name>
+        <g:attribute_value>угловой планетарный редуктор 90° с фланцевым выходом</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Типоразмер</g:attribute_name>
-        <g:attribute_value>110 мм</g:attribute_value>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>AD / ADR</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Типоразмеры</g:attribute_name>
-        <g:attribute_value>64, 90, 110</g:attribute_value>
+        <g:attribute_value>64, 90, 110 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>фланец ISO 9409-1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Типовые передачи</g:attribute_name>
+        <g:attribute_value>по открытым каталогам серии AD/ADR: 1 ступень обычно 4–20, 2 ступени обычно 20–200</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>поворотные столы, индексные механизмы, роботы и оси с ограниченной длиной</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -18738,34 +18761,70 @@
     <item>
       <g:id>kusachki-proskit-pm396f</g:id>
       <title>Кусачки ProsKit PM-396F</title>
-      <description>Фреза для фрезерного станка с ЧПУ. PM-396F режет проволоку и выводы. Нержавеющая сталь не ржавеет в мастерской. Пружина раскрывает губки, поэтому рука меньше устаёт.</description>
+      <description>Фреза для фрезерного станка с ЧПУ. Кусачки Pro'sKit PM-396F предназначены для аккуратной обрезки выводов и мягкой проволоки. Корпус отштампован из нержавеющей стали AISI 420 (420J1), поэтому инструмент меньше боится влаги в мастерской, чем обычные углеродистые кусачки. На фото зелёно-чёрные рукоятки, полированные губки и маркировка PM-396F на рукоятке. Режущие кромки сходятся под углом 22°. Производитель указывает твёрдость корпуса и кромок HRC 48° ± 3°. Общая длина 115 мм, масса около 60 г: инструмент лёгкий и удобен для длительной работы у платы или жгута. Двухцветные рукоятки из TPR не скользят в руке, а пластиковая возвратная пружина раскрывает губки после каждого реза. По каталогу Pro'sKit кусачки рассчитаны на медную проволоку диаметром до 1,3 мм. Ими обрезают выводы радиодеталей, тонкие жилы и мягкую проволоку в электронике, при сборке и ремонте. Для твёрдой стальной проволоки, гвоздей и толстого кабеля этот инструмент не предназначен: кромки можно выкрошить. После работы губки протирают, шарнир при необходимости слегка смазывают и хранят кусачки закрытыми. Не используйте их как рычаг и не перекусывайте закалённую сталь. Если нужна более мощная головка или другой угол кромок, выбирают соседнюю модель серии.</description>
       <link>https://чпу-склад.рф/products/kusachki-proskit-pm396f.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/kusachki-proskit-pm396f.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>720 RUB</g:price>
+      <g:brand>Pro'sKit</g:brand>
+      <g:mpn>Pro'sKit PM-396F</g:mpn>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Фрезы и инструмент</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модель</g:attribute_name>
+        <g:attribute_value>Pro'sKit PM-396F</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>кусачки ProsKit PM-396F</g:attribute_value>
+        <g:attribute_value>боковые кусачки из нержавеющей стали</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Материал</g:attribute_name>
-        <g:attribute_value>нержавеющая сталь</g:attribute_value>
+        <g:attribute_name>Материал корпуса</g:attribute_name>
+        <g:attribute_value>нержавеющая сталь AISI 420 (420J1)</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Ручки</g:attribute_name>
-        <g:attribute_value>нескользящие</g:attribute_value>
+        <g:attribute_name>Угол режущих кромок</g:attribute_name>
+        <g:attribute_value>22°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Твёрдость корпуса</g:attribute_name>
+        <g:attribute_value>HRC 48° ± 3°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Твёрдость кромок</g:attribute_name>
+        <g:attribute_value>HRC 48° ± 3°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Общая длина</g:attribute_name>
+        <g:attribute_value>115 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>около 60 г</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рукоятки</g:attribute_name>
+        <g:attribute_value>двухцветные нескользящие TPR</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Пружина</g:attribute_name>
-        <g:attribute_value>самораскрытие</g:attribute_value>
+        <g:attribute_value>пластиковая возвратная</g:attribute_value>
       </g:product_detail>
-      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Назначение по каталогу</g:attribute_name>
+        <g:attribute_value>медная проволока до Ø 1,3 мм</g:attribute_value>
+      </g:product_detail>
     </item>
     <item>
       <g:id>obzhimnye-kleshchi-toozo</g:id>
@@ -20116,7 +20175,7 @@
     <item>
       <g:id>stanok-plazmennoy-rezki</g:id>
       <title>Станок плазменной резки ЧПУ с THC</title>
-      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. Станок ведёт плазмотрон по программе и держит высоту через THC. Режет лист любого размера на направляющих. Подходит для плазменной и газовой резки.</description>
+      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. Переносной консольно-портальный станок ведёт плазмотрон или газокислородный резак по программе ЧПУ. Консоль с пультом едет вдоль продольного рельса, а каретка с резаком перемещается поперёк листа. Такая схема не требует стационарного портала на всю ширину цеха: направляющие собирают на месте, а после работы станок можно разобрать и перенести. На фото пульт стоит на жёлтой консоли. Сверху закреплён блок контроля высоты дуги THC: он поднимает и опускает резак, чтобы расстояние до листа оставалось постоянным при волне и короблении металла. На лицевой панели видны экран системы ЧПУ, клавиатура и красная кнопка аварийного останова. Сбоку пульта расположены выключатель питания, переключатель двух резаков, разъёмы и штуцеры входа и выхода воздуха. Рабочая ширина всех исполнений — 1600 мм. Рабочая длина выбирается по листу: 2500, 3000, 4000, 5000, 6000, 9000 или 12000 мм, что соответствует обозначениям 160-250 … 160-1200. Источник плазмы в комплект этой карточки не входит: станок рассчитан на внешний аппарат воздушно-плазменной резки, например серии LGK. Ток источника, тип плазмотрона и наличие газокислородного резака уточняются при заказе. Станок применяют для раскроя листовой стали, нержавейки и цветных металлов, когда нужна повторяемая траектория без ручной разметки. Толщина реза зависит от выбранного источника плазмы или газокислородной горелки, а не от самой механики портала. Перед запуском проверяют заземление, давление воздуха, высоту резака и свободный ход каретки по всей длине рельса.</description>
       <link>https://чпу-склад.рф/products/stanok-plazmennoy-rezki.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/stanok-plazmennoy-rezki.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -20126,54 +20185,105 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>станок плазменной резки ЧПУ</g:attribute_value>
+        <g:attribute_value>переносной консольно-портальный станок плазменной и газокислородной резки с ЧПУ</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Управление</g:attribute_name>
-        <g:attribute_value>ЧПУ с THC</g:attribute_value>
+        <g:attribute_value>ЧПУ с контролем высоты дуги THC</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Рабочая зона</g:attribute_name>
-        <g:attribute_value>2500–12000 мм</g:attribute_value>
+        <g:attribute_name>Рабочая ширина</g:attribute_name>
+        <g:attribute_value>1600 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочая длина</g:attribute_name>
+        <g:attribute_value>2500 / 3000 / 4000 / 5000 / 6000 / 9000 / 12000 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>160-250, 160-300, 160-400, 160-500, 160-600, 160-900, 160-1200</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Резка</g:attribute_name>
-        <g:attribute_value>плазма и газ</g:attribute_value>
+        <g:attribute_value>плазма и газокислородная резка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Пульт по фото</g:attribute_name>
+        <g:attribute_value>экран ЧПУ, клавиатура, аварийный останов, блок THC, переключатель двух резаков</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подключения на пульте</g:attribute_name>
+        <g:attribute_value>питание, вход и выход воздуха, разъём плазмы</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>rezak-plazmennyy-lgk</g:id>
       <title>Резак плазменный LGK IGBT</title>
-      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. LGK режет сталь, нержавейку и алюминий плазмой. IGBT-инвертор даёт стабильную дугу. Серия подходит для ЧПУ-станков и ручной резки.</description>
+      <description>Диодный лазерный гравер (лазерный станок для гравировки) для мастерской. HUAYUAN LGK IGBT — инверторные аппараты воздушно-плазменной резки. Сжатый воздух служит плазмообразующим газом, поэтому для работы нужен компрессор с осушкой, а не баллон с отдельным газом. Серия закрывает ручную резку в цехе и механизированную резку на станке ЧПУ: на корпусе есть выводы массы, воздуха, сигнала управления и силового выхода на плазмотрон. На фото показаны два аппарата серии: компактный LGK-63IGBT и более крупный LGK-200IGBT. На лицевой панели видны цифровой индикатор, регулятор тока, индикаторы питания, давления воздуха, перегрева и работы, а также переключатель режима. На нижней кромке — клемма массы, штуцер воздуха, разъём управления и гнездо плазмотрона. Остальные исполнения 100, 120, 160, 300 и 400 А относятся к той же линейке; внешний вид конкретной партии может отличаться от фото. Ток выбирают по толщине металла. Для тонкого листа достаточно 63 А, для среднего листа обычно берут 100–160 А, для толстого — 200 А и выше. Качественный рез идёт медленнее и даёт более ровную кромку; разделительный рез допускает большую толщину, но кромка получается грубее. Цифры толщины ниже взяты из открытых руководств HUAYUAN по углеродистой стали и зависят от поколения аппарата, поэтому при заказе их сверяют с паспортом выбранного исполнения. Источник охлаждается воздухом. У младших моделей плазмотрон обычно газоохлаждаемый; у LGK-160IGBT и старше в руководствах указано воздушное или водяное охлаждение резака. Для станка ЧПУ источник должен отдавать сигнал дуги и принимать сигнал пуска. Коэффициент делителя напряжения дуги и тип разъёма уточняются при заказе.</description>
       <link>https://чпу-склад.рф/products/rezak-plazmennyy-lgk.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/rezak-plazmennyy-lgk.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>89800 RUB</g:price>
+      <g:brand>HUAYUAN</g:brand>
       <g:product_type>Станки и комплектующие ЧПУ &gt; Лазерные граверы и маркеры</g:product_type>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>плазменный резак LGK IGBT</g:attribute_value>
+        <g:attribute_name>Производитель</g:attribute_name>
+        <g:attribute_value>HUAYUAN</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Ток</g:attribute_name>
+        <g:attribute_name>Серия</g:attribute_name>
+        <g:attribute_value>LGK IGBT</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>LGK-63IGBT, LGK-100IGBT, LGK-120IGBT, LGK-160IGBT, LGK-200IGBT, LGK-300IGBT, LGK-400IGBT</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Номинальный ток</g:attribute_name>
         <g:attribute_value>63 / 100 / 120 / 160 / 200 / 300 / 400 А</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Управление</g:attribute_name>
-        <g:attribute_value>для ЧПУ и ручной резки</g:attribute_value>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>380 В, 3 фазы, 50/60 Гц</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_name>Рабочий газ</g:attribute_name>
+        <g:attribute_value>сжатый воздух</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение источника</g:attribute_name>
         <g:attribute_value>воздушное</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>ручная и механизированная резка с ЧПУ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>IP21S</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели на фото</g:attribute_name>
+        <g:attribute_value>LGK-63IGBT и LGK-200IGBT</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
