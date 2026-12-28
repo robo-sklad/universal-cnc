@@ -1356,6 +1356,7 @@ function cardRelatedHtml(m, opt) {
     links.push('<a href="../calculator.html">Калькуляторы ЧПУ</a>');
   }
   if (opt.dir === 'machines') links.push('<a href="../marketplace.html?cat=machines">Все станки</a>');
+  if (isEduMachine(m)) links.push('<a href="../obuchenie/operator-frezernogo-stanka-mach3.html">Обучение работе на фрезерном станке с ЧПУ</a>');
   if (isAubo(m) || m.cat === 'robots') {
     links.push('<a href="../equipment/roboty-aubo.html">Роботы AUBO</a>');
     links.push('<a href="../marketplace.html?cat=robots">Категория роботов</a>');
