@@ -13463,9 +13463,11 @@
     <item>
       <g:id>podshipnik-lineynyy-lm-uu</g:id>
       <title>Подшипник линейный LM12UU–LM25UU</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Стандартный линейный подшипник LM..UU — базовый элемент перемещения по цилиндрическому валу. Четыре ряда шариков обеспечивают плавный ход и воспринимают радиальную нагрузку. Подшипник подходит для самодельных станков, приводов, дозаторов и другого оборудования с возвратно-поступательным движением.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. LM12UU–LM25UU — закрытые шариковые линейные подшипники стандартной длины. Они устанавливаются в корпус или посадочное отверстие каретки и обеспечивают возвратно-поступательное движение по цилиндрическому валу. Четыре исполнения рассчитаны на валы 12, 16, 20 и 25 мм; наружные диаметры соответственно 21, 28, 32 и 40 мм. На наружной поверхности у обоих торцов выполнены канавки для стопорных колец. Кольца ограничивают осевое смещение подшипника в корпусе. Длина подшипников составляет 30, 37, 42 и 59 мм. Торцевые уплотнения помогают удерживать смазку внутри и уменьшают попадание пыли к шариковым дорожкам. В LM12UU четыре цепи шариков, в LM16UU и LM20UU — по пять, в LM25UU — шесть. Справочная динамическая нагрузка равна 42, 79, 86 и 100 кгс, статическая — 61, 120, 140 и 160 кгс. Масса подшипников составляет 32, 69, 87 и 220 г соответственно. Эти подшипники применяют в лёгких линейных осях, направляющих механизмах, приводах и другом оборудовании с прямолинейным ходом. В отличие от фланцевых LMF и LMK, у LM..UU нет фланца для крепления к плите: для монтажа нужен корпус или держатель с подходящим посадочным отверстием.</description>
       <link>https://чпу-склад.рф/products/podshipnik-lineynyy-lm-uu.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-lm-uu.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-lm-uu-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-lm-uu-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>100 RUB</g:price>
@@ -13477,7 +13479,17 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>LM12UU, LM16UU, LM20UU, LM25UU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конструкция</g:attribute_name>
+        <g:attribute_value>закрытая цилиндрическая втулка без фланца, с торцевыми уплотнениями</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала d</g:attribute_name>
         <g:attribute_value>12 / 16 / 20 / 25 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
@@ -13492,17 +13504,44 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер между канавками B</g:attribute_name>
+        <g:attribute_value>23 / 26,5 / 30,5 / 41 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина канавок W</g:attribute_name>
+        <g:attribute_value>1,3 / 1,6 / 1,6 / 1,85 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Число рядов шариков</g:attribute_name>
-        <g:attribute_value>4 / 4 / 5 / 6</g:attribute_value>
+        <g:attribute_value>4 / 5 / 5 / 6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>42 / 79 / 86 / 100 кгс</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка C0</g:attribute_name>
+        <g:attribute_value>61 / 120 / 140 / 160 кгс</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>32 / 69 / 87 / 220 г</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>podshipnik-lineynyy-flantsevyy-lmf-luu</g:id>
       <title>Подшипник линейный фланцевый LMF12LUU–LMF25LUU, удлинённый</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Фланцевый подшипник LMF крепится к плите через круглый фланец с четырьмя отверстиями. Удлинённый корпус повышает устойчивость каретки. Его используют в компактных осях, где подшипник нельзя запрессовать в отдельный корпус.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. LMF12LUU–LMF25LUU — закрытые шариковые линейные подшипники для перемещения по цилиндрическому валу. На одном торце корпуса расположен круглый фланец с четырьмя отверстиями, через который подшипник крепится непосредственно к плите или стенке. Внутри находятся цепи циркулирующих шариков: у размера 12 мм их четыре, у 16 и 20 мм — пять, у 25 мм — шесть. От стандартных LMF..UU эта серия отличается длиной корпуса. У LMF12LUU длина 57 мм против 30 мм, у LMF16LUU — 70 мм против 37 мм, у LMF20LUU — 80 мм против 42 мм, у LMF25LUU — 112 мм против 59 мм. Наружный диаметр корпуса и размеры фланца у одноимённых по диаметру стандартных и удлинённых моделей совпадают, поэтому при замене в первую очередь проверяют свободное место вдоль оси. Увеличенная длина даёт более широкую опорную базу для каретки. По справочному каталогу динамическая нагрузка составляет 813, 1230, 1400 и 1560 Н, статическая — 1570, 2350, 2740 и 3140 Н для размеров 12, 16, 20 и 25 мм соответственно. Масса одного подшипника — от 110 до 540 г. Уплотнения на торцах помогают удерживать смазку и ограничивают попадание пыли внутрь. При выборе исполнения ориентируются на диаметр вала и проверяют посадочные размеры плиты. Наружный диаметр корпуса равен 21, 28, 32 или 40 мм, диаметр фланца — 42, 48, 54 или 62 мм. Нагрузка и масса приведены как справочные каталожные значения для данной серии; у изделий разных заводов они могут немного отличаться.</description>
       <link>https://чпу-склад.рф/products/podshipnik-lineynyy-flantsevyy-lmf-luu.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmf-luu.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmf-luu-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmf-luu-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>290 RUB</g:price>
@@ -13514,7 +13553,17 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>LMF12LUU, LMF16LUU, LMF20LUU, LMF25LUU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конструкция</g:attribute_name>
+        <g:attribute_value>закрытый шариковый линейный подшипник с круглым торцевым фланцем</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала d</g:attribute_name>
         <g:attribute_value>12 / 16 / 20 / 25 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
@@ -13532,14 +13581,52 @@
         <g:attribute_name>Фланец D1</g:attribute_name>
         <g:attribute_value>42 / 48 / 54 / 62 мм</g:attribute_value>
       </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Окружность крепёжных отверстий Dp</g:attribute_name>
+        <g:attribute_value>32 / 38 / 43 / 51 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина фланца</g:attribute_name>
+        <g:attribute_value>6 / 6 / 8 / 8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепёжные отверстия</g:attribute_name>
+        <g:attribute_value>4 × Ø4,5 / 4 × Ø4,5 / 4 × Ø5,5 / 4 × Ø5,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число рядов шариков</g:attribute_name>
+        <g:attribute_value>4 / 5 / 5 / 6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>813 / 1230 / 1400 / 1560 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка C0</g:attribute_name>
+        <g:attribute_value>1570 / 2350 / 2740 / 3140 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>110 / 190 / 260 / 540 г</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>podshipnik-lineynyy-flantsevyy-lmf-uu</g:id>
       <title>Подшипник линейный фланцевый LMF12UU–LMF25UU</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Фланцевый линейный подшипник LMF ставится на плиту и работает по цилиндрическому валу. Круглый фланец упрощает монтаж без отдельного корпуса. Подходит для лёгких осей, приводов и механизмов с небольшими нагрузками.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. LMF12UU–LMF25UU — закрытые шариковые линейные подшипники для перемещения по цилиндрическому валу. На одном торце корпуса расположен круглый фланец с четырьмя отверстиями, через который подшипник крепится непосредственно к плите или стенке. Внутри находятся цепи циркулирующих шариков: у размера 12 мм их четыре, у 16 и 20 мм — пять, у 25 мм — шесть. Серия имеет стандартную длину: 30 мм для вала 12 мм, 37 мм для 16 мм, 42 мм для 20 мм и 59 мм для 25 мм. Такие подшипники удобны в компактных каретках и узлах, где место вдоль оси ограничено. Для большей допустимой нагрузки и более длинной опорной базы выбирают удлинённые LMF..LUU с таким же наружным диаметром и фланцем. Справочная динамическая нагрузка составляет 510, 774, 882 и 980 Н, статическая — 784, 1180, 1370 и 1570 Н в порядке увеличения диаметра. Масса одного подшипника — 76, 120, 180 и 340 г соответственно. Торцевые уплотнения снижают попадание пыли к шарикам; в механизмах со стружкой и абразивной пылью рабочую поверхность вала дополнительно очищают. При выборе исполнения ориентируются на диаметр вала и проверяют посадочные размеры плиты. Наружный диаметр корпуса равен 21, 28, 32 или 40 мм, диаметр фланца — 42, 48, 54 или 62 мм. Нагрузка и масса приведены как справочные каталожные значения для данной серии; у изделий разных заводов они могут немного отличаться.</description>
       <link>https://чпу-склад.рф/products/podshipnik-lineynyy-flantsevyy-lmf-uu.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmf-uu.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmf-uu-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmf-uu-vid-3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmf-uu-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>160 RUB</g:price>
@@ -13551,7 +13638,17 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>LMF12UU, LMF16UU, LMF20UU, LMF25UU</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конструкция</g:attribute_name>
+        <g:attribute_value>закрытый шариковый линейный подшипник с круглым торцевым фланцем</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Диаметр вала d</g:attribute_name>
         <g:attribute_value>12 / 16 / 20 / 25 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
@@ -13568,6 +13665,41 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Фланец D1</g:attribute_name>
         <g:attribute_value>42 / 48 / 54 / 62 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Окружность крепёжных отверстий Dp</g:attribute_name>
+        <g:attribute_value>32 / 38 / 43 / 51 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина фланца</g:attribute_name>
+        <g:attribute_value>6 / 6 / 8 / 8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепёжные отверстия</g:attribute_name>
+        <g:attribute_value>4 × Ø4,5 / 4 × Ø4,5 / 4 × Ø5,5 / 4 × Ø5,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число рядов шариков</g:attribute_name>
+        <g:attribute_value>4 / 5 / 5 / 6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>510 / 774 / 882 / 980 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка C0</g:attribute_name>
+        <g:attribute_value>784 / 1180 / 1370 / 1570 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>76 / 120 / 180 / 340 г</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -14690,9 +14822,12 @@
     <item>
       <g:id>opora-vala-shfl</g:id>
       <title>Опора вала SHFL-16–SHFL-25, удлинённая</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. SHFL — удлинённая версия опоры SHF. Большая база даёт больше точек крепления и лучше держит вал при боковой нагрузке. Опору ставят на плиты и профили, где нужна повышенная устойчивость направляющей.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. SHFL-16, SHFL-20 и SHFL-25 — алюминиевые фланцевые опоры для неподвижного крепления круглых валов диаметром 16, 20 и 25 мм. Буква L обозначает удлинённую втулку: по сравнению с обычной SHF она охватывает больший участок вала и устойчивее воспринимает поперечную нагрузку. Сверху корпус имеет продольный разрез, а вал зажимается двумя винтами. У SHFL-16 это винты M4, у SHFL-20 и SHFL-25 — M5. Сам фланец имеет две боковые проушины; ось вала перпендикулярна плоскости, к которой прилегает фланец. Поэтому опору крепят к вертикальной стенке, торцевой плите или другой ровной поверхности поперёк вала. Длина втулки вдоль вала составляет 32, 40 и 50 мм, общая ширина фланца — 50, 60 и 70 мм. Расстояние между центрами монтажных отверстий равно 40, 48 и 56 мм. Для SHFL-16 отверстия имеют диаметр 5,5 мм, для SHFL-20 и SHFL-25 — 7 мм. Опоры используют для фиксации концов направляющих валов и других круглых стержней в станочных и автоматизированных узлах. Это неподвижная опора, а не линейный подшипник: по валу отдельно перемещается линейный подшипник или каретка. Размеры приведены по стандартной размерной сетке SHFL; перед сверлением плиты их стоит сверить с полученной деталью.</description>
       <link>https://чпу-склад.рф/products/opora-vala-shfl.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/opora-vala-shfl.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vala-shfl-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vala-shfl-vid-3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vala-shfl-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>470 RUB</g:price>
@@ -14701,6 +14836,11 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
         <g:attribute_value>опора вала SHFL, удлинённая</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>SHFL-16, SHFL-20, SHFL-25</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -14714,8 +14854,38 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конструкция</g:attribute_name>
+        <g:attribute_value>фланцевая опора с разрезным зажимом</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Крепление</g:attribute_name>
-        <g:attribute_value>два винта через удлинённый фланец</g:attribute_value>
+        <g:attribute_value>два винта через фланец</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Зажим вала</g:attribute_name>
+        <g:attribute_value>два винта M4 у SHFL-16; два винта M5 у SHFL-20 и SHFL-25</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина вдоль вала</g:attribute_name>
+        <g:attribute_value>32 / 40 / 50 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина фланца</g:attribute_name>
+        <g:attribute_value>50 / 60 / 70 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Расстояние между крепёжными отверстиями</g:attribute_name>
+        <g:attribute_value>40 / 48 / 56 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>39 / 66 / 104 г</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -15656,9 +15826,12 @@
     <item>
       <g:id>mks-servo42c</g:id>
       <title>Шаговый двигатель MKS SERVO42C с энкодером</title>
-      <description>SERVO42C объединяет шаговый двигатель, драйвер и энкодер в одном корпусе. Обратная связь не даёт пропускать шаги под нагрузкой. Двигатель подходит для 3D-принтеров, лазерных станков и небольших осей, где нужна тихая и точная работа.</description>
+      <description>MKS SERVO42C — комплект шагового двигателя NEMA17 и платы замкнутого управления Makerbase, установленной на задней стороне двигателя. Магнитный 14-битный энкодер отслеживает положение вала, а плата корректирует работу двигателя. Векторное управление FOC снижает шум, вибрации и нагрев по сравнению с обычным управлением без обратной связи. Силовая часть построена на четырёх полумостах с восемью MOSFET. Питание платы — от 7 до 28 В постоянного тока, настройка тока доступна в пределах до 3000 мА. Поддерживаются двигатели с шагом 0,9° и 1,8°, максимальная скорость — 1000 об/мин. Разрешение по углу составляет 0,08°. Двигателем можно управлять импульсными сигналами Enable, Step и Direction либо по последовательному интерфейсу USART. Доступны три режима: разомкнутый CR_OPEN с фиксированным током и замкнутые CR_vFOC и CR_UART, в которых ток подстраивается под нагрузку. По умолчанию выбран CR_vFOC. Параметры меняются на OLED-дисплее кнопками Next, Enter и Menu или с компьютера через последовательный порт. Дробление шага задаётся от 1 до 256; по умолчанию — 16. Привод подходит для 3D-принтеров, лазерных станков и небольших координатных осей, где важны плавность хода и контроль положения.</description>
       <link>https://чпу-склад.рф/products/mks-servo42c.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/mks-servo42c.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/mks-servo42c-plata.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/mks-servo42c-obratnaya-storona.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/mks-servo42c-razmery.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>2140 RUB</g:price>
@@ -15670,28 +15843,78 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Производитель</g:attribute_name>
+        <g:attribute_value>Makerbase</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Типоразмер</g:attribute_name>
         <g:attribute_value>NEMA17</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Питание</g:attribute_name>
-        <g:attribute_value>7–28 В</g:attribute_value>
+        <g:attribute_value>7–28 В DC</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Ток</g:attribute_name>
-        <g:attribute_value>до 3000 мА, регулируется</g:attribute_value>
-      </g:product_detail>
-      <g:product_detail>
-        <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Дробление</g:attribute_name>
-        <g:attribute_value>1–256</g:attribute_value>
+        <g:attribute_value>регулируемый, 0–3000 мА</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Управление</g:attribute_name>
-        <g:attribute_value>STEP/DIR, USART, OLED-дисплей</g:attribute_value>
+        <g:attribute_value>FOC, четыре полумоста на восьми MOSFET</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Энкодер</g:attribute_name>
+        <g:attribute_value>магнитный, 14 бит</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Разрешение по углу</g:attribute_name>
+        <g:attribute_value>0,08°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Угол шага поддерживаемых двигателей</g:attribute_name>
+        <g:attribute_value>0,9° или 1,8°</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Максимальная скорость</g:attribute_name>
+        <g:attribute_value>1000 об/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Дробление</g:attribute_name>
+        <g:attribute_value>от 1 до 256</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Режимы работы</g:attribute_name>
+        <g:attribute_value>CR_OPEN, CR_vFOC, CR_UART</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управляющие сигналы</g:attribute_name>
+        <g:attribute_value>En, Stp, Dir; последовательный интерфейс USART (TTL)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Индикация и настройка</g:attribute_name>
+        <g:attribute_value>OLED-дисплей, кнопки Next, Enter, Menu</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Защита</g:attribute_name>
+        <g:attribute_value>от блокировки ротора, включается в меню</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вылет платы за двигателем</g:attribute_name>
+        <g:attribute_value>9,5 мм; толщина прокладки 2 мм</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
