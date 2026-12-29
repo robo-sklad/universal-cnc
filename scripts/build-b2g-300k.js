@@ -39,6 +39,70 @@ const SPEC_LABELS = [
 const esc = s => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fmtRub = n => Number(n).toLocaleString('ru-RU').replace(/\u00a0/g, ' ') + ' ₽';
+const DESC_MAX = 500;
+
+function decodeHtml(s) {
+  return String(s == null ? '' : s)
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)));
+}
+
+function htmlToPlain(html) {
+  return decodeHtml(String(html == null ? '' : html)
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' '))
+    .replace(/\s+/g, ' ')
+    .replace(/\s+([.,;:!?])/g, '$1')
+    .trim();
+}
+
+function clipDescription(text) {
+  const plain = String(text || '').replace(/\s+/g, ' ').trim();
+  if (plain.length <= DESC_MAX) return plain;
+  let cut = plain.slice(0, DESC_MAX);
+  const lastSpace = cut.lastIndexOf(' ');
+  if (lastSpace >= 400) cut = cut.slice(0, lastSpace);
+  return cut.replace(/[.,;:–—-]+$/, '').trim();
+}
+
+function catalogDescription(m) {
+  const d = m && m.description;
+  if (Array.isArray(d)) return d.filter(Boolean).join(' ');
+  if (typeof d === 'string') return d;
+  return (m && (m.short || m.desc)) || '';
+}
+
+function publicDescriptionFromPage(m) {
+  if (!m || !m.slug) return '';
+  const file = path.join(ROOT, 'machines', `${m.slug}.html`);
+  if (!fs.existsSync(file)) return '';
+  const html = fs.readFileSync(file, 'utf8');
+  const block = html.match(/<section class="section pay-block"[\s\S]*?<\/section>\s*<div class="section">([\s\S]*?)<\/div>/);
+  return block ? htmlToPlain(block[1]) : '';
+}
+
+function dropForbiddenSentences(text) {
+  if (!FORBIDDEN.test(text)) return text;
+  return text.split(/(?<=[.!?])\s+/).filter(s => s && !FORBIDDEN.test(s)).join(' ').trim();
+}
+
+function productDescription(m) {
+  const fromPage = publicDescriptionFromPage(m);
+  const fromCatalog = htmlToPlain(catalogDescription(m));
+  let text = fromPage || fromCatalog || htmlToPlain(m.short || '');
+  text = dropForbiddenSentences(text);
+  if (!text) text = htmlToPlain(m.short || '');
+  text = clipDescription(text);
+  if (!text) throw new Error('Нет описания станка для JSON-LD: ' + (m.sku || m.slug || m.id));
+  return text;
+}
 
 function cheapMachines(machines) {
   return machines
@@ -126,6 +190,7 @@ function pageHtml(machines) {
         '@type': 'Product',
         name: m.title,
         sku: m.sku,
+        description: productDescription(m),
         url: `${SITE}/machines/${m.slug}.html`,
         image: m.img ? `${SITE}/${m.img}` : undefined,
         offers: {
@@ -414,4 +479,4 @@ function buildB2g300k() {
 
 if (require.main === module) buildB2g300k();
 
-module.exports = { buildB2g300k, cheapMachines, LIMIT, PAGE_REL };
+module.exports = { buildB2g300k, cheapMachines, LIMIT, PAGE_REL, productDescription };
