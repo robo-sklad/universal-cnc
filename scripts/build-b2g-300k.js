@@ -39,6 +39,64 @@ const SPEC_LABELS = [
 const esc = s => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fmtRub = n => Number(n).toLocaleString('ru-RU').replace(/\u00a0/g, ' ') + ' ₽';
+const DESC_MAX = 500;
+
+function decodeEntities(s) {
+  return String(s == null ? '' : s)
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&amp;/gi, '&');
+}
+
+function plainText(s) {
+  return decodeEntities(String(s == null ? '' : s).replace(/<[^>]+>/g, ' '))
+    .replace(/\s+/g, ' ')
+    .replace(/\s+([.,;:!?])/g, '$1')
+    .trim();
+}
+
+function clipDescription(text) {
+  const out = plainText(text);
+  if (out.length <= DESC_MAX) return out;
+  const within = out.slice(0, DESC_MAX);
+  const lastPeriod = within.lastIndexOf('.');
+  if (lastPeriod >= Math.floor(DESC_MAX * 0.5)) return within.slice(0, lastPeriod + 1).trim();
+  const cut = within.lastIndexOf(' ');
+  return (cut >= Math.floor(DESC_MAX * 0.7) ? within.slice(0, cut) : within).trim();
+}
+
+function catalogDescription(m) {
+  if (Array.isArray(m.description)) return m.description.filter(Boolean).join(' ');
+  if (typeof m.description === 'string') return m.description;
+  return '';
+}
+
+function pageDescription(m) {
+  const file = path.join(ROOT, 'machines', `${m.slug}.html`);
+  if (!fs.existsSync(file)) return '';
+  const html = fs.readFileSync(file, 'utf8');
+  const block = html.match(/<div class="section">\s*([\s\S]*?)<\/div>/);
+  if (!block) return '';
+  const paras = [...block[1].matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(x => plainText(x[1])).filter(Boolean);
+  return paras.join(' ');
+}
+
+function productDescription(m) {
+  const candidates = [pageDescription(m), catalogDescription(m), m.short];
+  for (const raw of candidates) {
+    const parts = String(raw || '')
+      .split(/(?<=\.)\s+/)
+      .map(plainText)
+      .filter(Boolean)
+      .filter(part => !FORBIDDEN.test(part) && !HAN.test(part));
+    const text = clipDescription(parts.join(' '));
+    if (text) return text;
+  }
+  return '';
+}
 
 function cheapMachines(machines) {
   return machines
@@ -125,6 +183,7 @@ function pageHtml(machines) {
       item: {
         '@type': 'Product',
         name: m.title,
+        description: productDescription(m),
         sku: m.sku,
         url: `${SITE}/machines/${m.slug}.html`,
         image: m.img ? `${SITE}/${m.img}` : undefined,
@@ -397,6 +456,7 @@ function buildB2g300k() {
   if (!machines.length) throw new Error('Нет станков с ценой до 300 000 ₽');
   for (const m of machines) {
     if (!m.slug || !m.sku || !m.title) throw new Error('Неполная карточка станка: ' + JSON.stringify({ id: m.id, sku: m.sku }));
+    if (!productDescription(m)) throw new Error('Нет описания станка для JSON-LD: ' + m.sku);
     if (m.img && !/^https?:/.test(m.img) && !fs.existsSync(path.join(ROOT, m.img))) {
       throw new Error('Нет файла фото станка: ' + m.img + ' (' + m.sku + ')');
     }
@@ -414,4 +474,4 @@ function buildB2g300k() {
 
 if (require.main === module) buildB2g300k();
 
-module.exports = { buildB2g300k, cheapMachines, LIMIT, PAGE_REL };
+module.exports = { buildB2g300k, cheapMachines, productDescription, LIMIT, PAGE_REL };
