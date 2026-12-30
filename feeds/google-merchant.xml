@@ -13706,9 +13706,11 @@
     <item>
       <g:id>podshipnik-lineynyy-flantsevyy-lmk-luu</g:id>
       <title>Подшипник линейный фланцевый LMK12LUU–LMK25LUU, удлинённый</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Квадратный фланец LMK удобен, когда подшипник крепится к плоской плите или стенке. Удлинённый корпус увеличивает нагрузку и устойчивость. Подшипник работает по цилиндрическому валу и воспринимает радиальную нагрузку в любом направлении.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. LMK12LUU–LMK25LUU — шариковые линейные подшипники для перемещения по цилиндрическому валу. На торце корпуса расположен квадратный фланец с четырьмя крепёжными отверстиями, благодаря чему подшипник монтируется непосредственно на плиту каретки или стенку механизма. Удлинённая серия LMK..LUU имеет длину 57, 70, 80 и 112 мм для валов 12, 16, 20 и 25 мм. В корпусе размещены сдвоенные группы шариковых цепей, поэтому удлинённый подшипник выдерживает большую нагрузку и даёт более длинную опору, чем стандартный LMK..UU того же диаметра. Его выбирают для кареток, где важны устойчивость и запас по нагрузке. Справочная динамическая нагрузка составляет 813 / 1230 / 1400 / 1560 Н, статическая — 1570 / 2350 / 2740 / 3140 Н в порядке увеличения диаметра. Число рядов шариков равно 4 у размера 12 мм, 5 у размеров 16 и 20 мм и 6 у размера 25 мм. Уплотнения UU на обоих торцах уменьшают попадание загрязнений внутрь подшипника. Подшипники воспринимают радиальную нагрузку в направлениях по окружности вала. Для плавного хода используйте закалённый шлифованный вал, поддерживайте его чистым и наносите подходящую смазку. Нагрузки и масса зависят от конкретного изготовления; приведённые значения являются справочными для серии.</description>
       <link>https://чпу-склад.рф/products/podshipnik-lineynyy-flantsevyy-lmk-luu.html</link>
-      <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmk-luu.jpg</g:image_link>
+      <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmk-luu-novoe.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmk-luu-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmk-luu-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>300 RUB</g:price>
@@ -13716,36 +13718,88 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>фланцевый линейный подшипник LMK..LUU, удлинённый</g:attribute_value>
+        <g:attribute_value>фланцевый линейный шариковый подшипник LMK..LUU, удлинённый</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_name>d — диаметр вала</g:attribute_name>
         <g:attribute_value>12 / 16 / 20 / 25 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Наружный диаметр D</g:attribute_name>
+        <g:attribute_name>D — наружный диаметр</g:attribute_name>
         <g:attribute_value>21 / 28 / 32 / 40 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_name>L — полная длина</g:attribute_name>
         <g:attribute_value>57 / 70 / 80 / 112 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Фланец K</g:attribute_name>
+        <g:attribute_name>K — сторона квадратного фланца</g:attribute_name>
         <g:attribute_value>32 / 37 / 42 / 50 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Df — габарит фланца</g:attribute_name>
+        <g:attribute_value>42 / 48 / 54 / 62 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Dp — окружность крепёжных отверстий</g:attribute_name>
+        <g:attribute_value>32 / 38 / 43 / 51 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>t — толщина фланца</g:attribute_name>
+        <g:attribute_value>6 / 6 / 8 / 8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>X — крепёжные отверстия</g:attribute_name>
+        <g:attribute_value>4 × Ø4,5 / 4 × Ø4,5 / 4 × Ø5,5 / 4 × Ø5,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Y × Z — диаметр и глубина цековки</g:attribute_name>
+        <g:attribute_value>8 × 4,1 / 8 × 4,1 / 9,5 × 5,1 / 9,5 × 5,1 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Уплотнения</g:attribute_name>
+        <g:attribute_value>UU — с двух торцов</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число рядов шариков</g:attribute_name>
+        <g:attribute_value>4 / 5 / 5 / 6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>813 / 1230 / 1400 / 1560 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка C0</g:attribute_name>
+        <g:attribute_value>1570 / 2350 / 2740 / 3140 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>90 / 165 / 225 / 500 г</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>podshipnik-lineynyy-flantsevyy-lmk-uu</g:id>
       <title>Подшипник линейный фланцевый LMK12UU–LMK25UU</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Линейный подшипник LMK с квадратным фланцем крепится к плоской поверхности. Это простой способ поставить опору скольжения без отдельного корпуса. Подходит для лёгких и средних нагрузок, где не требуется повышенная жёсткость удлинённой версии.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. LMK12UU–LMK25UU — шариковые линейные подшипники для перемещения по цилиндрическому валу. На торце корпуса расположен квадратный фланец с четырьмя крепёжными отверстиями, благодаря чему подшипник монтируется непосредственно на плиту каретки или стенку механизма. Стандартная серия LMK..UU имеет длину 30, 37, 42 и 59 мм для валов 12, 16, 20 и 25 мм. Компактный корпус удобен в небольших каретках и узлах с ограниченным местом вдоль оси. Если нужна большая допустимая нагрузка, можно выбрать удлинённый LMK..LUU с тем же наружным диаметром и таким же фланцем. Справочная динамическая нагрузка составляет 510 / 774 / 882 / 980 Н, статическая — 784 / 1180 / 1370 / 1570 Н в порядке увеличения диаметра. Число рядов шариков равно 4 у размера 12 мм, 5 у размеров 16 и 20 мм и 6 у размера 25 мм. Уплотнения UU на обоих торцах уменьшают попадание загрязнений внутрь подшипника. Подшипники воспринимают радиальную нагрузку в направлениях по окружности вала. Для плавного хода используйте закалённый шлифованный вал, поддерживайте его чистым и наносите подходящую смазку. Нагрузки и масса зависят от конкретного изготовления; приведённые значения являются справочными для серии.</description>
       <link>https://чпу-склад.рф/products/podshipnik-lineynyy-flantsevyy-lmk-uu.html</link>
-      <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmk-uu.jpg</g:image_link>
+      <g:image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmk-uu-novoe.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmk-uu-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/podshipnik-lineynyy-flantsevyy-lmk-uu-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>210 RUB</g:price>
@@ -13753,27 +13807,77 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>фланцевый линейный подшипник LMK..UU</g:attribute_value>
+        <g:attribute_value>фланцевый линейный шариковый подшипник LMK..UU, стандартная длина</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Диаметр вала</g:attribute_name>
+        <g:attribute_name>d — диаметр вала</g:attribute_name>
         <g:attribute_value>12 / 16 / 20 / 25 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Наружный диаметр D</g:attribute_name>
+        <g:attribute_name>D — наружный диаметр</g:attribute_name>
         <g:attribute_value>21 / 28 / 32 / 40 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Длина L</g:attribute_name>
+        <g:attribute_name>L — полная длина</g:attribute_name>
         <g:attribute_value>30 / 37 / 42 / 59 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Фланец K</g:attribute_name>
+        <g:attribute_name>K — сторона квадратного фланца</g:attribute_name>
         <g:attribute_value>32 / 37 / 42 / 50 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Df — габарит фланца</g:attribute_name>
+        <g:attribute_value>42 / 48 / 54 / 62 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Dp — окружность крепёжных отверстий</g:attribute_name>
+        <g:attribute_value>32 / 38 / 43 / 51 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>t — толщина фланца</g:attribute_name>
+        <g:attribute_value>6 / 6 / 8 / 8 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>X — крепёжные отверстия</g:attribute_name>
+        <g:attribute_value>4 × Ø4,5 / 4 × Ø4,5 / 4 × Ø5,5 / 4 × Ø5,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Y × Z — диаметр и глубина цековки</g:attribute_name>
+        <g:attribute_value>8 × 4,1 / 8 × 4,1 / 9,5 × 5,1 / 9,5 × 5,1 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Уплотнения</g:attribute_name>
+        <g:attribute_value>UU — с двух торцов</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Число рядов шариков</g:attribute_name>
+        <g:attribute_value>4 / 5 / 5 / 6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Динамическая нагрузка C</g:attribute_name>
+        <g:attribute_value>510 / 774 / 882 / 980 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Статическая нагрузка C0</g:attribute_name>
+        <g:attribute_value>784 / 1180 / 1370 / 1570 Н</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>76 / 120 / 180 / 340 г</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -14533,9 +14637,11 @@
     <item>
       <g:id>opora-vala-cltam</g:id>
       <title>Опора вала CLTAM-16–CLTAM-25</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. CLTAM фиксирует круглый вал на плите. Разъёмный зажим затягивается винтом и охватывает вал без люфта. Широкая база и боковое крепление дают жёсткую опору для направляющих осей и валов ШВП.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Опоры CLTAM удерживают круглый вал неподвижно относительно станины, плиты или боковой стенки. Разъёмный корпус охватывает вал и стягивается двумя боковыми винтами, поэтому для фиксации не требуется нарезать резьбу на самом валу или сверлить его. В отличие от обычной опоры, которую часто ставят торцом к концу вала, CLTAM позволяет закрепить вал в нужной точке вдоль его длины. Широкое основание с четырьмя крепёжными отверстиями прикручивается к ровной поверхности. Такую опору используют на концах направляющих, в промежуточных точках и в каркасах из круглых валов. Доступны исполнения CLTAM-16, CLTAM-20 и CLTAM-25 для валов диаметром 16, 20 и 25 мм. Все три исполнения стягиваются двумя винтами M6; длина винтов составляет 15, 20 и 25 мм соответственно. Несколько опор одного вала устанавливают по одной линии, иначе при затяжке вал получает изгиб. Сначала закрепите крайнюю опору, выставьте остальные при ослабленных винтах и только затем окончательно затяните весь крепёж.</description>
       <link>https://чпу-склад.рф/products/opora-vala-cltam.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/opora-vala-cltam.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vala-cltam-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vala-cltam-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>370 RUB</g:price>
@@ -14544,6 +14650,11 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
         <g:attribute_value>опора вала CLTAM, разъёмная</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>CLTAM-16 / CLTAM-20 / CLTAM-25</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -14557,8 +14668,28 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Посадка вала</g:attribute_name>
+        <g:attribute_value>отверстие H7 по чертежу серии</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Крепление</g:attribute_name>
-        <g:attribute_value>боковое, два винта в основании</g:attribute_value>
+        <g:attribute_value>боковое, четыре отверстия в основании</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Зажимные винты</g:attribute_name>
+        <g:attribute_value>2 × M6: длина 15 / 20 / 25 мм для размеров 16 / 20 / 25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер основания CLTAM-20</g:attribute_name>
+        <g:attribute_value>65 × 45 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер основания CLTAM-25</g:attribute_name>
+        <g:attribute_value>80 × 60 мм</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -18623,9 +18754,13 @@
     <item>
       <g:id>kontsevye-yblx-me</g:id>
       <title>Концевые выключатели YBLX-ME</title>
-      <description>YBLX-ME срабатывает от упора и отключает цепь управления. Компактный корпус ставится в ограниченном месте. Подходит для станков, дверей и защитных кожухов.</description>
+      <description>Концевые выключатели CHINT серии YBLX-ME передают контроллеру или релейной схеме сигнал о том, что подвижная часть механизма достигла заданной точки. Их применяют на станках для контроля перемещения, смены направления движения, ограничения хода дверей и кожухов, а также для управления последовательностью рабочих операций. Внутри компактного корпуса находятся две контактные группы: нормально разомкнутая 13–14 и нормально замкнутая 21–22. При нажатии первая замыкается, а вторая размыкается. Кабель подводится через нижний ввод. По маркировке на корпусе допустимая нагрузка управляющей цепи составляет 380 В и 0,8 А переменного тока либо 220 В и 0,16 А постоянного тока. Доступны четыре исполнения, которые различаются приводным элементом. Модели 8104 и 8108 срабатывают при отклонении рычага с роликом, причём у 8108 длину рычага можно регулировать. Модели 8111 и 8112 приводятся прямым нажатием на толкатель; у 8112 на толкателе установлен ролик для бокового наезда упора. Корпус имеет степень защиты IP62, поэтому выключатель следует оберегать от прямых струй охлаждающей жидкости и устанавливать в месте без сильных ударов и вибраций. При монтаже оставляйте достаточно места для полного отклонения рычага и не допускайте чрезмерного хода приводного элемента.</description>
       <link>https://чпу-склад.рф/products/kontsevye-yblx-me.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/kontsevye-yblx-me.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kontsevye-yblx-me-8104.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kontsevye-yblx-me-8111.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kontsevye-yblx-me-kontakty.png</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kontsevye-yblx-me-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>440 RUB</g:price>
@@ -18637,27 +18772,81 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Напряжение</g:attribute_name>
-        <g:attribute_value>до 380 В AC</g:attribute_value>
+        <g:attribute_name>Производитель</g:attribute_name>
+        <g:attribute_value>CHINT</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Ток</g:attribute_name>
-        <g:attribute_value>0,8 А AC / 0,16 А DC</g:attribute_value>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>8104, 8108, 8111, 8112</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Привод</g:attribute_name>
-        <g:attribute_value>рычаг с роликом</g:attribute_value>
+        <g:attribute_name>Контакты</g:attribute_name>
+        <g:attribute_value>1 нормально разомкнутый NO (13–14) и 1 нормально замкнутый NC (21–22)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Переменный ток AC-15</g:attribute_name>
+        <g:attribute_value>до 380 В, 0,8 А; 50/60 Гц</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Постоянный ток DC-13</g:attribute_name>
+        <g:attribute_value>до 220 В, 0,16 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Условный тепловой ток Ith</g:attribute_name>
+        <g:attribute_value>5 А</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Номинальное напряжение изоляции Ui</g:attribute_name>
+        <g:attribute_value>415 В</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Номинальное импульсное напряжение</g:attribute_name>
+        <g:attribute_value>2,5 кВ</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Степень защиты</g:attribute_name>
+        <g:attribute_value>IP62</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочая температура</g:attribute_name>
+        <g:attribute_value>от −5 до +40 °C</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Частота срабатываний по каталогу</g:attribute_name>
+        <g:attribute_value>20 срабатываний в минуту</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Сопротивление контактов</g:attribute_name>
+        <g:attribute_value>не более 15 мОм (начальное значение)</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Стандарты</g:attribute_name>
+        <g:attribute_value>GB/T 14048.5, IEC 60947-5-1</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>3d-naydenie-tp06</g:id>
       <title>3D-щуп TP06-V6 для нахождения кромки</title>
-      <description>Фреза для фрезерного станка с ЧПУ. Щуп касается кромки заготовки и замыкает цепь. Контроллер фиксирует координату, и оператор задаёт ноль. Светодиод показывает касание. Корпус защищён от пыли и воды.</description>
+      <description>Фреза для фрезерного станка с ЧПУ. TP06-V6 — контактный 3D-щуп для определения положения заготовки на фрезерном станке с ЧПУ. С его помощью находят края детали, центр отверстий и высоту поверхности, после чего задают рабочий ноль. Щуп срабатывает при касании наконечником в обоих направлениях по осям X, Y и Z. Корпус изготовлен из анодированного алюминиевого сплава. Плоские грани не дают щупу скатываться со стола, а внутренние уплотнения защищают механизм от пыли и влаги. На корпусе расположен светодиод: после подачи питания он горит зелёным, при касании загорается красным. Щуп устанавливается в цангу хвостовиком 6 мм и подключается к контроллеру тремя проводами. Выход NPN при касании переходит в низкий уровень. Повторяемость составляет 0,01 мм при измерительной подаче от 50 до 200 мм/мин. В карточке можно выбрать сам щуп TP06-V6, сменный измерительный стержень TP06-V6-Stylus и держатель TP06-V6-Stylus-Holder. Стержень и держатель заказываются как отдельные позиции. Перед первым измерением проверьте соосность наконечника и отрегулируйте её при необходимости.</description>
       <link>https://чпу-склад.рф/products/3d-naydenie-tp06.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/3d-naydenie-tp06.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/3d-naydenie-tp06-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/3d-naydenie-tp06-komplekt.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/3d-naydenie-tp06-podklyuchenie.png</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/3d-naydenie-tp06-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>750 RUB</g:price>
@@ -18665,22 +18854,77 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>3D edge finder TP06-V6</g:attribute_value>
+        <g:attribute_value>3D-щуп TP06-V6 для нахождения кромки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Направления касания</g:attribute_name>
+        <g:attribute_value>±X, ±Y, ±Z</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Повторяемость</g:attribute_name>
+        <g:attribute_value>0,01 мм при подаче 50–200 мм/мин</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Допустимое отклонение</g:attribute_name>
+        <g:attribute_value>±4 мм по X и Y; 2 мм по Z</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Питание</g:attribute_name>
+        <g:attribute_value>5–24 В DC</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Выход</g:attribute_name>
+        <g:attribute_value>NPN, нормально разомкнутый; 3 провода</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Совместимость</g:attribute_name>
-        <g:attribute_value>GRBL, Mach3, вход probe</g:attribute_value>
+        <g:attribute_value>GRBL, LinuxCNC, Mach3, DDCS V3.1, DDCS V4.1 и другие контроллеры со входом probe</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Индикация</g:attribute_name>
-        <g:attribute_value>светодиод</g:attribute_value>
+        <g:attribute_value>зелёный свет — готовность; красный — касание</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Хвостовик</g:attribute_name>
+        <g:attribute_value>Ø6 мм, длина 20 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Корпус</g:attribute_name>
+        <g:attribute_value>анодированный алюминиевый сплав, диаметр 33 мм, плоские грани</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Измерительный наконечник</g:attribute_name>
+        <g:attribute_value>резьба M2,5×0,45; шарик Ø2 мм из твёрдого сплава</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Подключение кабеля к щупу</g:attribute_name>
+        <g:attribute_value>USB-C; длина кабеля 2 м</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса</g:attribute_name>
+        <g:attribute_value>40 г без кабеля; 80 г с кабелем</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ресурс</g:attribute_name>
+        <g:attribute_value>более 3 млн срабатываний</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Защита</g:attribute_name>
-        <g:attribute_value>водо- и пылезащита</g:attribute_value>
+        <g:attribute_value>уплотнения корпуса от пыли и влаги</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
