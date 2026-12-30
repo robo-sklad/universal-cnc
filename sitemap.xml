@@ -29,7 +29,7 @@
   <!-- b2g-300k:start -->
   <url>
     <loc>https://чпу-склад.рф/equipment/zakupka-do-300-tys-pp-1875.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -3822,6 +3822,18 @@
     <xhtml:link rel="alternate" hreflang="ky" href="https://чпу-склад.рф/ky/machines/lazernyy-stanok-s-chpu-1200-900-mm-diod-40-vt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://чпу-склад.рф/machines/lazernyy-stanok-s-chpu-1200-900-mm-diod-40-vt.html"/>
     <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/machines/cnc-3040-nc-studio-2-2kw.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://чпу-склад.рф/machines/cnc-4060-nc-studio-2-2kw.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
