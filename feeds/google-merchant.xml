@@ -1485,6 +1485,110 @@
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
+      <g:id>cnc-3040-nc-studio-2-2kw</g:id>
+      <title>Станок ЧПУ фрезерный 3040, водяное охлаждение, рабочее поле 310×410×100 мм</title>
+      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 310×410×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Шпиндель 2,2 кВт с водяным охлаждением и частотным преобразователем. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
+      <link>https://чпу-склад.рф/machines/cnc-3040-nc-studio-2-2kw.html</link>
+      <g:image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/main.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>228000 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Станки ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>310 × 410 × 100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>2,2 кВт, водяное охлаждение, частотный преобразователь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>водяное; охлаждение шпинделя нужно обеспечить перед запуском</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод осей</g:attribute_name>
+        <g:attribute_value>гибридные серводвигатели с энкодером (замкнутый контур), драйверы с обратной связью, без потери шагов; ШВП</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Направляющие</g:attribute_name>
+        <g:attribute_value>профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>NC Studio</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материалы</g:attribute_name>
+        <g:attribute_value>древесина, пластики, капролон, алюминий, латунь, медь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес в упаковке</g:attribute_name>
+        <g:attribute_value>≈ 62 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
+      <g:id>cnc-4060-nc-studio-2-2kw</g:id>
+      <title>Станок ЧПУ фрезерный 4060, водяное охлаждение, рабочее поле 410×620×100 мм</title>
+      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 410×620×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм, 12 кареток. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Шпиндель 2,2 кВт с водяным охлаждением и частотным преобразователем. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
+      <link>https://чпу-склад.рф/machines/cnc-4060-nc-studio-2-2kw.html</link>
+      <g:image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/main.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:price>245000 RUB</g:price>
+      <g:product_type>Станки и комплектующие ЧПУ &gt; Станки ЧПУ</g:product_type>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Рабочее поле</g:attribute_name>
+        <g:attribute_value>410 × 620 × 100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Шпиндель</g:attribute_name>
+        <g:attribute_value>2,2 кВт, водяное охлаждение, частотный преобразователь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Охлаждение</g:attribute_name>
+        <g:attribute_value>водяное; охлаждение шпинделя нужно обеспечить перед запуском</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Привод осей</g:attribute_name>
+        <g:attribute_value>гибридные серводвигатели с энкодером (замкнутый контур), драйверы с обратной связью, без потери шагов; ШВП</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Направляющие</g:attribute_name>
+        <g:attribute_value>профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм; 12 кареток</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Управление</g:attribute_name>
+        <g:attribute_value>NC Studio</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материалы</g:attribute_name>
+        <g:attribute_value>древесина, пластики, капролон, алюминий, латунь, медь</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Вес в упаковке</g:attribute_name>
+        <g:attribute_value>≈ 72 кг</g:attribute_value>
+      </g:product_detail>
+      <g:identifier_exists>no</g:identifier_exists>
+    </item>
+    <item>
       <g:id>20001</g:id>
       <title>Шпиндель для ЧПУ Changsheng GDZ-80-1.5 1,5 кВт, водяное охлаждение, 80 мм, длина 213 мм, 220 В, ER16</title>
       <description>Электрошпиндель для ЧПУ 1,5 кВт (водяное охлаждение, корпус Ø80 мм, 220 В, цанга ER16, 24 000 об/мин): фрезерный шпиндель для фрезерных и гравировальных станков с ЧПУ. Питание от частотного преобразователя (частотника), рабочая частота 400 Гц, сам преобразователь не входит. Шпиндель 1,5 кВт с водяным охлаждением для фрезерно-гравировальных станков по дереву. Корпус Ø80 мм, длина корпуса 210 мм, вылет вала 32 мм, цанга ER16.</description>
