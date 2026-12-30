@@ -44,6 +44,26 @@
         .faq summary { font-weight: 600; cursor: pointer; }
         .faq details p { margin: 10px 0 4px; }
 
+        .spindle-photo.gallery { flex-direction: column; background: transparent; min-height: 0; align-items: stretch; }
+        .gallery-main { position: relative; background: #f8f9fa; border-radius: 12px; width: 100%; display: flex; align-items: center; justify-content: center; }
+        .gallery-main-img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 12px; cursor: zoom-in; }
+        .gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 36px; height: 36px; font-size: 1.5rem; line-height: 1; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,0.15); z-index: 1; color: #222; }
+        .gallery-nav:hover { background: #fff; }
+        .gallery-prev { left: 8px; }
+        .gallery-next { right: 8px; }
+        .gallery-counter { position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,0.6); color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.85rem; }
+        .gallery-thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; width: 100%; }
+        .gallery-thumb { border: 2px solid transparent; border-radius: 8px; padding: 0; background: #f8f9fa; cursor: pointer; width: 72px; height: 72px; overflow: hidden; }
+        .gallery-thumb.is-active { border-color: #0d6efd; }
+        .gallery-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+        .gallery-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; display: flex; align-items: center; justify-content: center; }
+        .gallery-lightbox[hidden] { display: none; }
+        .gallery-lightbox-img { max-width: 92vw; max-height: 88vh; object-fit: contain; }
+        .gallery-lightbox-close { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 2; }
+        .gallery-lightbox .gallery-nav { background: rgba(255,255,255,0.92); }
+        .gallery-lightbox .gallery-counter { right: 16px; bottom: 16px; }
+        .machine-photo .gallery { width: 100%; }
+
         .tb-layout .machine-top { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); gap: 28px; align-items: start; background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
         .tb-layout .machine-photo { flex: none; background: #f8f9fa; }
         .tb-gallery { display: flex; flex-direction: column; gap: 10px; }
@@ -144,7 +164,18 @@
     <nav class="breadcrumbs" aria-label="Навигация"><a href="../">Главная</a> › <a href="../marketplace.html">Товары</a> › <a href="../marketplace.html?cat=mechanics">Механика и направляющие</a> › Опора вала SHFL-16–SHFL-25, удлинённая</nav>
     <div class="tb-layout">
     <div class="machine-top">
-        <div class="machine-photo"><div class="tb-gallery"><img src="../images/products/opora-vala-shfl.jpg" alt="Опора вала SHFL-16–SHFL-25, удлинённая"><div class="tb-thumbs"><button type="button" class="tb-thumb is-active" aria-label="Фото 1"><img src="../images/products/opora-vala-shfl.jpg" alt="Опора вала SHFL-16–SHFL-25, удлинённая"></button></div></div></div>
+        <div class="machine-photo"><div class="tb-gallery"><div class="spindle-photo gallery" data-spindle-gallery data-plain-alt data-model="Опора вала SHFL-16–SHFL-25, удлинённая" data-photos="[&quot;../images/products/opora-vala-shfl.jpg&quot;,&quot;../images/products/opora-vala-shfl-vid-2.jpg&quot;,&quot;../images/products/opora-vala-shfl-vid-3.jpg&quot;,&quot;../images/products/opora-vala-shfl-razmery-chertezh.png&quot;]">
+        <div class="gallery-main">
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+            <img class="gallery-main-img" src="../images/products/opora-vala-shfl.jpg" alt="Опора вала SHFL-16–SHFL-25, удлинённая — фото 1 из 4">
+            <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter" aria-live="polite">1 / 4</span>
+        </div>
+        <div class="gallery-thumbs"><button type="button" class="gallery-thumb is-active" data-i="0" aria-label="Опора вала SHFL-16–SHFL-25, удлинённая — фото 1 из 4" aria-current="true"><img src="../images/products/opora-vala-shfl.jpg" alt="Опора вала SHFL-16–SHFL-25, удлинённая — фото 1 из 4"></button>
+        <button type="button" class="gallery-thumb" data-i="1" aria-label="Опора вала SHFL-16–SHFL-25, удлинённая — фото 2 из 4" aria-current="false"><img src="../images/products/opora-vala-shfl-vid-2.jpg" alt="Опора вала SHFL-16–SHFL-25, удлинённая — фото 2 из 4"></button>
+        <button type="button" class="gallery-thumb" data-i="2" aria-label="Опора вала SHFL-16–SHFL-25, удлинённая — фото 3 из 4" aria-current="false"><img src="../images/products/opora-vala-shfl-vid-3.jpg" alt="Опора вала SHFL-16–SHFL-25, удлинённая — фото 3 из 4"></button>
+        <button type="button" class="gallery-thumb" data-i="3" aria-label="Опора вала SHFL-16–SHFL-25, удлинённая — фото 4 из 4" aria-current="false"><img src="../images/products/opora-vala-shfl-razmery-chertezh.png" alt="Опора вала SHFL-16–SHFL-25, удлинённая — фото 4 из 4"></button></div>
+    </div></div></div>
         <div class="machine-buy">
             <h1 class="tb-title">Опора вала SHFL-16–SHFL-25, удлинённая</h1>
             <p class="tb-short">Алюминиевая удлинённая фланцевая опора для вала 16, 20 и 25 мм.</p>
@@ -175,9 +206,16 @@
             <table class="specs">
             <tr><th>Артикул</th><td>30442</td></tr>
             <tr><th>Тип</th><td>опора вала SHFL, удлинённая</td></tr>
+            <tr><th>Исполнения</th><td>SHFL-16, SHFL-20, SHFL-25</td></tr>
             <tr><th>Диаметр вала</th><td>16 / 20 / 25 мм</td></tr>
             <tr><th>Материал</th><td>алюминий</td></tr>
-            <tr><th>Крепление</th><td>два винта через удлинённый фланец</td></tr>
+            <tr><th>Конструкция</th><td>фланцевая опора с разрезным зажимом</td></tr>
+            <tr><th>Крепление</th><td>два винта через фланец</td></tr>
+            <tr><th>Зажим вала</th><td>два винта M4 у SHFL-16; два винта M5 у SHFL-20 и SHFL-25</td></tr>
+            <tr><th>Длина вдоль вала</th><td>32 / 40 / 50 мм</td></tr>
+            <tr><th>Ширина фланца</th><td>50 / 60 / 70 мм</td></tr>
+            <tr><th>Расстояние между крепёжными отверстиями</th><td>40 / 48 / 56 мм</td></tr>
+            <tr><th>Масса</th><td>39 / 66 / 104 г</td></tr>
             <tr><th>Наличие</th><td>под заказ, срок уточняем при заказе</td></tr>
             <tr><th>Страна производства</th><td>Китай</td></tr>
             </table>
@@ -192,13 +230,32 @@
     </div>
     <section class="section pay-block" id="oplata" data-pay data-sku="30442" data-title="Опора вала SHFL-16–SHFL-25, удлинённая" data-price="470" hidden></section>
     <div class="section">
-        <p>SHFL — удлинённая версия опоры SHF. Большая база даёт больше точек крепления и лучше держит вал при боковой нагрузке.</p>
-        <p>Опору ставят на плиты и профили, где нужна повышенная устойчивость направляющей.</p>
+        <p>SHFL-16, SHFL-20 и SHFL-25 — алюминиевые фланцевые опоры для неподвижного крепления круглых валов диаметром 16, 20 и 25 мм. Буква L обозначает удлинённую втулку: по сравнению с обычной SHF она охватывает больший участок вала и устойчивее воспринимает поперечную нагрузку.</p>
+        <p>Сверху корпус имеет продольный разрез, а вал зажимается двумя винтами. У SHFL-16 это винты M4, у SHFL-20 и SHFL-25 — M5. Сам фланец имеет две боковые проушины; ось вала перпендикулярна плоскости, к которой прилегает фланец. Поэтому опору крепят к вертикальной стенке, торцевой плите или другой ровной поверхности поперёк вала.</p>
+        <p>Длина втулки вдоль вала составляет 32, 40 и 50 мм, общая ширина фланца — 50, 60 и 70 мм. Расстояние между центрами монтажных отверстий равно 40, 48 и 56 мм. Для SHFL-16 отверстия имеют диаметр 5,5 мм, для SHFL-20 и SHFL-25 — 7 мм.</p>
+        <p>Опоры используют для фиксации концов направляющих валов и других круглых стержней в станочных и автоматизированных узлах. Это неподвижная опора, а не линейный подшипник: по валу отдельно перемещается линейный подшипник или каретка. Размеры приведены по стандартной размерной сетке SHFL; перед сверлением плиты их стоит сверить с полученной деталью.</p>
     </div>
     <div class="section" id="podbor">
         <h2>Подбор и установка</h2>
-        <p>Опора подбирается по диаметру вала: SHFL-16, SHFL-20 или SHFL-25.</p>
-        <p>Крепите фланец двумя винтами. При монтаже двух опор сначала выставьте вал, затем затягивайте зажимы.</p>
+        <p>Выберите опору точно по диаметру вала: SHFL-16, SHFL-20 или SHFL-25. Разметьте два крепёжных отверстия по расстоянию L1, установите вал и выровняйте опоры, затем закрепите фланцы двумя винтами.</p>
+        <p>При установке вала на две опоры сначала слегка затяните крепёж, проверьте положение вала и только после этого окончательно затяните зажимные винты. Зажимные винты затягивайте равномерно.</p>
+    </div>
+    <div class="section" id="razmery-chertezhi">
+        <h2>Размеры и чертежи</h2>
+        <p>Схема и таблица основных размеров — четвёртое изображение в галерее. Значения указаны в порядке: SHFL-16 / SHFL-20 / SHFL-25.</p>
+        <table class="specs">
+            <tr><th>D — диаметр вала</th><td>16 / 20 / 25 мм</td></tr>
+            <tr><th>L — ширина фланца</th><td>50 / 60 / 70 мм</td></tr>
+            <tr><th>T — длина вдоль вала</th><td>32 / 40 / 50 мм</td></tr>
+            <tr><th>t — толщина фланца</th><td>8 / 8 / 10 мм</td></tr>
+            <tr><th>A — высота корпуса</th><td>28 / 34 / 40 мм</td></tr>
+            <tr><th>H — общая высота</th><td>31 / 37 / 42 мм</td></tr>
+            <tr><th>L1 — расстояние между крепёжными отверстиями</th><td>40 / 48 / 56 мм</td></tr>
+            <tr><th>d — крепёжные отверстия</th><td>2 × Ø5,5 / 2 × Ø7 / 2 × Ø7 мм</td></tr>
+            <tr><th>F — расстояние между зажимными винтами</th><td>16 / 20 / 25 мм</td></tr>
+            <tr><th>Зажимные винты</th><td>2 × M4 / 2 × M5 / 2 × M5</td></tr>
+            <tr><th>Масса алюминиевой опоры</th><td>39 / 66 / 104 г</td></tr>
+        </table>
     </div>
     <p><a href="../marketplace.html?cat=mechanics">← Механика и направляющие</a> · <a href="../marketplace.html">Все товары</a></p>
 </main>
@@ -214,6 +271,13 @@
     <p><a href="../o-kompanii.html">О компании и реквизиты</a></p>
     <!-- REQUISITES:END -->
 </footer>
+<div class="gallery-lightbox" hidden data-gallery-lightbox>
+    <button type="button" class="gallery-lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+    <img class="gallery-lightbox-img" src="../images/products/opora-vala-shfl.jpg" alt="Опора вала SHFL-16–SHFL-25, удлинённая — фото 1 из 4">
+    <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+    <span class="gallery-counter" aria-live="polite">1 / 4</span>
+</div>
 <script src="../assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 function addToCart(id) {
@@ -235,6 +299,99 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
+function initSpindleGallery() {
+  var root = document.querySelector('[data-spindle-gallery]');
+  if (!root) return;
+  var srcs = JSON.parse(root.getAttribute('data-photos'));
+  var model = root.getAttribute('data-model') || '';
+  var i = 0;
+  var mainImg = root.querySelector('.gallery-main-img');
+  var mainCounter = root.querySelector('.gallery-counter');
+  var thumbs = root.querySelectorAll('.gallery-thumb');
+  var lb = document.querySelector('[data-gallery-lightbox]');
+  var lbImg = lb && lb.querySelector('.gallery-lightbox-img');
+  var lbCounter = lb && lb.querySelector('.gallery-counter');
+  var lbOpen = false;
+
+  function alt(k) {
+    return (root.hasAttribute('data-plain-alt') ? model : 'Шпиндель ' + model) + ' — фото ' + (k + 1) + ' из ' + srcs.length;
+  }
+  function show(n) {
+    i = (n + srcs.length) % srcs.length;
+    mainImg.src = srcs[i];
+    mainImg.alt = alt(i);
+    mainCounter.textContent = (i + 1) + ' / ' + srcs.length;
+    for (var t = 0; t < thumbs.length; t++) {
+      thumbs[t].classList.toggle('is-active', t === i);
+      thumbs[t].setAttribute('aria-current', t === i ? 'true' : 'false');
+    }
+    if (lbImg) {
+      lbImg.src = srcs[i];
+      lbImg.alt = alt(i);
+    }
+    if (lbCounter) lbCounter.textContent = (i + 1) + ' / ' + srcs.length;
+  }
+  function prev() { show(i - 1); }
+  function next() { show(i + 1); }
+  function openLb() {
+    if (!lb) return;
+    lb.hidden = false;
+    lbOpen = true;
+    show(i);
+    var closeBtn = lb.querySelector('.gallery-lightbox-close');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+    lbOpen = false;
+  }
+
+  root.querySelector('.gallery-prev').addEventListener('click', prev);
+  root.querySelector('.gallery-next').addEventListener('click', next);
+  mainImg.addEventListener('click', openLb);
+  for (var t = 0; t < thumbs.length; t++) {
+    (function (k) {
+      thumbs[k].addEventListener('click', function () { show(k); });
+    })(t);
+  }
+  if (lb) {
+    lb.querySelector('.gallery-prev').addEventListener('click', prev);
+    lb.querySelector('.gallery-next').addEventListener('click', next);
+    lb.querySelector('.gallery-lightbox-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLb();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft') prev();
+    else if (e.key === 'ArrowRight') next();
+    else if (e.key === 'Escape' && lbOpen) closeLb();
+  });
+
+  var startX = null;
+  function onStart(e) {
+    startX = (e.touches ? e.touches[0].clientX : e.clientX);
+  }
+  function onEnd(e) {
+    if (startX == null) return;
+    var x = (e.changedTouches ? e.changedTouches[0].clientX : e.clientX);
+    var dx = x - startX;
+    startX = null;
+    if (Math.abs(dx) < 40) return;
+    if (dx < 0) next(); else prev();
+  }
+  var swipeEl = root.querySelector('.gallery-main');
+  swipeEl.addEventListener('touchstart', onStart, { passive: true });
+  swipeEl.addEventListener('touchend', onEnd);
+  if (lb) {
+    lb.addEventListener('touchstart', onStart, { passive: true });
+    lb.addEventListener('touchend', onEnd);
+  }
+}
+initSpindleGallery();
 function cncInitOptions() {
   var root = document.querySelector('[data-options]');
   if (!root) return;
