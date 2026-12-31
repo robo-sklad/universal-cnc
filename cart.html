@@ -128,7 +128,7 @@
 </footer>
 
 <script src="data/spindles.js?v=9a2926c2"></script>
-<script src="data/catalog.js?v=9bed50d8"></script>
+<script src="data/catalog.js?v=8145cea7"></script>
 <script src="data/products.js?v=3d51afe2"></script>
 <script src="assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
@@ -245,7 +245,7 @@ if (typeof PRODUCTS !== 'undefined') {
 // Станки из data/catalog.js → MACHINES (артикул, название и цена в заказе)
 if (typeof MACHINES !== 'undefined') {
     MACHINES.forEach(m => {
-        const item = { id: m.id, sku: m.sku, title: m.title, price: m.price, img: m.img || '' };
+        const item = { id: m.id, sku: m.sku, title: m.title, price: m.price, priceOnRequest: !!m.priceOnRequest, img: m.img || '' };
         const i = products.findIndex(p => p.id === m.id);
         if (i >= 0) products[i] = Object.assign({}, products[i], item);
         else products.push(item);
