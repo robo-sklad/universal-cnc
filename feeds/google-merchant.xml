@@ -1340,9 +1340,17 @@
     <item>
       <g:id>cnc-3040-nc-studio-2-2kw</g:id>
       <title>Станок ЧПУ фрезерный 3040, водяное охлаждение, рабочее поле 310×410×100 мм</title>
-      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 310×410×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Шпиндель 2,2 кВт с водяным охлаждением и частотным преобразователем. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
+      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 310×410×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Установлен шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение): 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, цанга ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг. В комплекте частотный преобразователь. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
       <link>https://чпу-склад.рф/machines/cnc-3040-nc-studio-2-2kw.html</link>
       <g:image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/changsheng-80-2.2kw-skf-ru.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-07.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-13.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-14.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-06.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-09.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>228000 RUB</g:price>
@@ -1355,7 +1363,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Шпиндель</g:attribute_name>
-        <g:attribute_value>2,2 кВт, водяное охлаждение, частотный преобразователь</g:attribute_value>
+        <g:attribute_value>Changsheng GDZ-80-2.2B SKF: 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг; частотный преобразователь</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -1370,7 +1378,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Направляющие</g:attribute_name>
-        <g:attribute_value>профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм</g:attribute_value>
+        <g:attribute_value>квадратный профиль: ось Y — 20 мм, оси X и Z — 15 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -1392,9 +1400,17 @@
     <item>
       <g:id>cnc-4060-nc-studio-2-2kw</g:id>
       <title>Станок ЧПУ фрезерный 4060, водяное охлаждение, рабочее поле 410×620×100 мм</title>
-      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 410×620×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм, 12 кареток. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Шпиндель 2,2 кВт с водяным охлаждением и частотным преобразователем. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
+      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 410×620×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм, 12 кареток. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Установлен шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение): 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, цанга ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг. В комплекте частотный преобразователь. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
       <link>https://чпу-склад.рф/machines/cnc-4060-nc-studio-2-2kw.html</link>
       <g:image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/changsheng-80-2.2kw-skf-ru.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-07.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-13.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-14.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-06.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-09.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>245000 RUB</g:price>
@@ -1407,7 +1423,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Шпиндель</g:attribute_name>
-        <g:attribute_value>2,2 кВт, водяное охлаждение, частотный преобразователь</g:attribute_value>
+        <g:attribute_value>Changsheng GDZ-80-2.2B SKF: 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг; частотный преобразователь</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -1422,7 +1438,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Направляющие</g:attribute_name>
-        <g:attribute_value>профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм; 12 кареток</g:attribute_value>
+        <g:attribute_value>квадратный профиль: ось Y — 20 мм, оси X и Z — 15 мм; 12 кареток</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
