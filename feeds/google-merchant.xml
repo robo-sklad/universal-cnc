@@ -1340,9 +1340,17 @@
     <item>
       <g:id>cnc-3040-nc-studio-2-2kw</g:id>
       <title>Станок ЧПУ фрезерный 3040, водяное охлаждение, рабочее поле 310×410×100 мм</title>
-      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 310×410×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Шпиндель 2,2 кВт с водяным охлаждением и частотным преобразователем. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
+      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 310×410×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Установлен шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение): 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, цанга ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг. В комплекте частотный преобразователь. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
       <link>https://чпу-склад.рф/machines/cnc-3040-nc-studio-2-2kw.html</link>
       <g:image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/changsheng-80-2.2kw-skf-ru.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-07.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-13.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-14.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-06.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-3040-nc-studio-2-2kw/ozon-09.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>228000 RUB</g:price>
@@ -1355,7 +1363,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Шпиндель</g:attribute_name>
-        <g:attribute_value>2,2 кВт, водяное охлаждение, частотный преобразователь</g:attribute_value>
+        <g:attribute_value>Changsheng GDZ-80-2.2B SKF: 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг; частотный преобразователь</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -1370,7 +1378,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Направляющие</g:attribute_name>
-        <g:attribute_value>профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм</g:attribute_value>
+        <g:attribute_value>квадратный профиль: ось Y — 20 мм, оси X и Z — 15 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -1392,9 +1400,17 @@
     <item>
       <g:id>cnc-4060-nc-studio-2-2kw</g:id>
       <title>Станок ЧПУ фрезерный 4060, водяное охлаждение, рабочее поле 410×620×100 мм</title>
-      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 410×620×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм, 12 кареток. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Шпиндель 2,2 кВт с водяным охлаждением и частотным преобразователем. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
+      <description>Настольный фрезерный станок с ЧПУ для мастерской, учебного кабинета и небольшого производства. Рабочий ход 410×620×100 мм. Подходит для фрезерования, гравировки, сверления и изготовления деталей по управляющим программам. Станок работает по трём осям: X, Y и Z. Управление осуществляется с компьютера через программу NC Studio. Рама из алюминиевого сплава 6061T толщиной 15 мм, рабочий стол алюминиевый с Т-образными пазами. Направляющие — профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм, 12 кареток. Передача — шарико-винтовая (ШВП), точность 0,01 мм, повторяемость позиционирования 0,015 мм, точность обработки до 0,02 мм. Привод — гибридные серводвигатели с энкодером (замкнутый контур) и драйверы с обратной связью: двигатели не теряют шаги, скорость обработки до 4,5 м/мин. Установлен шпиндель Changsheng GDZ-80-2.2B SKF (экспортное исполнение): 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, цанга ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг. В комплекте частотный преобразователь. Индуктивные концевые датчики и кабельные цепи. Материалы: древесина, пластики, капролон, алюминий, латунь, медь. Перед запуском необходимо обеспечить водяное охлаждение шпинделя.</description>
       <link>https://чпу-склад.рф/machines/cnc-4060-nc-studio-2-2kw.html</link>
       <g:image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/main.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/changsheng-80-2.2kw-skf-ru.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-07.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-13.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-14.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-06.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/equipment-data/cnc-4060-nc-studio-2-2kw/ozon-09.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>245000 RUB</g:price>
@@ -1407,7 +1423,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Шпиндель</g:attribute_name>
-        <g:attribute_value>2,2 кВт, водяное охлаждение, частотный преобразователь</g:attribute_value>
+        <g:attribute_value>Changsheng GDZ-80-2.2B SKF: 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг; частотный преобразователь</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -1422,7 +1438,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Направляющие</g:attribute_name>
-        <g:attribute_value>профильные квадратные рельсы: ось Y — 20 мм, оси X и Z — 15 мм; 12 кареток</g:attribute_value>
+        <g:attribute_value>квадратный профиль: ось Y — 20 мм, оси X и Z — 15 мм; 12 кареток</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -12385,9 +12401,11 @@
     <item>
       <g:id>soedinitel-profilya-lineynyy-30-40</g:id>
       <title>Соединитель профиля линейный (удлинение) 30/40</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Соединитель стыкует два отрезка алюминиевого профиля в линию. Он заходит в центральный T-паз и стягивает профили торцами, поэтому стык остаётся чистым, без внешних накладок. Деталь удобна при наращивании длины направляющих, стоек и рам, когда стандартного хлыста не хватает.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Линейный соединитель предназначен для стыковки двух отрезков алюминиевого конструкционного профиля торец к торцу. Планка размещается в центральном T-пазу, выравнивает отрезки и удерживает их на одной линии. Снаружи стыка не требуется устанавливать уголок. Соединители подходят для европейских профилей серий 30 и 40. Обе версии имеют длину 180 мм и четыре отверстия с резьбой M6, но различаются поперечным сечением. Исполнение 3030 выбирают для 30-й серии, исполнение 4040 — для 40-й. Такой способ соединения пригодится при наращивании стоек, направляющих опор и элементов рам, когда длины одного отрезка недостаточно. После сборки внешняя поверхность профиля остаётся свободной от выступающих накладок. Перед окончательной затяжкой расположите планку так, чтобы её части заходили в оба отрезка профиля. Совместите торцы без ступеньки и затяните винты M6. На фотографии монтажа дополнительно показаны профили и винты.</description>
       <link>https://чпу-склад.рф/products/soedinitel-profilya-lineynyy-30-40.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/soedinitel-profilya-lineynyy-30-40.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/soedinitel-profilya-lineynyy-30-40-ustanovka.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/soedinitel-profilya-lineynyy-30-40-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>100 RUB</g:price>
@@ -12404,8 +12422,28 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>3030-M6 / 4040-M6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Резьба</g:attribute_name>
         <g:attribute_value>M6</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Монтажные отверстия</g:attribute_name>
+        <g:attribute_value>четыре, шаг 40 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина</g:attribute_name>
+        <g:attribute_value>180 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Материал</g:attribute_name>
+        <g:attribute_value>алюминиевый сплав или оцинкованная сталь</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -14653,9 +14691,11 @@
     <item>
       <g:id>ogranichitel-polozheniya-vala-lspl</g:id>
       <title>Ограничитель положения вала LSPL-12–LSPL-25</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. LSPL — кольцо-стопор, которое задаёт механический упор на валу. Его ставят перед подшипником или кареткой, чтобы ограничить ход. Анодированный корпус не царапает вал, а стопорный винт удерживает кольцо на месте.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Ограничители LSPL — разрезные кольца для круглых линейных валов. Закреплённое на валу кольцо образует неподвижный механический упор: в него упирается каретка или другой подвижный узел, когда доходит до заданной точки. Кольцо также можно использовать как ориентир при настройке положения узла. Корпус изготовлен из анодированного алюминия. При затяжке винта M5 разрез кольца уменьшается, и корпус охватывает вал. Для установки не нужно сверлить вал; положение упора можно изменить, ослабив винт и передвинув кольцо. LSPL-12, LSPL-16, LSPL-20 и LSPL-25 рассчитаны на валы 12, 16, 20 и 25 мм соответственно. У самого малого исполнения наружный диаметр 30 мм и ширина 10 мм. У LSPL-25 наружный диаметр составляет 45 мм, ширина — 12 мм. Ограничители применяются в линейных узлах фрезерных и других станков с ЧПУ, автоматике и индивидуальных механизмах. Если нужно ограничить перемещение с двух сторон, установите по одному кольцу с каждой стороны рабочего участка.</description>
       <link>https://чпу-склад.рф/products/ogranichitel-polozheniya-vala-lspl.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/ogranichitel-polozheniya-vala-lspl.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/ogranichitel-polozheniya-vala-lspl-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/ogranichitel-polozheniya-vala-lspl-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>160 RUB</g:price>
@@ -14667,8 +14707,23 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>LSPL-12 / LSPL-16 / LSPL-20 / LSPL-25</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Диаметр вала</g:attribute_name>
         <g:attribute_value>12 / 16 / 20 / 25 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Наружный диаметр</g:attribute_name>
+        <g:attribute_value>30 / 35 / 40 / 45 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина кольца</g:attribute_name>
+        <g:attribute_value>10 мм у LSPL-12; 12 мм у остальных исполнений</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -14677,8 +14732,13 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конструкция</g:attribute_name>
+        <g:attribute_value>кольцо с разрезом шириной 1,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Фиксация</g:attribute_name>
-        <g:attribute_value>стопорный винт</g:attribute_value>
+        <g:attribute_value>зажимной винт M5</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -15489,9 +15549,11 @@
     <item>
       <g:id>fittingi-dlya-masloprovoda</g:id>
       <title>Фитинги для маслопровода PA, PB, PT</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. PA — накидная гайка, PB — цанга, PT — тройник. Вместе они собирают герметичное соединение трубки с распределителем или штуцером. Фитинги рассчитаны на нейлоновую и медную трубку 4 или 6 мм.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Фитинги PA, PB и PT служат для подключения трубок к распределителям и штуцерам централизованной системы смазки. Каждый тип детали выбирается отдельно. В карточке представлены исполнения для трубок наружным диаметром 4 и 6 мм. PA — резьбовая гайка с шестигранной головкой и сквозным отверстием под трубку. PB — обжимное кольцо, которое надевается на трубку и удерживает её при затяжке. PT — полая внутренняя вставка с буртиком: она вставляется в конец пластиковой трубки и поддерживает её изнутри. PT не является тройником и не создаёт ответвлений. Для пластиковой трубки 4 мм нужны PA-4, PB-4 и PT-4×2,5, для пластиковой трубки 6 мм — PA-6, PB-6 и PT-6×4. Медную или алюминиевую трубку соединяют только с помощью гайки PA и кольца PB соответствующего размера, без вставки PT. При заказе убедитесь, что выбрали все необходимые детали одного размера. Недостаточно затянутое соединение может пропускать масло или отпускать трубку.</description>
       <link>https://чпу-склад.рф/products/fittingi-dlya-masloprovoda.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/fittingi-dlya-masloprovoda.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/fittingi-dlya-masloprovoda-sborka.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/fittingi-dlya-masloprovoda-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>20 RUB</g:price>
@@ -15508,7 +15570,7 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Трубка</g:attribute_name>
+        <g:attribute_name>Наружный диаметр трубки</g:attribute_name>
         <g:attribute_value>4 или 6 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
@@ -15516,14 +15578,46 @@
         <g:attribute_name>Материал</g:attribute_name>
         <g:attribute_value>латунь</g:attribute_value>
       </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Резьба гаек PA</g:attribute_name>
+        <g:attribute_value>PA-4 — M8×1; PA-6 — M10×1</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размер гаек под ключ</g:attribute_name>
+        <g:attribute_value>PA-4 — 8 мм; PA-6 — 10 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>PA и PB</g:attribute_name>
+        <g:attribute_value>для алюминиевых, медных и пластиковых трубок</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>PT</g:attribute_name>
+        <g:attribute_value>внутренняя вставка только для пластиковых трубок</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Ширина обжимного кольца PB</g:attribute_name>
+        <g:attribute_value>5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина вставки PT</g:attribute_name>
+        <g:attribute_value>10,5 мм</g:attribute_value>
+      </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
     <item>
       <g:id>zaglushka-masloprovoda</g:id>
       <title>Заглушка маслопровода PS-8Z и PS-10Z</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Заглушка закрывает выход делителя или дозатора, который не используется. Это позволяет собрать систему с запасом каналов. Деталь уплотняется по резьбе и выдерживает давление линии смазки.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Заглушки PS-8Z и PS-10Z закрывают торцевые каналы распределителей масла и объёмных дозаторов, а также выходы, к которым не подключены трубки. Благодаря этому распределитель можно установить с запасом каналов и подключить дополнительные линии позднее. Латунная деталь состоит из наружной резьбы, конусного конца и шестигранной головки. Резьбовая часть вворачивается в корпус распределителя, а головка позволяет затянуть заглушку ключом. PS-8Z имеет резьбу M8×1, PS-10Z — M10×1. Шаг у обоих исполнений одинаковый — 1 мм, но диаметры различаются, поэтому заглушки не взаимозаменяемы. Перед выбором определите резьбу закрываемого отверстия. Такие заглушки используют при сборке и переоборудовании централизованных систем смазки станков: например, когда часть точек смазки пока не задействована или демонтирована одна из трубок.</description>
       <link>https://чпу-склад.рф/products/zaglushka-masloprovoda.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/zaglushka-masloprovoda.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/zaglushka-masloprovoda-ustanovka.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/zaglushka-masloprovoda-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>60 RUB</g:price>
@@ -15535,8 +15629,13 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнения</g:attribute_name>
+        <g:attribute_value>PS-8Z / PS-10Z</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Резьба</g:attribute_name>
-        <g:attribute_value>M8×1 / M10×1</g:attribute_value>
+        <g:attribute_value>PS-8Z — M8×1; PS-10Z — M10×1</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -15545,8 +15644,23 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конструкция</g:attribute_name>
+        <g:attribute_value>резьбовая часть, конусный конец и шестигранная головка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Затяжка</g:attribute_name>
+        <g:attribute_value>ключом за шестигранную головку</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Общий размер PS-8Z по чертежу</g:attribute_name>
+        <g:attribute_value>15 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Применение</g:attribute_name>
-        <g:attribute_value>закрытие неиспользуемых выходов</g:attribute_value>
+        <g:attribute_value>торцевые отверстия и неиспользуемые выходы распределителей масла</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -18124,9 +18238,12 @@
     <item>
       <g:id>derzhatel-nema23</g:id>
       <title>Держатель NEMA23, стальной</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кронштейн крепит NEMA23 к плите или профилю. Два паза позволяют регулировать положение двигателя. Сталь с покрытием держит нагрузку и не деформируется при затяжке.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Стальной держатель NEMA23 позволяет установить шаговый двигатель перпендикулярно монтажной плите или раме. На вертикальной стенке кронштейна расположены центральное отверстие для вылета вала и центрирующего бурта двигателя, а также четыре отверстия под крепёж. Кронштейн изготовлен из стали толщиной 3 мм и имеет чёрное защитное покрытие. В углах между основанием и вертикальной стенкой приварены два ребра жёсткости. Они усиливают изгиб кронштейна под нагрузкой от двигателя и привода. На основании выполнены два параллельных продольных паза. При ослабленном крепеже положение двигателя можно немного сдвигать, выравнивая его вал с винтом, ремнём или другим элементом передачи. После выравнивания крепёж основания следует затянуть. Держатель выпускается в одном исполнении для двигателей типоразмера NEMA23. Перед заказом сравните расположение отверстий на фланце своего двигателя с чертежом. Двигатель на фотографии с примером установки показан для пояснения монтажа.</description>
       <link>https://чпу-склад.рф/products/derzhatel-nema23.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/derzhatel-nema23.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/derzhatel-nema23-vid-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/derzhatel-nema23-ustanovka.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/derzhatel-nema23-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>190 RUB</g:price>
@@ -18134,17 +18251,42 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>держатель NEMA23</g:attribute_value>
+        <g:attribute_value>Г-образный держатель NEMA23</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Материал</g:attribute_name>
-        <g:attribute_value>сталь с покрытием</g:attribute_value>
+        <g:attribute_value>сталь с чёрным покрытием</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Крепление</g:attribute_name>
-        <g:attribute_value>два паза под винты</g:attribute_value>
+        <g:attribute_name>Толщина стали</g:attribute_name>
+        <g:attribute_value>3 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Исполнение</g:attribute_name>
+        <g:attribute_value>один типоразмер</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление двигателя</g:attribute_name>
+        <g:attribute_value>четыре отверстия Ø5,5 мм по квадрату 47,1 × 47,1 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Центральное отверстие</g:attribute_name>
+        <g:attribute_value>Ø38,1 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Усиление</g:attribute_name>
+        <g:attribute_value>два приваренных боковых ребра</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление к основанию</g:attribute_name>
+        <g:attribute_value>два продольных паза длиной 41,7 мм</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
