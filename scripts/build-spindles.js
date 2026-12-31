@@ -1321,8 +1321,10 @@ function cardSeo(m, opt, onReq, minPrice, maxPrice, variants) {
       'lazernyy-stanok-s-chpu-1200-900-mm-diod-40-vt': 'Лазер ЧПУ 1200×900 мм, 40 Вт'
     }[m.slug] || shortTitle;
     return {
-      title: `${kpTitle} — ${priceLabel}, КП | ЧПУ-склад`,
-      desc: `${m.title} (арт. ${m.sku}). Цена ${priceLabel}. Коммерческое предложение, 44-ФЗ и 223-ФЗ, доставка по РФ.`
+      title: onReq ? `${kpTitle} — КП | ЧПУ-склад` : `${kpTitle} — ${priceLabel}, КП | ЧПУ-склад`,
+      desc: onReq
+        ? `${m.title} (арт. ${m.sku}). Цена по запросу. Коммерческое предложение, 44-ФЗ и 223-ФЗ, доставка по РФ.`
+        : `${m.title} (арт. ${m.sku}). Цена ${priceLabel}. Коммерческое предложение, 44-ФЗ и 223-ФЗ, доставка по РФ.`
     };
   }
   if (opt.dir === 'machines') {
