@@ -886,9 +886,41 @@ function baseMachineDetailPage(m) {
   });
 }
 
+// SEO-поля простой позиции живут в content/catalog/*.json и не копируются в data/catalog.js,
+// чтобы правка двух карточек не меняла хэш catalog.js и метки ?v= на остальных страницах.
+let CATALOG_CONTENT = null;
+function catalogContent(sku) {
+  if (!CATALOG_CONTENT) {
+    CATALOG_CONTENT = new Map();
+    const dir = path.join(ROOT, 'content', 'catalog');
+    if (fs.existsSync(dir)) {
+      for (const f of fs.readdirSync(dir)) {
+        if (!f.endsWith('.json')) continue;
+        try {
+          const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+          if (d && d.sku) CATALOG_CONTENT.set(String(d.sku), d);
+        } catch (e) { /* битый файл отсеет sync-content.js */ }
+      }
+    }
+  }
+  return CATALOG_CONTENT.get(String(sku)) || null;
+}
+function withCatalogSeo(c) {
+  const src = catalogContent(c.sku);
+  const item = Object.assign({}, c, { short: c.desc || c.title });
+  if (!src) return item;
+  if (src.seoTitle) item.seoTitle = String(src.seoTitle).trim();
+  if (src.seoDescription) item.seoDescription = String(src.seoDescription).trim();
+  if (src.h1) item.h1 = String(src.h1).trim();
+  if (Array.isArray(src.description) && src.description.length) item.description = src.description.map(String);
+  if (Array.isArray(src.specList) && src.specList.length) item.specList = src.specList.map(String);
+  if (Array.isArray(src.relatedLinks) && src.relatedLinks.length) item.relatedLinks = src.relatedLinks;
+  return item;
+}
+
 function catalogDetailPage(c) {
   const catName = PRODUCT_CATS[c.cat] || c.cat;
-  return cardPage(Object.assign({}, c, { short: c.desc || c.title }), {
+  return cardPage(withCatalogSeo(c), {
     dir: 'catalog', srcNote: 'data/catalog.js → CATALOG',
     catName, catHref: `../marketplace.html?cat=${c.cat}`,
     specRows: [['Артикул', c.sku], ['Категория', catName]]
@@ -1301,6 +1333,7 @@ function productOfferLd(item, url, extra) {
 }
 
 function cardSeo(m, opt, onReq, minPrice, maxPrice, variants) {
+  if (m.seoTitle && m.seoDescription) return { title: m.seoTitle, desc: m.seoDescription };
   const priceNow = variants && minPrice !== maxPrice ? minPrice : (m.price || minPrice);
   const priceLabel = priceNow > 0 ? fmtRub(priceNow) : '';
   const shortTitle = String(m.title || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
@@ -1358,6 +1391,10 @@ function b2gMachineNote(m, opt) {
 }
 
 function cardRelatedHtml(m, opt) {
+  if (Array.isArray(m.relatedLinks) && m.relatedLinks.length) {
+    const href = h => /^(?:[a-z][a-z0-9+.-]*:|\/\/|\/|#|\.\.\/)/i.test(h) ? h : `../${h}`;
+    return `    <p class="card-related" style="margin:16px 0 0;">${m.relatedLinks.map(l => `<a href="${esc(href(l.href))}">${esc(l.text)}</a>`).join(' · ')}</p>\n`;
+  }
   const links = [];
   if (opt.dir === 'machines' || isAubo(m) || m.cat === 'robots' || m.cat === 'robocells') {
     links.push('<a href="../equipment/goszakupki.html">Поставка по 44-ФЗ и 223-ФЗ</a>');
@@ -1422,7 +1459,10 @@ function cardPage(m, opt) {
   const opts = opt.dir === 'products' ? optionsOf(m) : null;
   const specRows = opt.specRows + SI.originRowHtml(m);
   const description = (m.description && m.description.length ? m.description : [m.short])
-    .map(p => `<p>${esc(p)}</p>`).join('\n        ');
+    .map(p => `<p>${esc(p)}</p>`).join('\n        ')
+    + (Array.isArray(m.specList) && m.specList.length
+      ? `\n        <ul>\n${m.specList.map(s => `            <li>${esc(s)}</li>`).join('\n')}\n        </ul>`
+      : '');
   const extraSections = cardVideoHtml(m) + cardExtraHtml(m);
   const reqMsg = `Здравствуйте. Прошу коммерческое предложение и счёт: ${m.title} (арт. ${m.sku}). Организация: ... Регион доставки: ... Количество: ...`;
   const reqWa = 'https://wa.me/79619910176?text=' + encodeURIComponent(reqMsg);
@@ -1432,7 +1472,7 @@ function cardPage(m, opt) {
     : opt.catName ? `<p><a href="${esc(opt.catHref)}">← ${esc(opt.catName)}</a> · <a href="../marketplace.html">Все товары</a></p>`
     : `<p><a href="../marketplace.html">← К товарам</a></p>`;
   const ld = SI.decorateProduct({
-    '@context': 'https://schema.org', '@type': 'Product', name: m.title, description: m.short,
+    '@context': 'https://schema.org', '@type': 'Product', name: m.title, description: m.seoDescription || m.short,
     image: imgAbs || undefined, sku: m.sku, productID: m.id, url,
     brand: m.brand ? { '@type': 'Brand', name: m.brand } : undefined,
     offers: opts && opts.prices && optPrices(m).length
@@ -1490,7 +1530,7 @@ function cardPage(m, opt) {
         .sku-code { font-family: monospace; font-size: 1.05rem; font-weight: bold; background: #f0f2f5; padding: 1px 6px; border-radius: 4px; user-select: all; }
         .sku-copy { border: 1px solid #ccd; background: #fff; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; }
         .no-photo { padding: 40px 16px; color: #888; }
-${extraSections ? CARD_EXTRA_CSS : ''}${m.video ? CARD_VIDEO_CSS : ''}${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}${opts ? OPTIONS_CSS : ''}    </style>
+${extraSections || (m.specList && m.specList.length) ? CARD_EXTRA_CSS : ''}${m.video ? CARD_VIDEO_CSS : ''}${hasGallery ? GALLERY_CSS + '        .machine-photo .gallery { width: 100%; }\n' : ''}${variants ? VARIANT_CSS : ''}${opts ? OPTIONS_CSS : ''}    </style>
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
     <script type="application/ld+json">${JSON.stringify(crumbs)}</script>${faqLd ? `\n    <script type="application/ld+json">${JSON.stringify(faqLd)}</script>` : ''}
 ${METRIKA}
@@ -1526,7 +1566,7 @@ ${opts ? `    <nav class="breadcrumbs" aria-label="Навигация"><a href="
         </div>
     </div>
     </div>` : `    <nav class="breadcrumbs" aria-label="Навигация"><a href="../index.html">Главная</a> › <a href="../marketplace.html">Товары</a> › ${opt.catName ? `<a href="${esc(opt.catHref)}">${esc(opt.catName)}</a> › ` : ''}${esc(m.title)}</nav>
-    <h1>${esc(m.title)}</h1>
+    <h1>${esc(m.h1 || m.title)}</h1>
     ${m.model ? `<h2 style="font-size:1.15rem;font-weight:500;color:#475569;margin:-6px 0 16px;">Фрезерно-гравировальный станок с ЧПУ ${esc(m.model)}</h2>` : ''}
     <div class="machine-top">
         <div class="machine-photo">${photoHtml}</div>
