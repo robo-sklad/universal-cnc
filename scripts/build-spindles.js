@@ -872,6 +872,12 @@ const MACHINE_SPEC_LABELS = [
 ];
 
 function machineDetailPage(m) {
+  const html = baseMachineDetailPage(m);
+  const seo = require('./desktop-cnc-seo.js');
+  return seo.is4060(m) ? seo.apply4060(html, m) : html;
+}
+
+function baseMachineDetailPage(m) {
   return cardPage(m, {
     dir: 'machines', srcNote: 'data/catalog.js → MACHINES',
     specRows: MACHINE_SPEC_LABELS
@@ -1576,6 +1582,7 @@ for (const r of SPINDLES_RETIRED) fs.writeFileSync(path.join(outDir, r.slug + '.
 const machDir = path.join(ROOT, 'machines');
 fs.mkdirSync(machDir, { recursive: true });
 const wantedMachines = new Set(MACHINES.map(m => m.slug + '.html'));
+wantedMachines.add('index.html'); // общий раздел настольных фрезерных станков (/machines/)
 for (const f of fs.readdirSync(machDir)) if (f.endsWith('.html') && !wantedMachines.has(f)) fs.unlinkSync(path.join(machDir, f));
 for (const m of MACHINES) fs.writeFileSync(path.join(machDir, m.slug + '.html'), machineDetailPage(m));
 
@@ -1632,6 +1639,8 @@ const csvRows = [
 fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'docs', 'articles.csv'),
   '\ufeff' + [['Артикул', 'Тип', 'Название', 'id (ключ корзины)', 'Ссылка'], ...csvRows].map(r => r.map(csvCell).join(';')).join('\r\n') + '\r\n');
+
+require('./desktop-cnc-seo.js').buildHub();
 
 // 1д) посадочная страница: станки до 300 000 ₽ и исключение ПП РФ № 1875
 require('./build-b2g-300k.js').buildB2g300k();
