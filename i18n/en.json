@@ -316,7 +316,7 @@
   "glossary": {
     "Фрезерный станок с ЧПУ 3040, шпиндель 2,2 кВт, NC Studio": "CNC milling machine 3040, 2.2 kW spindle, NC Studio",
     "Фрезерный станок с ЧПУ 4060, шпиндель 2,2 кВт, NC Studio": "CNC milling machine 4060, 2.2 kW spindle, NC Studio",
-    "Changsheng GDZ-80-2.2B SKF: 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг; частотный преобразователь": "Changsheng GDZ-80-2.2B SKF: 2.2 kW, 220 V, 8 A, 400 Hz, 24,000 rpm, ER20, Ø80×213 mm, water cooling, SKF bearings, series 6, 5.1 kg; VFD",
+    "Changsheng GDZ-80-2.2B SKF: 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг; частотный преобразователь": "Changsheng GDZ-80-2.2B SKF: 2.2 kW, 220 V, 8 A, 400 Hz, 24 000 rpm, ER20, Ø80×213 mm, water cooling, SKF bearings, series 6, 5.1 kg; VFD",
     "водяное; охлаждение шпинделя нужно обеспечить перед запуском": "water; spindle cooling must be provided before start-up",
     "гибридные серводвигатели с энкодером (замкнутый контур), драйверы с обратной связью, без потери шагов; ШВП": "hybrid servo motors with encoder (closed loop), feedback drivers, no lost steps; ball screws",
     "древесина, пластики, капролон, алюминий, латунь, медь": "wood, plastics, caprolon, aluminium, brass, copper",
