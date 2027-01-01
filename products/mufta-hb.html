@@ -44,6 +44,26 @@
         .faq summary { font-weight: 600; cursor: pointer; }
         .faq details p { margin: 10px 0 4px; }
 
+        .spindle-photo.gallery { flex-direction: column; background: transparent; min-height: 0; align-items: stretch; }
+        .gallery-main { position: relative; background: #f8f9fa; border-radius: 12px; width: 100%; display: flex; align-items: center; justify-content: center; }
+        .gallery-main-img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 12px; cursor: zoom-in; }
+        .gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 36px; height: 36px; font-size: 1.5rem; line-height: 1; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,0.15); z-index: 1; color: #222; }
+        .gallery-nav:hover { background: #fff; }
+        .gallery-prev { left: 8px; }
+        .gallery-next { right: 8px; }
+        .gallery-counter { position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,0.6); color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.85rem; }
+        .gallery-thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; width: 100%; }
+        .gallery-thumb { border: 2px solid transparent; border-radius: 8px; padding: 0; background: #f8f9fa; cursor: pointer; width: 72px; height: 72px; overflow: hidden; }
+        .gallery-thumb.is-active { border-color: #0d6efd; }
+        .gallery-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+        .gallery-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; display: flex; align-items: center; justify-content: center; }
+        .gallery-lightbox[hidden] { display: none; }
+        .gallery-lightbox-img { max-width: 92vw; max-height: 88vh; object-fit: contain; }
+        .gallery-lightbox-close { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 2; }
+        .gallery-lightbox .gallery-nav { background: rgba(255,255,255,0.92); }
+        .gallery-lightbox .gallery-counter { right: 16px; bottom: 16px; }
+        .machine-photo .gallery { width: 100%; }
+
         .tb-layout .machine-top { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); gap: 28px; align-items: start; background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
         .tb-layout .machine-photo { flex: none; background: #f8f9fa; }
         .tb-gallery { display: flex; flex-direction: column; gap: 10px; }
@@ -144,7 +164,18 @@
     <nav class="breadcrumbs" aria-label="Навигация"><a href="../">Главная</a> › <a href="../marketplace.html">Товары</a> › <a href="../marketplace.html?cat=mechanics">Механика и направляющие</a> › Муфта кулачковая HB, 25–40 мм</nav>
     <div class="tb-layout">
     <div class="machine-top">
-        <div class="machine-photo"><div class="tb-gallery"><img src="../images/products/mufta-hb.jpg" alt="Муфта кулачковая HB, 25–40 мм"><div class="tb-thumbs"><button type="button" class="tb-thumb is-active" aria-label="Фото 1"><img src="../images/products/mufta-hb.jpg" alt="Муфта кулачковая HB, 25–40 мм"></button></div></div></div>
+        <div class="machine-photo"><div class="tb-gallery"><div class="spindle-photo gallery" data-spindle-gallery data-plain-alt data-model="Муфта кулачковая HB, 25–40 мм" data-photos="[&quot;../images/products/mufta-hb.jpg&quot;,&quot;../images/products/mufta-hb-vid-sverhu.jpg&quot;,&quot;../images/products/mufta-hb-vid-sboku.jpg&quot;,&quot;../images/products/mufta-hb-razmery-chertezh.png&quot;]">
+        <div class="gallery-main">
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+            <img class="gallery-main-img" src="../images/products/mufta-hb.jpg" alt="Муфта кулачковая HB, 25–40 мм — фото 1 из 4">
+            <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter" aria-live="polite">1 / 4</span>
+        </div>
+        <div class="gallery-thumbs"><button type="button" class="gallery-thumb is-active" data-i="0" aria-label="Муфта кулачковая HB, 25–40 мм — фото 1 из 4" aria-current="true"><img src="../images/products/mufta-hb.jpg" alt="Муфта кулачковая HB, 25–40 мм — фото 1 из 4"></button>
+        <button type="button" class="gallery-thumb" data-i="1" aria-label="Муфта кулачковая HB, 25–40 мм — фото 2 из 4" aria-current="false"><img src="../images/products/mufta-hb-vid-sverhu.jpg" alt="Муфта кулачковая HB, 25–40 мм — фото 2 из 4"></button>
+        <button type="button" class="gallery-thumb" data-i="2" aria-label="Муфта кулачковая HB, 25–40 мм — фото 3 из 4" aria-current="false"><img src="../images/products/mufta-hb-vid-sboku.jpg" alt="Муфта кулачковая HB, 25–40 мм — фото 3 из 4"></button>
+        <button type="button" class="gallery-thumb" data-i="3" aria-label="Муфта кулачковая HB, 25–40 мм — фото 4 из 4" aria-current="false"><img src="../images/products/mufta-hb-razmery-chertezh.png" alt="Муфта кулачковая HB, 25–40 мм — фото 4 из 4"></button></div>
+    </div></div></div>
         <div class="machine-buy">
             <h1 class="tb-title">Муфта кулачковая HB, 25–40 мм</h1>
             <p class="tb-short">Алюминиевые полумуфты с полиуретановой вставкой. Размеры HB-2534, HB-3042, HB-3550, HB-4055.</p>
@@ -174,10 +205,15 @@
             <div class="tb-hint" data-opt-hint role="status" aria-live="polite"></div>
             <table class="specs">
             <tr><th>Артикул</th><td>30503</td></tr>
-            <tr><th>Тип</th><td>кулачковая муфта HB</td></tr>
+            <tr><th>Тип</th><td>кулачковая муфта серии HB</td></tr>
             <tr><th>Модели</th><td>HB-2534 / HB-3042 / HB-3550 / HB-4055</td></tr>
-            <tr><th>Материал</th><td>алюминий, полиуретановая вставка</td></tr>
-            <tr><th>Компенсация</th><td>угловое и параллельное смещение</td></tr>
+            <tr><th>Наружный диаметр × длина</th><td>25×34 / 30×42 / 35×50 / 40×55 мм</td></tr>
+            <tr><th>Материал</th><td>алюминиевые полумуфты, полиуретановая вставка</td></tr>
+            <tr><th>Крепление на валу</th><td>стяжные полумуфты с болтами</td></tr>
+            <tr><th>Болты</th><td>M3 / M4 / M4 / M5 соответственно модели</td></tr>
+            <tr><th>Передаваемый момент</th><td>6 / 12 / 16 / 29 Н·м соответственно модели</td></tr>
+            <tr><th>Компенсация</th><td>угловое и параллельное смещение валов</td></tr>
+            <tr><th>Смазка</th><td>не требуется</td></tr>
             <tr><th>Наличие</th><td>под заказ, срок уточняем при заказе</td></tr>
             <tr><th>Страна производства</th><td>Китай</td></tr>
             </table>
@@ -192,13 +228,28 @@
     </div>
     <section class="section pay-block" id="oplata" data-pay data-sku="30503" data-title="Муфта кулачковая HB, 25–40 мм" data-price="500" hidden></section>
     <div class="section">
-        <p>HB состоит из двух алюминиевых полумуфт и упругой вставки. Вставка гасит вибрацию и компенсирует перекос.</p>
-        <p>Кулачковая муфта передаёт момент без люфта и подходит для приводов с реверсом.</p>
+        <p>Кулачковая муфта HB соединяет два соосных вала в приводе станка с ЧПУ или другого автоматизированного механизма. Она состоит из двух алюминиевых полумуфт с торцевыми кулачками и полиуретановой звёздочки между ними. Каждая полумуфта имеет разрез и зажимается на валу стяжным болтом.</p>
+        <p>Эластичная звёздочка передаёт вращение через кулачки, смягчает рывки при пуске и реверсе и допускает небольшое угловое или параллельное смещение валов. Компенсация смещения не заменяет выверку: чем точнее расположены валы, тем меньше нагрузка на вставку и подшипники.</p>
+        <p>Модели различаются размерами и передаваемым моментом. Самая компактная HB-2534 имеет диаметр 25 мм и рассчитана на 6 Н·м; у HB-3042 эти значения составляют 30 мм и 12 Н·м, у HB-3550 — 35 мм и 16 Н·м, у HB-4055 — 40 мм и 29 Н·м. Муфта не требует смазки при эксплуатации.</p>
+        <p>В стандартном ряде отверстий HB-2534 предусмотрены диаметры 6–12 мм, HB-3042 — 8–15 мм, HB-3550 — 10–19 мм. Для HB-4055 указаны диаметры 15, 19, 20 и 22 мм. Диаметры отверстий с обеих сторон зависят от исполнения, поэтому при заказе сообщите диаметр вала двигателя и диаметр вала винта или другого ведомого узла.</p>
     </div>
     <div class="section" id="podbor">
         <h2>Подбор и установка</h2>
-        <p>Размер выбирают по диаметру валов и моменту. HB-2534 — малый, HB-4055 — большой.</p>
-        <p>Наденьте полумуфты на валы, вставьте элемент и выставьте зазор. Затяните винты.</p>
+        <p>Подберите модель по диаметрам обоих валов и по моменту привода. Диапазоны отверстий описывают стандартные исполнения и не означают, что одна муфта подходит сразу к нескольким диаметрам.</p>
+        <p>Установите муфту между выверенными валами: соедините кулачки обеих полумуфт через полиуретановую звёздочку. Обеспечьте достаточную посадку каждого вала в полумуфте.</p>
+        <p>Затяните стяжные болты и вручную проверните привод. Проверьте, что между металлическими кулачками сохраняется промежуток и муфта не касается соседних деталей.</p>
+    </div>
+    <div class="section" id="razmery-chertezhi">
+        <h2>Размеры и чертежи</h2>
+        <p>Чертёж с таблицей размеров — четвёртое изображение в галерее. Порядок значений: HB-2534 / HB-3042 / HB-3550 / HB-4055.</p>
+        <p>D — наружный диаметр, L — общая длина, L1 и L2 — продольные размеры, показанные на чертеже, B1 и B2 — диаметры посадочных отверстий.</p>
+        <table class="specs">
+            <tr><th>Наружный диаметр D</th><td>25 / 30 / 35 / 40 мм</td></tr>
+            <tr><th>Общая длина L</th><td>34 / 42 / 50 / 55 мм</td></tr>
+            <tr><th>Размер L1</th><td>11 / 15 / 18,5 / 20,5 мм</td></tr>
+            <tr><th>Стандартные отверстия B1 и B2</th><td>6–12 / 8–15 / 10–19 / 15, 19, 20, 22 мм</td></tr>
+            <tr><th>Стяжные болты</th><td>M3 / M4 / M4 / M5</td></tr>
+        </table>
     </div>
     <p><a href="../marketplace.html?cat=mechanics">← Механика и направляющие</a> · <a href="../marketplace.html">Все товары</a></p>
 </main>
@@ -214,6 +265,13 @@
     <p><a href="../o-kompanii.html">О компании и реквизиты</a></p>
     <!-- REQUISITES:END -->
 </footer>
+<div class="gallery-lightbox" hidden data-gallery-lightbox>
+    <button type="button" class="gallery-lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+    <img class="gallery-lightbox-img" src="../images/products/mufta-hb.jpg" alt="Муфта кулачковая HB, 25–40 мм — фото 1 из 4">
+    <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+    <span class="gallery-counter" aria-live="polite">1 / 4</span>
+</div>
 <script src="../assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 function addToCart(id) {
@@ -235,6 +293,99 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
+function initSpindleGallery() {
+  var root = document.querySelector('[data-spindle-gallery]');
+  if (!root) return;
+  var srcs = JSON.parse(root.getAttribute('data-photos'));
+  var model = root.getAttribute('data-model') || '';
+  var i = 0;
+  var mainImg = root.querySelector('.gallery-main-img');
+  var mainCounter = root.querySelector('.gallery-counter');
+  var thumbs = root.querySelectorAll('.gallery-thumb');
+  var lb = document.querySelector('[data-gallery-lightbox]');
+  var lbImg = lb && lb.querySelector('.gallery-lightbox-img');
+  var lbCounter = lb && lb.querySelector('.gallery-counter');
+  var lbOpen = false;
+
+  function alt(k) {
+    return (root.hasAttribute('data-plain-alt') ? model : 'Шпиндель ' + model) + ' — фото ' + (k + 1) + ' из ' + srcs.length;
+  }
+  function show(n) {
+    i = (n + srcs.length) % srcs.length;
+    mainImg.src = srcs[i];
+    mainImg.alt = alt(i);
+    mainCounter.textContent = (i + 1) + ' / ' + srcs.length;
+    for (var t = 0; t < thumbs.length; t++) {
+      thumbs[t].classList.toggle('is-active', t === i);
+      thumbs[t].setAttribute('aria-current', t === i ? 'true' : 'false');
+    }
+    if (lbImg) {
+      lbImg.src = srcs[i];
+      lbImg.alt = alt(i);
+    }
+    if (lbCounter) lbCounter.textContent = (i + 1) + ' / ' + srcs.length;
+  }
+  function prev() { show(i - 1); }
+  function next() { show(i + 1); }
+  function openLb() {
+    if (!lb) return;
+    lb.hidden = false;
+    lbOpen = true;
+    show(i);
+    var closeBtn = lb.querySelector('.gallery-lightbox-close');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+    lbOpen = false;
+  }
+
+  root.querySelector('.gallery-prev').addEventListener('click', prev);
+  root.querySelector('.gallery-next').addEventListener('click', next);
+  mainImg.addEventListener('click', openLb);
+  for (var t = 0; t < thumbs.length; t++) {
+    (function (k) {
+      thumbs[k].addEventListener('click', function () { show(k); });
+    })(t);
+  }
+  if (lb) {
+    lb.querySelector('.gallery-prev').addEventListener('click', prev);
+    lb.querySelector('.gallery-next').addEventListener('click', next);
+    lb.querySelector('.gallery-lightbox-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLb();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft') prev();
+    else if (e.key === 'ArrowRight') next();
+    else if (e.key === 'Escape' && lbOpen) closeLb();
+  });
+
+  var startX = null;
+  function onStart(e) {
+    startX = (e.touches ? e.touches[0].clientX : e.clientX);
+  }
+  function onEnd(e) {
+    if (startX == null) return;
+    var x = (e.changedTouches ? e.changedTouches[0].clientX : e.clientX);
+    var dx = x - startX;
+    startX = null;
+    if (Math.abs(dx) < 40) return;
+    if (dx < 0) next(); else prev();
+  }
+  var swipeEl = root.querySelector('.gallery-main');
+  swipeEl.addEventListener('touchstart', onStart, { passive: true });
+  swipeEl.addEventListener('touchend', onEnd);
+  if (lb) {
+    lb.addEventListener('touchstart', onStart, { passive: true });
+    lb.addEventListener('touchend', onEnd);
+  }
+}
+initSpindleGallery();
 function cncInitOptions() {
   var root = document.querySelector('[data-options]');
   if (!root) return;

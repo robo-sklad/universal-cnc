@@ -16904,9 +16904,11 @@
     <item>
       <g:id>kronshteyn-shpindelya</g:id>
       <title>Кронштейн шпинделя 80 и 100 мм</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кронштейн охватывает шпиндель по всей окружности и крепит его к оси Z. Литая стенка гасит вибрацию. Внутреннее отверстие обработано на станке, поэтому шпиндель садится по всей поверхности.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Литой алюминиевый кронштейн удерживает шпиндель на подвижной плите оси Z фрезерного станка с ЧПУ. Корпус охватывает цилиндрический корпус шпинделя, а плоское основание опирается на монтажную плиту. Кронштейн выпускается под корпуса диаметром 80 и 100 мм. Выбирайте исполнение по наружному диаметру самого шпинделя: размер цанги или мощность двигателя для подбора крепления не заменяют этого измерения. Длина кронштейна под шпиндель 100 мм составляет 78 мм. Внутренняя поверхность кольца обработана на станке для плотного контакта со шпинделем по всей окружности. Разрез на боку кольца позволяет стянуть его двумя винтами M8. Массивные стенки и масса литого корпуса уменьшают передачу вибраций на ось. Перед монтажом совместите отверстия основания с отверстиями на плите оси и проверьте положение шпинделя по высоте. Высоту инструмента можно изменить, ослабив стяжку и переместив шпиндель внутри кольца. Исполнение 80 мм весит 1,05 кг без упаковки и комплектуется двумя стяжными винтами M8×35 мм.</description>
       <link>https://чпу-склад.рф/products/kronshteyn-shpindelya.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/kronshteyn-shpindelya.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kronshteyn-shpindelya-vid-styazhka.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kronshteyn-shpindelya-vid-osnovanie.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>1330 RUB</g:price>
@@ -16914,12 +16916,17 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>кронштейн шпинделя</g:attribute_value>
+        <g:attribute_value>разрезной кронштейн шпинделя для фрезерных станков с ЧПУ</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Диаметр</g:attribute_name>
+        <g:attribute_name>Внутренний диаметр</g:attribute_name>
         <g:attribute_value>80 / 100 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Длина исполнения 100 мм</g:attribute_name>
+        <g:attribute_value>78 мм</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -16928,8 +16935,28 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Крепление</g:attribute_name>
+        <g:attribute_name>Внутренняя поверхность</g:attribute_name>
+        <g:attribute_value>обработана механически</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Стяжка хомута</g:attribute_name>
+        <g:attribute_value>два винта M8</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление к оси</g:attribute_name>
         <g:attribute_value>четыре винта в основании</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Масса исполнения 80 мм</g:attribute_name>
+        <g:attribute_value>1,05 кг без упаковки</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект исполнения 80 мм</g:attribute_name>
+        <g:attribute_value>кронштейн и два винта M8×35 мм</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -17697,9 +17724,12 @@
     <item>
       <g:id>mufta-hb</g:id>
       <title>Муфта кулачковая HB, 25–40 мм</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. HB состоит из двух алюминиевых полумуфт и упругой вставки. Вставка гасит вибрацию и компенсирует перекос. Кулачковая муфта передаёт момент без люфта и подходит для приводов с реверсом.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кулачковая муфта HB соединяет два соосных вала в приводе станка с ЧПУ или другого автоматизированного механизма. Она состоит из двух алюминиевых полумуфт с торцевыми кулачками и полиуретановой звёздочки между ними. Каждая полумуфта имеет разрез и зажимается на валу стяжным болтом. Эластичная звёздочка передаёт вращение через кулачки, смягчает рывки при пуске и реверсе и допускает небольшое угловое или параллельное смещение валов. Компенсация смещения не заменяет выверку: чем точнее расположены валы, тем меньше нагрузка на вставку и подшипники. Модели различаются размерами и передаваемым моментом. Самая компактная HB-2534 имеет диаметр 25 мм и рассчитана на 6 Н·м; у HB-3042 эти значения составляют 30 мм и 12 Н·м, у HB-3550 — 35 мм и 16 Н·м, у HB-4055 — 40 мм и 29 Н·м. Муфта не требует смазки при эксплуатации. В стандартном ряде отверстий HB-2534 предусмотрены диаметры 6–12 мм, HB-3042 — 8–15 мм, HB-3550 — 10–19 мм. Для HB-4055 указаны диаметры 15, 19, 20 и 22 мм. Диаметры отверстий с обеих сторон зависят от исполнения, поэтому при заказе сообщите диаметр вала двигателя и диаметр вала винта или другого ведомого узла.</description>
       <link>https://чпу-склад.рф/products/mufta-hb.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/mufta-hb.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/mufta-hb-vid-sverhu.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/mufta-hb-vid-sboku.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/mufta-hb-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>500 RUB</g:price>
@@ -17707,7 +17737,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>кулачковая муфта HB</g:attribute_value>
+        <g:attribute_value>кулачковая муфта серии HB</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -17716,13 +17746,38 @@
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Наружный диаметр × длина</g:attribute_name>
+        <g:attribute_value>25×34 / 30×42 / 35×50 / 40×55 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Материал</g:attribute_name>
-        <g:attribute_value>алюминий, полиуретановая вставка</g:attribute_value>
+        <g:attribute_value>алюминиевые полумуфты, полиуретановая вставка</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление на валу</g:attribute_name>
+        <g:attribute_value>стяжные полумуфты с болтами</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Болты</g:attribute_name>
+        <g:attribute_value>M3 / M4 / M4 / M5 соответственно модели</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Передаваемый момент</g:attribute_name>
+        <g:attribute_value>6 / 12 / 16 / 29 Н·м соответственно модели</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Компенсация</g:attribute_name>
-        <g:attribute_value>угловое и параллельное смещение</g:attribute_value>
+        <g:attribute_value>угловое и параллельное смещение валов</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Смазка</g:attribute_name>
+        <g:attribute_value>не требуется</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -18206,9 +18261,11 @@
     <item>
       <g:id>kronshteyn-motor-cube</g:id>
       <title>Кронштейн Motor Cube для NEMA23 и NEMA34</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Куб охватывает двигатель с четырёх сторон и крепит его к плите. Усиленная конструкция снижает вибрацию. Подходит для NEMA23 и NEMA34 в осях с ремнём или винтом.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кронштейн Motor Cube фиксирует шаговый двигатель или серводвигатель соответствующего типоразмера на раме станка, линейном модуле либо монтажной плите. Алюминиевый корпус состоит из верхнего и нижнего фланцев, соединённых широкими боковыми стенками. Исполнение DB57 предназначено для двигателей NEMA23 и занимает 60 × 60 × 60 мм. Исполнение DB86 рассчитано на NEMA34; его габариты — 80 × 80 × 80 мм. Двигатель крепится четырьмя винтами: к резьбовым отверстиям M5 у DB57 или M6 у DB86. Центральные отверстия обоих фланцев оставляют место для вала и соединительной муфты. Открытые стороны дают доступ к крепежу муфты, поэтому её затяжку можно проверить без снятия всего кронштейна. Высота корпуса также задаёт расстояние между фланцем двигателя и монтажной поверхностью. Нижний фланец крепится к основанию в четырёх точках. До сборки сравните расположение этих отверстий с отверстиями рамы по чертежу. После установки двигателя наденьте муфту или шкив и проверьте, что валы расположены на одной оси и привод свободно вращается.</description>
       <link>https://чпу-склад.рф/products/kronshteyn-motor-cube.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/kronshteyn-motor-cube.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kronshteyn-motor-cube-dva-razmera.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/kronshteyn-motor-cube-razmery-chertezh.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>780 RUB</g:price>
@@ -18216,22 +18273,47 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>кронштейн Motor Cube</g:attribute_value>
+        <g:attribute_value>кронштейн-куб Motor Cube</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Типоразмер</g:attribute_name>
-        <g:attribute_value>NEMA23 / NEMA34</g:attribute_value>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>DB57 — NEMA23 / DB86 — NEMA34</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Материал</g:attribute_name>
-        <g:attribute_value>алюминий, усиленный</g:attribute_value>
+        <g:attribute_value>алюминий</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
-        <g:attribute_name>Крепление</g:attribute_name>
-        <g:attribute_value>четыре винта</g:attribute_value>
+        <g:attribute_name>Габариты DB57</g:attribute_name>
+        <g:attribute_value>60 × 60 × 60 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Габариты DB86</g:attribute_name>
+        <g:attribute_value>80 × 80 × 80 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Толщина плиты H1</g:attribute_name>
+        <g:attribute_value>7 мм у DB57 / 9 мм у DB86</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление двигателя</g:attribute_name>
+        <g:attribute_value>четыре резьбовых отверстия M5 у DB57 / M6 у DB86</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление к раме</g:attribute_name>
+        <g:attribute_value>четыре отверстия 5,1 мм / M6 в нижнем фланце</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Применение</g:attribute_name>
+        <g:attribute_value>винтовые и ременные передачи</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
