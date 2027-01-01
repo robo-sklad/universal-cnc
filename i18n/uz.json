@@ -314,6 +314,14 @@
     "Исполнение": "Versiyasi"
   },
   "glossary": {
+    "Фрезерный станок с ЧПУ 3040, шпиндель 2,2 кВт, NC Studio": "CNC frezalash stanogi 3040, 2,2 kVt shpindel, NC Studio",
+    "Фрезерный станок с ЧПУ 4060, шпиндель 2,2 кВт, NC Studio": "CNC frezalash stanogi 4060, 2,2 kVt shpindel, NC Studio",
+    "Changsheng GDZ-80-2.2B SKF: 2.2 кВт, 220В, 8А, 400 Гц, 24 000 об/мин, ER20, Ø80×213 мм, водяное охлаждение, подшипники SKF, серия 6, 5.1 кг; частотный преобразователь": "Changsheng GDZ-80-2.2B SKF: 2,2 kVt, 220 V, 8 A, 400 Gs, 24 000 ayl/min, ER20, Ø80×213 mm, suv bilan sovutish, SKF podshipniklari, 6-seriya, 5,1 kg; chastota o‘zgartirgich",
+    "водяное; охлаждение шпинделя нужно обеспечить перед запуском": "suv bilan; shpindel sovutishini ishga tushirishdan oldin taʼminlash kerak",
+    "гибридные серводвигатели с энкодером (замкнутый контур), драйверы с обратной связью, без потери шагов; ШВП": "enkoderli gibrid servo dvigatellar (yopiq kontur), qaytish aloqali drayverler, qadamlar yo‘qolmaydi; sharikli vint",
+    "древесина, пластики, капролон, алюминий, латунь, медь": "yog‘och, plastiklar, kaprolon, alyuminiy, jez, mis",
+    "квадратный профиль: ось Y — 20 мм, оси X и Z — 15 мм": "kvadrat profil: Y o‘qi — 20 mm, X va Z o‘qlari — 15 mm",
+    "квадратный профиль: ось Y — 20 мм, оси X и Z — 15 мм; 12 кареток": "kvadrat profil: Y o‘qi — 20 mm, X va Z o‘qlari — 15 mm; 12 karetka",
     "600 × 900 × 130 мм": "600 × 900 × 130 mm",
     "2200 Вт (водяное охлаждение), цанга ER20": "2200 Vt (suv bilan sovutish), ER20 cangasi",
     "от 2 000 до 24 000 об/мин": "2 000 dan 24 000 ayl/min gacha",
