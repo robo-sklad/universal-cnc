@@ -196,10 +196,17 @@ function productDetails(p) {
 
 /* ---------- станки (кроме cnc-3040) ---------- */
 function machineTitle(m) {
+  const title = String(m && m.title != null ? m.title : '').replace(/\s+/g, ' ').trim();
+  // Шаблон «Станок ЧПУ фрезерный <модель>…» рассчитан только на карточки вида
+  // «Станок ЧПУ 4060, 1500 Вт» / «Фрезерный станок с ЧПУ 3040, …».
+  // У остальных станков (токарные, сверлильные, CTMACH и т.д.) модель из этого
+  // шаблона не извлекается, и раньше в фид попадало «… undefined». Берём
+  // настоящее название карточки — оно же стоит в <h1> страницы.
+  const model = (title.match(/ЧПУ\s+(\S+?),/) || [])[1];
+  if (!model) return trim150(title);
   const sp = m.specs || {};
   const area = String(sp.workArea || '').replace(/\s+/g, '');
-  const kw = (m.title.match(/(\d{3,4})\s*Вт/) || [])[1];
-  const model = (m.title.match(/ЧПУ\s+(\S+?),/) || [])[1];
+  const kw = (title.match(/(\d{3,4})\s*Вт/) || [])[1];
   const cool = /водян/i.test(sp.cooling || '') ? ', водяное охлаждение' : '';
   return trim150(`Станок ЧПУ фрезерный ${model}${kw ? ' ' + ruNum((kw / 1000).toString()) + ' кВт' : ''}${cool}${area ? ', рабочее поле ' + area.replace(/мм$/, '') + ' мм' : ''}`);
 }
