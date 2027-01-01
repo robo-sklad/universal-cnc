@@ -243,4 +243,12 @@ for (const s of skipped) {
 if (xml.includes('product.html?id=')) throw new Error('В фиде снова появился несуществующий product.html');
 if (items.length === 0) throw new Error('Фид пустой');
 
+const badTitles = items.filter(it => {
+  const t = String(it.title == null ? '' : it.title).trim();
+  return !t || /undefined/i.test(t) || /null/i.test(t);
+});
+if (badTitles.length) {
+  throw new Error('В фиде пустой или битый заголовок: ' + badTitles.map(it => `${it.gid} «${it.title}»`).join('; '));
+}
+
 module.exports = { OUT, items, skipped };
