@@ -16155,9 +16155,12 @@
     <item>
       <g:id>opora-vinta-t8-reguliruemaya</g:id>
       <title>Опора винта T8 регулируемая, верхняя</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Опора фиксирует верхний конец винта T8 и уменьшает его биение. Подшипник можно сдвигать, чтобы выставить винт по оси. Деталь ставят на 3D-принтеры и небольшие ЧПУ с рамой из алюминиевого профиля.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Регулируемая опора удерживает верхний конец трапецеидального ходового винта T8 диаметром 8 мм. Она устанавливается на 3D-принтерах и небольших станках с ЧПУ с рамой из алюминиевого профиля. Подшипник поддерживает винт при вращении и помогает уменьшить его колебания. Подшипник размещён в подвижной части алюминиевого корпуса. Два крепёжных винта этой части проходят через продолговатые пазы, поэтому положение подшипника можно подстроить относительно ходового винта и гайки на каретке. Правильная выставка уменьшает боковую нагрузку на винт и помогает избежать заеданий при движении оси. Опору можно закрепить в одном пазу профиля 20×20 или в двух параллельных пазах профиля 40×20. Крепление в двух пазах даёт более жёсткую фиксацию, что особенно полезно для вертикальных осей большой высоты. Корпус имеет размеры 40 × 34 × 16 мм по обозначенным на размерном изображении сторонам. В комплект входят опора с подшипником, монтажные винты, T-гайки и шестигранный ключ. На изображении с установленным ходовым винтом показан пример использования: сам винт T8 в комплект не входит. Перед покупкой проверьте совместимость крепления с профилем и расположением оси вашего оборудования.</description>
       <link>https://чпу-склад.рф/products/opora-vinta-t8-reguliruemaya.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/opora-vinta-t8-reguliruemaya.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vinta-t8-reguliruemaya-komplekt.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vinta-t8-reguliruemaya-s-vintom.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/opora-vinta-t8-reguliruemaya-razmery-chertezh.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>430 RUB</g:price>
@@ -16165,7 +16168,7 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Тип</g:attribute_name>
-        <g:attribute_value>регулируемая опора винта T8</g:attribute_value>
+        <g:attribute_value>регулируемая верхняя опора винта T8</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
@@ -16180,12 +16183,22 @@
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Крепление</g:attribute_name>
-        <g:attribute_value>на профиль 20×20 или плиту</g:attribute_value>
+        <g:attribute_value>на алюминиевый профиль 40×20 (в один или два параллельных паза), 20×20 или на плиту</g:attribute_value>
       </g:product_detail>
       <g:product_detail>
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Регулировка</g:attribute_name>
-        <g:attribute_value>смещение подшипника в двух плоскостях</g:attribute_value>
+        <g:attribute_value>смещение посадочного места подшипника в двух направлениях</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размеры корпуса</g:attribute_name>
+        <g:attribute_value>40 × 34 × 16 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Комплект</g:attribute_name>
+        <g:attribute_value>опора с подшипником, винты, T-гайки, шестигранный ключ</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -16303,9 +16316,12 @@
     <item>
       <g:id>derzhatel-nema17-z</g:id>
       <title>Держатель NEMA17 для оси Z, усиленный</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Кронштейн крепит NEMA17 к профилю рамы и задаёт положение вала для винта Z. Усиленная форма снижает вибрацию двигателя. В комплекте есть крепёж, поэтому двигатель можно поставить без дополнительных деталей.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Угловой алюминиевый держатель NEMA17 предназначен для установки шагового двигателя оси Z на раму из алюминиевого профиля 40×20. Одна сторона кронштейна крепится к профилю, на перпендикулярной пластине размещается двигатель. Боковые рёбра соединяют две стороны и повышают жёсткость узла. Двигатель фиксируется четырьмя винтами через отверстия диаметром 3 мм, расположенные по квадрату 31 × 31 мм. Центральное отверстие диаметром 23,5 мм оставляет место для выхода вала. На вал двигателя можно установить муфту, соединяющую его с ходовым винтом вертикальной оси. Кронштейн подходит для принтера Ender 3 V2 и других 3D-принтеров или самодельных механизмов с профильной рамой. В комплекте есть винты и T-гайки для монтажа на профиль. На фотографиях с установленным двигателем показан пример сборки; сам двигатель, муфта и профиль в указанный комплект не входят. Перед сборкой проверьте размеры профиля и доступное пространство на раме. Лицевая сторона кронштейна имеет размеры 42,5 × 42,5 мм; расположение остальных отверстий приведено на размерном изображении в конце галереи.</description>
       <link>https://чпу-склад.рф/products/derzhatel-nema17-z.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/derzhatel-nema17-z.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/derzhatel-nema17-z-vid-sverhu.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/derzhatel-nema17-z-montazh.jpg</g:additional_image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/derzhatel-nema17-z-razmery-chertezh.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>540 RUB</g:price>
@@ -16334,6 +16350,26 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Совместимость</g:attribute_name>
         <g:attribute_value>Ender 3 V2 и аналогичные 3D-принтеры</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конструкция</g:attribute_name>
+        <g:attribute_value>угловой кронштейн с боковыми рёбрами жёсткости</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Размеры лицевой стороны</g:attribute_name>
+        <g:attribute_value>42,5 × 42,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Центральное отверстие</g:attribute_name>
+        <g:attribute_value>23,5 мм</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление двигателя</g:attribute_name>
+        <g:attribute_value>четыре отверстия диаметром 3 мм, межосевое расстояние 31 × 31 мм</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>
@@ -16739,9 +16775,10 @@
     <item>
       <g:id>pylesbornik-dc</g:id>
       <title>Пылесборник для шпинделя DC-75–DC-100</title>
-      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Пылесборник охватывает шпиндель и собирает стружку в зоне фрезы. Щётка прилегает к заготовке и не даёт пыли разлетаться. Корпус из ABS устойчив к ударам и температуре. Щётку можно заменить.</description>
+      <description>Линейные направляющие (профильные рельсы с каретками) для станка ЧПУ. Пылесборники серии DC устанавливаются на шпиндель фрезерного станка с ЧПУ для удаления стружки и пыли из зоны резания. Корпус охватывает шпиндель разъёмным хомутом, а рядом с хомутом расположен круглый патрубок для подключения шланга пылесоса или вытяжной системы. Доступны пять исполнений: DC-75, DC-80, DC-85, DC-90 и DC-100. Число в обозначении соответствует диаметру шпинделя в миллиметрах. Исполнения отличаются не только посадочным диаметром хомута, но и размерами корпуса, поэтому перед установкой стоит сверить данные для выбранной модели в разделе «Размеры и чертежи». Корпус изготовлен из ABS-пластика. Этот материал сочетает прочность с устойчивостью к коррозии и повышенной температуре. На нижней стороне корпуса находится паз, в который устанавливается сменная щёточная лента. Щётка образует гибкое ограждение вокруг инструмента и удерживает стружку в пределах кожуха, пока поток воздуха уносит её через патрубок. Для замены изношенной щётки снимать и заменять весь корпус не требуется: ленту извлекают из паза и устанавливают новую. На втором изображении показана нижняя сторона пылесборника с частично извлечённой щёткой.</description>
       <link>https://чпу-склад.рф/products/pylesbornik-dc.html</link>
       <g:image_link>https://чпу-склад.рф/images/products/pylesbornik-dc.jpg</g:image_link>
+      <g:additional_image_link>https://чпу-склад.рф/images/products/pylesbornik-dc-vid-snizu.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:price>1370 RUB</g:price>
@@ -16765,6 +16802,26 @@
         <g:section_name>Характеристики</g:section_name>
         <g:attribute_name>Щётка</g:attribute_name>
         <g:attribute_value>сменная</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Модели</g:attribute_name>
+        <g:attribute_value>DC-75 / DC-80 / DC-85 / DC-90 / DC-100</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Конструкция</g:attribute_name>
+        <g:attribute_value>корпус с разъёмным хомутом для шпинделя и отдельным патрубком для отвода пыли</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Свойства материала</g:attribute_name>
+        <g:attribute_value>высокая прочность и ударная вязкость, стойкость к коррозии и повышенной температуре</g:attribute_value>
+      </g:product_detail>
+      <g:product_detail>
+        <g:section_name>Характеристики</g:section_name>
+        <g:attribute_name>Крепление щётки</g:attribute_name>
+        <g:attribute_value>в паз по нижнему периметру корпуса</g:attribute_value>
       </g:product_detail>
       <g:identifier_exists>no</g:identifier_exists>
     </item>

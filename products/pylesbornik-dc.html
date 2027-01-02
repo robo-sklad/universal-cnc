@@ -44,6 +44,26 @@
         .faq summary { font-weight: 600; cursor: pointer; }
         .faq details p { margin: 10px 0 4px; }
 
+        .spindle-photo.gallery { flex-direction: column; background: transparent; min-height: 0; align-items: stretch; }
+        .gallery-main { position: relative; background: #f8f9fa; border-radius: 12px; width: 100%; display: flex; align-items: center; justify-content: center; }
+        .gallery-main-img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 12px; cursor: zoom-in; }
+        .gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 36px; height: 36px; font-size: 1.5rem; line-height: 1; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,0.15); z-index: 1; color: #222; }
+        .gallery-nav:hover { background: #fff; }
+        .gallery-prev { left: 8px; }
+        .gallery-next { right: 8px; }
+        .gallery-counter { position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,0.6); color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.85rem; }
+        .gallery-thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; width: 100%; }
+        .gallery-thumb { border: 2px solid transparent; border-radius: 8px; padding: 0; background: #f8f9fa; cursor: pointer; width: 72px; height: 72px; overflow: hidden; }
+        .gallery-thumb.is-active { border-color: #0d6efd; }
+        .gallery-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+        .gallery-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; display: flex; align-items: center; justify-content: center; }
+        .gallery-lightbox[hidden] { display: none; }
+        .gallery-lightbox-img { max-width: 92vw; max-height: 88vh; object-fit: contain; }
+        .gallery-lightbox-close { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 2; }
+        .gallery-lightbox .gallery-nav { background: rgba(255,255,255,0.92); }
+        .gallery-lightbox .gallery-counter { right: 16px; bottom: 16px; }
+        .machine-photo .gallery { width: 100%; }
+
         .tb-layout .machine-top { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); gap: 28px; align-items: start; background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
         .tb-layout .machine-photo { flex: none; background: #f8f9fa; }
         .tb-gallery { display: flex; flex-direction: column; gap: 10px; }
@@ -144,7 +164,16 @@
     <nav class="breadcrumbs" aria-label="Навигация"><a href="../">Главная</a> › <a href="../marketplace.html">Товары</a> › <a href="../marketplace.html?cat=mechanics">Механика и направляющие</a> › Пылесборник для шпинделя DC-75–DC-100</nav>
     <div class="tb-layout">
     <div class="machine-top">
-        <div class="machine-photo"><div class="tb-gallery"><img src="../images/products/pylesbornik-dc.jpg" alt="Пылесборник для шпинделя DC-75–DC-100"><div class="tb-thumbs"><button type="button" class="tb-thumb is-active" aria-label="Фото 1"><img src="../images/products/pylesbornik-dc.jpg" alt="Пылесборник для шпинделя DC-75–DC-100"></button></div></div></div>
+        <div class="machine-photo"><div class="tb-gallery"><div class="spindle-photo gallery" data-spindle-gallery data-plain-alt data-model="Пылесборник для шпинделя DC-75–DC-100" data-photos="[&quot;../images/products/pylesbornik-dc.jpg&quot;,&quot;../images/products/pylesbornik-dc-vid-snizu.jpg&quot;]">
+        <div class="gallery-main">
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+            <img class="gallery-main-img" src="../images/products/pylesbornik-dc.jpg" alt="Пылесборник для шпинделя DC-75–DC-100 — фото 1 из 2">
+            <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter" aria-live="polite">1 / 2</span>
+        </div>
+        <div class="gallery-thumbs"><button type="button" class="gallery-thumb is-active" data-i="0" aria-label="Пылесборник для шпинделя DC-75–DC-100 — фото 1 из 2" aria-current="true"><img src="../images/products/pylesbornik-dc.jpg" alt="Пылесборник для шпинделя DC-75–DC-100 — фото 1 из 2"></button>
+        <button type="button" class="gallery-thumb" data-i="1" aria-label="Пылесборник для шпинделя DC-75–DC-100 — фото 2 из 2" aria-current="false"><img src="../images/products/pylesbornik-dc-vid-snizu.jpg" alt="Пылесборник для шпинделя DC-75–DC-100 — фото 2 из 2"></button></div>
+    </div></div></div>
         <div class="machine-buy">
             <h1 class="tb-title">Пылесборник для шпинделя DC-75–DC-100</h1>
             <p class="tb-short">Пластиковый пылесборник с щёткой для шпинделя диаметром 75–100 мм.</p>
@@ -178,6 +207,10 @@
             <tr><th>Диаметр шпинделя</th><td>75 / 80 / 85 / 90 / 100 мм</td></tr>
             <tr><th>Материал</th><td>ABS-пластик</td></tr>
             <tr><th>Щётка</th><td>сменная</td></tr>
+            <tr><th>Модели</th><td>DC-75 / DC-80 / DC-85 / DC-90 / DC-100</td></tr>
+            <tr><th>Конструкция</th><td>корпус с разъёмным хомутом для шпинделя и отдельным патрубком для отвода пыли</td></tr>
+            <tr><th>Свойства материала</th><td>высокая прочность и ударная вязкость, стойкость к коррозии и повышенной температуре</td></tr>
+            <tr><th>Крепление щётки</th><td>в паз по нижнему периметру корпуса</td></tr>
             <tr><th>Наличие</th><td>под заказ, срок уточняем при заказе</td></tr>
             <tr><th>Страна производства</th><td>Китай</td></tr>
             </table>
@@ -192,13 +225,26 @@
     </div>
     <section class="section pay-block" id="oplata" data-pay data-sku="30483" data-title="Пылесборник для шпинделя DC-75–DC-100" data-price="1370" hidden></section>
     <div class="section">
-        <p>Пылесборник охватывает шпиндель и собирает стружку в зоне фрезы. Щётка прилегает к заготовке и не даёт пыли разлетаться.</p>
-        <p>Корпус из ABS устойчив к ударам и температуре. Щётку можно заменить.</p>
+        <p>Пылесборники серии DC устанавливаются на шпиндель фрезерного станка с ЧПУ для удаления стружки и пыли из зоны резания. Корпус охватывает шпиндель разъёмным хомутом, а рядом с хомутом расположен круглый патрубок для подключения шланга пылесоса или вытяжной системы.</p>
+        <p>Доступны пять исполнений: DC-75, DC-80, DC-85, DC-90 и DC-100. Число в обозначении соответствует диаметру шпинделя в миллиметрах. Исполнения отличаются не только посадочным диаметром хомута, но и размерами корпуса, поэтому перед установкой стоит сверить данные для выбранной модели в разделе «Размеры и чертежи».</p>
+        <p>Корпус изготовлен из ABS-пластика. Этот материал сочетает прочность с устойчивостью к коррозии и повышенной температуре. На нижней стороне корпуса находится паз, в который устанавливается сменная щёточная лента. Щётка образует гибкое ограждение вокруг инструмента и удерживает стружку в пределах кожуха, пока поток воздуха уносит её через патрубок.</p>
+        <p>Для замены изношенной щётки снимать и заменять весь корпус не требуется: ленту извлекают из паза и устанавливают новую. На втором изображении показана нижняя сторона пылесборника с частично извлечённой щёткой.</p>
     </div>
     <div class="section" id="podbor">
         <h2>Подбор и установка</h2>
-        <p>Измерьте наружный диаметр шпинделя и выберите DC-75, DC-80, DC-85, DC-90 или DC-100.</p>
-        <p>Наденьте пылесборник на шпиндель, подключите шланг пылесоса. Отрегулируйте высоту щётки под фрезу.</p>
+        <p>Измерьте наружный диаметр шпинделя в месте установки и выберите пылесборник соответствующего размера: DC-75, DC-80, DC-85, DC-90 или DC-100.</p>
+        <p>Наденьте хомут на шпиндель, выставьте высоту щётки с учётом вылета фрезы и зафиксируйте хомут стяжным винтом. Подключите шланг пылесоса, проверив соответствие диаметров шланга и патрубка.</p>
+        <p>Перед запуском убедитесь, что фреза вращается свободно и не задевает щётку или корпус. Периодически осматривайте ворс и заменяйте ленту при износе.</p>
+    </div>
+    <div class="section" id="razmery-chertezhi">
+        <h2>Размеры и чертежи</h2>
+        <p>Значения в таблице приведены для исполнений DC-75 / DC-80 / DC-85 / DC-90 / DC-100 соответственно. Обозначения L1, L2 и H соответствуют размерной таблице серии DC.</p>
+        <table class="specs">
+            <tr><th>Диаметр шпинделя</th><td>75 / 80 / 85 / 90 / 100 мм</td></tr>
+            <tr><th>Размер L1</th><td>112 / 112 / 112 / 117 / 122 мм</td></tr>
+            <tr><th>Размер L2</th><td>104 / 104 / 104 / 109 / 109 мм</td></tr>
+            <tr><th>Размер H</th><td>49 / 49 / 49 / 39 / 34 мм</td></tr>
+        </table>
     </div>
     <p><a href="../marketplace.html?cat=mechanics">← Механика и направляющие</a> · <a href="../marketplace.html">Все товары</a></p>
 </main>
@@ -214,6 +260,13 @@
     <p><a href="../o-kompanii.html">О компании и реквизиты</a></p>
     <!-- REQUISITES:END -->
 </footer>
+<div class="gallery-lightbox" hidden data-gallery-lightbox>
+    <button type="button" class="gallery-lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+    <img class="gallery-lightbox-img" src="../images/products/pylesbornik-dc.jpg" alt="Пылесборник для шпинделя DC-75–DC-100 — фото 1 из 2">
+    <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+    <span class="gallery-counter" aria-live="polite">1 / 2</span>
+</div>
 <script src="../assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 function addToCart(id) {
@@ -235,6 +288,99 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
+function initSpindleGallery() {
+  var root = document.querySelector('[data-spindle-gallery]');
+  if (!root) return;
+  var srcs = JSON.parse(root.getAttribute('data-photos'));
+  var model = root.getAttribute('data-model') || '';
+  var i = 0;
+  var mainImg = root.querySelector('.gallery-main-img');
+  var mainCounter = root.querySelector('.gallery-counter');
+  var thumbs = root.querySelectorAll('.gallery-thumb');
+  var lb = document.querySelector('[data-gallery-lightbox]');
+  var lbImg = lb && lb.querySelector('.gallery-lightbox-img');
+  var lbCounter = lb && lb.querySelector('.gallery-counter');
+  var lbOpen = false;
+
+  function alt(k) {
+    return (root.hasAttribute('data-plain-alt') ? model : 'Шпиндель ' + model) + ' — фото ' + (k + 1) + ' из ' + srcs.length;
+  }
+  function show(n) {
+    i = (n + srcs.length) % srcs.length;
+    mainImg.src = srcs[i];
+    mainImg.alt = alt(i);
+    mainCounter.textContent = (i + 1) + ' / ' + srcs.length;
+    for (var t = 0; t < thumbs.length; t++) {
+      thumbs[t].classList.toggle('is-active', t === i);
+      thumbs[t].setAttribute('aria-current', t === i ? 'true' : 'false');
+    }
+    if (lbImg) {
+      lbImg.src = srcs[i];
+      lbImg.alt = alt(i);
+    }
+    if (lbCounter) lbCounter.textContent = (i + 1) + ' / ' + srcs.length;
+  }
+  function prev() { show(i - 1); }
+  function next() { show(i + 1); }
+  function openLb() {
+    if (!lb) return;
+    lb.hidden = false;
+    lbOpen = true;
+    show(i);
+    var closeBtn = lb.querySelector('.gallery-lightbox-close');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+    lbOpen = false;
+  }
+
+  root.querySelector('.gallery-prev').addEventListener('click', prev);
+  root.querySelector('.gallery-next').addEventListener('click', next);
+  mainImg.addEventListener('click', openLb);
+  for (var t = 0; t < thumbs.length; t++) {
+    (function (k) {
+      thumbs[k].addEventListener('click', function () { show(k); });
+    })(t);
+  }
+  if (lb) {
+    lb.querySelector('.gallery-prev').addEventListener('click', prev);
+    lb.querySelector('.gallery-next').addEventListener('click', next);
+    lb.querySelector('.gallery-lightbox-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLb();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft') prev();
+    else if (e.key === 'ArrowRight') next();
+    else if (e.key === 'Escape' && lbOpen) closeLb();
+  });
+
+  var startX = null;
+  function onStart(e) {
+    startX = (e.touches ? e.touches[0].clientX : e.clientX);
+  }
+  function onEnd(e) {
+    if (startX == null) return;
+    var x = (e.changedTouches ? e.changedTouches[0].clientX : e.clientX);
+    var dx = x - startX;
+    startX = null;
+    if (Math.abs(dx) < 40) return;
+    if (dx < 0) next(); else prev();
+  }
+  var swipeEl = root.querySelector('.gallery-main');
+  swipeEl.addEventListener('touchstart', onStart, { passive: true });
+  swipeEl.addEventListener('touchend', onEnd);
+  if (lb) {
+    lb.addEventListener('touchstart', onStart, { passive: true });
+    lb.addEventListener('touchend', onEnd);
+  }
+}
+initSpindleGallery();
 function cncInitOptions() {
   var root = document.querySelector('[data-options]');
   if (!root) return;
