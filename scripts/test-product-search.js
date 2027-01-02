@@ -180,6 +180,18 @@ console.log('\nTotals: products', products.length, 'spindles', products.filter(p
 const serviceLeak = [...PRODUCTS, ...CATALOG, ...SPINDLES].filter(x => Object.keys(x).some(k => /supplier|package|cost/i.test(k)));
 assert(serviceLeak.length === 0, 'служебные поля закупки, груза и себестоимости не попадают в data/*.js: ' + serviceLeak.map(x => x.sku).join(', '));
 
+// Русская витрина собирает поисковую строку в браузере, а не в сборке, поэтому свёртка
+// адресов (productSearchSlug) должна вызываться в самом marketplace.html: без неё запись
+// «shpindel-48mm-0-3kw» снова начнёт находить шпиндель на 0,3 кВт по запросу «3 кВт».
+const ruMarket = fs.readFileSync(path.join(ROOT, 'marketplace.html'), 'utf8');
+const searchBuilders = ruMarket.split('\n').filter(line => /searchText:\s*\[/.test(line));
+assert(searchBuilders.length >= 4, 'в русской витрине найдены все сборщики поисковой строки: ' + searchBuilders.length);
+const rawSlugLines = searchBuilders.filter(line => /\b[psmc]\.(slug|id)\b/.test(line.replace(/productSearchSlug\([^)]*\)/g, '')));
+assert(rawSlugLines.length === 0, 'русская витрина не ищет по «сырому» адресу страницы'
+  + (rawSlugLines.length ? ': ' + rawSlugLines.map(l => l.trim().slice(0, 80)).join(' | ') : ''));
+assert(/root\.productSearchSlug\s*=/.test(fs.readFileSync(path.join(ROOT, 'data/product-search.js'), 'utf8')),
+  'productSearchSlug доступен витрине в браузере');
+
 if (failed) {
   console.error('\nFailed:', failed);
   process.exit(1);
