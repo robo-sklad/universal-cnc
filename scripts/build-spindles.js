@@ -1336,7 +1336,10 @@ function cardSeo(m, opt, onReq, minPrice, maxPrice, variants) {
   if (m.seoTitle && m.seoDescription) return { title: m.seoTitle, desc: m.seoDescription };
   const priceNow = variants && minPrice !== maxPrice ? minPrice : (m.price || minPrice);
   const priceLabel = priceNow > 0 ? fmtRub(priceNow) : '';
-  const shortTitle = String(m.title || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+  // Для станков сохраняем хвост в скобках: «(исполнение 2)», «(Siemens)», «(20″)» отличают карточки с иначе одинаковым title.
+  const shortTitle = opt.dir === 'machines'
+    ? String(m.title || '').trim()
+    : String(m.title || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
   if (isAubo(m) || m.cat === 'robots' || m.cat === 'robocells') {
     return {
       title: `${shortTitle} — КП, 44-ФЗ | ЧПУ-склад`,

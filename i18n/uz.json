@@ -750,7 +750,9 @@
     "26 / 49 / 68 м/мин": "26 / 49 / 68 m/daq",
     "угловые контактные OUSRC": "OUSRC burchak kontaktli",
     "фланец": "flanets",
-    "серия 7": "seriya 7"
+    "серия 7": "seriya 7",
+    "Сверлильный станок CTMACH CTZ25, MT2 MT3, 0,55 / 1,1 кВт": "Burgʻilash stanogi CTMACH CTZ25, MT2 MT3, 0,55 / 1,1 kVt",
+    "Сверлильный станок CTMACH CTZ25, сверление 24 мм, 1,5 кВт": "Burgʻilash stanogi CTMACH CTZ25, 24 mm burgʻilash, 1,5 kVt"
   },
   "units": {
     "об/мин": "ayl/min",
@@ -776,5 +778,13 @@
     "см": "sm",
     "м/мин": "m/min",
     "фут/мин": "fut/min"
+  },
+  "pageSeo": {
+    "twotrees-ed1": {
+      "title": "TwoTrees ED1 (Two Trees ED1) — yopiq korpusli CNC graver, 600 Vt | CNC-Sklad",
+      "desc": "TwoTrees ED1 (Two Trees ED1): yopiq korpusdagi stol usti CNC frezalash-gravyura dastgohi, ish maydoni 300×200×120 mm, shpindel 600 Vt, 5 asbobli avtoalmashtirish. Ixtiyoriy lazer moduli. Buyurtma va MDH davlatlariga yetkazib berish — CNC-Sklad.",
+      "h1": "TwoTrees ED1 (Two Trees ED1) — stol usti CNC graver",
+      "intro": "TwoTrees ED1 (Two Trees ED1) — toʻliq yopiq korpusdagi stol usti CNC frezalash-gravyura dastgohi. Ish maydoni 300×200×120 mm, shpindel 600 Vt (0–18 000 ayl/min), joylashuv takrorlanishi ±0,01 mm. Ixtiyoriy lazer moduli. Buyurtma va yetkazib berish — CNC-Sklad."
+    }
   }
 }
