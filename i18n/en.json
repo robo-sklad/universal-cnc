@@ -750,7 +750,9 @@
     "26 / 49 / 68 м/мин": "26 / 49 / 68 m/min",
     "угловые контактные OUSRC": "OUSRC angular contact",
     "фланец": "flange",
-    "серия 7": "series 7"
+    "серия 7": "series 7",
+    "Сверлильный станок CTMACH CTZ25, MT2 MT3, 0,55 / 1,1 кВт": "Drill press CTMACH CTZ25, MT2 MT3, 0.55 / 1.1 kW",
+    "Сверлильный станок CTMACH CTZ25, сверление 24 мм, 1,5 кВт": "Drill press CTMACH CTZ25, 24 mm drilling, 1.5 kW"
   },
   "units": {
     "об/мин": "rpm",
@@ -776,5 +778,13 @@
     "см": "cm",
     "м/мин": "m/min",
     "фут/мин": "ft/min"
+  },
+  "pageSeo": {
+    "twotrees-ed1": {
+      "title": "TwoTrees ED1 (Two Trees ED1) CNC engraver, enclosed 600 W | CNC-Sklad",
+      "desc": "TwoTrees ED1, also called Two Trees ED1: desktop CNC milling and engraving machine in an enclosed body, 300×200×120 mm work area, 600 W spindle, 5-tool auto changer. Optional laser module. Order from CNC-Sklad, delivery to CIS countries.",
+      "h1": "TwoTrees ED1 (Two Trees ED1) CNC engraver",
+      "intro": "TwoTrees ED1 (Two Trees ED1) is a desktop CNC milling and engraving machine in a fully enclosed body. Work area 300×200×120 mm, 600 W spindle (0–18,000 rpm), positioning repeatability ±0.01 mm. Optional laser module. Order from CNC-Sklad with delivery to CIS countries."
+    }
   }
 }

@@ -85,6 +85,8 @@ const MACHINE_LABELS = [['tableSize', 'Размер стола'], ['tableTravel'
 const ITEMS = [
   ...MACHINES.map(m => ({ kind: 'machines', id: m.id, sku: m.sku, slug: m.slug, cat: 'machines', title: m.title, price: m.price, priceOnRequest: !!m.priceOnRequest, img: m.img || '', techLink: m.techLink,
     short: m.short || m.desc || '',
+    seoTitle: m.seoTitle || '', seoDescription: m.seoDescription || '', h1: m.h1 || '',
+    intro: Array.isArray(m.description) && m.description[0] ? m.description[0] : '',
     specs: MACHINE_LABELS.filter(([k]) => m.specs && m.specs[k]).map(([k, lbl]) => [lbl, k, m.specs[k]]) })),
   ...SPINDLES.map(s => ({ kind: 'spindles', id: s.id, sku: s.sku, slug: s.slug, cat: 'spindle', title: spindleTitle(s), price: s.price, priceUsd: s.priceUsd, priceOnRequest: !!s.priceOnRequest, img: spindleMainPhoto(s) || '',
     choices: s.choices || null, short: s.short || '', extraSearch: [s.brand, s.model, s.name, s.slug, (s.description || []).join(' ')].filter(Boolean).join(' '),
@@ -279,6 +281,11 @@ function i18nChoicesHtml(l, it) {
 function itemPage(l, it) {
   const ui = DICT[l].ui, file = `${l}/${it.kind}/${it.slug}.html`, pg = PAGES.find(p => p.key === 'item:' + it.id);
   const title = tr(l, it.title), price = it.price ? fmtPrice(it.price) : onRequest(l), cat = DICT[l].cats[it.cat];
+  const pageSeo = (DICT[l].pageSeo && DICT[l].pageSeo[it.slug]) || null;
+  const pageTitle = pageSeo && pageSeo.title ? pageSeo.title : (fill(ui.cardTitle, { title }) + ' | ' + ui.brand);
+  const pageDesc = pageSeo && pageSeo.desc ? pageSeo.desc : fill(ui.cardDesc, { title, sku: it.sku, price, brand: ui.brand });
+  const pageH1 = pageSeo && pageSeo.h1 ? pageSeo.h1 : title;
+  const pageIntro = pageSeo && pageSeo.intro ? pageSeo.intro : DICT[l].catDesc[it.cat];
   const imgAbs = it.img ? (/^https?:/.test(it.img) ? it.img : `${SITE}/${it.img}`) : '';
   const photo = it.img ? `<img src="${esc(/^https?:/.test(it.img) ? it.img : relFrom(file, it.img))}" alt="${esc(title)}">` : `<div class="no-photo">${esc(ui.photoTbd)}</div>`;
   const rows = [[label(l, 'Артикул'), it.sku], ...it.specs.map(([lbl, key, v]) => [label(l, lbl), specVal(l, key, v)])]
@@ -297,12 +304,12 @@ function itemPage(l, it) {
       { '@type': 'ListItem', position: 4, name: title, item: url }] }
   ];
   const tech = it.techLink ? `<p><a href="${esc(relFrom(file, it.techLink))}">${esc(ui.techLink)}</a></p>` : '';
-  return `${head(l, file, pg, { title: fill(ui.cardTitle, { title }) + ' | ' + ui.brand, desc: fill(ui.cardDesc, { title, sku: it.sku, price, brand: ui.brand }), ogType: 'product', image: imgAbs, ld, pageType: 'ItemPage' })}
+  return `${head(l, file, pg, { title: pageTitle, desc: pageDesc, ogType: 'product', image: imgAbs, ld, pageType: 'ItemPage' })}
 <body>
 ${header(l, file, pg, 'marketplace')}
 <main style="max-width:1100px;margin:20px auto;padding:0 16px;">
     <nav class="breadcrumbs" aria-label="breadcrumbs"><a href="${esc(relFrom(file, `${l}/index.html`))}">${esc(ui.navHome)}</a> › <a href="${esc(mp)}">${esc(ui.navCatalog)}</a> › <a href="${esc(mp)}?cat=${it.cat}">${esc(cat)}</a> › ${esc(title)}</nav>
-    <h1>${esc(title)}</h1>
+    <h1>${esc(pageH1)}</h1>
     <div class="card-top">
         <div class="card-photo">${photo}</div>
         <div class="card-buy">
@@ -316,7 +323,7 @@ ${header(l, file, pg, 'marketplace')}
         </div>
     </div>
     <div class="section">
-        <p>${esc(DICT[l].catDesc[it.cat])}</p>
+        <p>${esc(pageIntro)}</p>
         <p>${esc(ui.pricesNote)}</p>
         ${contactsBlock(l)}
     </div>
