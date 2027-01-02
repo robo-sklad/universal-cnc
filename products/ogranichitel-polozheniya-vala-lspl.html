@@ -44,6 +44,26 @@
         .faq summary { font-weight: 600; cursor: pointer; }
         .faq details p { margin: 10px 0 4px; }
 
+        .spindle-photo.gallery { flex-direction: column; background: transparent; min-height: 0; align-items: stretch; }
+        .gallery-main { position: relative; background: #f8f9fa; border-radius: 12px; width: 100%; display: flex; align-items: center; justify-content: center; }
+        .gallery-main-img { width: 100%; max-height: 460px; object-fit: contain; border-radius: 12px; cursor: zoom-in; }
+        .gallery-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 36px; height: 36px; font-size: 1.5rem; line-height: 1; cursor: pointer; box-shadow: 0 1px 6px rgba(0,0,0,0.15); z-index: 1; color: #222; }
+        .gallery-nav:hover { background: #fff; }
+        .gallery-prev { left: 8px; }
+        .gallery-next { right: 8px; }
+        .gallery-counter { position: absolute; right: 10px; bottom: 10px; background: rgba(0,0,0,0.6); color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 0.85rem; }
+        .gallery-thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; width: 100%; }
+        .gallery-thumb { border: 2px solid transparent; border-radius: 8px; padding: 0; background: #f8f9fa; cursor: pointer; width: 72px; height: 72px; overflow: hidden; }
+        .gallery-thumb.is-active { border-color: #0d6efd; }
+        .gallery-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+        .gallery-lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 9999; display: flex; align-items: center; justify-content: center; }
+        .gallery-lightbox[hidden] { display: none; }
+        .gallery-lightbox-img { max-width: 92vw; max-height: 88vh; object-fit: contain; }
+        .gallery-lightbox-close { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.92); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 2; }
+        .gallery-lightbox .gallery-nav { background: rgba(255,255,255,0.92); }
+        .gallery-lightbox .gallery-counter { right: 16px; bottom: 16px; }
+        .machine-photo .gallery { width: 100%; }
+
         .tb-layout .machine-top { display: grid; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); gap: 28px; align-items: start; background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
         .tb-layout .machine-photo { flex: none; background: #f8f9fa; }
         .tb-gallery { display: flex; flex-direction: column; gap: 10px; }
@@ -144,7 +164,17 @@
     <nav class="breadcrumbs" aria-label="Навигация"><a href="../">Главная</a> › <a href="../marketplace.html">Товары</a> › <a href="../marketplace.html?cat=mechanics">Механика и направляющие</a> › Ограничитель положения вала LSPL-12–LSPL-25</nav>
     <div class="tb-layout">
     <div class="machine-top">
-        <div class="machine-photo"><div class="tb-gallery"><img src="../images/products/ogranichitel-polozheniya-vala-lspl.jpg" alt="Ограничитель положения вала LSPL-12–LSPL-25"><div class="tb-thumbs"><button type="button" class="tb-thumb is-active" aria-label="Фото 1"><img src="../images/products/ogranichitel-polozheniya-vala-lspl.jpg" alt="Ограничитель положения вала LSPL-12–LSPL-25"></button></div></div></div>
+        <div class="machine-photo"><div class="tb-gallery"><div class="spindle-photo gallery" data-spindle-gallery data-plain-alt data-model="Ограничитель положения вала LSPL-12–LSPL-25" data-photos="[&quot;../images/products/ogranichitel-polozheniya-vala-lspl.jpg&quot;,&quot;../images/products/ogranichitel-polozheniya-vala-lspl-vid-2.jpg&quot;,&quot;../images/products/ogranichitel-polozheniya-vala-lspl-razmery-chertezh.png&quot;]">
+        <div class="gallery-main">
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+            <img class="gallery-main-img" src="../images/products/ogranichitel-polozheniya-vala-lspl.jpg" alt="Ограничитель положения вала LSPL-12–LSPL-25 — фото 1 из 3">
+            <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+            <span class="gallery-counter" aria-live="polite">1 / 3</span>
+        </div>
+        <div class="gallery-thumbs"><button type="button" class="gallery-thumb is-active" data-i="0" aria-label="Ограничитель положения вала LSPL-12–LSPL-25 — фото 1 из 3" aria-current="true"><img src="../images/products/ogranichitel-polozheniya-vala-lspl.jpg" alt="Ограничитель положения вала LSPL-12–LSPL-25 — фото 1 из 3"></button>
+        <button type="button" class="gallery-thumb" data-i="1" aria-label="Ограничитель положения вала LSPL-12–LSPL-25 — фото 2 из 3" aria-current="false"><img src="../images/products/ogranichitel-polozheniya-vala-lspl-vid-2.jpg" alt="Ограничитель положения вала LSPL-12–LSPL-25 — фото 2 из 3"></button>
+        <button type="button" class="gallery-thumb" data-i="2" aria-label="Ограничитель положения вала LSPL-12–LSPL-25 — фото 3 из 3" aria-current="false"><img src="../images/products/ogranichitel-polozheniya-vala-lspl-razmery-chertezh.png" alt="Ограничитель положения вала LSPL-12–LSPL-25 — фото 3 из 3"></button></div>
+    </div></div></div>
         <div class="machine-buy">
             <h1 class="tb-title">Ограничитель положения вала LSPL-12–LSPL-25</h1>
             <p class="tb-short">Анодированный алюминиевый стопор на вал 12, 16, 20 и 25 мм.</p>
@@ -175,9 +205,13 @@
             <table class="specs">
             <tr><th>Артикул</th><td>30437</td></tr>
             <tr><th>Тип</th><td>ограничитель положения LSPL</td></tr>
+            <tr><th>Исполнения</th><td>LSPL-12 / LSPL-16 / LSPL-20 / LSPL-25</td></tr>
             <tr><th>Диаметр вала</th><td>12 / 16 / 20 / 25 мм</td></tr>
+            <tr><th>Наружный диаметр</th><td>30 / 35 / 40 / 45 мм</td></tr>
+            <tr><th>Ширина кольца</th><td>10 мм у LSPL-12; 12 мм у остальных исполнений</td></tr>
             <tr><th>Материал</th><td>анодированный алюминий</td></tr>
-            <tr><th>Фиксация</th><td>стопорный винт</td></tr>
+            <tr><th>Конструкция</th><td>кольцо с разрезом шириной 1,5 мм</td></tr>
+            <tr><th>Фиксация</th><td>зажимной винт M5</td></tr>
             <tr><th>Наличие</th><td>под заказ, срок уточняем при заказе</td></tr>
             <tr><th>Страна производства</th><td>Китай</td></tr>
             </table>
@@ -192,13 +226,28 @@
     </div>
     <section class="section pay-block" id="oplata" data-pay data-sku="30437" data-title="Ограничитель положения вала LSPL-12–LSPL-25" data-price="160" hidden></section>
     <div class="section">
-        <p>LSPL — кольцо-стопор, которое задаёт механический упор на валу. Его ставят перед подшипником или кареткой, чтобы ограничить ход.</p>
-        <p>Анодированный корпус не царапает вал, а стопорный винт удерживает кольцо на месте.</p>
+        <p>Ограничители LSPL — разрезные кольца для круглых линейных валов. Закреплённое на валу кольцо образует неподвижный механический упор: в него упирается каретка или другой подвижный узел, когда доходит до заданной точки. Кольцо также можно использовать как ориентир при настройке положения узла.</p>
+        <p>Корпус изготовлен из анодированного алюминия. При затяжке винта M5 разрез кольца уменьшается, и корпус охватывает вал. Для установки не нужно сверлить вал; положение упора можно изменить, ослабив винт и передвинув кольцо.</p>
+        <p>LSPL-12, LSPL-16, LSPL-20 и LSPL-25 рассчитаны на валы 12, 16, 20 и 25 мм соответственно. У самого малого исполнения наружный диаметр 30 мм и ширина 10 мм. У LSPL-25 наружный диаметр составляет 45 мм, ширина — 12 мм.</p>
+        <p>Ограничители применяются в линейных узлах фрезерных и других станков с ЧПУ, автоматике и индивидуальных механизмах. Если нужно ограничить перемещение с двух сторон, установите по одному кольцу с каждой стороны рабочего участка.</p>
     </div>
     <div class="section" id="podbor">
         <h2>Подбор и установка</h2>
-        <p>Кольцо подбирается по диаметру вала: LSPL-12, LSPL-16, LSPL-20 или LSPL-25.</p>
-        <p>Ослабьте винт, сдвиньте кольцо в нужную точку и затяните. Для точного упора используйте два кольца с двух сторон.</p>
+        <p>Подберите кольцо по диаметру вала: LSPL-12, LSPL-16, LSPL-20 или LSPL-25.</p>
+        <p>Очистите вал, ослабьте винт M5 и наденьте кольцо с конца вала. Передвиньте его в нужную точку, затяните винт и проверьте, что кольцо не смещается.</p>
+        <p>Для ограничения хода с двух сторон используйте два отдельных кольца.</p>
+    </div>
+    <div class="section" id="razmery-chertezhi">
+        <h2>Размеры и чертежи</h2>
+        <p>Чертёж — третье изображение в галерее.</p>
+        <p>Порядок значений: LSPL-12 / LSPL-16 / LSPL-20 / LSPL-25.</p>
+        <table class="specs">
+            <tr><th>d — диаметр вала</th><td>12 / 16 / 20 / 25 мм</td></tr>
+            <tr><th>D — наружный диаметр</th><td>30 / 35 / 40 / 45 мм</td></tr>
+            <tr><th>B — ширина кольца</th><td>10 / 12 / 12 / 12 мм</td></tr>
+            <tr><th>W — ширина разреза</th><td>1,5 / 1,5 / 1,5 / 1,5 мм</td></tr>
+            <tr><th>M — зажимной винт</th><td>M5 / M5 / M5 / M5</td></tr>
+        </table>
     </div>
     <p><a href="../marketplace.html?cat=mechanics">← Механика и направляющие</a> · <a href="../marketplace.html">Все товары</a></p>
 </main>
@@ -214,6 +263,13 @@
     <p><a href="../o-kompanii.html">О компании и реквизиты</a></p>
     <!-- REQUISITES:END -->
 </footer>
+<div class="gallery-lightbox" hidden data-gallery-lightbox>
+    <button type="button" class="gallery-lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="gallery-nav gallery-prev" aria-label="Предыдущее фото">‹</button>
+    <img class="gallery-lightbox-img" src="../images/products/ogranichitel-polozheniya-vala-lspl.jpg" alt="Ограничитель положения вала LSPL-12–LSPL-25 — фото 1 из 3">
+    <button type="button" class="gallery-nav gallery-next" aria-label="Следующее фото">›</button>
+    <span class="gallery-counter" aria-live="polite">1 / 3</span>
+</div>
 <script src="../assets/pay/pay.js?v=56d10f25" defer></script>
 <script>
 function addToCart(id) {
@@ -235,6 +291,99 @@ function copySku(sku, btn) {
   function fallback() { var t = document.createElement('textarea'); t.value = sku; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); done(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(sku).then(done, fallback); else fallback();
 }
+function initSpindleGallery() {
+  var root = document.querySelector('[data-spindle-gallery]');
+  if (!root) return;
+  var srcs = JSON.parse(root.getAttribute('data-photos'));
+  var model = root.getAttribute('data-model') || '';
+  var i = 0;
+  var mainImg = root.querySelector('.gallery-main-img');
+  var mainCounter = root.querySelector('.gallery-counter');
+  var thumbs = root.querySelectorAll('.gallery-thumb');
+  var lb = document.querySelector('[data-gallery-lightbox]');
+  var lbImg = lb && lb.querySelector('.gallery-lightbox-img');
+  var lbCounter = lb && lb.querySelector('.gallery-counter');
+  var lbOpen = false;
+
+  function alt(k) {
+    return (root.hasAttribute('data-plain-alt') ? model : 'Шпиндель ' + model) + ' — фото ' + (k + 1) + ' из ' + srcs.length;
+  }
+  function show(n) {
+    i = (n + srcs.length) % srcs.length;
+    mainImg.src = srcs[i];
+    mainImg.alt = alt(i);
+    mainCounter.textContent = (i + 1) + ' / ' + srcs.length;
+    for (var t = 0; t < thumbs.length; t++) {
+      thumbs[t].classList.toggle('is-active', t === i);
+      thumbs[t].setAttribute('aria-current', t === i ? 'true' : 'false');
+    }
+    if (lbImg) {
+      lbImg.src = srcs[i];
+      lbImg.alt = alt(i);
+    }
+    if (lbCounter) lbCounter.textContent = (i + 1) + ' / ' + srcs.length;
+  }
+  function prev() { show(i - 1); }
+  function next() { show(i + 1); }
+  function openLb() {
+    if (!lb) return;
+    lb.hidden = false;
+    lbOpen = true;
+    show(i);
+    var closeBtn = lb.querySelector('.gallery-lightbox-close');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeLb() {
+    if (!lb) return;
+    lb.hidden = true;
+    lbOpen = false;
+  }
+
+  root.querySelector('.gallery-prev').addEventListener('click', prev);
+  root.querySelector('.gallery-next').addEventListener('click', next);
+  mainImg.addEventListener('click', openLb);
+  for (var t = 0; t < thumbs.length; t++) {
+    (function (k) {
+      thumbs[k].addEventListener('click', function () { show(k); });
+    })(t);
+  }
+  if (lb) {
+    lb.querySelector('.gallery-prev').addEventListener('click', prev);
+    lb.querySelector('.gallery-next').addEventListener('click', next);
+    lb.querySelector('.gallery-lightbox-close').addEventListener('click', closeLb);
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLb();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    var tag = e.target && e.target.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft') prev();
+    else if (e.key === 'ArrowRight') next();
+    else if (e.key === 'Escape' && lbOpen) closeLb();
+  });
+
+  var startX = null;
+  function onStart(e) {
+    startX = (e.touches ? e.touches[0].clientX : e.clientX);
+  }
+  function onEnd(e) {
+    if (startX == null) return;
+    var x = (e.changedTouches ? e.changedTouches[0].clientX : e.clientX);
+    var dx = x - startX;
+    startX = null;
+    if (Math.abs(dx) < 40) return;
+    if (dx < 0) next(); else prev();
+  }
+  var swipeEl = root.querySelector('.gallery-main');
+  swipeEl.addEventListener('touchstart', onStart, { passive: true });
+  swipeEl.addEventListener('touchend', onEnd);
+  if (lb) {
+    lb.addEventListener('touchstart', onStart, { passive: true });
+    lb.addEventListener('touchend', onEnd);
+  }
+}
+initSpindleGallery();
 function cncInitOptions() {
   var root = document.querySelector('[data-options]');
   if (!root) return;
